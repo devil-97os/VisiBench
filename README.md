@@ -209,3 +209,15 @@ $study = 'replays/validation/pilot01'
 
 The near-duplicate audit checks matching category labels, domain and data dimensions for nearly proportional series. Exact image and numerical checks use the existing split identity logic. A deterministic replay of a previous seed deliberately recreates tasks. Keep replay copies outside the adaptation workspace when auditing independence across separate studies. Interrupted training preserves its journal and requires a new run identifier. A GPU lease serializes VisiBench model loads across evaluation, Playground and training. Other applications control their own GPU usage.
 
+
+## Repository guide
+
+| Directory | Responsibility |
+|---|---|
+| dataset_factory, configs | Deterministic rendering, task templates, eligibility rules and independent verification |
+| visibench | Model adapters, scoring, capability analysis and training |
+| api, frontend, deploy | FastAPI services, React production application and Docker profiles |
+| testing, experiments, adaptation, scaled | Development datasets, recorded predictions and research evidence |
+| submission, submission_tools | Judge artifacts, offline pipeline, historical replay and mutation harness |
+
+For live SmolVLM inference, supply the pinned SmolVLM-500M-Instruct snapshot under `.model-cache/753c1752602b5e739af7a7fa6947a635051897a3/`. Local PEFT inference additionally requires matching adapter weights alongside the recorded adapter configuration. A fresh clone supports offline generation and recorded scoring without either set of weights. Further evaluation on real enterprise documents and larger independent panels would help establish how the measured capabilities transfer.

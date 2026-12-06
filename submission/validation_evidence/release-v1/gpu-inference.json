@@ -1,0 +1,297 @@
+{
+  "id": "b5b0cf7dd71d16a2d10e4fee5f11b42b",
+  "status": "completed",
+  "stage": "Finished",
+  "results": [
+    {
+      "key": "smol",
+      "raw_response": " 3550.",
+      "generated_token_ids": [
+        216,
+        35,
+        37,
+        37,
+        32,
+        30,
+        49279
+      ],
+      "latency_seconds": 8.328017606000003,
+      "memory": {
+        "allocated": 1045555200,
+        "reserved": 1247805440,
+        "peak_allocated": 1169467904,
+        "peak_reserved": 1247805440,
+        "device_free": 6091177984,
+        "device_total": 8518369280
+      },
+      "input_stats": {
+        "original_size": [
+          1024,
+          768
+        ],
+        "pixel_shape": [
+          1,
+          5,
+          3,
+          512,
+          512
+        ],
+        "tiles": 5,
+        "visual_tokens": 320,
+        "text_and_control_tokens": 40,
+        "sequence_length": 360,
+        "splitting": true
+      },
+      "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "configuration": {
+        "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+        "processor": {
+          "_processor_class": "Idefics3Processor",
+          "image_processor_type": "Idefics3ImageProcessor",
+          "do_convert_rgb": true,
+          "do_resize": true,
+          "size": {
+            "longest_edge": 768
+          },
+          "resample": 1,
+          "do_image_splitting": true,
+          "max_image_size": {
+            "longest_edge": 512
+          },
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "do_pad": true
+        },
+        "image_seq_len": 64,
+        "max_new_tokens": 24,
+        "do_sample": false,
+        "neutral_instruction": "Give only the answer requested.",
+        "context": 8192
+      },
+      "reference_type": "independently verified",
+      "reference": "Catalog",
+      "scoring": {
+        "parsed_answer": {
+          "status": "parsed",
+          "value": "3550",
+          "unit": "",
+          "form": "",
+          "reason": ""
+        },
+        "status": "incorrect",
+        "correct": false,
+        "reason": "answer differs",
+        "applied_tolerance": null,
+        "tolerance_policy": null,
+        "rounding_precision": null
+      }
+    },
+    {
+      "key": "lora",
+      "raw_response": " 3550.",
+      "generated_token_ids": [
+        216,
+        35,
+        37,
+        37,
+        32,
+        30,
+        49279
+      ],
+      "latency_seconds": 6.109517374999996,
+      "memory": {
+        "allocated": 1048832000,
+        "reserved": 1251999744,
+        "peak_allocated": 1172744704,
+        "peak_reserved": 1251999744,
+        "device_free": 6086983680,
+        "device_total": 8518369280
+      },
+      "input_stats": {
+        "original_size": [
+          1024,
+          768
+        ],
+        "pixel_shape": [
+          1,
+          5,
+          3,
+          512,
+          512
+        ],
+        "tiles": 5,
+        "visual_tokens": 320,
+        "text_and_control_tokens": 40,
+        "sequence_length": 360,
+        "splitting": true
+      },
+      "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "configuration": {
+        "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+        "processor": {
+          "_processor_class": "Idefics3Processor",
+          "image_processor_type": "Idefics3ImageProcessor",
+          "do_convert_rgb": true,
+          "do_resize": true,
+          "size": {
+            "longest_edge": 768
+          },
+          "resample": 1,
+          "do_image_splitting": true,
+          "max_image_size": {
+            "longest_edge": 512
+          },
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "do_pad": true
+        },
+        "image_seq_len": 64,
+        "max_new_tokens": 24,
+        "do_sample": false,
+        "neutral_instruction": "Give only the answer requested.",
+        "context": 8192
+      },
+      "adapter_sha256": "7467c13d404dcf87c010e7e36e0a693258a9cc4f4166d9b9a33675aac5325add",
+      "reference_type": "independently verified",
+      "reference": "Catalog",
+      "scoring": {
+        "parsed_answer": {
+          "status": "parsed",
+          "value": "3550",
+          "unit": "",
+          "form": "",
+          "reason": ""
+        },
+        "status": "incorrect",
+        "correct": false,
+        "reason": "answer differs",
+        "applied_tolerance": null,
+        "tolerance_policy": null,
+        "rounding_precision": null
+      }
+    },
+    {
+      "key": "adapt:pilot01:targeted",
+      "raw_response": " 3550.",
+      "generated_token_ids": [
+        216,
+        35,
+        37,
+        37,
+        32,
+        30,
+        49279
+      ],
+      "latency_seconds": 4.52065208099998,
+      "memory": {
+        "allocated": 1048832000,
+        "reserved": 1251999744,
+        "peak_allocated": 1172744704,
+        "peak_reserved": 1251999744,
+        "device_free": 6086983680,
+        "device_total": 8518369280
+      },
+      "input_stats": {
+        "original_size": [
+          1024,
+          768
+        ],
+        "pixel_shape": [
+          1,
+          5,
+          3,
+          512,
+          512
+        ],
+        "tiles": 5,
+        "visual_tokens": 320,
+        "text_and_control_tokens": 40,
+        "sequence_length": 360,
+        "splitting": true
+      },
+      "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "configuration": {
+        "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+        "processor": {
+          "_processor_class": "Idefics3Processor",
+          "image_processor_type": "Idefics3ImageProcessor",
+          "do_convert_rgb": true,
+          "do_resize": true,
+          "size": {
+            "longest_edge": 768
+          },
+          "resample": 1,
+          "do_image_splitting": true,
+          "max_image_size": {
+            "longest_edge": 512
+          },
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "do_pad": true
+        },
+        "image_seq_len": 64,
+        "max_new_tokens": 24,
+        "do_sample": false,
+        "neutral_instruction": "Give only the answer requested.",
+        "context": 8192
+      },
+      "adapter_sha256": "1c32ae11d71fecc2e8bcca594a1bf5b5d9b77b82519e7091492a60ac56e05dae",
+      "reference_type": "independently verified",
+      "reference": "Catalog",
+      "scoring": {
+        "parsed_answer": {
+          "status": "parsed",
+          "value": "3550",
+          "unit": "",
+          "form": "",
+          "reason": ""
+        },
+        "status": "incorrect",
+        "correct": false,
+        "reason": "answer differs",
+        "applied_tolerance": null,
+        "tolerance_policy": null,
+        "rounding_precision": null
+      }
+    }
+  ]
+}
