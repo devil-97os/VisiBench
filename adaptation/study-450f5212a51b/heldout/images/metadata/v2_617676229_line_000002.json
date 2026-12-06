@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_617676229_line_000002",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Glass",
+    "Metal",
+    "Textiles",
+    "Electronics",
+    "Wood",
+    "Batteries",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      225,
+      200,
+      275,
+      220,
+      220,
+      195,
+      255
+    ],
+    "Site B": [
+      225,
+      205,
+      195,
+      195,
+      175,
+      180,
+      125
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      225,
+      200,
+      275,
+      220,
+      220,
+      195,
+      255
+    ],
+    "Site B": [
+      225,
+      205,
+      195,
+      195,
+      175,
+      180,
+      125
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      225,
+      200,
+      275,
+      220,
+      220,
+      195,
+      255
+    ],
+    "Site B": [
+      225,
+      205,
+      195,
+      195,
+      175,
+      180,
+      125
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 6961800710771970826,
+    "data": 14767770268517385009,
+    "style": 16435839464346132330,
+    "layout": 4345873648746924714,
+    "transform": 3235613912496713322,
+    "difficulty": 14480102513080407781
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676229_line_000002.png",
+  "metadata_path": "metadata/v2_617676229_line_000002.json",
+  "content_fingerprint": "8df95c6f69a88048ecd7e4edf9539446f867784c8226d6020ce38893a272801f",
+  "image_sha256": "4652c825a79d35a4fae7d8ce27ee6c25556233cb8b0ebde58c7f0e96a1bfbf7b"
+}

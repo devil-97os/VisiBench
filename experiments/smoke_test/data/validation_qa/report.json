@@ -1,0 +1,50 @@
+{
+  "requested": 8,
+  "accepted": 8,
+  "source_images": 16,
+  "images_with_questions": 8,
+  "distributions": {
+    "question_difficulty": {
+      "easy": 8
+    },
+    "question_category": {
+      "comparison": 4,
+      "extraction": 4
+    },
+    "visual_subtype": {
+      "vertical": 2,
+      "standard": 2,
+      "categorical": 1,
+      "inventory": 1,
+      "mixed": 1,
+      "seasonal": 1
+    },
+    "visual_type": {
+      "bar": 2,
+      "pie": 2,
+      "line": 2,
+      "table": 2
+    },
+    "semantic_domain": {
+      "Finance": 1,
+      "Transportation": 1,
+      "Environmental statistics": 2,
+      "Education": 1,
+      "Business and sales": 1,
+      "Manufacturing": 1,
+      "Technology": 1
+    }
+  },
+  "rejections": {
+    "multiple series required": 42
+  },
+  "rejected_candidates": 42,
+  "target_weights": {},
+  "eligible_capacity_by_target": {},
+  "shortfall": 0,
+  "shortfall_reason": null,
+  "target_deviations": {},
+  "quota_notes": [],
+  "seconds": 2.801799699984258,
+  "questions_per_second": 2.8553076081937436
+}

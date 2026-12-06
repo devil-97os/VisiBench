@@ -1,0 +1,95 @@
+{
+  "sample_id": "pie_000028",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Corn",
+    "Barley",
+    "Oats",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      71,
+      59,
+      50,
+      6,
+      157
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      71,
+      59,
+      50,
+      6,
+      157
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      71,
+      59,
+      50,
+      6,
+      157
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.637987784299705,
+    "line_width": 2.1114996130182053,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 20,
+    "start_angle": 55,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 7498833500765866900,
+    "data": 14929937509029252951,
+    "style": 13050141298409699850,
+    "layout": 18356313473318898390,
+    "transform": 1692338640810087254,
+    "difficulty": 1071415614916004919
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000028.png",
+  "metadata_path": "metadata\\pie_000028.json",
+  "content_fingerprint": "48067953765b5f481b9de79c640e33263f920f4b1067186b22972a416e9c79bb",
+  "image_sha256": "5152b2df54c0fb3b0776dc042ffa287188bd24100f500e75dbca6990a92cf43a"
+}

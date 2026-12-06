@@ -1,0 +1,14 @@
+{
+  "seed": 620063,
+  "selection": "up to two distinct images per type in seeded shuffled order",
+  "sample_ids": [
+    "diagnostic_v2_620061_bar_000003_q03",
+    "diagnostic_v2_620061_bar_000005_q01",
+    "diagnostic_v2_620061_line_000038_q01",
+    "diagnostic_v2_620061_line_000037_q01",
+    "diagnostic_v2_620061_pie_000017_q03",
+    "diagnostic_v2_620061_pie_000033_q01",
+    "diagnostic_v2_620061_table_000012_q01",
+    "diagnostic_v2_620061_table_000021_q03"
+  ]
+}

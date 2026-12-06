@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_613031_pie_000174",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Hillview",
+    "Lakeside",
+    "Oakridge",
+    "West End",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      3325,
+      635,
+      3480,
+      1390,
+      2830,
+      3380,
+      2615
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3325,
+      635,
+      3480,
+      1390,
+      2830,
+      3380,
+      2615
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3325,
+      635,
+      3480,
+      1390,
+      2830,
+      3380,
+      2615
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 2,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15290991919270051409,
+    "data": 7456293961932746551,
+    "style": 7327073969944963334,
+    "layout": 18154489229719596063,
+    "transform": 16180682166403552253,
+    "difficulty": 12440901333635009421
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    19.0,
+    4.0,
+    20.0,
+    8.0,
+    16.0,
+    19.0,
+    15.0
+  ],
+  "image_path": "images\\v2_613031_pie_000174.png",
+  "metadata_path": "metadata\\v2_613031_pie_000174.json",
+  "content_fingerprint": "8277c064a2b446fb88b36d5e57e916099c7ce7647cbf652b3f418e6e7cab333d",
+  "image_sha256": "c88c5cf510971ca52473f301e24963aa514cf125724bff8eeb8494f0ef4445b3"
+}

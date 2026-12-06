@@ -1,0 +1,31 @@
+{
+  "requested": 8,
+  "generated": 8,
+  "rejected": 0,
+  "duplicates": 0,
+  "generation_time_seconds": 1.609,
+  "images_per_second": 4.971,
+  "by_visual_type": {
+    "pie": 2,
+    "bar": 2,
+    "table": 2,
+    "line": 2
+  },
+  "by_difficulty": {
+    "medium": 3,
+    "easy": 4,
+    "hard": 1
+  },
+  "by_semantic_domain": {
+    "Weather": 1,
+    "Technology": 1,
+    "E-commerce": 2,
+    "Website analytics": 2,
+    "Education": 1,
+    "Environmental statistics": 1
+  },
+  "resolution_distribution": {
+    "768x512": 8
+  },
+  "validation_failures": 0
+}

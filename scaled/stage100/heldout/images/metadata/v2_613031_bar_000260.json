@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_613031_bar_000260",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "May",
+    "Aug",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Platform": [
+      60,
+      225,
+      100,
+      45,
+      375,
+      365,
+      215
+    ],
+    "Devices": [
+      400,
+      95,
+      285,
+      250,
+      260,
+      55,
+      170
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      60,
+      225,
+      100,
+      45,
+      375,
+      365,
+      215
+    ],
+    "Devices": [
+      400,
+      95,
+      285,
+      250,
+      260,
+      55,
+      170
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      60,
+      225,
+      100,
+      45,
+      375,
+      365,
+      215
+    ],
+    "Devices": [
+      400,
+      95,
+      285,
+      250,
+      260,
+      55,
+      170
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15221547820995780719,
+    "data": 9872069134444946207,
+    "style": 16794476342467738414,
+    "layout": 6973827919386011287,
+    "transform": 10092058175861692394,
+    "difficulty": 2601315672095968459
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tickets"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000260.png",
+  "metadata_path": "metadata\\v2_613031_bar_000260.json",
+  "content_fingerprint": "7f53f130e4077540a40ff3d6bd9840f6ef44028b0c9934a880151c36166d039a",
+  "image_sha256": "4fc41cb6618462983ea1fd96dbf43ad9fd2d3297e8297b6f27be61fbdf62ac15"
+}

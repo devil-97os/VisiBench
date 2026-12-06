@@ -1,0 +1,83 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 961B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 344B done
+#3 DONE 0.0s
+
+#4 [ 1/11] FROM docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
+#4 resolve docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 885.12kB 0.4s done
+#5 DONE 0.4s
+
+#6 [ 2/11] WORKDIR /app
+#6 CACHED
+
+#7 [ 3/11] COPY requirements-core.lock .
+#7 CACHED
+
+#8 [ 4/11] RUN pip install --no-cache-dir --only-binary=:all: -r requirements-core.lock && useradd -m -u 10001 judge && mkdir /app/output && chown judge:judge /app/output
+#8 CACHED
+
+#9 [ 5/11] RUN pip install --no-cache-dir pytest==8.4.2 iniconfig==2.3.1 pluggy==1.7.0 Pygments==2.21.0
+#9 2.227 Collecting pytest==8.4.2
+#9 2.324   Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+#9 2.353 Collecting iniconfig==2.3.1
+#9 2.366   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#9 2.386 Collecting pluggy==1.7.0
+#9 2.400   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#9 2.431 Collecting Pygments==2.21.0
+#9 2.448   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#9 2.454 Requirement already satisfied: packaging>=20 in /usr/local/lib/python3.13/site-packages (from pytest==8.4.2) (26.4)
+#9 2.476 Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+#9 2.526 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+#9 2.536 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#9 2.547 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#9 2.614    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 20.7 MB/s  0:00:00
+#9 2.741 Installing collected packages: Pygments, pluggy, iniconfig, pytest
+#9 3.825 
+#9 3.827 Successfully installed Pygments-2.21.0 iniconfig-2.3.1 pluggy-1.7.0 pytest-8.4.2
+#9 3.827 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 3.828 
+#9 3.828 [notice] A new release of pip is available: 26.2.2 -> 26.3
+#9 3.828 [notice] To update, run: pip install --upgrade pip
+#9 DONE 4.0s
+
+#10 [ 6/11] COPY tests tests
+#10 DONE 0.1s
+
+#11 [ 7/11] COPY visibench visibench
+#11 DONE 0.1s
+
+#12 [ 8/11] COPY submission_tools/mutations.py submission_tools/mutations.py
+#12 DONE 0.0s
+
+#13 [ 9/11] COPY dataset_factory dataset_factory
+#13 DONE 0.0s
+
+#14 [10/11] COPY submission_tools/demo.py submission_tools/demo.py
+#14 DONE 0.0s
+
+#15 [11/11] COPY submission/model_evaluation submission/model_evaluation
+#15 DONE 0.1s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 0.6s done
+#16 exporting manifest sha256:85114dc3a4cd407757ce449929ff94151a913c982303a60e8ecd4741f9e47b62 0.0s done
+#16 exporting config sha256:656f0570bdfb1a18f359eb9a3fcad5779d7ba4bb7e2a6536c85dc9773fd12e9a 0.0s done
+#16 exporting attestation manifest sha256:85ccc1ca300d0b055dfbcd1df568b6bccf5a6f8b09e320ceeac63f447cb73051 0.0s done
+#16 exporting manifest list sha256:b427d94e041fc28c9aafd91df5a430f1031d1b8c30020bb967862e4722cdbf1d 0.0s done
+#16 naming to docker.io/library/visibench:judge done
+#16 unpacking to docker.io/library/visibench:judge
+#16 unpacking to docker.io/library/visibench:judge 0.5s done
+#16 DONE 1.2s

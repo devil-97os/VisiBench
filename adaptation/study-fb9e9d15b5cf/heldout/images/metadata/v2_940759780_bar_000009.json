@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_940759780_bar_000009",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Plastic",
+    "Cardboard",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      225,
+      260,
+      240,
+      55
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      225,
+      260,
+      240,
+      55
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      225,
+      260,
+      240,
+      55
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 18219369039724041812,
+    "data": 8920585192772165264,
+    "style": 12223609284474977201,
+    "layout": 7698047156460196971,
+    "transform": 12030099481912934919,
+    "difficulty": 2549813889717141184
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "kg",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759780_bar_000009.png",
+  "metadata_path": "metadata\\v2_940759780_bar_000009.json",
+  "content_fingerprint": "c72bd490ee541a0aaab6ae5fb2fae79c99f9b397da99e75888a2bcdb92bce9e7",
+  "image_sha256": "a1e60c52bb3f4cf9b581f83d5a5f1d071dfd34378ca846f7d9cfdbbfa311ef0b"
+}

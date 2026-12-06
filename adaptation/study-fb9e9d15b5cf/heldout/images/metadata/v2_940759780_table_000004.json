@@ -1,0 +1,151 @@
+{
+  "sample_id": "v2_940759780_table_000004",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Dec"
+  ],
+  "series": {
+    "Payroll": [
+      65,
+      245,
+      290,
+      345,
+      190,
+      370,
+      135,
+      80,
+      100,
+      55
+    ],
+    "Operations": [
+      255,
+      110,
+      195,
+      145,
+      35,
+      310,
+      290,
+      255,
+      175,
+      155
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      65,
+      245,
+      290,
+      345,
+      190,
+      370,
+      135,
+      80,
+      100,
+      55
+    ],
+    "Operations": [
+      255,
+      110,
+      195,
+      145,
+      35,
+      310,
+      290,
+      255,
+      175,
+      155
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      65,
+      245,
+      290,
+      345,
+      190,
+      370,
+      135,
+      80,
+      100,
+      55
+    ],
+    "Operations": [
+      255,
+      110,
+      195,
+      145,
+      35,
+      310,
+      290,
+      255,
+      175,
+      155
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 9828132497178050862,
+    "data": 8101933828784706783,
+    "style": 6462866157464066660,
+    "layout": 2285222702743997768,
+    "transform": 12149383252065645332,
+    "difficulty": 12416637032564549434
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759780_table_000004.png",
+  "metadata_path": "metadata\\v2_940759780_table_000004.json",
+  "content_fingerprint": "b7878e98a6a18254af689f28834886dbffc35b8feac88f39f4ccbd257bfb2933",
+  "image_sha256": "7f0d5cea771cb3ad63c2bfc1c2479336bbd27e3443866d3290030d2883e2c752"
+}

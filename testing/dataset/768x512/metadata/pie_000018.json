@@ -1,0 +1,91 @@
+{
+  "sample_id": "pie_000018",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Dental",
+    "Eye care",
+    "Orthopedics",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      198,
+      112,
+      138,
+      137
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      198,
+      112,
+      138,
+      137
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      198,
+      112,
+      138,
+      137
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 17,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6328787574925466,
+    "line_width": 2.768010124731651,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 35,
+    "start_angle": 239,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 8598110558376250617,
+    "data": 13548367379254865226,
+    "style": 15799577152123500292,
+    "layout": 3588597287209592348,
+    "transform": 10249824873959470698,
+    "difficulty": 11012268641664690983
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000018.png",
+  "metadata_path": "metadata\\pie_000018.json",
+  "content_fingerprint": "ebb1547bdcb1e068e48ff9689599d8863c5a036470bd54bfaaf0f330d00193ac",
+  "image_sha256": "7f2729a42c82543e2fa6f4316011d80c70c901119ef25e65bf88ee8eb8073d37"
+}

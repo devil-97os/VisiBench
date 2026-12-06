@@ -1,0 +1,107 @@
+{
+  "sample_id": "table_000008",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Plastic",
+    "Cardboard",
+    "Textiles",
+    "Electronics"
+  ],
+  "series": {
+    "Site A": [
+      144,
+      149,
+      95,
+      243
+    ],
+    "Site B": [
+      292,
+      39,
+      126,
+      61
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      144,
+      149,
+      95,
+      243
+    ],
+    "Site B": [
+      292,
+      39,
+      126,
+      61
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      144,
+      149,
+      95,
+      243
+    ],
+    "Site B": [
+      292,
+      39,
+      126,
+      61
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 18,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7120370888505582,
+    "line_width": 2.2324621196877916,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 2428905611043214621,
+    "data": 15461095536520774080,
+    "style": 14133513752844364524,
+    "layout": 6941517334678217905,
+    "transform": 12176131358683679716,
+    "difficulty": 16151142322132637335
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000008.png",
+  "metadata_path": "metadata\\table_000008.json",
+  "content_fingerprint": "ba99226697d444b93fc9e4b096972327f58bf4ef7b9d9dc80d0d51f56f2f88e8",
+  "image_sha256": "787a5152cf0e9d14e202c764bd0639a94157f2835479cbeef2624d9ef733dbbf"
+}

@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_613031_bar_000166",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "May",
+    "Jun",
+    "Jul"
+  ],
+  "series": {
+    "Payroll": [
+      335,
+      165,
+      65,
+      270,
+      120,
+      115
+    ],
+    "Operations": [
+      49,
+      340,
+      270,
+      250,
+      300,
+      370
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      335,
+      165,
+      65,
+      270,
+      120,
+      115
+    ],
+    "Operations": [
+      49,
+      340,
+      270,
+      250,
+      300,
+      370
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      335,
+      165,
+      65,
+      270,
+      120,
+      115
+    ],
+    "Operations": [
+      49,
+      340,
+      270,
+      250,
+      300,
+      370
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5193783602828362625,
+    "data": 1644197641702260731,
+    "style": 17553595044077672644,
+    "layout": 18049851710682263679,
+    "transform": 4990933087261932038,
+    "difficulty": 6154429803985388968
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "USD thousands",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000166.png",
+  "metadata_path": "metadata\\v2_613031_bar_000166.json",
+  "content_fingerprint": "019d1d8dae49266ce1efba064d552db3c700875799ccf5363fe5785bce855ebb",
+  "image_sha256": "ad8bee1874bd52f680d70cd3d12bd381e7f18b1c995c0f8f34acc6e410e5c940"
+}

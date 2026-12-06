@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_548101_pie_000010",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "English",
+    "Art",
+    "Geography",
+    "Chemistry",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      95,
+      80,
+      75,
+      100,
+      85,
+      75,
+      60
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      95,
+      80,
+      75,
+      100,
+      85,
+      75,
+      60
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      95,
+      80,
+      75,
+      100,
+      85,
+      75,
+      60
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 96,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 6589415314361229485,
+    "data": 1259033436194390137,
+    "style": 6769677254240438285,
+    "layout": 13182284654423671824,
+    "transform": 14738080270154268676,
+    "difficulty": 11746457288125250324
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    17.0,
+    14.0,
+    13.0,
+    18.0,
+    15.0,
+    13.0,
+    11.0
+  ],
+  "image_path": "images\\v2_548101_pie_000010.png",
+  "metadata_path": "metadata\\v2_548101_pie_000010.json",
+  "content_fingerprint": "4c3c982df49c3e53ee1203b4ced587aca76c17bb42bb768d26389b30f8e6f513",
+  "image_sha256": "fdf61a0753943f9637552e32e78c5c9b2064729faf4b5fd13f0dd820ba4e7988"
+}

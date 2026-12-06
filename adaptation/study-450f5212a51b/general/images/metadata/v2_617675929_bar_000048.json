@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_617675929_bar_000048",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      22,
+      5,
+      65,
+      23,
+      90,
+      12
+    ],
+    "Inland": [
+      26,
+      43,
+      85,
+      75,
+      37,
+      75
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      22,
+      5,
+      65,
+      23,
+      90,
+      12
+    ],
+    "Inland": [
+      26,
+      43,
+      85,
+      75,
+      37,
+      75
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      22,
+      5,
+      65,
+      23,
+      90,
+      12
+    ],
+    "Inland": [
+      26,
+      43,
+      85,
+      75,
+      37,
+      75
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 1516935108385985083,
+    "data": 1667279793972053623,
+    "style": 18240613659592027476,
+    "layout": 6927274542173072499,
+    "transform": 2947916365905510136,
+    "difficulty": 7503034545458317024
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "mm",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_bar_000048.png",
+  "metadata_path": "metadata/v2_617675929_bar_000048.json",
+  "content_fingerprint": "3244be719dfa9998ae01848cd053f10f76081d40580a7d36960c998f8c6beb8b",
+  "image_sha256": "51e7a85c129d8a606d653be6331e8f14fcfb457ad8669cbd9efd64dcc43900f2"
+}

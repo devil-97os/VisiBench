@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_613031_bar_000160",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 3",
+    "Week 4",
+    "Week 6",
+    "Week 7",
+    "Week 10"
+  ],
+  "series": {
+    "Team Red": [
+      55,
+      34,
+      35,
+      25,
+      55
+    ],
+    "Team Blue": [
+      65,
+      39,
+      49,
+      28,
+      11
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      55,
+      34,
+      35,
+      25,
+      55
+    ],
+    "Team Blue": [
+      65,
+      39,
+      49,
+      28,
+      11
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      55,
+      34,
+      35,
+      25,
+      55
+    ],
+    "Team Blue": [
+      65,
+      39,
+      49,
+      28,
+      11
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 13040445855571282846,
+    "data": 11240316351522227457,
+    "style": 6064857124205573290,
+    "layout": 9431475573090256121,
+    "transform": 18185487042124326782,
+    "difficulty": 10314568406237295726
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "km",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000160.png",
+  "metadata_path": "metadata\\v2_613031_bar_000160.json",
+  "content_fingerprint": "44dea9fe38ae09b63e19690dc759ceaea2a21d3a67597889c183d9645ceccbcf",
+  "image_sha256": "19bcf99319ad4c8b78ca3ef57ca6e8eb37e6e35a3462efa23b4cf7f498441921"
+}

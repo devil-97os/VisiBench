@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612731_bar_000022",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Imaging",
+    "Cardiology",
+    "Nutrition",
+    "Dermatology",
+    "Eye care",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      130,
+      260,
+      175,
+      90,
+      115,
+      180
+    ],
+    "Afternoon": [
+      230,
+      220,
+      90,
+      290,
+      85,
+      80
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      130,
+      260,
+      175,
+      90,
+      115,
+      180
+    ],
+    "Afternoon": [
+      230,
+      220,
+      90,
+      290,
+      85,
+      80
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      130,
+      260,
+      175,
+      90,
+      115,
+      180
+    ],
+    "Afternoon": [
+      230,
+      220,
+      90,
+      290,
+      85,
+      80
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8689864546947853400,
+    "data": 11320670547779829152,
+    "style": 11677547495516373717,
+    "layout": 8399990544616568397,
+    "transform": 15695816169282536624,
+    "difficulty": 6458381778478960283
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000022.png",
+  "metadata_path": "metadata\\v2_612731_bar_000022.json",
+  "content_fingerprint": "88e7895f8a77f2bac9aaa3e7ff8b5acacd9b1192c2cf93a5c0f22840a6cc6b3b",
+  "image_sha256": "cb900517f3fb6966ca30732ab46f7764787d2172ae393393a3e4bea19a813178"
+}

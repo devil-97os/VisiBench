@@ -1,0 +1,89 @@
+{
+  "sample_id": "table_000025",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Plastic",
+    "Cardboard",
+    "Batteries",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      292.9,
+      259.6,
+      174.4,
+      215.9
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      292.9,
+      259.6,
+      174.4,
+      215.9
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      292.9,
+      259.6,
+      174.4,
+      215.9
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 15,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.541458773747997,
+    "line_width": 2.1010554842297258,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 14950203074109796424,
+    "data": 523895658986419653,
+    "style": 8950618317397256719,
+    "layout": 6789069673838734327,
+    "transform": 11801061112114694321,
+    "difficulty": 15823376311875840340
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000025.png",
+  "metadata_path": "metadata\\table_000025.json",
+  "content_fingerprint": "b22cbd1a2c09c52ec06cf1a027aea33a744ebf09b88cc734fb8ea404599fceeb",
+  "image_sha256": "6eb15f9f0f7a31af17b22eff31e66eff317107c1ce3be18191895d01b596f4d0"
+}

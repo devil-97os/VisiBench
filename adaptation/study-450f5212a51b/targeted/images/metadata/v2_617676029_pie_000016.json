@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_617676029_pie_000016",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Corn",
+    "Soy",
+    "Barley",
+    "Oats",
+    "Millet",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      65,
+      155,
+      75,
+      80,
+      80,
+      135
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      65,
+      155,
+      75,
+      80,
+      80,
+      135
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      65,
+      155,
+      75,
+      80,
+      80,
+      135
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 122,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 2762965122532213773,
+    "data": 3484134578000014545,
+    "style": 8399615637489862984,
+    "layout": 4391968860156593734,
+    "transform": 17998298077278715297,
+    "difficulty": 10360861080134531019
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    11.0,
+    26.0,
+    13.0,
+    14.0,
+    14.0,
+    23.0
+  ],
+  "image_path": "images/v2_617676029_pie_000016.png",
+  "metadata_path": "metadata/v2_617676029_pie_000016.json",
+  "content_fingerprint": "3f1630ffaef6f7f9305c83b6db577113dc9afd18a158588d16afdfa025e63c7d",
+  "image_sha256": "6dfb8f920647ec3cb2cfeaf6477d2b7f70c9c8ab9e0e28ab5fef8c52b54748af"
+}

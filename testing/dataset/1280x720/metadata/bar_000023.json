@@ -1,0 +1,128 @@
+{
+  "sample_id": "bar_000023",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 2",
+    "Week 3",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8",
+    "Week 10"
+  ],
+  "series": {
+    "Team Red": [
+      27,
+      58,
+      29,
+      32,
+      9,
+      70,
+      42
+    ],
+    "Team Blue": [
+      28.4,
+      46.9,
+      52.3,
+      68.0,
+      39.4,
+      51.7,
+      60.9
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      27,
+      58,
+      29,
+      32,
+      9,
+      70,
+      42
+    ],
+    "Team Blue": [
+      28.4,
+      46.9,
+      52.3,
+      68.0,
+      39.4,
+      51.7,
+      60.9
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      27,
+      58,
+      29,
+      32,
+      9,
+      70,
+      42
+    ],
+    "Team Blue": [
+      28.4,
+      46.9,
+      52.3,
+      68.0,
+      39.4,
+      51.7,
+      60.9
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6445057182473638,
+    "line_width": 2.619541272862878,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 303523168170477429,
+    "data": 5184080070600410647,
+    "style": 3216874746229997587,
+    "layout": 1245957543969393496,
+    "transform": 18070448671493470484,
+    "difficulty": 10591851806359086217
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "km"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000023.png",
+  "metadata_path": "metadata\\bar_000023.json",
+  "content_fingerprint": "82b82f825fdb3bf68cb354effa81e7f23071db781530f0f568c0db20ebc516c6",
+  "image_sha256": "25b963a19af49180564ee242da4c9c825711432bb3d1a52e6a9350f4cb50ae82"
+}

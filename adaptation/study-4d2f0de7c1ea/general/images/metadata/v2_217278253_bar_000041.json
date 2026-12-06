@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_217278253_bar_000041",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "English",
+    "Art",
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      75,
+      95,
+      55,
+      38,
+      36,
+      90,
+      49
+    ],
+    "Class B": [
+      85,
+      80,
+      75,
+      80,
+      37,
+      100,
+      70
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      75,
+      95,
+      55,
+      38,
+      36,
+      90,
+      49
+    ],
+    "Class B": [
+      85,
+      80,
+      75,
+      80,
+      37,
+      100,
+      70
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      75,
+      95,
+      55,
+      38,
+      36,
+      90,
+      49
+    ],
+    "Class B": [
+      85,
+      80,
+      75,
+      80,
+      37,
+      100,
+      70
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7590527362656438274,
+    "data": 5395181216900355535,
+    "style": 4398087084890004681,
+    "layout": 5349110194776724221,
+    "transform": 12923124868634782192,
+    "difficulty": 7523538521417351913
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "points",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_bar_000041.png",
+  "metadata_path": "metadata\\v2_217278253_bar_000041.json",
+  "content_fingerprint": "7baf77a61a713c9acba02d7072f72742c5703ced7df124cde2bd660e1743788c",
+  "image_sha256": "3b5c245475bd7455702410129e5dbc568ebc27d247455bc2c5e9d933973088af"
+}

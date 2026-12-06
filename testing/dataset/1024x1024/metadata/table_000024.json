@@ -1,0 +1,128 @@
+{
+  "sample_id": "table_000024",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "Jun",
+    "Jul",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      105,
+      76,
+      42,
+      272,
+      27,
+      331,
+      303
+    ],
+    "Operations": [
+      133.5,
+      187.0,
+      224.6,
+      124.0,
+      365.4,
+      195.7,
+      65.2
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      105,
+      76,
+      42,
+      272,
+      27,
+      331,
+      303
+    ],
+    "Operations": [
+      133.5,
+      187.0,
+      224.6,
+      124.0,
+      365.4,
+      195.7,
+      65.2
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      105,
+      76,
+      42,
+      272,
+      27,
+      331,
+      303
+    ],
+    "Operations": [
+      133.5,
+      187.0,
+      224.6,
+      124.0,
+      365.4,
+      195.7,
+      65.2
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7604414586684711,
+    "line_width": 2.2106773367354635,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 9297194389934336142,
+    "data": 12540271012653827740,
+    "style": 11816983758790532872,
+    "layout": 15698702308660233348,
+    "transform": 13641410216169441062,
+    "difficulty": 12456421419495705095
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000024.png",
+  "metadata_path": "metadata\\table_000024.json",
+  "content_fingerprint": "de6aa0c21cffca1e43eb1a5fbca542de7bf0beae1bf17f19368470e821b6280f",
+  "image_sha256": "9e09a3c2ecb61b2a900e0270fd402ba90e724a68022f5e29d97576f56dab6d89"
+}

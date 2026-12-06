@@ -1,0 +1,157 @@
+{
+  "sample_id": "v2_613031_table_000115",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 8",
+    "Week 9"
+  ],
+  "series": {
+    "Web": [
+      110,
+      670,
+      510,
+      680,
+      430,
+      580,
+      550
+    ],
+    "Mobile": [
+      50,
+      390,
+      640,
+      285,
+      300,
+      85,
+      65
+    ],
+    "Marketplace": [
+      220,
+      555,
+      485,
+      255,
+      70,
+      520,
+      300
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      110,
+      670,
+      510,
+      680,
+      430,
+      580,
+      550
+    ],
+    "Mobile": [
+      50,
+      390,
+      640,
+      285,
+      300,
+      85,
+      65
+    ],
+    "Marketplace": [
+      220,
+      555,
+      485,
+      255,
+      70,
+      520,
+      300
+    ]
+  },
+  "display_values": {
+    "Web": [
+      110,
+      670,
+      510,
+      680,
+      430,
+      580,
+      550
+    ],
+    "Mobile": [
+      50,
+      390,
+      640,
+      285,
+      300,
+      85,
+      65
+    ],
+    "Marketplace": [
+      220,
+      555,
+      485,
+      255,
+      70,
+      520,
+      300
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13072670877085050238,
+    "data": 3100277542970117673,
+    "style": 7097301636860494298,
+    "layout": 8147774382302633742,
+    "transform": 12810511589791997381,
+    "difficulty": 11672799286676679908
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000115.png",
+  "metadata_path": "metadata\\v2_613031_table_000115.json",
+  "content_fingerprint": "93ebc1bac41d7ee79c97ca16a1c35c4546e598d581a64d3226c93cac4469e74e",
+  "image_sha256": "1785c98f91cf8cbd56afed191a0d25bb4263a445ac5ccb59a3b2b44eaf18f582"
+}

@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_406001_pie_000096",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line C",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line H",
+    "Line J"
+  ],
+  "series": {
+    "Shift 1": [
+      710,
+      805,
+      415,
+      440,
+      780,
+      380
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      710,
+      805,
+      415,
+      440,
+      780,
+      380
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      710,
+      805,
+      415,
+      440,
+      780,
+      380
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 356,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14785125885305195163,
+    "data": 13533208125149259508,
+    "style": 5876549467912682217,
+    "layout": 8116654394025431158,
+    "transform": 16583106889212866083,
+    "difficulty": 7470967155583069232
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    20.0,
+    23.0,
+    12.0,
+    12.0,
+    22.0,
+    11.0
+  ],
+  "image_path": "images\\v2_406001_pie_000096.png",
+  "metadata_path": "metadata\\v2_406001_pie_000096.json",
+  "content_fingerprint": "8bf100899cbd252445586ea266088ea41f2ee2b79364b4185b858020de3a31c1",
+  "image_sha256": "6c4d812df1b6e0cecb00990f3ca35d6e586e9b0545aba63ce343a2861dedc610"
+}

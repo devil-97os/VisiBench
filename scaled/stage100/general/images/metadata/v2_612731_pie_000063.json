@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_612731_pie_000063",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "History",
+    "English",
+    "Art",
+    "Chemistry",
+    "Biology"
+  ],
+  "series": {
+    "Class A": [
+      95,
+      75,
+      50,
+      39,
+      40,
+      85,
+      80
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      95,
+      75,
+      50,
+      39,
+      40,
+      85,
+      80
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      95,
+      75,
+      50,
+      39,
+      40,
+      85,
+      80
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 172,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3496670190371845053,
+    "data": 1960833654204072329,
+    "style": 7978066366247935889,
+    "layout": 10166221939576627546,
+    "transform": 3205411276239602795,
+    "difficulty": 437011371157647791
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    20.0,
+    16.0,
+    11.0,
+    8.0,
+    9.0,
+    18.0,
+    17.0
+  ],
+  "image_path": "images\\v2_612731_pie_000063.png",
+  "metadata_path": "metadata\\v2_612731_pie_000063.json",
+  "content_fingerprint": "00082f0139377b953e92f587cb4fd31e8d00e4fa080a235c58747708c703a32b",
+  "image_sha256": "90afe24343c8bcd789b4df7f43905e97d9bc5b4eb9c5cff308d1a13f80fb2fc8"
+}

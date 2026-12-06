@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_217278253_pie_000030",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Pasta",
+    "Soup",
+    "Noodles",
+    "Tacos",
+    "Stew"
+  ],
+  "series": {
+    "Lunch": [
+      280,
+      275,
+      185,
+      200,
+      26
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      280,
+      275,
+      185,
+      200,
+      26
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      280,
+      275,
+      185,
+      200,
+      26
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 91,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 14116212265780750177,
+    "data": 4964931867925778167,
+    "style": 13253487400847507080,
+    "layout": 7483282367175255042,
+    "transform": 11957836582587039224,
+    "difficulty": 3287396272691516077
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    29.0,
+    28.0,
+    19.0,
+    21.0,
+    3.0
+  ],
+  "image_path": "images\\v2_217278253_pie_000030.png",
+  "metadata_path": "metadata\\v2_217278253_pie_000030.json",
+  "content_fingerprint": "e3e64c9e18ce793509d2deb303a2bc3f854224f0890b99b73f63b787bf118926",
+  "image_sha256": "9487c48d199c5341a78939893fd32c7e4793751e5b3e92ec86efd6836cf146b7"
+}

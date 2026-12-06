@@ -1,0 +1,89 @@
+{
+  "sample_id": "line_000006",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Monitors",
+    "Keyboards",
+    "Mice",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      505,
+      719,
+      241,
+      496
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      505,
+      719,
+      241,
+      496
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      505,
+      719,
+      241,
+      496
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 18,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.555014424900984,
+    "line_width": 2.0314419305068343,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 17834977920349037106,
+    "data": 163724390738033504,
+    "style": 6212491417121390823,
+    "layout": 6673285592741668434,
+    "transform": 7926955355780031222,
+    "difficulty": 9704723028510381267
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "units"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000006.png",
+  "metadata_path": "metadata\\line_000006.json",
+  "content_fingerprint": "997bb41af76f6ad1187ae4ea2c2d0558979f25c307fe2a659c6aabbe525cf46c",
+  "image_sha256": "f41274120aaf24ab8940a8e61a1d5c9e6e0e1223d2e142f8625268d65e6cec4c"
+}

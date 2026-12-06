@@ -1,0 +1,85 @@
+{
+  "sample_id": "table_000028",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Rice",
+    "Millet",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      131,
+      156,
+      30
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      131,
+      156,
+      30
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      131,
+      156,
+      30
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 17,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7329546009104352,
+    "line_width": 2.076663879807872,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 9466731707232456914,
+    "data": 13436121181119533272,
+    "style": 8475894814089756769,
+    "layout": 1582605927219021385,
+    "transform": 5068613797788613836,
+    "difficulty": 6711088305267449211
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000028.png",
+  "metadata_path": "metadata\\table_000028.json",
+  "content_fingerprint": "121f260adc2b727cb1108038f0d4c80aec73c0c946747b7a8e00e7834ad6ba21",
+  "image_sha256": "f1652b617511ca6af25808a09c885e324824df12b79e3f435a3d3bf1b839b889"
+}

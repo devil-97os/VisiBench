@@ -1,0 +1,19 @@
+services:
+  api:
+    image: visibench:full-${VISIBENCH_DEVICE:-cpu}
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.full
+      args:
+        RUNTIME: ${VISIBENCH_RUNTIME:-visibench:cpu}
+    environment:
+      VISIBENCH_FULL_APP: "1"
+      VISIBENCH_DEVICE: ${VISIBENCH_DEVICE:-cpu}
+    volumes:
+      - ./.model-cache:/app/.model-cache:ro
+      - ./adaptation:/app/adaptation
+      - ./testing:/app/testing:ro
+      - ./datasets:/app/datasets:ro
+      - ./experiments/smoke_test:/app/experiments/smoke_test:ro
+      - ./interactive/gpu:/app/interactive/gpu
+      - ./interactive/quota:/app/interactive/quota

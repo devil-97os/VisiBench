@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_217278353_line_000010",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "South",
+    "East",
+    "West",
+    "Harbor",
+    "Market",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      125,
+      190,
+      90,
+      80,
+      180,
+      155,
+      65
+    ],
+    "In-store": [
+      165,
+      170,
+      75,
+      100,
+      185,
+      120,
+      65
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      125,
+      190,
+      90,
+      80,
+      180,
+      155,
+      65
+    ],
+    "In-store": [
+      165,
+      170,
+      75,
+      100,
+      185,
+      120,
+      65
+    ]
+  },
+  "display_values": {
+    "Online": [
+      125,
+      190,
+      90,
+      80,
+      180,
+      155,
+      65
+    ],
+    "In-store": [
+      165,
+      170,
+      75,
+      100,
+      185,
+      120,
+      65
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 15462849908777617876,
+    "data": 3517953684834328206,
+    "style": 2856932379924532040,
+    "layout": 10458432044421239518,
+    "transform": 1872905075210032205,
+    "difficulty": 9176273672004735424
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278353_line_000010.png",
+  "metadata_path": "metadata\\v2_217278353_line_000010.json",
+  "content_fingerprint": "aa16bb9faa3f305a6cb47d39b14bd8882fe37c2e9e53195ebd7afd68ac282275",
+  "image_sha256": "ccc63e131c0ec9ea3a9c6ea1fad37f659716c767ec5b91ebd62c5482a65d8dbc"
+}

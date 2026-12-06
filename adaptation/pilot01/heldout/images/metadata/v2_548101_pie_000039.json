@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_548101_pie_000039",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line D",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line H"
+  ],
+  "series": {
+    "Shift 1": [
+      1080,
+      160,
+      400,
+      915,
+      825
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      1080,
+      160,
+      400,
+      915,
+      825
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      1080,
+      160,
+      400,
+      915,
+      825
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 123,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8959183209851802954,
+    "data": 11821481616216317020,
+    "style": 751949256229045200,
+    "layout": 11235378812380767689,
+    "transform": 8978360379220220082,
+    "difficulty": 2653921888575250708
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    32.0,
+    5.0,
+    12.0,
+    27.0,
+    24.0
+  ],
+  "image_path": "images\\v2_548101_pie_000039.png",
+  "metadata_path": "metadata\\v2_548101_pie_000039.json",
+  "content_fingerprint": "8a8b57541dcd2d6da18978797d9d712d7de0e5958691dc4896e7fc52cde19444",
+  "image_sha256": "c55bb7baf34ded90e8ae0738ebf78d0186558144418eb65d841e6de3ae91c272"
+}

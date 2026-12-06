@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_612731_line_000028",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "West",
+    "Airport",
+    "Market",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      120,
+      175,
+      70,
+      115,
+      170
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      120,
+      175,
+      70,
+      115,
+      170
+    ]
+  },
+  "display_values": {
+    "Online": [
+      120,
+      175,
+      70,
+      115,
+      170
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4849687633233042844,
+    "data": 3918605421338582957,
+    "style": 6902178196542411439,
+    "layout": 10520613562358158788,
+    "transform": 9515059315989637734,
+    "difficulty": 6321381982514615236
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_line_000028.png",
+  "metadata_path": "metadata\\v2_612731_line_000028.json",
+  "content_fingerprint": "c6f831e7d71048798049c3d12bc97f5934ac33157589886d9a3246806ddac574",
+  "image_sha256": "4cd9e2bd452a4d883fb1cefe7c0b40a4571a50b958cfa6207a514632dfe244f1"
+}

@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_940759780_pie_000038",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Soup",
+    "Sandwich",
+    "Noodles",
+    "Omelet",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      335,
+      350,
+      90,
+      205,
+      165
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      335,
+      350,
+      90,
+      205,
+      165
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      335,
+      350,
+      90,
+      205,
+      165
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 67,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 11272503232761622238,
+    "data": 11248443157401563524,
+    "style": 15820101017208685452,
+    "layout": 9253038282357575914,
+    "transform": 11543749845532299885,
+    "difficulty": 2055606602298216779
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    29.0,
+    31.0,
+    8.0,
+    18.0,
+    14.0
+  ],
+  "image_path": "images\\v2_940759780_pie_000038.png",
+  "metadata_path": "metadata\\v2_940759780_pie_000038.json",
+  "content_fingerprint": "942a8e550895a30cafb50de6793cea25fc726865b5fe556e23b2bd326d3c30c8",
+  "image_sha256": "5d3a0655a3af4905c24886e09fef3d7e63a52014c8e65cb4eca1fc4f28f8931f"
+}

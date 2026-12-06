@@ -1,0 +1,107 @@
+{
+  "sample_id": "table_000015",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Pasta",
+    "Stew",
+    "Omelet",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      95,
+      252,
+      74,
+      194
+    ],
+    "Dinner": [
+      305,
+      191,
+      97,
+      129
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      95,
+      252,
+      74,
+      194
+    ],
+    "Dinner": [
+      305,
+      191,
+      97,
+      129
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      95,
+      252,
+      74,
+      194
+    ],
+    "Dinner": [
+      305,
+      191,
+      97,
+      129
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#4285f4",
+      "#34a853",
+      "#fbbc04",
+      "#ea4335"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7008009188257958,
+    "line_width": 2.7786532291715225,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 960554625682359716,
+    "data": 16432344415953608282,
+    "style": 4678527432392372812,
+    "layout": 2940698720014787953,
+    "transform": 13387323519607464860,
+    "difficulty": 14110876160372530268
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000015.png",
+  "metadata_path": "metadata\\table_000015.json",
+  "content_fingerprint": "a844cefcf9d97c62d90981f6052993ec5ccf3852342fd1934c87cb4461a63520",
+  "image_sha256": "49e7ee89b85fd2574a09e1c9af4fba2428e043cb55f0e6cd375af063e3d48e80"
+}

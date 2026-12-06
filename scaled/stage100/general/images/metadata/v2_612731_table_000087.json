@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_612731_table_000087",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      300,
+      2415,
+      2035,
+      1225,
+      2325,
+      2520,
+      795
+    ],
+    "Rail": [
+      215,
+      2130,
+      2020,
+      2020,
+      425,
+      1150,
+      2410
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      300,
+      2415,
+      2035,
+      1225,
+      2325,
+      2520,
+      795
+    ],
+    "Rail": [
+      215,
+      2130,
+      2020,
+      2020,
+      425,
+      1150,
+      2410
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      300,
+      2415,
+      2035,
+      1225,
+      2325,
+      2520,
+      795
+    ],
+    "Rail": [
+      215,
+      2130,
+      2020,
+      2020,
+      425,
+      1150,
+      2410
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4017108921351266016,
+    "data": 16060935164424519302,
+    "style": 15078959532316522866,
+    "layout": 18037981436608806168,
+    "transform": 1698356439171971137,
+    "difficulty": 10363959502336016787
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_table_000087.png",
+  "metadata_path": "metadata\\v2_612731_table_000087.json",
+  "content_fingerprint": "46e1f6aa6af344d75fd2748a4cf7daa2c0d0635fafa3d0e3fa5a84939ba25028",
+  "image_sha256": "3853e9c0c8b4bab74d9c66b1620a8eaabc24a29b7aa83eb25e07a6b5352d5171"
+}

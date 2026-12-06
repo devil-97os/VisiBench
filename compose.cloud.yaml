@@ -1,0 +1,6 @@
+services:
+  api:
+    volumes:
+      - ./.env:/app/.env:ro
+      - ./experiments/gemini_diagnostic:/app/experiments/gemini_diagnostic
+      - ./experiments/groq_diagnostic:/app/experiments/groq_diagnostic

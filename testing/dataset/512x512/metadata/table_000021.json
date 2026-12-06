@@ -1,0 +1,128 @@
+{
+  "sample_id": "table_000021",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      4115,
+      2519,
+      7697,
+      6343,
+      7968,
+      8318,
+      2717
+    ],
+    "Catalog": [
+      1674,
+      1154,
+      1435,
+      6283,
+      2410,
+      6384,
+      859
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      4115,
+      2519,
+      7697,
+      6343,
+      7968,
+      8318,
+      2717
+    ],
+    "Catalog": [
+      1674,
+      1154,
+      1435,
+      6283,
+      2410,
+      6384,
+      859
+    ]
+  },
+  "display_values": {
+    "Home": [
+      4115,
+      2519,
+      7697,
+      6343,
+      7968,
+      8318,
+      2717
+    ],
+    "Catalog": [
+      1674,
+      1154,
+      1435,
+      6283,
+      2410,
+      6384,
+      859
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7287958957421121,
+    "line_width": 2.637843615353658,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 17567774056869494871,
+    "data": 15587878316882830147,
+    "style": 15541882631417197262,
+    "layout": 1942619228218399034,
+    "transform": 970728600171013191,
+    "difficulty": 16818736587158011736
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000021.png",
+  "metadata_path": "metadata\\table_000021.json",
+  "content_fingerprint": "2d35013852134cf09fe97276334df6b9d401c2f6808eabac3e5da70445e45d63",
+  "image_sha256": "2594dd21cc88f7dd81588acda546641fa29ce6d10c4530de07142bba24148d25"
+}

@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_940759580_pie_000022",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Metal",
+    "Textiles",
+    "Wood",
+    "Batteries"
+  ],
+  "series": {
+    "Site A": [
+      205,
+      30,
+      100,
+      205,
+      260
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      205,
+      30,
+      100,
+      205,
+      260
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      205,
+      30,
+      100,
+      205,
+      260
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 354,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 12676957344158781802,
+    "data": 14917165007956963678,
+    "style": 8093152961059211266,
+    "layout": 8554612402313268672,
+    "transform": 12525290265403583766,
+    "difficulty": 9651947167400814009
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    26.0,
+    4.0,
+    12.0,
+    26.0,
+    32.0
+  ],
+  "image_path": "images\\v2_940759580_pie_000022.png",
+  "metadata_path": "metadata\\v2_940759580_pie_000022.json",
+  "content_fingerprint": "8cee4c26817ea5c201adfc766a3837ce5f4aa3be52c1193ea9f9a4b067b7e91c",
+  "image_sha256": "d1d8dfa14998d187853f18d5c08a45796d9fba368b40f9b0d21022b56e989ba8"
+}

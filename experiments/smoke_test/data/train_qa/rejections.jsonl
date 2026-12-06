@@ -1,0 +1,113 @@
+{"image_id": "table_000003", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Feb"]}}
+{"image_id": "table_000003", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Jun"]}}
+{"image_id": "table_000003", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Aug"]}}
+{"image_id": "bar_000004", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Corn"]}}
+{"image_id": "bar_000004", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Barley"]}}
+{"image_id": "bar_000004", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Rye"]}}
+{"image_id": "bar_000004", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Wheat"]}}
+{"image_id": "bar_000005", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Harbor"]}}
+{"image_id": "bar_000005", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["West"]}}
+{"image_id": "bar_000005", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Market"]}}
+{"image_id": "bar_000005", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["East"]}}
+{"image_id": "bar_000005", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["South"]}}
+{"image_id": "line_000006", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Shift 1", "categories": ["Line E"]}}
+{"image_id": "line_000006", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Shift 1", "categories": ["Line A"]}}
+{"image_id": "line_000006", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Shift 1", "categories": ["Line H"]}}
+{"image_id": "line_000006", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Shift 1", "categories": ["Line J"]}}
+{"image_id": "line_000010", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["North"]}}
+{"image_id": "line_000010", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Uptown"]}}
+{"image_id": "line_000010", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["East"]}}
+{"image_id": "table_000011", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Adults", "categories": ["West End"]}}
+{"image_id": "table_000011", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Adults", "categories": ["Fairview"]}}
+{"image_id": "table_000011", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Adults", "categories": ["Central"]}}
+{"image_id": "line_000013", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Payroll", "categories": ["Sep"]}}
+{"image_id": "line_000013", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Payroll", "categories": ["Nov"]}}
+{"image_id": "line_000013", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Payroll", "categories": ["Oct"]}}
+{"image_id": "line_000013", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Payroll", "categories": ["Aug"]}}
+{"image_id": "table_000014", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Sat"]}}
+{"image_id": "table_000014", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Thu"]}}
+{"image_id": "table_000014", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Wed"]}}
+{"image_id": "table_000015", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Glass"]}}
+{"image_id": "table_000015", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Batteries"]}}
+{"image_id": "table_000015", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Metal"]}}
+{"image_id": "table_000015", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Wood"]}}
+{"image_id": "line_000016", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Central"]}}
+{"image_id": "line_000016", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Uptown"]}}
+{"image_id": "line_000016", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Midtown"]}}
+{"image_id": "line_000016", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Harbor"]}}
+{"image_id": "bar_000017", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Central"]}}
+{"image_id": "bar_000017", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Market"]}}
+{"image_id": "bar_000017", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["East"]}}
+{"image_id": "table_000018", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Sun"]}}
+{"image_id": "table_000018", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Mon"]}}
+{"image_id": "table_000018", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Fri"]}}
+{"image_id": "table_000018", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Wed"]}}
+{"image_id": "table_000018", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Thu"]}}
+{"image_id": "bar_000019", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Building A", "categories": ["January"]}}
+{"image_id": "bar_000019", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Building A", "categories": ["February"]}}
+{"image_id": "bar_000019", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Building A", "categories": ["July"]}}
+{"image_id": "bar_000019", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Building A", "categories": ["December"]}}
+{"image_id": "bar_000019", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Building A", "categories": ["May"]}}
+{"image_id": "bar_000020", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Payroll", "categories": ["Jun"]}}
+{"image_id": "bar_000020", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Payroll", "categories": ["Jul"]}}
+{"image_id": "bar_000020", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Payroll", "categories": ["Sep"]}}
+{"image_id": "bar_000021", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Sat"]}}
+{"image_id": "bar_000021", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Fri"]}}
+{"image_id": "bar_000021", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Wed"]}}
+{"image_id": "bar_000021", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Tue"]}}
+{"image_id": "line_000022", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Plastic"]}}
+{"image_id": "line_000022", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Batteries"]}}
+{"image_id": "line_000022", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Wood"]}}
+{"image_id": "bar_000023", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Jun"]}}
+{"image_id": "bar_000023", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Oct"]}}
+{"image_id": "bar_000023", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Dec"]}}
+{"image_id": "line_000024", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Sat"]}}
+{"image_id": "line_000024", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Sun"]}}
+{"image_id": "line_000024", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Fri"]}}
+{"image_id": "table_000025", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Cardboard"]}}
+{"image_id": "table_000025", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Batteries"]}}
+{"image_id": "table_000025", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Plastic"]}}
+{"image_id": "table_000025", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Organics"]}}
+{"image_id": "table_000026", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["Science"]}}
+{"image_id": "table_000026", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["English"]}}
+{"image_id": "table_000026", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["History"]}}
+{"image_id": "table_000026", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["Geography"]}}
+{"image_id": "table_000027", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Wed"]}}
+{"image_id": "table_000027", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Mon"]}}
+{"image_id": "table_000027", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Sun"]}}
+{"image_id": "table_000027", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Tue"]}}
+{"image_id": "table_000027", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Thu"]}}
+{"image_id": "line_000029", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Mar"]}}
+{"image_id": "line_000029", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Apr"]}}
+{"image_id": "line_000029", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["May"]}}
+{"image_id": "table_000030", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Morning", "categories": ["Dermatology"]}}
+{"image_id": "table_000030", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Morning", "categories": ["Cardiology"]}}
+{"image_id": "table_000030", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Morning", "categories": ["Rehab"]}}
+{"image_id": "table_000030", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Morning", "categories": ["Pediatrics"]}}
+{"image_id": "line_000033", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Tue"]}}
+{"image_id": "line_000033", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Wed"]}}
+{"image_id": "line_000033", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Thu"]}}
+{"image_id": "bar_000034", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Uptown"]}}
+{"image_id": "bar_000034", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["West"]}}
+{"image_id": "bar_000034", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["South"]}}
+{"image_id": "bar_000034", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Harbor"]}}
+{"image_id": "bar_000034", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Online", "categories": ["Airport"]}}
+{"image_id": "table_000035", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Soy"]}}
+{"image_id": "table_000035", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Canola"]}}
+{"image_id": "table_000035", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Rye"]}}
+{"image_id": "table_000035", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Corn"]}}
+{"image_id": "table_000035", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Wheat"]}}
+{"image_id": "line_000036", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Soy"]}}
+{"image_id": "line_000036", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Millet"]}}
+{"image_id": "line_000036", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Wheat"]}}
+{"image_id": "line_000036", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Farm A", "categories": ["Corn"]}}
+{"image_id": "bar_000038", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Home", "categories": ["Sun"]}}
+{"image_id": "bar_000038", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Home", "categories": ["Mon"]}}
+{"image_id": "bar_000038", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Home", "categories": ["Tue"]}}
+{"image_id": "line_000039", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Paper"]}}
+{"image_id": "line_000039", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Plastic"]}}
+{"image_id": "line_000039", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Textiles"]}}
+{"image_id": "line_000039", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Site A", "categories": ["Glass"]}}
+{"image_id": "bar_000040", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Fri"]}}
+{"image_id": "bar_000040", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Wed"]}}
+{"image_id": "bar_000040", "template": "series_high_v1", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Thu"]}}

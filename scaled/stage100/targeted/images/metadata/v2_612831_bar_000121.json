@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_612831_bar_000121",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Keyboards",
+    "Mice",
+    "Docks",
+    "Printers"
+  ],
+  "series": {
+    "Warehouse East": [
+      220,
+      325,
+      870,
+      780
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      220,
+      325,
+      870,
+      780
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      220,
+      325,
+      870,
+      780
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 6924203209807059221,
+    "data": 7822455146583398385,
+    "style": 4591249338326455586,
+    "layout": 8067162389307002449,
+    "transform": 10519586613465935892,
+    "difficulty": 15752823353134475330
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "units",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_bar_000121.png",
+  "metadata_path": "metadata\\v2_612831_bar_000121.json",
+  "content_fingerprint": "a3e258e7dbd062756d5ab8b797061d1cfec2231c1baa9cf11b3a24a060d8b36e",
+  "image_sha256": "0c1e10b531e260e74aa58a93012b87033cf3dd57042f3d9d603514b1fb79184a"
+}

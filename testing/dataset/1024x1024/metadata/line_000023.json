@@ -1,0 +1,93 @@
+{
+  "sample_id": "line_000023",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Lakeside",
+    "Parkside",
+    "West End",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      2405,
+      3747,
+      3042,
+      2329,
+      2715
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      2405,
+      3747,
+      3042,
+      2329,
+      2715
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      2405,
+      3747,
+      3042,
+      2329,
+      2715
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6864730215646203,
+    "line_width": 1.6703460176848992,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 15936205115771293202,
+    "data": 14954399980131150383,
+    "style": 10902842112499476547,
+    "layout": 6816379164141743240,
+    "transform": 15039009121928796531,
+    "difficulty": 1430058867126681426
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000023.png",
+  "metadata_path": "metadata\\line_000023.json",
+  "content_fingerprint": "a8c222ba6e9708f15ad65aa5184687c34d803dd7bb14c4f46d11a17393e1e21c",
+  "image_sha256": "d6203a270b3d23c47687d600918c7355957c4dedea09c00f3347328fb4525bdd"
+}

@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_617676229_table_000003",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Mar",
+    "Apr",
+    "Aug",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      295,
+      305,
+      265,
+      100,
+      190
+    ],
+    "Operations": [
+      115,
+      95,
+      345,
+      335,
+      24
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      295,
+      305,
+      265,
+      100,
+      190
+    ],
+    "Operations": [
+      115,
+      95,
+      345,
+      335,
+      24
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      295,
+      305,
+      265,
+      100,
+      190
+    ],
+    "Operations": [
+      115,
+      95,
+      345,
+      335,
+      24
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14736100391022211126,
+    "data": 8051738745361539364,
+    "style": 5992578364630910030,
+    "layout": 7309364885774308698,
+    "transform": 16704739154770949061,
+    "difficulty": 15018981012668207245
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676229_table_000003.png",
+  "metadata_path": "metadata/v2_617676229_table_000003.json",
+  "content_fingerprint": "7e48ea92c5713d50cdcfc94d6e1bec8a71e8dc700456503f798bc9ef6ec25cf9",
+  "image_sha256": "c8986e763184374e365ea39adad8e2374f68be3d43faa488912df0c6806b9821"
+}

@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_612931_pie_000027",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Wood",
+    "Batteries"
+  ],
+  "series": {
+    "Site A": [
+      110,
+      235,
+      46,
+      110
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      110,
+      235,
+      46,
+      110
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      110,
+      235,
+      46,
+      110
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 148,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10247052995110817939,
+    "data": 3548502712512568518,
+    "style": 15783692306122705795,
+    "layout": 5427156304097550592,
+    "transform": 9819405586418491708,
+    "difficulty": 8451213932112873692
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    22.0,
+    47.0,
+    9.0,
+    22.0
+  ],
+  "image_path": "images\\v2_612931_pie_000027.png",
+  "metadata_path": "metadata\\v2_612931_pie_000027.json",
+  "content_fingerprint": "930e898accdf704f32e9628b023d851d738429a3c7df62981140ded7344e882c",
+  "image_sha256": "c95b720ab65b69be1a0650cf7a4662d010ad5a24c6d85336269ed5bec3f13ca3"
+}

@@ -1,0 +1,149 @@
+{
+  "sample_id": "table_000003",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Oct",
+    "Nov",
+    "Dec"
+  ],
+  "series": {
+    "Platform": [
+      159,
+      116,
+      228,
+      148,
+      155,
+      140,
+      255,
+      224,
+      400,
+      49
+    ],
+    "Devices": [
+      300,
+      181,
+      323,
+      238,
+      411,
+      116,
+      166,
+      372,
+      357,
+      245
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      159,
+      116,
+      228,
+      148,
+      155,
+      140,
+      255,
+      224,
+      400,
+      49
+    ],
+    "Devices": [
+      300,
+      181,
+      323,
+      238,
+      411,
+      116,
+      166,
+      372,
+      357,
+      245
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      159,
+      116,
+      228,
+      148,
+      155,
+      140,
+      255,
+      224,
+      400,
+      49
+    ],
+    "Devices": [
+      300,
+      181,
+      323,
+      238,
+      411,
+      116,
+      166,
+      372,
+      357,
+      245
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7725087902452448,
+    "line_width": 2.5104820204039435,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 5513400373518389232,
+    "data": 12749036049869481526,
+    "style": 6018684913967560578,
+    "layout": 6473172141178375197,
+    "transform": 6602859075247563316,
+    "difficulty": 2694113739285175362
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000003.png",
+  "metadata_path": "metadata\\table_000003.json",
+  "content_fingerprint": "62b371433312bce28627b319dea490c7a3616e784ca6a24f3a7f2909ee922e72",
+  "image_sha256": "f58a8e339af1231db041ce5f05a6ddf1ad7817be9026b7167a4b8cc10fa33061"
+}

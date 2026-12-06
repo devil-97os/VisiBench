@@ -1,0 +1,1027 @@
+{"image_id": "v2_548001_line_000001", "template": "highest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Class A", "categories": []}}
+{"image_id": "v2_548001_line_000001", "template": "greater_v2", "reason": "tied or visually close pair", "parameters": {"series": "Class A", "categories": ["Biology", "History"]}}
+{"image_id": "v2_548001_line_000001", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["Math"]}}
+{"image_id": "v2_548001_line_000001", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["Biology"]}}
+{"image_id": "v2_548001_line_000001", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["Science"]}}
+{"image_id": "v2_548001_line_000001", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["History"]}}
+{"image_id": "v2_548001_line_000001", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["Art"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Math", "Art"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Biology", "Math"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["History", "Art"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Science", "History"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Art", "Science"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Biology", "Science"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Science", "Biology"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Math", "Biology"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Art", "Biology"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Math", "History"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["History", "Math"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["History", "Science"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Biology", "Art"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Art", "History"]}}
+{"image_id": "v2_548001_line_000001", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Science", "Art"]}}
+{"image_id": "v2_548001_line_000001", "template": "net_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Class A", "categories": []}}
+{"image_id": "v2_548001_line_000001", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Class A", "categories": ["History", "Art"]}}
+{"image_id": "v2_548001_line_000001", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Class A", "categories": ["Science", "History"]}}
+{"image_id": "v2_548001_line_000001", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Class A", "categories": ["Math", "Science"]}}
+{"image_id": "v2_548001_line_000001", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Class A", "categories": ["Art", "Biology"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "highest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Team Blue", "categories": []}}
+{"image_id": "v2_548001_line_000002", "template": "highest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Team Red", "categories": []}}
+{"image_id": "v2_548001_line_000002", "template": "lowest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Team Red", "categories": []}}
+{"image_id": "v2_548001_line_000002", "template": "higher_v2", "reason": "tied or visually close pair", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "greater_v2", "reason": "tied or visually close pair", "parameters": {"series": "Team Red", "categories": ["Week 9", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "greater_v2", "reason": "tied or visually close pair", "parameters": {"series": "Team Red", "categories": ["Week 10", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "series_high_v2", "reason": "tied or visually close series", "parameters": {"series": "Team Red", "categories": ["Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Blue", "categories": []}}
+{"image_id": "v2_548001_line_000002", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Red", "categories": []}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Red", "categories": ["Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Red", "categories": ["Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Red", "categories": ["Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Blue", "categories": ["Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Red", "categories": ["Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Blue", "categories": ["Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Blue", "categories": ["Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Blue", "categories": ["Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Blue", "categories": ["Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Blue", "categories": ["Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Red", "categories": ["Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Red", "categories": ["Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Red", "categories": []}}
+{"image_id": "v2_548001_line_000002", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Team Blue", "categories": []}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 9", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8", "Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 10", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 9", "Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 10", "Week 5"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 10", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 9", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 9", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 8", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 7", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 7", "Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 7", "Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6", "Week 7", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6", "Week 7", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 7", "Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 7", "Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6", "Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 8", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 7", "Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6", "Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 8", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6", "Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6", "Week 7", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 7", "Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6", "Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 7", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6", "Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6", "Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 7", "Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 8", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6", "Week 7", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 7", "Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 7", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 8", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 7", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 8", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 8", "Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "net_v2", "reason": "no clear net increase", "parameters": {"series": "Team Red", "categories": []}}
+{"image_id": "v2_548001_line_000002", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 7", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 9", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 7", "Week 9"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 8", "Week 10"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Blue", "categories": ["Week 6", "Week 8"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_548001_line_000002", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Team Red", "categories": ["Week 8", "Week 10"]}}
+{"image_id": "v2_548001_pie_000003", "template": "highest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Shift 1", "categories": []}}
+{"image_id": "v2_548001_line_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "West End"]}}
+{"image_id": "v2_548001_line_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Oakridge", "West End"]}}
+{"image_id": "v2_548001_line_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Riverside"]}}
+{"image_id": "v2_548001_line_000004", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": []}}
+{"image_id": "v2_548001_line_000004", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": []}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Oakridge"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Central"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Oakridge"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["West End"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Riverside"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Riverside"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Central"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["West End"]}}
+{"image_id": "v2_548001_line_000004", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": []}}
+{"image_id": "v2_548001_line_000004", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": []}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Northgate", "Riverside"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Oakridge", "Riverside"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Fairview", "Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Central", "Oakridge"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["West End", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Oakridge", "Central"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Riverside", "Central"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Fairview", "Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["West End", "Oakridge"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Northgate", "Central"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Northgate", "West End"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Oakridge", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Central", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Fairview", "West End"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Fairview", "West End"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Oakridge", "Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Central", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Fairview", "Oakridge"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Northgate", "Riverside"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Oakridge", "Central"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["West End", "Central"]}}
+{"image_id": "v2_548001_line_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Northgate", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Oakridge", "West End", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Riverside", "Oakridge", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "West End", "Northgate", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Oakridge", "West End", "Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["West End", "Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Northgate", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Riverside", "Oakridge"]}}
+{"image_id": "v2_548001_line_000004", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Riverside", "Oakridge"]}}
+{"image_id": "v2_548001_line_000004", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["West End", "Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Oakridge", "West End"]}}
+{"image_id": "v2_548001_line_000004", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Central", "Riverside"]}}
+{"image_id": "v2_548001_line_000004", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Northgate", "Fairview"]}}
+{"image_id": "v2_548001_line_000004", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Central", "Riverside"]}}
+{"image_id": "v2_548001_line_000004", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Oakridge", "West End"]}}
+{"image_id": "v2_548001_line_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Adults", "categories": ["Oakridge", "West End"]}}
+{"image_id": "v2_548001_line_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Adults", "categories": ["West End", "Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Adults", "categories": ["Riverside", "Northgate"]}}
+{"image_id": "v2_548001_line_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Adults", "categories": ["Riverside", "Fairview"]}}
+{"image_id": "v2_548001_bar_000005", "template": "stack_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Online", "categories": []}}
+{"image_id": "v2_548001_bar_000006", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Mon"]}}
+{"image_id": "v2_548001_bar_000006", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Wed"]}}
+{"image_id": "v2_548001_bar_000006", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Coastal", "categories": ["Sat"]}}
+{"image_id": "v2_548001_bar_000006", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Coastal", "categories": ["Sat", "Mon"]}}
+{"image_id": "v2_548001_bar_000006", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Coastal", "categories": ["Sat", "Wed"]}}
+{"image_id": "v2_548001_bar_000006", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Coastal", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_bar_000006", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Coastal", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_548001_bar_000006", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Coastal", "categories": ["Mon", "Sat"]}}
+{"image_id": "v2_548001_bar_000006", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Coastal", "categories": ["Wed", "Mon"]}}
+{"image_id": "v2_548001_bar_000006", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Coastal", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_bar_000006", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Coastal", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Fri", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Fri", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Home", "categories": ["Mon"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Catalog", "categories": ["Mon"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Home", "categories": ["Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Home", "categories": ["Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Home", "categories": ["Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Catalog", "categories": ["Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Catalog", "categories": ["Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Catalog", "categories": ["Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Catalog", "categories": ["Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Home", "categories": ["Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Catalog", "categories": ["Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Home", "categories": ["Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Catalog", "categories": ["Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Home", "categories": ["Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Thu", "Mon"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Mon", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Fri", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Sat", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Sun", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Mon", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Sat", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Sun", "Mon"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Mon", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Fri", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Fri", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Mon", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Sat", "Mon"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Fri", "Mon"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Wed", "Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Tue", "Mon"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Wed", "Mon"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Mon", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Mon", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "ratio_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Thu", "Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue", "Wed", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Wed", "Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Wed", "Thu", "Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Wed", "Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Tue", "Wed", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Wed", "Thu", "Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Wed", "Thu", "Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Wed", "Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Tue", "Fri", "Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Wed", "Thu", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Thu", "Fri", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Thu", "Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Tue", "Thu", "Fri", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue", "Wed", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue", "Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Wed", "Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Tue", "Wed", "Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Wed", "Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Wed", "Thu", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue", "Thu", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Tue", "Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Thu", "Fri", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Tue", "Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue", "Wed", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Wed", "Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Tue", "Wed", "Thu", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue", "Wed", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Tue", "Wed", "Fri", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue", "Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Tue", "Thu", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Mon", "Tue", "Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "large arithmetic operand", "parameters": {"series": "Catalog", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Catalog", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Mon", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Mon", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Mon", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Mon", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Tue", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Mon", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Mon", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Catalog", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Mon", "Fri"]}}
+{"image_id": "v2_548001_bar_000007", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["January", "July"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["August", "January"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["January", "February"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["July", "January"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["January", "August"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["August", "July"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["January", "August"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["February", "July"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["August", "February"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["July", "August"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["July", "January"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["August", "February"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["August", "July"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["January", "February"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["January", "July"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["February", "August"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["July", "February"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["February", "August"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["February", "January"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["July", "August"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["February", "January"]}}
+{"image_id": "v2_548001_table_000008", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["August", "January"]}}
+{"image_id": "v2_548001_table_000008", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building A", "categories": ["July", "August"]}}
+{"image_id": "v2_548001_table_000008", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["January", "February"]}}
+{"image_id": "v2_548001_table_000008", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Building B", "categories": ["July", "August"]}}
+{"image_id": "v2_548001_pie_000009", "template": "highest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Warehouse East", "categories": []}}
+{"image_id": "v2_548001_pie_000009", "template": "higher_v2", "reason": "tied or visually close pair", "parameters": {"series": "Warehouse East", "categories": ["Monitors", "Speakers"]}}
+{"image_id": "v2_548001_bar_000010", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Payroll", "categories": ["Feb"]}}
+{"image_id": "v2_548001_bar_000010", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Payroll", "categories": ["Dec"]}}
+{"image_id": "v2_548001_bar_000010", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Payroll", "categories": ["Apr"]}}
+{"image_id": "v2_548001_bar_000010", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Apr", "Feb"]}}
+{"image_id": "v2_548001_bar_000010", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Dec", "Apr"]}}
+{"image_id": "v2_548001_bar_000010", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Feb", "Apr"]}}
+{"image_id": "v2_548001_bar_000010", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Feb", "Dec"]}}
+{"image_id": "v2_548001_bar_000010", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Apr", "Dec"]}}
+{"image_id": "v2_548001_bar_000010", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Feb", "Apr"]}}
+{"image_id": "v2_548001_table_000011", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Lakeside", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Riverside", "Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Riverside"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Lakeside", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Parkside", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Brookfield", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Hillview", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Hillview", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Parkside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Central"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Riverside"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Central"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Riverside"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Children", "categories": ["Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Adults", "categories": ["Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Fairview", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Hillview", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Fairview", "Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Northgate", "Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Lakeside", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Fairview", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Riverside", "Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Northgate", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Fairview", "Central"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Hillview", "Riverside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Brookfield", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Northgate", "Riverside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Lakeside", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Fairview", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Riverside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Brookfield", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Hillview", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Brookfield", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Parkside", "Riverside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Fairview", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Hillview", "Central"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Riverside", "Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Fairview", "Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Central", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Parkside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Riverside", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Riverside", "Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Riverside", "Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Adults", "categories": ["Riverside", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Hillview", "Central"]}}
+{"image_id": "v2_548001_table_000011", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Children", "categories": ["Central", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Lakeside", "Brookfield", "Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Hillview", "Brookfield", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Parkside", "Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Hillview", "Brookfield", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Hillview", "Parkside", "Brookfield", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Brookfield", "Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Lakeside", "Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Riverside", "Lakeside", "Parkside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Riverside", "Hillview", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Hillview", "Lakeside", "Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Parkside", "Brookfield", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Hillview", "Lakeside", "Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Hillview", "Parkside", "Brookfield", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Hillview", "Lakeside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Parkside", "Brookfield", "Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Hillview", "Parkside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Hillview", "Lakeside", "Brookfield", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Hillview", "Parkside", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Riverside", "Hillview", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Children", "categories": ["Central", "Riverside", "Brookfield", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Parkside", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Brookfield", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Hillview", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Hillview", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Hillview", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Hillview", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Riverside"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Lakeside", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Parkside", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Riverside", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Brookfield", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Parkside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Lakeside", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Hillview", "Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Lakeside", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Central", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "row_gap_v2", "reason": "large arithmetic operand", "parameters": {"series": "Adults", "categories": ["Lakeside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Brookfield", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Lakeside", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Central", "Riverside"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Northgate", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Riverside", "Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Parkside", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Riverside", "Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Hillview", "Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Lakeside", "Parkside"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Parkside", "Brookfield"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Brookfield", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Children", "categories": ["Central", "Riverside"]}}
+{"image_id": "v2_548001_table_000011", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Adults", "categories": ["Hillview", "Lakeside"]}}
+{"image_id": "v2_548001_table_000011", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Children", "categories": ["Riverside", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Adults", "categories": ["Riverside", "Fairview"]}}
+{"image_id": "v2_548001_table_000011", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Children", "categories": ["Riverside", "Hillview"]}}
+{"image_id": "v2_548001_table_000011", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Children", "categories": ["Central", "Northgate"]}}
+{"image_id": "v2_548001_table_000011", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Children", "categories": ["Central", "Riverside"]}}
+{"image_id": "v2_548001_bar_000012", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Thu"]}}
+{"image_id": "v2_548001_bar_000012", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Mon"]}}
+{"image_id": "v2_548001_bar_000012", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Bus", "categories": ["Wed"]}}
+{"image_id": "v2_548001_bar_000012", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Bus", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_548001_bar_000012", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Bus", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_bar_000012", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Bus", "categories": ["Wed", "Mon"]}}
+{"image_id": "v2_548001_bar_000012", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Bus", "categories": ["Mon", "Thu"]}}
+{"image_id": "v2_548001_bar_000012", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Bus", "categories": ["Thu", "Mon"]}}
+{"image_id": "v2_548001_bar_000012", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Bus", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_table_000013", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Morning", "categories": ["Imaging"]}}
+{"image_id": "v2_548001_table_000013", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Morning", "categories": ["Nutrition"]}}
+{"image_id": "v2_548001_table_000013", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Morning", "categories": ["Cardiology"]}}
+{"image_id": "v2_548001_table_000013", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Morning", "categories": ["Cardiology", "Nutrition"]}}
+{"image_id": "v2_548001_table_000013", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Morning", "categories": ["Cardiology", "Imaging"]}}
+{"image_id": "v2_548001_table_000013", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Morning", "categories": ["Nutrition", "Cardiology"]}}
+{"image_id": "v2_548001_table_000013", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Morning", "categories": ["Imaging", "Nutrition"]}}
+{"image_id": "v2_548001_table_000013", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Morning", "categories": ["Nutrition", "Imaging"]}}
+{"image_id": "v2_548001_table_000013", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Morning", "categories": ["Imaging", "Cardiology"]}}
+{"image_id": "v2_548001_table_000013", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Morning", "categories": ["Imaging", "Nutrition"]}}
+{"image_id": "v2_548001_table_000013", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Morning", "categories": ["Imaging", "Cardiology"]}}
+{"image_id": "v2_548001_table_000013", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Morning", "categories": ["Cardiology", "Nutrition"]}}
+{"image_id": "v2_548001_table_000013", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Morning", "categories": ["Cardiology", "Nutrition"]}}
+{"image_id": "v2_548001_table_000013", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Morning", "categories": ["Imaging", "Cardiology"]}}
+{"image_id": "v2_548001_line_000014", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Lunch", "categories": ["Rice bowl"]}}
+{"image_id": "v2_548001_line_000014", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Lunch", "categories": ["Omelet"]}}
+{"image_id": "v2_548001_line_000014", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Lunch", "categories": ["Soup"]}}
+{"image_id": "v2_548001_line_000014", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Lunch", "categories": ["Sandwich"]}}
+{"image_id": "v2_548001_line_000014", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Lunch", "categories": ["Stew"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Sandwich", "Stew"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Rice bowl", "Stew"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Stew", "Sandwich"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Sandwich", "Soup"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Rice bowl", "Sandwich"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Omelet", "Sandwich"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Soup", "Stew"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Omelet", "Soup"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Stew", "Soup"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Soup", "Sandwich"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Rice bowl", "Omelet"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Soup", "Rice bowl"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Omelet", "Rice bowl"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Sandwich", "Omelet"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Soup", "Omelet"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Stew", "Rice bowl"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Omelet", "Stew"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Sandwich", "Rice bowl"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Rice bowl", "Soup"]}}
+{"image_id": "v2_548001_line_000014", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Lunch", "categories": ["Stew", "Omelet"]}}
+{"image_id": "v2_548001_line_000014", "template": "net_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Lunch", "categories": []}}
+{"image_id": "v2_548001_line_000014", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Lunch", "categories": ["Soup", "Rice bowl"]}}
+{"image_id": "v2_548001_line_000014", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Lunch", "categories": ["Stew", "Omelet"]}}
+{"image_id": "v2_548001_line_000014", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Lunch", "categories": ["Sandwich", "Stew"]}}
+{"image_id": "v2_548001_line_000014", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Lunch", "categories": ["Rice bowl", "Sandwich"]}}
+{"image_id": "v2_548001_table_000016", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Shift 1", "categories": ["Line H"]}}
+{"image_id": "v2_548001_table_000016", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Shift 1", "categories": ["Line G"]}}
+{"image_id": "v2_548001_table_000016", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Shift 1", "categories": ["Line A"]}}
+{"image_id": "v2_548001_table_000016", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Shift 1", "categories": ["Line A", "Line G"]}}
+{"image_id": "v2_548001_table_000016", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Shift 1", "categories": ["Line A", "Line H"]}}
+{"image_id": "v2_548001_table_000016", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Shift 1", "categories": ["Line H", "Line G"]}}
+{"image_id": "v2_548001_table_000016", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Shift 1", "categories": ["Line H", "Line A"]}}
+{"image_id": "v2_548001_table_000016", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Shift 1", "categories": ["Line G", "Line H"]}}
+{"image_id": "v2_548001_table_000016", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Shift 1", "categories": ["Line A", "Line G"]}}
+{"image_id": "v2_548001_table_000016", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Shift 1", "categories": ["Line A", "Line H"]}}
+{"image_id": "v2_548001_table_000016", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Shift 1", "categories": ["Line G", "Line H"]}}
+{"image_id": "v2_548001_table_000016", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Shift 1", "categories": ["Line G", "Line H"]}}
+{"image_id": "v2_548001_table_000016", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Shift 1", "categories": ["Line A", "Line G"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue"]}}
+{"image_id": "v2_548001_line_000017", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "lowest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Bus", "categories": []}}
+{"image_id": "v2_548001_line_000017", "template": "lowest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Rail", "categories": []}}
+{"image_id": "v2_548001_line_000017", "template": "greater_v2", "reason": "tied or visually close pair", "parameters": {"series": "Rail", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Rail", "categories": []}}
+{"image_id": "v2_548001_line_000017", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Bus", "categories": []}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Bus", "categories": ["Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Bus", "categories": ["Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Rail", "categories": ["Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Bus", "categories": ["Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Rail", "categories": ["Tue"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Bus", "categories": ["Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Bus", "categories": ["Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Rail", "categories": ["Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Bus", "categories": ["Tue"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Rail", "categories": ["Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Rail", "categories": ["Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Rail", "categories": ["Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Rail", "categories": []}}
+{"image_id": "v2_548001_line_000017", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Bus", "categories": []}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sun", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Sun", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Fri", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Tue"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Sat", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sun", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sat", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sat", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Fri", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sun", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Sun", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sat", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Tue"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed", "Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Thu", "Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed", "Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Thu", "Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Fri", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed", "Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Fri", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed", "Thu", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed", "Thu", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Fri", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Thu", "Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed", "Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Thu", "Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Fri", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Thu", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Thu", "Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Thu", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed", "Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Thu", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed", "Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Fri", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Thu", "Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Thu", "Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed", "Thu", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Thu", "Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Thu", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Fri", "Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed", "Thu", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "net_v2", "reason": "no clear net increase", "parameters": {"series": "Bus", "categories": []}}
+{"image_id": "v2_548001_line_000017", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Fri", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Sat"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Fri", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Thu", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Bus", "categories": ["Wed", "Fri"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_548001_line_000017", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Rail", "categories": ["Sat", "Sun"]}}
+{"image_id": "v2_548001_line_000018", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Devices", "categories": []}}
+{"image_id": "v2_548001_line_000018", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Platform", "categories": []}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Platform", "categories": ["Dec"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Devices", "categories": ["Dec"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Platform", "categories": ["Aug"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Devices", "categories": ["Jun"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Devices", "categories": ["Aug"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Devices", "categories": ["Jul"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Devices", "categories": ["Oct"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Platform", "categories": ["Jul"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Platform", "categories": ["Oct"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Devices", "categories": ["Sep"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Platform", "categories": ["Jun"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Devices", "categories": ["Nov"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Platform", "categories": ["Sep"]}}
+{"image_id": "v2_548001_line_000018", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Platform", "categories": ["Nov"]}}
+{"image_id": "v2_548001_line_000018", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Devices", "categories": []}}
+{"image_id": "v2_548001_line_000018", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Platform", "categories": []}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Jul", "Sep"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Dec", "Jul"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Sep", "Nov"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Dec", "Nov"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Jul", "Aug"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Dec", "Jul"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Nov", "Dec"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Oct", "Sep"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Jun", "Aug"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Jul", "Oct"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Sep", "Jul"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Dec", "Nov"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Aug", "Sep"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Sep", "Aug"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Nov", "Jun"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Jun", "Nov"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Oct", "Sep"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Aug", "Jun"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Jun", "Aug"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Dec", "Aug"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Aug", "Nov"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Oct", "Jun"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Jun", "Oct"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Oct", "Nov"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Sep", "Jun"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Oct", "Jun"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Dec", "Oct"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Jun", "Jul"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Oct", "Jul"]}}
+{"image_id": "v2_548001_line_000018", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Dec", "Jun"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Nov", "Dec"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Jun", "Jul"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Oct", "Nov"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Sep", "Oct"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Jun", "Jul"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Aug", "Sep"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Oct", "Nov"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Aug", "Sep"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Nov", "Dec"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Devices", "categories": ["Jul", "Aug"]}}
+{"image_id": "v2_548001_line_000018", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Sep", "Oct"]}}
+{"image_id": "v2_548001_pie_000020", "template": "higher_v2", "reason": "tied or visually close pair", "parameters": {"series": "Shift 1", "categories": ["Line G", "Line H"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Online", "categories": ["Midtown"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "In-store", "categories": ["Uptown"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "In-store", "categories": ["Midtown"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Online", "categories": ["Airport"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Online", "categories": ["Uptown"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Online", "categories": ["Market"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "In-store", "categories": ["East"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Online", "categories": ["East"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "In-store", "categories": ["West"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "In-store", "categories": ["Market"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Online", "categories": ["West"]}}
+{"image_id": "v2_548001_table_000021", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "In-store", "categories": ["Airport"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["Uptown", "Midtown"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["East", "Market"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Online", "categories": ["Uptown", "Market"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Online", "categories": ["Uptown", "Airport"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["Midtown", "West"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Online", "categories": ["East", "Uptown"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["West", "East"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["Airport", "Uptown"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["Market", "Uptown"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["Uptown", "Airport"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["Airport", "Market"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Online", "categories": ["Midtown", "West"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["East", "Midtown"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["Airport", "East"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Online", "categories": ["West", "Uptown"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "In-store", "categories": ["Market", "Midtown"]}}
+{"image_id": "v2_548001_table_000021", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Online", "categories": ["Uptown", "Midtown"]}}
+{"image_id": "v2_548001_table_000021", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "In-store", "categories": ["West", "Airport"]}}
+{"image_id": "v2_548001_table_000021", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Online", "categories": ["Airport", "Market"]}}
+{"image_id": "v2_548001_table_000021", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "In-store", "categories": ["East", "West"]}}
+{"image_id": "v2_548001_table_000021", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "In-store", "categories": ["Uptown", "Midtown"]}}
+{"image_id": "v2_548001_table_000021", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "In-store", "categories": ["Market", "Uptown"]}}
+{"image_id": "v2_548001_table_000021", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Online", "categories": ["East", "West"]}}
+{"image_id": "v2_548001_table_000021", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Online", "categories": ["West", "Airport"]}}
+{"image_id": "v2_548001_table_000021", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Online", "categories": ["Uptown", "Midtown"]}}
+{"image_id": "v2_548001_table_000021", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Online", "categories": ["Market", "Uptown"]}}
+{"image_id": "v2_548001_table_000021", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "In-store", "categories": ["Airport", "Market"]}}
+{"image_id": "v2_548001_table_000024", "template": "highest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Operations", "categories": []}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Aug", "Sep"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Nov", "Aug"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Dec", "Jul"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Aug", "Dec"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Dec", "Nov"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Jul", "Nov"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Aug", "Nov"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Aug", "Sep"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Jul", "Aug"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Jul", "Dec"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Dec", "Jul"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Sep", "Dec"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Jul", "Aug"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Jul", "Sep"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Aug", "Jul"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Sep", "Jul"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Sep", "Aug"]}}
+{"image_id": "v2_548001_table_000024", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Nov", "Aug"]}}
+{"image_id": "v2_548001_table_000024", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Aug", "Sep"]}}
+{"image_id": "v2_548001_table_000024", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Nov", "Dec"]}}
+{"image_id": "v2_548001_table_000024", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Jul", "Aug"]}}
+{"image_id": "v2_548001_table_000024", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Sep", "Nov"]}}
+{"image_id": "v2_548001_table_000024", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Aug", "Sep"]}}
+{"image_id": "v2_548001_table_000024", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Payroll", "categories": ["Nov", "Dec"]}}
+{"image_id": "v2_548001_table_000024", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Operations", "categories": ["Jul", "Aug"]}}

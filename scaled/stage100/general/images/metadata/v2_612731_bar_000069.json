@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_612731_bar_000069",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Science",
+    "Physics",
+    "Biology"
+  ],
+  "series": {
+    "Class A": [
+      55,
+      55,
+      95
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      55,
+      55,
+      95
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      55,
+      55,
+      95
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7314644446942958067,
+    "data": 12564216503455223594,
+    "style": 15628222398231334464,
+    "layout": 13879625458494660555,
+    "transform": 3769447857433267816,
+    "difficulty": 1355603435103408925
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000069.png",
+  "metadata_path": "metadata\\v2_612731_bar_000069.json",
+  "content_fingerprint": "0b51fff1102d411e80cdc54d1c0f3e5fdd608f6210d2dafe58e5fccb9fba3db1",
+  "image_sha256": "cd6cc8f3f146508f8d346d49529d9afb57f141def09cde0b31f1ac428167928d"
+}

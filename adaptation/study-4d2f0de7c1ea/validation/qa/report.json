@@ -1,0 +1,99 @@
+{
+  "requested": 96,
+  "accepted": 96,
+  "source_images": 24,
+  "images_with_questions": 24,
+  "distributions": {
+    "question_difficulty": {
+      "medium": 41,
+      "easy": 36,
+      "hard": 19
+    },
+    "semantic_domain": {
+      "Technology": 8,
+      "Education": 12,
+      "Manufacturing": 8,
+      "Product inventories": 8,
+      "Website analytics": 12,
+      "Transportation": 4,
+      "Sports": 4,
+      "E-commerce": 16,
+      "Agriculture": 4,
+      "Energy consumption": 4,
+      "Finance": 4,
+      "Population statistics": 4,
+      "Environmental statistics": 4,
+      "Food and nutrition": 4
+    },
+    "visual_subtype": {
+      "numerical": 12,
+      "seasonal": 12,
+      "standard": 16,
+      "grouped": 8,
+      "exploded": 8,
+      "trend": 4,
+      "inventory": 4,
+      "horizontal": 12,
+      "financial": 8,
+      "categorical": 8,
+      "vertical": 4
+    },
+    "visual_type": {
+      "table": 24,
+      "line": 24,
+      "pie": 24,
+      "bar": 24
+    },
+    "question_category": {
+      "arithmetic": 18,
+      "comparison": 24,
+      "ratios_percentages": 22,
+      "extraction": 15,
+      "trend": 6,
+      "multi_step": 11
+    }
+  },
+  "rejections": {
+    "multiple series required": 29,
+    "unnecessary hundredths": 259,
+    "limit cross-series work to two series": 15,
+    "chronological axis required": 58,
+    "exact values hidden": 910,
+    "too many adjacent comparisons": 152,
+    "tied or visually close extrema": 9,
+    "large arithmetic operand": 66,
+    "invalid or excessive percentage operands": 19,
+    "tied or visually close pair": 2,
+    "tied or visually close series": 2,
+    "no clear net increase": 1
+  },
+  "rejected_candidates": 1522,
+  "target_weights": {
+    "question_difficulty": {
+      "easy": 35,
+      "medium": 45,
+      "hard": 20
+    }
+  },
+  "eligible_capacity_by_target": {
+    "question_difficulty": {
+      "easy": 96,
+      "medium": 75,
+      "hard": 72
+    }
+  },
+  "shortfall": 0,
+  "shortfall_reason": null,
+  "target_deviations": {
+    "question_difficulty": {
+      "easy": 2.4,
+      "medium": -2.2,
+      "hard": -0.2
+    }
+  },
+  "quota_notes": [
+    "question_difficulty=medium: competing targets, uniqueness and per-image limits"
+  ],
+  "seconds": 4.6373119999916526,
+  "questions_per_second": 20.701647851206218
+}

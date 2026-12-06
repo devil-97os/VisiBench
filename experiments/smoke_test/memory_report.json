@@ -1,0 +1,46 @@
+{
+  "train_seconds": 50.09348470001714,
+  "validation_example_mean_loss": 6.6837793410097674,
+  "validation_losses": [
+    28.414880752563477,
+    2.368217428738717e-05,
+    1.29313063621521,
+    0.3147103190422058,
+    1.5022215843200684,
+    6.063541513867676e-05,
+    2.6225403416901827e-05,
+    21.945180892944336
+  ],
+  "frozen_digest_before": "e78b6f5758a94fbb497c14dd9da56a0cde45ec24a97ffca982a6ce599654e439",
+  "frozen_digest_after": "e78b6f5758a94fbb497c14dd9da56a0cde45ec24a97ffca982a6ce599654e439",
+  "adapter_digest_before": "05f2339bb0d5494f28a9bcdc82777b1668ff6c9c602c1a0eb6b2872b9311acf7",
+  "adapter_digest_after": "18e08d05c69e9bfe4b95fe6bd5bf9732163967be4a33a5a2d425c746a98865a8",
+  "adapter_bytes": 3294888,
+  "peak_forward_allocated": 1278451712,
+  "peak_backward_allocated": 1312519168,
+  "peak_reserved": 1581252608,
+  "before_load": {
+    "allocated": 0,
+    "reserved": 0,
+    "peak_allocated": 0,
+    "peak_reserved": 0,
+    "device_free": 7385120768,
+    "device_total": 8518369280
+  },
+  "after_load": {
+    "allocated": 1017627648,
+    "reserved": 1029701632,
+    "peak_allocated": 1017627648,
+    "peak_reserved": 1029701632,
+    "device_free": 6355419136,
+    "device_total": 8518369280
+  },
+  "after_cleanup": {
+    "allocated": 18087936,
+    "reserved": 29360128,
+    "peak_allocated": 1306619392,
+    "peak_reserved": 1581252608,
+    "device_free": 7309623296,
+    "device_total": 8518369280
+  }
+}

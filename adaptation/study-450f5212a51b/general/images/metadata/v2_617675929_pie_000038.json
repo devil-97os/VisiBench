@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_617675929_pie_000038",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Rice bowl",
+    "Noodles",
+    "Tacos"
+  ],
+  "series": {
+    "Lunch": [
+      125,
+      50,
+      235,
+      190,
+      185
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      125,
+      50,
+      235,
+      190,
+      185
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      125,
+      50,
+      235,
+      190,
+      185
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 25,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 1586653821609945923,
+    "data": 3285412380114465653,
+    "style": 18399719892802398624,
+    "layout": 1329139820695445581,
+    "transform": 1217935766494652264,
+    "difficulty": 7474284615832820238
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    16.0,
+    6.0,
+    30.0,
+    24.0,
+    24.0
+  ],
+  "image_path": "images/v2_617675929_pie_000038.png",
+  "metadata_path": "metadata/v2_617675929_pie_000038.json",
+  "content_fingerprint": "f6cedd81d2ac5d2d9ec156ce8afc4c7611331ac3cb8b01d05b4a15e5307332a3",
+  "image_sha256": "24c2064135052a02b3405d4d88e87c04f4c8ce547ab53f7b47a9cd217b4e2d95"
+}

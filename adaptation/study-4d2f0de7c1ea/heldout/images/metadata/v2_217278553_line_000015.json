@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_217278553_line_000015",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Hillview",
+    "Lakeside",
+    "West End",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      3415,
+      2805,
+      2620,
+      2510
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3415,
+      2805,
+      2620,
+      2510
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3415,
+      2805,
+      2620,
+      2510
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 2940159098221471590,
+    "data": 6547028320226745056,
+    "style": 14983458817502713140,
+    "layout": 7253685795043856516,
+    "transform": 6246603540195436147,
+    "difficulty": 681215936510979834
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278553_line_000015.png",
+  "metadata_path": "metadata\\v2_217278553_line_000015.json",
+  "content_fingerprint": "da4526fc303ccd8e9de32b668ce6bfd0cc6c19ada298e97a3de467bb2497d94f",
+  "image_sha256": "2ecc51afcbd944bc145a5f9acc52f41925924daa5cc9803075162aa80f94a6f7"
+}

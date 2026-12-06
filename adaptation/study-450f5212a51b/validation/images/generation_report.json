@@ -1,0 +1,36 @@
+{
+  "requested": 24,
+  "generated": 24,
+  "rejected": 0,
+  "duplicates": 0,
+  "generation_time_seconds": 4.535,
+  "images_per_second": 5.292,
+  "by_visual_type": {
+    "bar": 6,
+    "table": 6,
+    "line": 6,
+    "pie": 6
+  },
+  "by_difficulty": {
+    "easy": 9,
+    "hard": 7,
+    "medium": 8
+  },
+  "by_semantic_domain": {
+    "Healthcare": 2,
+    "Finance": 3,
+    "Education": 3,
+    "Product inventories": 3,
+    "Food and nutrition": 1,
+    "Weather": 4,
+    "Environmental statistics": 1,
+    "Agriculture": 1,
+    "Population statistics": 3,
+    "Sports": 2,
+    "Technology": 1
+  },
+  "resolution_distribution": {
+    "768x512": 24
+  },
+  "validation_failures": 0
+}

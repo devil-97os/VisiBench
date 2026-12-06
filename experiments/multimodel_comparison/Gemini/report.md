@@ -1,0 +1,8 @@
+# Gemini
+
+100/100 completed. 67 correct. See summary.json for configuration, latency and usage.
+
+- [diagnostic_pie_000048_q01](F:/AI/testing/dataset/768x512/images/pie_000016.png) For Building A, which is larger, May or November? Response 'November'; key 'November'. matched under declared answer policy.
+- [diagnostic_table_000063_q03](F:/AI/testing/dataset/512x768/images/table_000003.png) What is Fri plus Sat in Bus? Response '2503'; key 2503. matched under declared answer policy.
+- [diagnostic_bar_000185_q01](F:/AI/testing/dataset/1280x720/images/bar_000013.png) For Inland, express Wed as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero. Response 'To find Wed as a percentage of the sum across categories for Inland:\n\n1. **Find the Inland values for each day:**\n   - Mon: 60\n   - Tue: 22\n   - Wed: 50\n   - Thu: 2\n   - Fri: 22\n   - Sat: 32\n   - Sun: 4\n\n2. **Calculate the sum across all categories:**\n   $$\\text{Sum} = 60 + 22 + 50 + 2 + 22 + 32 + 4'; key '26.04'. multiple unresolved numbers.
+- [diagnostic_bar_000018_q01](F:/AI/testing/dataset/512x512/images/bar_000018.png) In Devices, subtract the combined value of Aug and Oct from the combined value of Apr and May. Response 'To find the answer, we look at the **Devices** data (represented by the light purple bars):\n* **Apr:** 99\n* **May:** 340\n* **Aug:** 207\n* **Oct:** 348\n\n1. **Combined value of Apr and May:** $99 + 340 = 439$\n2. **Combined value of Aug and Oct:** $207 + 348 = 555$\n3. **Subtract the second sum from the first:** $439 -'; key -116. multiple unresolved numbers.

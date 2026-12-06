@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_940759680_line_000002",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Dental",
+    "Pediatrics",
+    "Cardiology",
+    "Nutrition",
+    "Eye care"
+  ],
+  "series": {
+    "Morning": [
+      235,
+      195,
+      215,
+      245,
+      240,
+      235
+    ],
+    "Afternoon": [
+      235,
+      205,
+      200,
+      205,
+      190,
+      250
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      235,
+      195,
+      215,
+      245,
+      240,
+      235
+    ],
+    "Afternoon": [
+      235,
+      205,
+      200,
+      205,
+      190,
+      250
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      235,
+      195,
+      215,
+      245,
+      240,
+      235
+    ],
+    "Afternoon": [
+      235,
+      205,
+      200,
+      205,
+      190,
+      250
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 14267169298629482649,
+    "data": 1061534399650377125,
+    "style": 15458884676502386046,
+    "layout": 14274535665355425668,
+    "transform": 10217670113053736064,
+    "difficulty": 3080411942306388331
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759680_line_000002.png",
+  "metadata_path": "metadata\\v2_940759680_line_000002.json",
+  "content_fingerprint": "f72bb47b76a86a0a62b76835e0288317c774e6b2bf412d9929e6e75963c895a5",
+  "image_sha256": "977fbb5a77f535b17609a97a5c7e5faeca5a4d91115fb879b61942c44210d5d5"
+}

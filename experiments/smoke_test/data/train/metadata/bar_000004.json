@@ -1,0 +1,89 @@
+{
+  "sample_id": "bar_000004",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Corn",
+    "Barley",
+    "Rye"
+  ],
+  "series": {
+    "Farm A": [
+      38.1,
+      26.3,
+      69.4,
+      31.4
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      38.1,
+      26.3,
+      69.4,
+      31.4
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      38.1,
+      26.3,
+      69.4,
+      31.4
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6417502990225903,
+    "line_width": 2.3053563925814458,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 5652750650019495728,
+    "data": 5197953106566107647,
+    "style": 539047803102958880,
+    "layout": 5220400624906319544,
+    "transform": 9647964660703484157,
+    "difficulty": 4356290349447003296
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000004.png",
+  "metadata_path": "metadata\\bar_000004.json",
+  "content_fingerprint": "41a99e2ffd966c7421941d798c51512322741e3aa7a52050197f72c03e497062",
+  "image_sha256": "8165d6246d7870b901eb30ff701cac6b4dee91f4364c46ea98b53b6632cddd7a"
+}

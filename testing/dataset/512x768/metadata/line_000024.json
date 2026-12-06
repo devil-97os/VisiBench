@@ -1,0 +1,121 @@
+{
+  "sample_id": "line_000024",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      833,
+      822,
+      786,
+      1205,
+      1398,
+      1521
+    ],
+    "Rail": [
+      1759,
+      1748,
+      1499,
+      1792,
+      1917,
+      1908
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      833,
+      822,
+      786,
+      1205,
+      1398,
+      1521
+    ],
+    "Rail": [
+      1759,
+      1748,
+      1499,
+      1792,
+      1917,
+      1908
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      833,
+      822,
+      786,
+      1205,
+      1398,
+      1521
+    ],
+    "Rail": [
+      1759,
+      1748,
+      1499,
+      1792,
+      1917,
+      1908
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 16,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5253708164185549,
+    "line_width": 2.244318056445336,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 9607395859033130005,
+    "data": 4701473934940970767,
+    "style": 7344117641235756460,
+    "layout": 10087251009195646839,
+    "transform": 14095405308681461240,
+    "difficulty": 6533158887534464395
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "passengers"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000024.png",
+  "metadata_path": "metadata\\line_000024.json",
+  "content_fingerprint": "4bb009b799c42a78644ff183687a82d49e859c39a179f240511b90aa71b21c5a",
+  "image_sha256": "ae90507db7fe31a8c0306e1233bd7a815dbbb437deff559edcc65b8dfa40d6e0"
+}

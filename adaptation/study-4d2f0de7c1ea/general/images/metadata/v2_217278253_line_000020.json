@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_217278253_line_000020",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "series": {
+    "Payroll": [
+      200,
+      290,
+      120,
+      200,
+      285,
+      130
+    ],
+    "Operations": [
+      255,
+      230,
+      90,
+      255,
+      215,
+      100
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      200,
+      290,
+      120,
+      200,
+      285,
+      130
+    ],
+    "Operations": [
+      255,
+      230,
+      90,
+      255,
+      215,
+      100
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      200,
+      290,
+      120,
+      200,
+      285,
+      130
+    ],
+    "Operations": [
+      255,
+      230,
+      90,
+      255,
+      215,
+      100
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13533006990126061948,
+    "data": 3145968541852200663,
+    "style": 3815399099977204481,
+    "layout": 6478092886025980482,
+    "transform": 16821945109069363816,
+    "difficulty": 1490729739913466289
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_line_000020.png",
+  "metadata_path": "metadata\\v2_217278253_line_000020.json",
+  "content_fingerprint": "9747121d1fe9a3d76043786b4062b9edcebfac48da19242fb01090bea18f2b23",
+  "image_sha256": "4fe482ad2b6057c70c82197282080e002a2334cbadd6b7f524250637efb081d0"
+}

@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_613031_pie_000149",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "April",
+    "May",
+    "August",
+    "October",
+    "November",
+    "December"
+  ],
+  "series": {
+    "Building A": [
+      240,
+      380,
+      450,
+      375,
+      235,
+      325,
+      185
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      240,
+      380,
+      450,
+      375,
+      235,
+      325,
+      185
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      240,
+      380,
+      450,
+      375,
+      235,
+      325,
+      185
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 338,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10769861358688261010,
+    "data": 4529426834576129591,
+    "style": 6773487563151002407,
+    "layout": 12085252633266085244,
+    "transform": 3272739747924414601,
+    "difficulty": 6631207416342421927
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    11.0,
+    17.0,
+    21.0,
+    17.0,
+    11.0,
+    15.0,
+    8.0
+  ],
+  "image_path": "images\\v2_613031_pie_000149.png",
+  "metadata_path": "metadata\\v2_613031_pie_000149.json",
+  "content_fingerprint": "3db2fc0855bdc09adc22116eae64bac79f1b117a3a3bc49884273b992cc07437",
+  "image_sha256": "aff17a6759fcecc4072521db0d5ec062c587f196da2e5ebc2fba524503b52b6b"
+}

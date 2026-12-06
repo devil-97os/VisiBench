@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_612731_pie_000129",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Soup",
+    "Rice bowl",
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Omelet"
+  ],
+  "series": {
+    "Lunch": [
+      55,
+      270,
+      41,
+      280,
+      265,
+      295
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      55,
+      270,
+      41,
+      280,
+      265,
+      295
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      55,
+      270,
+      41,
+      280,
+      265,
+      295
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 41,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15538427944617170446,
+    "data": 14278464511238155804,
+    "style": 10575842105496228277,
+    "layout": 7699810634566988106,
+    "transform": 6708269679119472284,
+    "difficulty": 4129347604834573840
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    5.0,
+    22.0,
+    3.0,
+    23.0,
+    22.0,
+    24.0
+  ],
+  "image_path": "images\\v2_612731_pie_000129.png",
+  "metadata_path": "metadata\\v2_612731_pie_000129.json",
+  "content_fingerprint": "5768887e9425278fc3d4278c8423ddc8f00251f3718b7205e39f8180e67fe04a",
+  "image_sha256": "450b216c05829e7251e27f2a1b9d52ee19ff938932db9b7162544f75966b47a7"
+}

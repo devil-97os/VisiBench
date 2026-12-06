@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_612831_pie_000035",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "July",
+    "October",
+    "November"
+  ],
+  "series": {
+    "Building A": [
+      290,
+      220,
+      350,
+      435
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      290,
+      220,
+      350,
+      435
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      290,
+      220,
+      350,
+      435
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 304,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 3350551880042337189,
+    "data": 11897715715422368927,
+    "style": 1462680536035074956,
+    "layout": 2054193131235915428,
+    "transform": 11011383876596740736,
+    "difficulty": 150347962603464289
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    22.0,
+    17.0,
+    27.0,
+    34.0
+  ],
+  "image_path": "images\\v2_612831_pie_000035.png",
+  "metadata_path": "metadata\\v2_612831_pie_000035.json",
+  "content_fingerprint": "a974cfdf0d5829e2f19f2a11c6d01eda0653bd24ab5b79d9909f69b34d6b1c9b",
+  "image_sha256": "c60d479cb30301e5de75df1a3387574be602b66cef765ad7aa98f1642e99649c"
+}

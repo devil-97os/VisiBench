@@ -1,0 +1,144 @@
+{
+  "sample_id": "v2_617675929_line_000025",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Metal",
+    "Plastic",
+    "Cardboard",
+    "Electronics",
+    "Wood",
+    "Batteries",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      165,
+      250,
+      195,
+      100,
+      120,
+      215,
+      230,
+      135,
+      75
+    ],
+    "Site B": [
+      195,
+      230,
+      140,
+      85,
+      150,
+      235,
+      200,
+      105,
+      100
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      165,
+      250,
+      195,
+      100,
+      120,
+      215,
+      230,
+      135,
+      75
+    ],
+    "Site B": [
+      195,
+      230,
+      140,
+      85,
+      150,
+      235,
+      200,
+      105,
+      100
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      165,
+      250,
+      195,
+      100,
+      120,
+      215,
+      230,
+      135,
+      75
+    ],
+    "Site B": [
+      195,
+      230,
+      140,
+      85,
+      150,
+      235,
+      200,
+      105,
+      100
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15242723556312026873,
+    "data": 15526522199583987277,
+    "style": 16267393012260335576,
+    "layout": 10496222010285625671,
+    "transform": 10274925382005945405,
+    "difficulty": 13306308041851405653
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_line_000025.png",
+  "metadata_path": "metadata/v2_617675929_line_000025.json",
+  "content_fingerprint": "9e490b159a04bab9448b16b6fc8b264ca7eeb9566191c2c249f731186f436a9e",
+  "image_sha256": "8718307fe56b14e0d1300cc5ad58a1c38cc59cdd7a433e42e0d1683a55dd79e8"
+}

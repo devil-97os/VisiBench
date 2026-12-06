@@ -1,0 +1,95 @@
+{
+  "sample_id": "pie_000007",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Riverside",
+    "Hillview",
+    "Parkside",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      2708,
+      3495,
+      3175,
+      3266,
+      3632
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      2708,
+      3495,
+      3175,
+      3266,
+      3632
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      2708,
+      3495,
+      3175,
+      3266,
+      3632
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 14,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5688563459489195,
+    "line_width": 2.4523055476312448,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 20,
+    "start_angle": 180,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 10917650510994744684,
+    "data": 16472729338113159040,
+    "style": 5165919723519281097,
+    "layout": 8047865900514303077,
+    "transform": 1600536394922376945,
+    "difficulty": 3001340423812683416
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000007.png",
+  "metadata_path": "metadata\\pie_000007.json",
+  "content_fingerprint": "cf48aa707e8387d187b452e1adc2ac92fbc359d03efc0e9d0eca92933dc50cdf",
+  "image_sha256": "daf128b2480cc159574a6424861d66441f10de794001a66d7b9c0d7a36f5577e"
+}

@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_612931_table_000038",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Omelet",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      24,
+      40,
+      335,
+      125,
+      290
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      24,
+      40,
+      335,
+      125,
+      290
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      24,
+      40,
+      335,
+      125,
+      290
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 5004432720659569199,
+    "data": 3960310444634098828,
+    "style": 16913277475897207051,
+    "layout": 13622752291594984994,
+    "transform": 12250184098541277879,
+    "difficulty": 9045169181351381422
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_table_000038.png",
+  "metadata_path": "metadata\\v2_612931_table_000038.json",
+  "content_fingerprint": "a8800eb296dcf95d34c9a79e11a3e3b49736672fc59895b4f366eb4f50c289f6",
+  "image_sha256": "433a89b347a682a4bcf1f4f0ebf9724d2f3b0a8f42d9255a8b3dc7e58c477b45"
+}

@@ -1,0 +1,26 @@
+{
+  "sha256": "1c32ae11d71fecc2e8bcca594a1bf5b5d9b77b82519e7091492a60ac56e05dae",
+  "active": [
+    "default"
+  ],
+  "max_logit_delta": 0.375,
+  "mean_logit_delta": 0.061859723180532455,
+  "input": {
+    "original_size": [
+      1024,
+      768
+    ],
+    "pixel_shape": [
+      1,
+      5,
+      3,
+      512,
+      512
+    ],
+    "tiles": 5,
+    "visual_tokens": 320,
+    "text_and_control_tokens": 41,
+    "sequence_length": 361,
+    "splitting": true
+  }
+}

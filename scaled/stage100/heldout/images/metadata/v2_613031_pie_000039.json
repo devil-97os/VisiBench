@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_613031_pie_000039",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "Art",
+    "Physics"
+  ],
+  "series": {
+    "Class A": [
+      39,
+      95,
+      60,
+      70
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      39,
+      95,
+      60,
+      70
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      39,
+      95,
+      60,
+      70
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 111,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 2209662280055617038,
+    "data": 5227816668494590758,
+    "style": 14576620769270842008,
+    "layout": 3797125884740709810,
+    "transform": 2131388333100128671,
+    "difficulty": 11442964390057483388
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    15.0,
+    36.0,
+    23.0,
+    27.0
+  ],
+  "image_path": "images\\v2_613031_pie_000039.png",
+  "metadata_path": "metadata\\v2_613031_pie_000039.json",
+  "content_fingerprint": "5d5f08ebab09665c875795e0bd1ff63dc70e15b214f9a4be8721c929ef96beeb",
+  "image_sha256": "de2db2b87e99d7ed0f50a6820b7ca58b764a1d45f456ad69591265c10c4cb1e4"
+}

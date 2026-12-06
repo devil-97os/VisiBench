@@ -1,0 +1,93 @@
+{
+  "sample_id": "table_000012",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "History",
+    "English",
+    "Chemistry",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      79.3,
+      100.0,
+      74.9,
+      83.0,
+      94.1
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      79.3,
+      100.0,
+      74.9,
+      83.0,
+      94.1
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      79.3,
+      100.0,
+      74.9,
+      83.0,
+      94.1
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.585969143471379,
+    "line_width": 2.678068564242178,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 599423902812613873,
+    "data": 3954876096552996806,
+    "style": 18058340140196352092,
+    "layout": 10152802257880483456,
+    "transform": 16006174169464602394,
+    "difficulty": 5296831703321462300
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000012.png",
+  "metadata_path": "metadata\\table_000012.json",
+  "content_fingerprint": "8298171c0294a9369e5648984991dcdaf307c4c21897d985689d6e18b64d8cf7",
+  "image_sha256": "d93e7368c1ae1a40a7f9a73cfa94d6aea58d5a001e93b0fe5941df28407e9351"
+}

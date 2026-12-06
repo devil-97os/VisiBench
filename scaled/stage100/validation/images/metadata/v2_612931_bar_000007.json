@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_612931_bar_000007",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "East",
+    "Uptown",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      210,
+      220,
+      195
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      210,
+      220,
+      195
+    ]
+  },
+  "display_values": {
+    "Online": [
+      210,
+      220,
+      195
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4175091558156348788,
+    "data": 13205155805235051568,
+    "style": 5394795664419890060,
+    "layout": 11957660104546722743,
+    "transform": 12816926309964538211,
+    "difficulty": 14237323207417312320
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_bar_000007.png",
+  "metadata_path": "metadata\\v2_612931_bar_000007.json",
+  "content_fingerprint": "215b28aa03477ed2d8a8a6917568c36fbe0b3947aeaee1012598502d0e746edb",
+  "image_sha256": "4316109eb35a301f326fb8593047f807ba83df7804d418825d298768d0ff2951"
+}

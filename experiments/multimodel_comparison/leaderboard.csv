@@ -1,0 +1,10 @@
+scope,model,count,correct,incorrect,invalid,failed_inference,statuses,overall_accuracy,parsed_accuracy,validity_rate,failure_rate,invalid_response_rate,latency_count,latency_mean,latency_median,latency_p95,inference_seconds,low_support
+common,Gemini,40,26,4,10,0,"{""ambiguous"": 7, ""correct"": 26, ""incorrect"": 4, ""unparseable"": 3}",0.65,0.8666666666666667,0.75,0.0,0.25,40,2.2330900125000026,1.9333403000000544,3.5140466000000288,89.32360050000011,False
+common,Groq,40,24,12,4,0,"{""correct"": 24, ""incorrect"": 12, ""unparseable"": 4}",0.6,0.6666666666666666,0.9,0.0,0.1,40,0.4859122799999568,0.43701214999998683,0.6583975000000919,19.436491199998272,False
+common,Qwen local,40,24,14,2,0,"{""correct"": 24, ""incorrect"": 14, ""unparseable"": 2}",0.6,0.631578947368421,0.95,0.0,0.05,40,0.8616628900024808,0.7893198499805294,1.1592150999931619,34.46651560009923,False
+common,SmolVLM adapted,40,12,28,0,0,"{""correct"": 12, ""incorrect"": 28}",0.3,0.3,1.0,0.0,0.0,40,0.5455262399977073,0.4718871999939438,0.6893953999970108,21.821049599908292,False
+common,SmolVLM base,40,12,28,0,0,"{""correct"": 12, ""incorrect"": 28}",0.3,0.3,1.0,0.0,0.0,40,0.8034661950019654,0.48260054999263957,0.5775868000346236,32.138647800078616,False
+full,Gemini,100,67,12,21,0,"{""ambiguous"": 18, ""correct"": 67, ""incorrect"": 12, ""unparseable"": 3}",0.67,0.8481012658227848,0.79,0.0,0.21,100,2.2601064160000077,2.068252099999995,3.7325064000001476,226.01064160000078,False
+full,Qwen local,100,57,40,2,1,"{""correct"": 57, ""incorrect"": 40, ""inference_failure"": 1, ""unparseable"": 2}",0.57,0.5876288659793815,0.97,0.01,0.02,100,1.1153433300025062,0.784987649996765,1.2059679999947548,111.53433300025063,False
+full,SmolVLM adapted,100,31,65,4,0,"{""ambiguous"": 1, ""correct"": 31, ""incorrect"": 65, ""unparseable"": 3}",0.31,0.3229166666666667,0.96,0.0,0.04,100,0.5340873159974581,0.4732109499746002,0.7082430999726057,53.408731599745806,False
+full,SmolVLM base,100,31,65,4,0,"{""ambiguous"": 1, ""correct"": 31, ""incorrect"": 65, ""unparseable"": 3}",0.31,0.3229166666666667,0.96,0.0,0.04,100,0.598360307001276,0.4503944499883801,0.6250712999608368,59.836030700127594,False

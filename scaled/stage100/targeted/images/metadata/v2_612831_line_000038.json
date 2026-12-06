@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_612831_line_000038",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Imaging",
+    "Cardiology",
+    "Nutrition",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      150,
+      220,
+      95,
+      155
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      150,
+      220,
+      95,
+      155
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      150,
+      220,
+      95,
+      155
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 13380383633806409049,
+    "data": 4273877195615583931,
+    "style": 9255278845778929649,
+    "layout": 10356896000779153126,
+    "transform": 14031119259701254300,
+    "difficulty": 17763432119532661078
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_line_000038.png",
+  "metadata_path": "metadata\\v2_612831_line_000038.json",
+  "content_fingerprint": "830e7863e22db318daefa4fd38ca7835dac07399b36c3a3aba0a9211770164cf",
+  "image_sha256": "98c86c4e72215464e512dd6573f2bd9dc552b00555ebbc6b8b8c2ece09b29998"
+}

@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_406001_pie_000035",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Dental",
+    "Pediatrics",
+    "Dermatology"
+  ],
+  "series": {
+    "Morning": [
+      32,
+      265,
+      70,
+      125
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      32,
+      265,
+      70,
+      125
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      32,
+      265,
+      70,
+      125
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 13,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4012789773771124751,
+    "data": 15886084542997942828,
+    "style": 2365750734347874070,
+    "layout": 5097139781408366520,
+    "transform": 8726490074784286572,
+    "difficulty": 4061219532642164698
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    7.0,
+    54.0,
+    14.0,
+    25.0
+  ],
+  "image_path": "images\\v2_406001_pie_000035.png",
+  "metadata_path": "metadata\\v2_406001_pie_000035.json",
+  "content_fingerprint": "3406b322020a506e860d014a7cdc5cc6be3d353a1046b803de633cfaccb51d92",
+  "image_sha256": "459dd888b723606600ffa573088cad5e04e0dbfee4901a23de877451e41d1699"
+}

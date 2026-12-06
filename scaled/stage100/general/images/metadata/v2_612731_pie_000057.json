@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_612731_pie_000057",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "South",
+    "West",
+    "Airport",
+    "Uptown",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      34,
+      145,
+      23,
+      135,
+      70
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      34,
+      145,
+      23,
+      135,
+      70
+    ]
+  },
+  "display_values": {
+    "Online": [
+      34,
+      145,
+      23,
+      135,
+      70
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 137,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12308477359487990326,
+    "data": 14310128222120662938,
+    "style": 17216642299245557350,
+    "layout": 16627815616828849909,
+    "transform": 3267849385304068741,
+    "difficulty": 8316088589298056428
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    8.0,
+    36.0,
+    6.0,
+    33.0,
+    17.0
+  ],
+  "image_path": "images\\v2_612731_pie_000057.png",
+  "metadata_path": "metadata\\v2_612731_pie_000057.json",
+  "content_fingerprint": "3d36971abf4c1de6ab7b297093e18c084f33591b308bbefca760d1ea23e43dc6",
+  "image_sha256": "d68de5bdff08a4925fa85f75ba07cd4c09d096627bc3c047d52d6035e4cff5b3"
+}

@@ -1,0 +1,74 @@
+{
+  "run": "demo-5cf1bca57184",
+  "mode": "offline CPU generation",
+  "generator_version": "2.0",
+  "seed": 620061,
+  "images": 40,
+  "verified": {
+    "validated": 116,
+    "images": 40
+  },
+  "visual_types": {
+    "bar": 10,
+    "table": 10,
+    "pie": 10,
+    "line": 10
+  },
+  "question_counts": {
+    "question_difficulty": {
+      "medium": 51,
+      "easy": 42,
+      "hard": 23
+    },
+    "semantic_domain": {
+      "Product inventories": 18,
+      "Education": 9,
+      "Healthcare": 15,
+      "Environmental statistics": 10,
+      "Sports": 3,
+      "Weather": 6,
+      "Agriculture": 9,
+      "Manufacturing": 6,
+      "E-commerce": 7,
+      "Technology": 6,
+      "Finance": 3,
+      "Energy consumption": 3,
+      "Business and sales": 6,
+      "Population statistics": 3,
+      "Website analytics": 12
+    },
+    "visual_subtype": {
+      "financial": 9,
+      "vertical": 12,
+      "standard": 21,
+      "categorical": 15,
+      "trend": 6,
+      "numerical": 9,
+      "grouped": 9,
+      "inventory": 12,
+      "exploded": 9,
+      "horizontal": 3,
+      "seasonal": 9,
+      "stacked": 2
+    },
+    "visual_type": {
+      "table": 30,
+      "bar": 26,
+      "pie": 30,
+      "line": 30
+    },
+    "question_category": {
+      "comparison": 28,
+      "extraction": 21,
+      "ratios_percentages": 24,
+      "arithmetic": 22,
+      "trend": 4,
+      "multi_step": 17
+    }
+  },
+  "question_shortfall": 4,
+  "generation_rejections": 0,
+  "fingerprint": "4a0c5112a0d186ac0432a7be4a39dad4c7c8a402b301a7b9e5d301abdeaeec80",
+  "seconds_before_archive": 21.787481272000008,
+  "process_peak_rss_kib": 146776
+}

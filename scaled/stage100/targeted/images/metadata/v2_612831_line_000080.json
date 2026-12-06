@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612831_line_000080",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8"
+  ],
+  "series": {
+    "Team Red": [
+      49,
+      50,
+      45,
+      45,
+      50,
+      31
+    ],
+    "Team Blue": [
+      60,
+      60,
+      55,
+      48,
+      41,
+      45
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      49,
+      50,
+      45,
+      45,
+      50,
+      31
+    ],
+    "Team Blue": [
+      60,
+      60,
+      55,
+      48,
+      41,
+      45
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      49,
+      50,
+      45,
+      45,
+      50,
+      31
+    ],
+    "Team Blue": [
+      60,
+      60,
+      55,
+      48,
+      41,
+      45
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 18394006213644670573,
+    "data": 18375158032125537579,
+    "style": 16203613326126628444,
+    "layout": 2839367892300374311,
+    "transform": 14041277442755819271,
+    "difficulty": 6452161647972991261
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "km"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_line_000080.png",
+  "metadata_path": "metadata\\v2_612831_line_000080.json",
+  "content_fingerprint": "6998d8e0c5eb3c0a4ad5d6474d8bfda4e16b71998b5abb4101ea1c63723574c9",
+  "image_sha256": "733fa5a523801f279bdc87291d72ad3a8e6fed7dda7f636d7df6ffc3e33271b8"
+}

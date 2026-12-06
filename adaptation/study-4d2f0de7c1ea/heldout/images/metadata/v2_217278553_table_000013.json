@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_217278553_table_000013",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Keyboards",
+    "Mice",
+    "Headsets",
+    "Printers",
+    "Routers"
+  ],
+  "series": {
+    "Warehouse East": [
+      280,
+      33,
+      825,
+      680,
+      880,
+      95
+    ],
+    "Warehouse West": [
+      805,
+      45,
+      155,
+      620,
+      480,
+      810
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      280,
+      33,
+      825,
+      680,
+      880,
+      95
+    ],
+    "Warehouse West": [
+      805,
+      45,
+      155,
+      620,
+      480,
+      810
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      280,
+      33,
+      825,
+      680,
+      880,
+      95
+    ],
+    "Warehouse West": [
+      805,
+      45,
+      155,
+      620,
+      480,
+      810
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 6737701353042999589,
+    "data": 642991086316765212,
+    "style": 12677167569016052448,
+    "layout": 233228658579173669,
+    "transform": 3830574211799169795,
+    "difficulty": 14376808735043478173
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278553_table_000013.png",
+  "metadata_path": "metadata\\v2_217278553_table_000013.json",
+  "content_fingerprint": "cd1abb886b1f0c5cb3d4df1f4cc007e38145bc915d159a8308b57d3e84e62773",
+  "image_sha256": "ab1f262cdf88b3e5798f41d02621bfa6a316ad3f4caafe2d304b865dbbf28b4c"
+}

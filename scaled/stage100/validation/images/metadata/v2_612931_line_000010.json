@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_612931_line_000010",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Riverside",
+    "West End",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      2720,
+      3075,
+      2900,
+      3185
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      2720,
+      3075,
+      2900,
+      3185
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      2720,
+      3075,
+      2900,
+      3185
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13940499455585138362,
+    "data": 8691429575694245507,
+    "style": 15261289278589758829,
+    "layout": 1178458116853512764,
+    "transform": 9821888582195861117,
+    "difficulty": 2536600880369449255
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_line_000010.png",
+  "metadata_path": "metadata\\v2_612931_line_000010.json",
+  "content_fingerprint": "f80a3e5dcd5eae37dac2e8c5f839eb12169af6e195f1fdc393cb7f04ca575bb2",
+  "image_sha256": "a1dba890c7d028000378c4b679b91cdcf3a55652b4aeda437444890925eada7b"
+}

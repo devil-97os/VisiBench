@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_613031_table_000145",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Riverside",
+    "Lakeside",
+    "Parkside",
+    "West End",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      845,
+      4195,
+      2480,
+      2565,
+      930,
+      3350,
+      4020
+    ],
+    "Children": [
+      3705,
+      2455,
+      2505,
+      4120,
+      2455,
+      2280,
+      3030
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      845,
+      4195,
+      2480,
+      2565,
+      930,
+      3350,
+      4020
+    ],
+    "Children": [
+      3705,
+      2455,
+      2505,
+      4120,
+      2455,
+      2280,
+      3030
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      845,
+      4195,
+      2480,
+      2565,
+      930,
+      3350,
+      4020
+    ],
+    "Children": [
+      3705,
+      2455,
+      2505,
+      4120,
+      2455,
+      2280,
+      3030
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 444988678590453507,
+    "data": 14241886648580976485,
+    "style": 15793769868524401981,
+    "layout": 11948502669730065950,
+    "transform": 13731906950462463468,
+    "difficulty": 12998762761545907268
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000145.png",
+  "metadata_path": "metadata\\v2_613031_table_000145.json",
+  "content_fingerprint": "6fcab6505d4f8ca75554df08b60485b7d40ac0f93bcb790d18588f7a35275d9c",
+  "image_sha256": "47499a7a73a88eb354c59161828c5a8f6467f6d8c28c0a1e91beeefb67620a19"
+}

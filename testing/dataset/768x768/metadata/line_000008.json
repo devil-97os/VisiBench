@@ -1,0 +1,89 @@
+{
+  "sample_id": "line_000008",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Tacos",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      205,
+      268,
+      105,
+      185
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      205,
+      268,
+      105,
+      185
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      205,
+      268,
+      105,
+      185
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7636637987146269,
+    "line_width": 2.0609911654445003,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 3105405738925521873,
+    "data": 9835036794659384020,
+    "style": 10388226268499477371,
+    "layout": 12463002883603728549,
+    "transform": 798489734285353431,
+    "difficulty": 5737751030779190274
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000008.png",
+  "metadata_path": "metadata\\line_000008.json",
+  "content_fingerprint": "8027932f2956639baeb110971a51266d8e6650acae7513af0708b63d503296b7",
+  "image_sha256": "68c7e954232e63944f6cf647b51fb87a13d78553fc5b70e2eaf092954c93c9b7"
+}

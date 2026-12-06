@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_613031_line_000195",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July"
+  ],
+  "series": {
+    "Building A": [
+      245,
+      270,
+      285,
+      290,
+      340,
+      380
+    ],
+    "Building B": [
+      455,
+      405,
+      295,
+      410,
+      380,
+      310
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      245,
+      270,
+      285,
+      290,
+      340,
+      380
+    ],
+    "Building B": [
+      455,
+      405,
+      295,
+      410,
+      380,
+      310
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      245,
+      270,
+      285,
+      290,
+      340,
+      380
+    ],
+    "Building B": [
+      455,
+      405,
+      295,
+      410,
+      380,
+      310
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 9859110754692450812,
+    "data": 7956738001284805930,
+    "style": 9565402743708238292,
+    "layout": 10203244290789174708,
+    "transform": 11213681850222652421,
+    "difficulty": 4246019759064716860
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kWh"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000195.png",
+  "metadata_path": "metadata\\v2_613031_line_000195.json",
+  "content_fingerprint": "b725c1071fc5325e6844a7696aa65e5da6d7b61011c2438743f7ed8c0ee5a04d",
+  "image_sha256": "c33bcca876795828d076068f3fdb0e02d0c1038a472c41edafa4d68e63614c8d"
+}

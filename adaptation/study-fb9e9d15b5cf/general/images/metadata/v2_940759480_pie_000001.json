@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_940759480_pie_000001",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      1220,
+      1250,
+      490,
+      375,
+      545,
+      900,
+      555
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1220,
+      1250,
+      490,
+      375,
+      545,
+      900,
+      555
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1220,
+      1250,
+      490,
+      375,
+      545,
+      900,
+      555
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 182,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10914721391695555042,
+    "data": 16955433910628317015,
+    "style": 4144046770589848918,
+    "layout": 14531351584717608191,
+    "transform": 6365341739520965624,
+    "difficulty": 7529661674801491373
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    23.0,
+    23.0,
+    9.0,
+    7.0,
+    10.0,
+    17.0,
+    10.0
+  ],
+  "image_path": "images\\v2_940759480_pie_000001.png",
+  "metadata_path": "metadata\\v2_940759480_pie_000001.json",
+  "content_fingerprint": "984e91aa8af76914da9d0032935aa20293ec4ccdcab2ac5e65d81d208b2b03ea",
+  "image_sha256": "1945c061442360c6110f353bc84b9c3a5f5e067b499fb29ecaa23ac411a6a0ee"
+}

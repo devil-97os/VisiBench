@@ -1,0 +1,16 @@
+{
+  "id": "targeted-d45ece4f",
+  "design": "study-4d2f0de7c1ea",
+  "arm": "targeted",
+  "protocol": "c7e737a2d18c47fd408bc6fabe328f7a5fe7a27c3a19f6f052afe0b67f73e9ec",
+  "train": "46d92b215a5c0433c2a982776566a12ec741b83e6d17fce9861232bd60e5dc6d",
+  "validation": "8d2927eb675112c705e9cfee1ec88ac1480b401d7c74187979078444a7349aee",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "python": "3.11.9",
+  "transformers": "4.57.6",
+  "peft": "0.18.0",
+  "started": "2026-12-01T12:49:22.988521+00:00"
+}

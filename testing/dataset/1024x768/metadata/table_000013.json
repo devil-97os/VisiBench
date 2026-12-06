@@ -1,0 +1,128 @@
+{
+  "sample_id": "table_000013",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      57,
+      26,
+      75,
+      47,
+      82,
+      40,
+      3
+    ],
+    "Inland": [
+      8,
+      25,
+      14,
+      74,
+      8,
+      21,
+      83
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      57,
+      26,
+      75,
+      47,
+      82,
+      40,
+      3
+    ],
+    "Inland": [
+      8,
+      25,
+      14,
+      74,
+      8,
+      21,
+      83
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      57,
+      26,
+      75,
+      47,
+      82,
+      40,
+      3
+    ],
+    "Inland": [
+      8,
+      25,
+      14,
+      74,
+      8,
+      21,
+      83
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 15,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7727660953187255,
+    "line_width": 1.8774313391597106,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 8185707708053151013,
+    "data": 17228884501550057796,
+    "style": 14061320204797767492,
+    "layout": 12926597505596638706,
+    "transform": 12568573370592792563,
+    "difficulty": 17983167022856397925
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000013.png",
+  "metadata_path": "metadata\\table_000013.json",
+  "content_fingerprint": "d32569e8b3934240ac98b084593c5864c9e05aaff7feec05aaf57a5906f2117f",
+  "image_sha256": "fa2d32d6b58cabd073265eb049f55afc7730a0f6d2470d6c3f78da70fb892438"
+}

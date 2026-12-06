@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_217278253_bar_000037",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line B",
+    "Line C",
+    "Line G",
+    "Line H",
+    "Line I",
+    "Line J"
+  ],
+  "series": {
+    "Shift 1": [
+      120,
+      165,
+      450,
+      785,
+      480,
+      525,
+      100
+    ],
+    "Shift 2": [
+      225,
+      825,
+      525,
+      775,
+      740,
+      420,
+      725
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      120,
+      165,
+      450,
+      785,
+      480,
+      525,
+      100
+    ],
+    "Shift 2": [
+      225,
+      825,
+      525,
+      775,
+      740,
+      420,
+      725
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      120,
+      165,
+      450,
+      785,
+      480,
+      525,
+      100
+    ],
+    "Shift 2": [
+      225,
+      825,
+      525,
+      775,
+      740,
+      420,
+      725
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10042691563999096343,
+    "data": 8343868098730080694,
+    "style": 2931724680364911147,
+    "layout": 13521444669161439368,
+    "transform": 13610507063109467152,
+    "difficulty": 5863041968090970853
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "items",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_bar_000037.png",
+  "metadata_path": "metadata\\v2_217278253_bar_000037.json",
+  "content_fingerprint": "50c96710ec7379bcfd554ab4fd03ba627b117029323428ff88d28749b4aace77",
+  "image_sha256": "5490c852d9b178061ed2183a88c4c272bc4b302956bca4f58a946171b2176c03"
+}

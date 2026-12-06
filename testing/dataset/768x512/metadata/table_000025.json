@@ -1,0 +1,142 @@
+{
+  "sample_id": "table_000025",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct"
+  ],
+  "series": {
+    "Platform": [
+      230,
+      163,
+      258,
+      39,
+      82,
+      184,
+      386,
+      376,
+      328
+    ],
+    "Devices": [
+      105,
+      130,
+      281,
+      235,
+      135,
+      114,
+      271,
+      369,
+      65
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      230,
+      163,
+      258,
+      39,
+      82,
+      184,
+      386,
+      376,
+      328
+    ],
+    "Devices": [
+      105,
+      130,
+      281,
+      235,
+      135,
+      114,
+      271,
+      369,
+      65
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      230,
+      163,
+      258,
+      39,
+      82,
+      184,
+      386,
+      376,
+      328
+    ],
+    "Devices": [
+      105,
+      130,
+      281,
+      235,
+      135,
+      114,
+      271,
+      369,
+      65
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 14,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7583244910231275,
+    "line_width": 2.0521220662984736,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 1521190668100131228,
+    "data": 4165797442395838315,
+    "style": 2409305899744002369,
+    "layout": 5342782171724722494,
+    "transform": 18132700271321315329,
+    "difficulty": 12407193809471841733
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000025.png",
+  "metadata_path": "metadata\\table_000025.json",
+  "content_fingerprint": "648f140ff1be76b3d610bab3fa2cc4e5d5f40f996cf377a13c1a909c21e88102",
+  "image_sha256": "520270915cc83085f6512ed69b4357a19b87ac12882c73975f4a9660ba030443"
+}

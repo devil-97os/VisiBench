@@ -1,0 +1,89 @@
+{
+  "sample_id": "table_000014",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Feb",
+    "Aug",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      377,
+      76,
+      119,
+      110
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      377,
+      76,
+      119,
+      110
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      377,
+      76,
+      119,
+      110
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 15,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6980150183630043,
+    "line_width": 2.1895201974422536,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 11507080780168591550,
+    "data": 6686293521772056446,
+    "style": 16353108605789975507,
+    "layout": 2772491089867686087,
+    "transform": 9315571937718242665,
+    "difficulty": 18089375278685045037
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000014.png",
+  "metadata_path": "metadata\\table_000014.json",
+  "content_fingerprint": "c1fb8d171473692c98646558f02a8d2df6d99ae76f583a5267402caa058406d5",
+  "image_sha256": "da5a496104c3cfe0d264132130189d28dff89e856d1ab4178c72bcba366492f6"
+}

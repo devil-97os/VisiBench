@@ -1,0 +1,101 @@
+{
+  "sample_id": "pie_000002",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "series": {
+    "Bus": [
+      1129,
+      1397,
+      2456,
+      2211,
+      1594
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1129,
+      1397,
+      2456,
+      2211,
+      1594
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1129,
+      1397,
+      2456,
+      2211,
+      1594
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 18,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7392053661711576,
+    "line_width": 2.1642336520320375,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 20,
+    "start_angle": 187,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 2728659778228571114,
+    "data": 10752376298126674205,
+    "style": 4327100478728152187,
+    "layout": 54496387405694181,
+    "transform": 3630856824727884542,
+    "difficulty": 3435755291868101420
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    13.0,
+    16.0,
+    28.0,
+    25.0,
+    18.0
+  ],
+  "image_path": "images\\pie_000002.png",
+  "metadata_path": "metadata\\pie_000002.json",
+  "content_fingerprint": "836ea25960b47c49ededc5599713326c8e9e8c365df51c64c26b1bf483305f0c",
+  "image_sha256": "bdac92aea653a15e6a92a6ab1675663f2a7e5359eec09761bab71ff87b0024ed"
+}

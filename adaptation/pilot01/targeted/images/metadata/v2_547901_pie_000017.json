@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_547901_pie_000017",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Plastic",
+    "Cardboard",
+    "Electronics",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      305,
+      270,
+      240,
+      295,
+      275,
+      33,
+      250
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      305,
+      270,
+      240,
+      295,
+      275,
+      33,
+      250
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      305,
+      270,
+      240,
+      295,
+      275,
+      33,
+      250
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 209,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3465597326203833868,
+    "data": 9896475121270673444,
+    "style": 9929831635467920473,
+    "layout": 15358640162692483589,
+    "transform": 12107154382941418809,
+    "difficulty": 16042883381489178410
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    18.0,
+    16.0,
+    14.0,
+    18.0,
+    16.0,
+    2.0,
+    15.0
+  ],
+  "image_path": "images\\v2_547901_pie_000017.png",
+  "metadata_path": "metadata\\v2_547901_pie_000017.json",
+  "content_fingerprint": "ae616a80320ee46fef42545facc6de7a84e2606f889c88a5d620849cc668a207",
+  "image_sha256": "e55bd73ef29af57e4a9fc98b8e0bcd17f705b873b1d541b4ababc62a5f39d318"
+}

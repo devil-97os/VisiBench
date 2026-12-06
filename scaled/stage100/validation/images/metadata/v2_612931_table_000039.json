@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612931_table_000039",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Feb",
+    "Mar",
+    "Apr",
+    "Aug",
+    "Oct",
+    "Dec"
+  ],
+  "series": {
+    "Payroll": [
+      200,
+      205,
+      49,
+      275,
+      47,
+      295
+    ],
+    "Operations": [
+      305,
+      260,
+      265,
+      50,
+      330,
+      315
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      200,
+      205,
+      49,
+      275,
+      47,
+      295
+    ],
+    "Operations": [
+      305,
+      260,
+      265,
+      50,
+      330,
+      315
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      200,
+      205,
+      49,
+      275,
+      47,
+      295
+    ],
+    "Operations": [
+      305,
+      260,
+      265,
+      50,
+      330,
+      315
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 1806615862512494579,
+    "data": 2449610652465028772,
+    "style": 5934008679890385022,
+    "layout": 3625947851266896475,
+    "transform": 5734839704763456928,
+    "difficulty": 16678534665238939982
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_table_000039.png",
+  "metadata_path": "metadata\\v2_612931_table_000039.json",
+  "content_fingerprint": "ea28d9a1bb72461421ecc8df8e0befd78edb9d61ba6eff7e6467192638eac59e",
+  "image_sha256": "fad82e924c01f269d291c30f45295df2e92f7db19f3278cd0ebddd5cb9c23f07"
+}

@@ -1,0 +1,151 @@
+{
+  "sample_id": "v2_613031_line_000229",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Monitors",
+    "Keyboards",
+    "Mice",
+    "Headsets",
+    "Webcams",
+    "Docks",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      510,
+      725,
+      575,
+      355,
+      200,
+      455,
+      700,
+      620,
+      345,
+      255
+    ],
+    "Warehouse West": [
+      630,
+      700,
+      535,
+      240,
+      365,
+      635,
+      720,
+      460,
+      250,
+      325
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      510,
+      725,
+      575,
+      355,
+      200,
+      455,
+      700,
+      620,
+      345,
+      255
+    ],
+    "Warehouse West": [
+      630,
+      700,
+      535,
+      240,
+      365,
+      635,
+      720,
+      460,
+      250,
+      325
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      510,
+      725,
+      575,
+      355,
+      200,
+      455,
+      700,
+      620,
+      345,
+      255
+    ],
+    "Warehouse West": [
+      630,
+      700,
+      535,
+      240,
+      365,
+      635,
+      720,
+      460,
+      250,
+      325
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 1497536296806190962,
+    "data": 8500825308192442184,
+    "style": 13077328460686905689,
+    "layout": 6846403386669183618,
+    "transform": 414431335349375427,
+    "difficulty": 15816417348704640908
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "units"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000229.png",
+  "metadata_path": "metadata\\v2_613031_line_000229.json",
+  "content_fingerprint": "cb2cdd24e0c0105d2a492f6342ca53d770b2f17f4eb1bbf4972b196f743006cb",
+  "image_sha256": "b953b94d9405732d920404fe35fb0d50b79ba505e28468400ed3632bf547fb60"
+}

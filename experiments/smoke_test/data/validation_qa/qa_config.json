@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "source": "../validation",
+  "seed": 782103,
+  "per_image": 1,
+  "chat": true,
+  "count": 8,
+  "filters": {
+    "question_category": [
+      "extraction",
+      "comparison"
+    ],
+    "question_difficulty": [
+      "easy"
+    ]
+  },
+  "targets": {}
+}

@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_217278553_line_000036",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "February",
+    "March"
+  ],
+  "series": {
+    "Building A": [
+      370,
+      435,
+      280
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      370,
+      435,
+      280
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      370,
+      435,
+      280
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 4352581820750909051,
+    "data": 17746464327814004555,
+    "style": 7829170552763875271,
+    "layout": 4376388921019492664,
+    "transform": 4447213629314429098,
+    "difficulty": 3339821555647719040
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kWh"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278553_line_000036.png",
+  "metadata_path": "metadata\\v2_217278553_line_000036.json",
+  "content_fingerprint": "4da1ea33fbb12f93d08b05f34053e7e7072b5e0ba737f1d4cfb0a4d3d0e8eb9c",
+  "image_sha256": "a952a54c19c13683f41f0b5edab12ef48c2250e6fe87f1be71d7ce41ee8a3232"
+}

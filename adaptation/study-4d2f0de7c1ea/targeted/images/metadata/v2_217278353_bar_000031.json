@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_217278353_bar_000031",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Plastic",
+    "Wood"
+  ],
+  "series": {
+    "Site A": [
+      150,
+      90,
+      125,
+      155
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      150,
+      90,
+      125,
+      155
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      150,
+      90,
+      125,
+      155
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11414466464104945912,
+    "data": 5715276391543461134,
+    "style": 276131883183625298,
+    "layout": 2597416969376925029,
+    "transform": 12612457432642448493,
+    "difficulty": 4227166034999805328
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278353_bar_000031.png",
+  "metadata_path": "metadata\\v2_217278353_bar_000031.json",
+  "content_fingerprint": "f11415f616368d820f9c3c8a4cf4c75c5345de4a7337f9589efd98b3c4b7245d",
+  "image_sha256": "28201c20264869692bcf49d4db416bf9b49dd445081e244170f67cf74bc3cfc9"
+}

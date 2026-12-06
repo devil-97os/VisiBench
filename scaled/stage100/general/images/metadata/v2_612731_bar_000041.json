@@ -1,0 +1,109 @@
+{
+  "sample_id": "v2_612731_bar_000041",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Rice",
+    "Barley",
+    "Oats",
+    "Rye"
+  ],
+  "series": {
+    "Farm A": [
+      155,
+      155,
+      85,
+      115
+    ],
+    "Farm B": [
+      20,
+      22,
+      115,
+      22
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      155,
+      155,
+      85,
+      115
+    ],
+    "Farm B": [
+      20,
+      22,
+      115,
+      22
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      155,
+      155,
+      85,
+      115
+    ],
+    "Farm B": [
+      20,
+      22,
+      115,
+      22
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 6634552993451485766,
+    "data": 4234459867396136456,
+    "style": 4001261639782788336,
+    "layout": 2521248609110200176,
+    "transform": 16551346658088025970,
+    "difficulty": 5706365062099205180
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000041.png",
+  "metadata_path": "metadata\\v2_612731_bar_000041.json",
+  "content_fingerprint": "5316a1dc28c0b3fedc97874a0b692b8043f2f8c11fc09868d7948868c2ea5717",
+  "image_sha256": "6521d547d22630aa89f4aa39870980ad006bb37abf9ac78d505c66bd40298345"
+}

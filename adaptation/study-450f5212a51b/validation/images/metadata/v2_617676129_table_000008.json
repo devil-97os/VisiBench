@@ -1,0 +1,109 @@
+{
+  "sample_id": "v2_617676129_table_000008",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Cardboard",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      20,
+      100,
+      295,
+      245
+    ],
+    "Site B": [
+      110,
+      115,
+      130,
+      125
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      20,
+      100,
+      295,
+      245
+    ],
+    "Site B": [
+      110,
+      115,
+      130,
+      125
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      20,
+      100,
+      295,
+      245
+    ],
+    "Site B": [
+      110,
+      115,
+      130,
+      125
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3623197970464595214,
+    "data": 15021431444026693187,
+    "style": 1211161913000740523,
+    "layout": 5575398129230432855,
+    "transform": 4246294569144247457,
+    "difficulty": 14377936526822190792
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676129_table_000008.png",
+  "metadata_path": "metadata/v2_617676129_table_000008.json",
+  "content_fingerprint": "f3d89f806f552f212d90b9aa3da4002a220cc0a91583a3e78d51b43bc2ea7fb0",
+  "image_sha256": "ca682c6a1f8cb0a349985ec03a3fd656944cf90210f80817a3098a78e240b28a"
+}

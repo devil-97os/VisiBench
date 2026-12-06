@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_620061_pie_000031",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "South",
+    "West",
+    "Central",
+    "Airport",
+    "Market",
+    "Uptown"
+  ],
+  "series": {
+    "Online": [
+      200,
+      55,
+      210,
+      55,
+      155,
+      23,
+      135
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      200,
+      55,
+      210,
+      55,
+      155,
+      23,
+      135
+    ]
+  },
+  "display_values": {
+    "Online": [
+      200,
+      55,
+      210,
+      55,
+      155,
+      23,
+      135
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 108,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 18419839901133885240,
+    "data": 15155575891127342733,
+    "style": 114610424475652523,
+    "layout": 3653513756463341640,
+    "transform": 8710325438417398238,
+    "difficulty": 14481803681165300662
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    24.0,
+    7.0,
+    25.0,
+    7.0,
+    19.0,
+    3.0,
+    16.0
+  ],
+  "image_path": "images/v2_620061_pie_000031.png",
+  "metadata_path": "metadata/v2_620061_pie_000031.json",
+  "content_fingerprint": "fc46b05f1e2fcf00025183ab8710542ed7e4b9e4aff3c9ae3ee28ab0bf96b5d9",
+  "image_sha256": "5fe2516b7ad97ef80f0a256248704a4f4a25e50a998a1aa1bd7be21fdd0010c6"
+}

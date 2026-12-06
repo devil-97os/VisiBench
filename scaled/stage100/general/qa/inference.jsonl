@@ -1,0 +1,552 @@
+{"image": "../images/images/v2_612731_table_000095.png", "question": "For Building A, what is October's value divided by February's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_bar_000113.png", "question": "What value is shown for May in Platform? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_line_000103.png", "question": "For Farm A, what is (Rice + Soy) minus (Oats + Canola)? Give your answer in tonnes."}
+{"image": "../images/images/v2_612731_pie_000126.png", "question": "Using the printed percentages, how many percentage points separate Wood and Organics?"}
+{"image": "../images/images/v2_612731_line_000044.png", "question": "At North, which series has the highest value?"}
+{"image": "../images/images/v2_612731_table_000114.png", "question": "What is Airport plus Harbor in Online? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_bar_000125.png", "question": "In Coastal, subtract the combined value of Sat and Sun from the combined value of Mon and Wed. Give your answer in mm."}
+{"image": "../images/images/v2_612731_pie_000118.png", "question": "For Site A, which is larger, Paper or Glass?"}
+{"image": "../images/images/v2_612731_line_000028.png", "question": "Moving left to right, how many adjacent steps in Online go down?"}
+{"image": "../images/images/v2_612731_bar_000056.png", "question": "What value is shown for Textiles in Site A? Give your answer in kg."}
+{"image": "../images/images/v2_612731_table_000012.png", "question": "In Dinner, what is the absolute difference between Pasta and Tacos? Give your answer in meals."}
+{"image": "../images/images/v2_612731_pie_000096.png", "question": "Use the printed percentages. Of Mon and Thu combined in Coastal, what percentage comes from Thu? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_line_000043.png", "question": "Moving left to right, how many adjacent steps in Lunch go down?"}
+{"image": "../images/images/v2_612731_bar_000015.png", "question": "Does Wed have a higher value than Thu in Catalog?"}
+{"image": "../images/images/v2_612731_table_000092.png", "question": "In Devices, what is the absolute difference between May and Jun? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_pie_000021.png", "question": "What percentage is printed for Sun?"}
+{"image": "../images/images/v2_612731_table_000132.png", "question": "For Coastal, what is (Mon + Tue) minus (Fri + Sat)? Give your answer in mm."}
+{"image": "../images/images/v2_612731_line_000031.png", "question": "Classify the successive steps of Payroll. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_pie_000063.png", "question": "For Class A, which is larger, Math or English?"}
+{"image": "../images/images/v2_612731_bar_000068.png", "question": "For Site B, what is the combined value of Metal and Textiles? Give your answer in kg."}
+{"image": "../images/images/v2_612731_pie_000072.png", "question": "What is the absolute gap in percentage points between the labels for Wed and Sun?"}
+{"image": "../images/images/v2_612731_table_000117.png", "question": "What value is shown for Mar in Platform? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_bar_000137.png", "question": "In Warehouse East, subtract the combined value of Webcams and Printers from the combined value of Monitors and Mice. Give your answer in units."}
+{"image": "../images/images/v2_612731_line_000090.png", "question": "Classify the successive steps of Lunch. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_line_000034.png", "question": "Compare the series at Oct. Which one is largest?"}
+{"image": "../images/images/v2_612731_table_000121.png", "question": "For Morning, what is Primary care's value divided by Dermatology's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_bar_000077.png", "question": "For Children, what is (Central + Lakeside) minus (Parkside + Fairview)? Give your answer in people."}
+{"image": "../images/images/v2_612731_pie_000005.png", "question": "Read the displayed percentage for Primary care."}
+{"image": "../images/images/v2_612731_bar_000054.png", "question": "For Bus, what is the combined value of Tue and Wed? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_line_000009.png", "question": "Which has the greater value in Site A: Paper or Cardboard?"}
+{"image": "../images/images/v2_612731_line_000047.png", "question": "Classify the successive steps of Lunch. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_pie_000018.png", "question": "Use the printed percentages. Of Mon and Sat combined in Home, what percentage comes from Sat? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000010.png", "question": "How far apart are the Team Blue values for Week 3 and Week 5, in km?"}
+{"image": "../images/images/v2_612731_table_000026.png", "question": "For Rail, what is the displayed value at Wed? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_line_000112.png", "question": "How does Morning behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_bar_000069.png", "question": "Does Biology have a higher value than Science in Class A?"}
+{"image": "../images/images/v2_612731_table_000123.png", "question": "For Inland, what is (Tue + Wed) minus (Fri + Sat)? Give your answer in mm."}
+{"image": "../images/images/v2_612731_pie_000089.png", "question": "Using the printed percentages, how many percentage points separate Barley and Peas?"}
+{"image": "../images/images/v2_612731_bar_000136.png", "question": "What value is shown for Thu in Bus? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_table_000020.png", "question": "For Afternoon, what is the combined value of Imaging and Dermatology? Give your answer in visits."}
+{"image": "../images/images/v2_612731_line_000082.png", "question": "Moving left to right, how many adjacent steps in Warehouse East go down?"}
+{"image": "../images/images/v2_612731_pie_000029.png", "question": "For Online, which category ranks last by value?"}
+{"image": "../images/images/v2_612731_bar_000001.png", "question": "For Class A, what is (Science + History) minus (English + Art)? Give your answer in points."}
+{"image": "../images/images/v2_612731_pie_000079.png", "question": "What is the absolute gap in percentage points between the labels for June and November?"}
+{"image": "../images/images/v2_612731_table_000037.png", "question": "What value is shown for Dec in Platform? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_bar_000022.png", "question": "What is Dermatology plus Rehab in Morning? Give your answer in visits."}
+{"image": "../images/images/v2_612731_line_000100.png", "question": "In Lunch, subtract the combined value of Tacos and Flatbread from the combined value of Rice bowl and Noodles. Give your answer in meals."}
+{"image": "../images/images/v2_612731_pie_000128.png", "question": "For Web, which is larger, Week 8 or Week 9?"}
+{"image": "../images/images/v2_612731_line_000097.png", "question": "Count the decreases between neighboring points in Farm A."}
+{"image": "../images/images/v2_612731_table_000024.png", "question": "For Team Red, what is the displayed value at Week 5? Give your answer in km."}
+{"image": "../images/images/v2_612731_bar_000032.png", "question": "For Class B, what is the combined value of Science and Art? Give your answer in points."}
+{"image": "../images/images/v2_612731_pie_000052.png", "question": "Use the printed percentages. Of Line A and Line D combined in Shift 1, what percentage comes from Line D? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_line_000110.png", "question": "Moving left to right, how many adjacent steps in Adults go down?"}
+{"image": "../images/images/v2_612731_table_000124.png", "question": "Which has the greater value in Shift 1: Line F or Line J?"}
+{"image": "../images/images/v2_612731_bar_000075.png", "question": "For Farm A, what is Corn's value divided by Wheat's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_pie_000036.png", "question": "Read the displayed percentage for Paper."}
+{"image": "../images/images/v2_612731_table_000073.png", "question": "For Lunch, what is (Salad + Tacos) minus (Stew + Flatbread)? Give your answer in meals."}
+{"image": "../images/images/v2_612731_line_000107.png", "question": "What is Parkside plus Fairview in Adults? Give your answer in people."}
+{"image": "../images/images/v2_612731_bar_000048.png", "question": "At Week 5, which series has the highest value?"}
+{"image": "../images/images/v2_612731_pie_000088.png", "question": "Using the printed percentages, how many percentage points separate History and Art?"}
+{"image": "../images/images/v2_612731_line_000038.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_612731_table_000006.png", "question": "What is Week 1 plus Week 4 in Team Blue? Give your answer in km."}
+{"image": "../images/images/v2_612731_pie_000013.png", "question": "Read the displayed percentage for Wed."}
+{"image": "../images/images/v2_612731_bar_000035.png", "question": "How many categories in Lunch exceed Tacos's value?"}
+{"image": "../images/images/v2_612731_line_000106.png", "question": "What value is shown for Sat in Catalog? Give your answer in views."}
+{"image": "../images/images/v2_612731_table_000045.png", "question": "How far apart are the Team Blue values for Week 4 and Week 5, in km?"}
+{"image": "../images/images/v2_612731_bar_000133.png", "question": "For Farm B, what is (Soy + Barley) minus (Peas + Canola)? Give your answer in tonnes."}
+{"image": "../images/images/v2_612731_pie_000091.png", "question": "For Farm A, which is larger, Rice or Soy?"}
+{"image": "../images/images/v2_612731_table_000108.png", "question": "In Lunch, what is the ratio of Sandwich to Flatbread, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_pie_000109.png", "question": "Read the displayed percentage for Laptops."}
+{"image": "../images/images/v2_612731_bar_000060.png", "question": "For Payroll, what is Jan's value divided by Nov's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_line_000007.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_612731_table_000064.png", "question": "How far apart are the Catalog values for Mon and Fri, in views?"}
+{"image": "../images/images/v2_612731_line_000085.png", "question": "In Bus, is Thu greater than Wed?"}
+{"image": "../images/images/v2_612731_pie_000057.png", "question": "What is the absolute gap in percentage points between the labels for West and Airport?"}
+{"image": "../images/images/v2_612731_bar_000003.png", "question": "What value is shown for Headsets in Warehouse East? Give your answer in units."}
+{"image": "../images/images/v2_612731_table_000087.png", "question": "For Bus, what is (Mon + Tue) minus (Wed + Sun)? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_line_000135.png", "question": "How far apart are the Class A values for Geography and Physics, in points?"}
+{"image": "../images/images/v2_612731_bar_000119.png", "question": "Which category has the lowest value in Home?"}
+{"image": "../images/images/v2_612731_pie_000008.png", "question": "What is the absolute gap in percentage points between the labels for Laptops and Keyboards?"}
+{"image": "../images/images/v2_612731_table_000115.png", "question": "In Shift 1, subtract the combined value of Line F and Line H from the combined value of Line A and Line C. Give your answer in items."}
+{"image": "../images/images/v2_612731_line_000093.png", "question": "In Afternoon, what is the absolute difference between Primary care and Nutrition? Give your answer in visits."}
+{"image": "../images/images/v2_612731_pie_000099.png", "question": "What percentage is printed for Uptown?"}
+{"image": "../images/images/v2_612731_bar_000070.png", "question": "In Morning, what is the ratio of Dermatology to Orthopedics, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_table_000071.png", "question": "At Omelet, which series has the highest value?"}
+{"image": "../images/images/v2_612731_bar_000017.png", "question": "For Online, what is the combined value of Airport and Uptown? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_line_000055.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_612731_pie_000027.png", "question": "What percentage is printed for Week 4?"}
+{"image": "../images/images/v2_612731_table_000084.png", "question": "In Home, count the categories with values greater than the one for Mon."}
+{"image": "../images/images/v2_612731_pie_000129.png", "question": "Read the displayed percentage for Sandwich."}
+{"image": "../images/images/v2_612731_bar_000051.png", "question": "What is July plus December in Building A? Give your answer in kWh."}
+{"image": "../images/images/v2_612731_line_000066.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_612731_table_000086.png", "question": "For Payroll, what is Nov's value divided by Aug's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_line_000138.png", "question": "At Mice, which series has the highest value?"}
+{"image": "../images/images/v2_612731_pie_000067.png", "question": "What is the absolute gap in percentage points between the labels for Line A and Line D?"}
+{"image": "../images/images/v2_612731_bar_000139.png", "question": "What value is shown for Wed in Home? Give your answer in views."}
+{"image": "../images/images/v2_612731_table_000134.png", "question": "In Morning, subtract the combined value of Cardiology and Eye care from the combined value of Dental and Imaging. Give your answer in visits."}
+{"image": "../images/images/v2_612731_table_000065.png", "question": "For Bus, what is the combined value of Mon and Tue? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_line_000130.png", "question": "Compare the series at Omelet. Which one is largest?"}
+{"image": "../images/images/v2_612731_pie_000131.png", "question": "What is the absolute gap in percentage points between the labels for Wed and Sun?"}
+{"image": "../images/images/v2_612731_line_000042.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_612731_pie_000046.png", "question": "What percentage is printed for Rehab?"}
+{"image": "../images/images/v2_612731_table_000081.png", "question": "What is Lakeside plus Brookfield in Adults? Give your answer in people."}
+{"image": "../images/images/v2_612731_pie_000059.png", "question": "What is the absolute gap in percentage points between the labels for Week 5 and Week 10?"}
+{"image": "../images/images/v2_612731_bar_000120.png", "question": "At Corn, which series has the highest value?"}
+{"image": "../images/images/v2_612731_table_000105.png", "question": "For Lunch, what is the combined value of Pasta and Stew? Give your answer in meals."}
+{"image": "../images/images/v2_612731_line_000019.png", "question": "Compare each series' final value minus its initial value. Which has the greatest positive change?"}
+{"image": "../images/images/v2_612731_bar_000049.png", "question": "At Orthopedics, which series has the highest value?"}
+{"image": "../images/images/v2_612731_pie_000030.png", "question": "What is the absolute gap in percentage points between the labels for Apr and Jun?"}
+{"image": "../images/images/v2_612731_line_000116.png", "question": "What value is shown for Wed in Catalog? Give your answer in views."}
+{"image": "../images/images/v2_612731_table_000104.png", "question": "What is Week 3 plus Week 6 in Team Blue? Give your answer in km."}
+{"image": "../images/images/v2_612731_table_000111.png", "question": "For Bus, what is (Mon + Wed) minus (Sat + Sun)? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_pie_000074.png", "question": "Using the printed percentages, how many percentage points separate Wood and Organics?"}
+{"image": "../images/images/v2_612731_bar_000141.png", "question": "In Team Blue, is Week 7 greater than Week 8?"}
+{"image": "../images/images/v2_612731_table_000078.png", "question": "In Adults, what is the absolute difference between Riverside and Hillview? Give your answer in people."}
+{"image": "../images/images/v2_612731_pie_000002.png", "question": "Read the displayed percentage for Computing."}
+{"image": "../images/images/v2_612731_pie_000127.png", "question": "Use the printed percentages. Of Thu and Sat combined in Bus, what percentage comes from Sat? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000053.png", "question": "How many categories in Team Red exceed Week 10's value?"}
+{"image": "../images/images/v2_612731_bar_000102.png", "question": "Does Omelet have a higher value than Tacos in Lunch?"}
+{"image": "../images/images/v2_612731_pie_000025.png", "question": "What is the absolute gap in percentage points between the labels for East and Uptown?"}
+{"image": "../images/images/v2_612731_line_000083.png", "question": "Does Sep have a higher value than Aug in Operations?"}
+{"image": "../images/images/v2_612731_pie_000050.png", "question": "What is the absolute gap in percentage points between the labels for Salad and Flatbread?"}
+{"image": "../images/images/v2_612731_pie_000101.png", "question": "Use the printed percentages. Of Tue and Thu combined in Coastal, what percentage comes from Thu? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000062.png", "question": "In Home, count the categories with values greater than the one for Thu."}
+{"image": "../images/images/v2_612731_table_000033.png", "question": "For Home, what is the displayed value at Sat? Give your answer in views."}
+{"image": "../images/images/v2_612731_pie_000080.png", "question": "What is the absolute gap in percentage points between the labels for Oct and Nov?"}
+{"image": "../images/images/v2_612731_bar_000017.png", "question": "For In-store, what is (North + South) minus (Airport + Uptown)? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_line_000004.png", "question": "For Devices, which is larger, Jun or Oct?"}
+{"image": "../images/images/v2_612731_line_000043.png", "question": "How does Lunch behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_table_000040.png", "question": "For Catalog, what is the displayed value at Fri? Give your answer in views."}
+{"image": "../images/images/v2_612731_line_000028.png", "question": "How does Online behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_bar_000070.png", "question": "In Afternoon, subtract the combined value of Eye care and Orthopedics from the combined value of Primary care and Nutrition. Give your answer in visits."}
+{"image": "../images/images/v2_612731_line_000112.png", "question": "Count the decreases between neighboring points in Morning."}
+{"image": "../images/images/v2_612731_bar_000140.png", "question": "For Adults, which category ranks first by value?"}
+{"image": "../images/images/v2_612731_line_000031.png", "question": "Moving left to right, how many adjacent steps in Payroll go down?"}
+{"image": "../images/images/v2_612731_bar_000041.png", "question": "Which category has the tallest complete stack?"}
+{"image": "../images/images/v2_612731_bar_000068.png", "question": "In Site A, subtract the combined value of Electronics and Organics from the combined value of Paper and Metal. Give your answer in kg."}
+{"image": "../images/images/v2_612731_line_000090.png", "question": "Count the decreases between neighboring points in Lunch."}
+{"image": "../images/images/v2_612731_bar_000076.png", "question": "Which category has the tallest complete stack?"}
+{"image": "../images/images/v2_612731_line_000100.png", "question": "Moving left to right, how many adjacent steps in Lunch go down?"}
+{"image": "../images/images/v2_612731_bar_000098.png", "question": "For Lunch, which is larger, Stew or Flatbread?"}
+{"image": "../images/images/v2_612731_line_000110.png", "question": "Classify the successive steps of Adults. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_table_000121.png", "question": "How far apart are the totals for Cardiology and Eye care after adding each row's numeric cells? Give your answer in visits."}
+{"image": "../images/images/v2_612731_line_000097.png", "question": "Classify the successive steps of Farm A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_bar_000094.png", "question": "For Morning, which category ranks last by value?"}
+{"image": "../images/images/v2_612731_line_000082.png", "question": "How does Warehouse East behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_table_000024.png", "question": "In Team Blue, subtract the combined value of Week 8 and Week 10 from the combined value of Week 3 and Week 5. Give your answer in km."}
+{"image": "../images/images/v2_612731_bar_000023.png", "question": "For Farm B, which is larger, Rice or Rye?"}
+{"image": "../images/images/v2_612731_line_000047.png", "question": "Count the decreases between neighboring points in Lunch."}
+{"image": "../images/images/v2_612731_bar_000014.png", "question": "Which stacked bar reaches the highest total?"}
+{"image": "../images/images/v2_612731_line_000009.png", "question": "Moving left to right, how many adjacent steps in Site A go down?"}
+{"image": "../images/images/v2_612731_table_000020.png", "question": "Sum the displayed columns in each row. What is the absolute difference between the totals for Nutrition and Dermatology? Give your answer in visits."}
+{"image": "../images/images/v2_612731_bar_000137.png", "question": "For Warehouse West, what is the combined value of Monitors and Mice? Give your answer in units."}
+{"image": "../images/images/v2_612731_bar_000058.png", "question": "Which category has the tallest complete stack?"}
+{"image": "../images/images/v2_612731_pie_000091.png", "question": "What is the absolute gap in percentage points between the labels for Soy and Canola?"}
+{"image": "../images/images/v2_612731_line_000061.png", "question": "Does Week 5 have a higher value than Week 4 in Team Red?"}
+{"image": "../images/images/v2_612731_table_000092.png", "question": "For Platform, what is (Mar + Apr) minus (Jun + Sep)? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_table_000037.png", "question": "What is Apr plus Dec in Platform? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_line_000122.png", "question": "Does Northgate have a higher value than Fairview in Children?"}
+{"image": "../images/images/v2_612731_pie_000029.png", "question": "What is the absolute gap in percentage points between the labels for Harbor and Market?"}
+{"image": "../images/images/v2_612731_line_000016.png", "question": "Does History have a higher value than Geography in Class B?"}
+{"image": "../images/images/v2_612731_table_000026.png", "question": "In Rail, subtract the combined value of Fri and Sun from the combined value of Mon and Wed. Give your answer in passengers."}
+{"image": "../images/images/v2_612731_bar_000054.png", "question": "In Bus, what is the absolute difference between Tue and Wed? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_pie_000005.png", "question": "What is the absolute gap in percentage points between the labels for Primary care and Nutrition?"}
+{"image": "../images/images/v2_612731_line_000039.png", "question": "In Operations, is Nov greater than Sep?"}
+{"image": "../images/images/v2_612731_bar_000136.png", "question": "What is Thu plus Fri in Bus? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_table_000012.png", "question": "For Lunch, what is (Salad + Sandwich) minus (Tacos + Omelet)? Give your answer in meals."}
+{"image": "../images/images/v2_612731_line_000011.png", "question": "For Site A, which is larger, Metal or Wood?"}
+{"image": "../images/images/v2_612731_pie_000018.png", "question": "Using the printed percentages, how many percentage points separate Mon and Fri?"}
+{"image": "../images/images/v2_612731_pie_000126.png", "question": "What percentage is printed for Metal?"}
+{"image": "../images/images/v2_612731_bar_000077.png", "question": "For Children, what is the combined value of Central and Parkside? Give your answer in people."}
+{"image": "../images/images/v2_612731_table_000065.png", "question": "In Bus, subtract the combined value of Fri and Sun from the combined value of Mon and Tue. Give your answer in passengers."}
+{"image": "../images/images/v2_612731_pie_000109.png", "question": "Using the printed percentages, how many percentage points separate Laptops and Keyboards?"}
+{"image": "../images/images/v2_612731_pie_000079.png", "question": "Read the displayed percentage for November."}
+{"image": "../images/images/v2_612731_bar_000113.png", "question": "For Platform, what is the combined value of Jan and May? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_pie_000118.png", "question": "What percentage is printed for Plastic?"}
+{"image": "../images/images/v2_612731_table_000105.png", "question": "For Lunch, what is (Pasta + Soup) minus (Noodles + Stew)? Give your answer in meals."}
+{"image": "../images/images/v2_612731_table_000086.png", "question": "In Payroll, what is the absolute difference between Sep and Nov? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_pie_000008.png", "question": "What percentage is printed for Laptops?"}
+{"image": "../images/images/v2_612731_bar_000125.png", "question": "What is Wed plus Sun in Coastal? Give your answer in mm."}
+{"image": "../images/images/v2_612731_pie_000063.png", "question": "What percentage is printed for Art?"}
+{"image": "../images/images/v2_612731_table_000108.png", "question": "In Lunch, subtract the combined value of Omelet and Flatbread from the combined value of Sandwich and Stew. Give your answer in meals."}
+{"image": "../images/images/v2_612731_bar_000032.png", "question": "In Class B, what is the ratio of Math to Art, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_bar_000060.png", "question": "For Payroll, what is the combined value of Feb and Mar? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_pie_000096.png", "question": "What percentage is printed for Sun?"}
+{"image": "../images/images/v2_612731_table_000071.png", "question": "In Dinner, what is the ratio of Omelet to Noodles, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_line_000107.png", "question": "In Adults, subtract the combined value of Northgate and Fairview from the combined value of Central and Oakridge. Give your answer in people."}
+{"image": "../images/images/v2_612731_pie_000050.png", "question": "Read the displayed percentage for Soup."}
+{"image": "../images/images/v2_612731_bar_000056.png", "question": "How far apart are the Site B values for Metal and Organics, in kg?"}
+{"image": "../images/images/v2_612731_table_000095.png", "question": "For Building A, what is the displayed value at March? Give your answer in kWh."}
+{"image": "../images/images/v2_612731_line_000093.png", "question": "For Afternoon, what is Nutrition's value divided by Imaging's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_line_000038.png", "question": "In Team Blue, subtract the combined value of Week 7 and Week 8 from the combined value of Week 3 and Week 5. Give your answer in km."}
+{"image": "../images/images/v2_612731_bar_000035.png", "question": "For Dinner, what is the combined value of Pasta and Tacos? Give your answer in meals."}
+{"image": "../images/images/v2_612731_pie_000072.png", "question": "Read the displayed percentage for Sun."}
+{"image": "../images/images/v2_612731_table_000087.png", "question": "In Rail, what is the ratio of Thu to Wed, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_pie_000052.png", "question": "What percentage is printed for Line E?"}
+{"image": "../images/images/v2_612731_table_000006.png", "question": "For Team Blue, what is (Week 5 + Week 8) minus (Week 9 + Week 10)? Give your answer in km."}
+{"image": "../images/images/v2_612731_bar_000001.png", "question": "How far apart are the Class A values for Art and Geography, in points?"}
+{"image": "../images/images/v2_612731_line_000135.png", "question": "What value is shown for Chemistry in Class A? Give your answer in points."}
+{"image": "../images/images/v2_612731_pie_000099.png", "question": "What is the absolute gap in percentage points between the labels for Airport and Uptown?"}
+{"image": "../images/images/v2_612731_table_000081.png", "question": "For Adults, what is (Riverside + Parkside) minus (Brookfield + Oakridge)? Give your answer in people."}
+{"image": "../images/images/v2_612731_bar_000075.png", "question": "What value is shown for Rye in Farm A? Give your answer in tonnes."}
+{"image": "../images/images/v2_612731_line_000103.png", "question": "What is Soy plus Canola in Farm B? Give your answer in tonnes."}
+{"image": "../images/images/v2_612731_pie_000021.png", "question": "Using the printed percentages, how many percentage points separate Tue and Thu?"}
+{"image": "../images/images/v2_612731_table_000062.png", "question": "What value is shown for Tue in Home? Give your answer in views."}
+{"image": "../images/images/v2_612731_bar_000133.png", "question": "For Farm A, what is the combined value of Barley and Rye? Give your answer in tonnes."}
+{"image": "../images/images/v2_612731_line_000106.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_612731_pie_000088.png", "question": "Read the displayed percentage for History."}
+{"image": "../images/images/v2_612731_table_000045.png", "question": "For Team Red, what is Week 3's value divided by Week 2's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_bar_000069.png", "question": "What value is shown for Physics in Class A? Give your answer in points."}
+{"image": "../images/images/v2_612731_table_000010.png", "question": "What is Week 3 plus Week 8 in Team Red? Give your answer in km."}
+{"image": "../images/images/v2_612731_line_000044.png", "question": "Compare each series' final value minus its initial value. Which has the greatest positive change?"}
+{"image": "../images/images/v2_612731_pie_000027.png", "question": "What is the absolute gap in percentage points between the labels for Week 4 and Week 9?"}
+{"image": "../images/images/v2_612731_pie_000074.png", "question": "Read the displayed percentage for Glass."}
+{"image": "../images/images/v2_612731_bar_000003.png", "question": "In Warehouse East, what is the absolute difference between Headsets and Webcams? Give your answer in units."}
+{"image": "../images/images/v2_612731_table_000111.png", "question": "What value is shown for Sat in Bus? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_line_000116.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_612731_bar_000051.png", "question": "How many categories in Building A exceed December's value?"}
+{"image": "../images/images/v2_612731_pie_000059.png", "question": "Read the displayed percentage for Week 8."}
+{"image": "../images/images/v2_612731_table_000134.png", "question": "For Afternoon, what is Cardiology's value divided by Dental's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_bar_000022.png", "question": "For Morning, what is (Imaging + Cardiology) minus (Eye care + Rehab)? Give your answer in visits."}
+{"image": "../images/images/v2_612731_line_000042.png", "question": "Which category has the highest value in Team Blue?"}
+{"image": "../images/images/v2_612731_table_000073.png", "question": "For Lunch, what is the combined value of Salad and Flatbread? Give your answer in meals."}
+{"image": "../images/images/v2_612731_pie_000128.png", "question": "What is the absolute gap in percentage points between the labels for Week 8 and Week 9?"}
+{"image": "../images/images/v2_612731_pie_000080.png", "question": "Read the displayed percentage for May."}
+{"image": "../images/images/v2_612731_table_000117.png", "question": "What is Feb plus Mar in Platform? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_table_000104.png", "question": "For Team Red, what is (Week 3 + Week 4) minus (Week 6 + Week 7)? Give your answer in km."}
+{"image": "../images/images/v2_612731_line_000130.png", "question": "For Dinner, which is larger, Pasta or Omelet?"}
+{"image": "../images/images/v2_612731_pie_000129.png", "question": "What is the absolute gap in percentage points between the labels for Soup and Tacos?"}
+{"image": "../images/images/v2_612731_bar_000015.png", "question": "For Home, which is larger, Tue or Fri?"}
+{"image": "../images/images/v2_612731_table_000115.png", "question": "For Shift 1, what is the combined value of Line A and Line F? Give your answer in items."}
+{"image": "../images/images/v2_612731_pie_000030.png", "question": "Use the printed percentages. Of Feb and Jun combined in Payroll, what percentage comes from Jun? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_bar_000139.png", "question": "In Home, count the categories with values greater than the one for Wed."}
+{"image": "../images/images/v2_612731_pie_000089.png", "question": "Read the displayed percentage for Peas."}
+{"image": "../images/images/v2_612731_table_000078.png", "question": "For Adults, what is the combined value of Riverside and Hillview? Give your answer in people."}
+{"image": "../images/images/v2_612731_line_000066.png", "question": "Which category has the highest value in Class A?"}
+{"image": "../images/images/v2_612731_pie_000002.png", "question": "Use the printed percentages. Of Math and English combined in Class A, what percentage comes from English? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000132.png", "question": "For Inland, what is the combined value of Mon and Sun? Give your answer in mm."}
+{"image": "../images/images/v2_612731_line_000019.png", "question": "At Mon, which series has the highest value?"}
+{"image": "../images/images/v2_612731_pie_000127.png", "question": "Using the printed percentages, how many percentage points separate Mon and Sun?"}
+{"image": "../images/images/v2_612731_table_000064.png", "question": "For Catalog, what is the displayed value at Sat? Give your answer in views."}
+{"image": "../images/images/v2_612731_table_000123.png", "question": "How far apart are the Coastal values for Fri and Sat, in mm?"}
+{"image": "../images/images/v2_612731_pie_000013.png", "question": "Use the printed percentages. Of Wed and Fri combined in Coastal, what percentage comes from Fri? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000124.png", "question": "How far apart are the Shift 1 values for Line F and Line J, in items?"}
+{"image": "../images/images/v2_612731_bar_000049.png", "question": "Which has the greater value in Morning: Dental or Orthopedics?"}
+{"image": "../images/images/v2_612731_pie_000101.png", "question": "Using the printed percentages, how many percentage points separate Tue and Thu?"}
+{"image": "../images/images/v2_612731_pie_000067.png", "question": "Use the printed percentages. Of Line A and Line B combined in Shift 1, what percentage comes from Line B? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_line_000034.png", "question": "Does Jul have a higher value than Nov in Platform?"}
+{"image": "../images/images/v2_612731_table_000053.png", "question": "For Team Red, what is the combined value of Week 2 and Week 8? Give your answer in km."}
+{"image": "../images/images/v2_612731_bar_000102.png", "question": "For Dinner, which is larger, Sandwich or Tacos?"}
+{"image": "../images/images/v2_612731_table_000114.png", "question": "In Online, what is the absolute difference between North and Harbor? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_pie_000131.png", "question": "Use the printed percentages. Of Mon and Wed combined in Bus, what percentage comes from Wed? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_pie_000046.png", "question": "Using the printed percentages, how many percentage points separate Dental and Rehab?"}
+{"image": "../images/images/v2_612731_line_000055.png", "question": "At Salad, which series has the highest value?"}
+{"image": "../images/images/v2_612731_table_000033.png", "question": "In Home, count the categories with values greater than the one for Sat."}
+{"image": "../images/images/v2_612731_pie_000057.png", "question": "What percentage is printed for Midtown?"}
+{"image": "../images/images/v2_612731_pie_000025.png", "question": "Use the printed percentages. Of East and West combined in Online, what percentage comes from West? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_pie_000036.png", "question": "Using the printed percentages, how many percentage points separate Paper and Glass?"}
+{"image": "../images/images/v2_612731_table_000084.png", "question": "For Home, what is the displayed value at Mon? Give your answer in views."}
+{"image": "../images/images/v2_612731_line_000100.png", "question": "How does Lunch behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_bar_000141.png", "question": "Compare the series at Week 4. Which one is largest?"}
+{"image": "../images/images/v2_612731_line_000009.png", "question": "How does Site A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_612731_bar_000060.png", "question": "For Payroll, what is (Feb + Mar) minus (Aug + Dec)? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_line_000043.png", "question": "For Lunch, what is the combined value of Pasta and Omelet? Give your answer in meals."}
+{"image": "../images/images/v2_612731_bar_000140.png", "question": "Compare the series at Riverside. Which one is largest?"}
+{"image": "../images/images/v2_612731_line_000028.png", "question": "In Online, what is the absolute difference between Airport and Market? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_bar_000032.png", "question": "In Class A, subtract the combined value of English and Art from the combined value of Math and Science. Give your answer in points."}
+{"image": "../images/images/v2_612731_line_000007.png", "question": "For Lunch, which is larger, Soup or Omelet?"}
+{"image": "../images/images/v2_612731_bar_000113.png", "question": "In Platform, what is the absolute difference between Jan and May? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_line_000061.png", "question": "For Team Blue, which is larger, Week 3 or Week 5?"}
+{"image": "../images/images/v2_612731_bar_000003.png", "question": "For Warehouse East, what is the combined value of Headsets and Webcams? Give your answer in units."}
+{"image": "../images/images/v2_612731_line_000097.png", "question": "In Farm A, subtract the combined value of Oats and Canola from the combined value of Corn and Barley. Give your answer in tonnes."}
+{"image": "../images/images/v2_612731_bar_000125.png", "question": "For Coastal, what is Mon's value divided by Sun's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_line_000138.png", "question": "In Warehouse West, is Monitors greater than Speakers?"}
+{"image": "../images/images/v2_612731_bar_000075.png", "question": "For Farm A, what is the combined value of Wheat and Rice? Give your answer in tonnes."}
+{"image": "../images/images/v2_612731_line_000122.png", "question": "Which has the greater value in Children: Riverside or Lakeside?"}
+{"image": "../images/images/v2_612731_bar_000056.png", "question": "In Site A, subtract the combined value of Wood and Organics from the combined value of Glass and Metal. Give your answer in kg."}
+{"image": "../images/images/v2_612731_table_000092.png", "question": "In Platform, what is the ratio of Jun to Apr, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_line_000004.png", "question": "Compare the series at Sep. Which one is largest?"}
+{"image": "../images/images/v2_612731_bar_000077.png", "question": "In Children, what is the absolute difference between Central and Parkside? Give your answer in people."}
+{"image": "../images/images/v2_612731_table_000040.png", "question": "In Catalog, is Wed greater than Sat?"}
+{"image": "../images/images/v2_612731_line_000103.png", "question": "In Farm A, what is the ratio of Rice to Soy, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_bar_000035.png", "question": "For Dinner, what is (Pasta + Rice bowl) minus (Sandwich + Tacos)? Give your answer in meals."}
+{"image": "../images/images/v2_612731_table_000024.png", "question": "What is Week 5 plus Week 10 in Team Red? Give your answer in km."}
+{"image": "../images/images/v2_612731_line_000039.png", "question": "For Payroll, which category ranks first by value?"}
+{"image": "../images/images/v2_612731_pie_000052.png", "question": "Using the printed percentages, how many percentage points separate Line E and Line J?"}
+{"image": "../images/images/v2_612731_bar_000054.png", "question": "In Bus, subtract the combined value of Thu and Fri from the combined value of Tue and Wed. Give your answer in passengers."}
+{"image": "../images/images/v2_612731_line_000016.png", "question": "For Class A, which category ranks last by value?"}
+{"image": "../images/images/v2_612731_table_000121.png", "question": "How far apart are the Morning values for Imaging and Dermatology, in visits?"}
+{"image": "../images/images/v2_612731_bar_000048.png", "question": "In Mobile, is Week 6 greater than Week 1?"}
+{"image": "../images/images/v2_612731_pie_000096.png", "question": "What is the absolute gap in percentage points between the labels for Tue and Sun?"}
+{"image": "../images/images/v2_612731_table_000037.png", "question": "For Platform, what is (Jun + Sep) minus (Oct + Dec)? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_line_000038.png", "question": "What is Week 5 plus Week 8 in Team Blue? Give your answer in km."}
+{"image": "../images/images/v2_612731_bar_000094.png", "question": "In Morning, is Rehab greater than Primary care?"}
+{"image": "../images/images/v2_612731_pie_000063.png", "question": "What is the absolute gap in percentage points between the labels for Science and History?"}
+{"image": "../images/images/v2_612731_line_000011.png", "question": "At Textiles, which series has the highest value?"}
+{"image": "../images/images/v2_612731_table_000020.png", "question": "In Afternoon, subtract the combined value of Imaging and Rehab from the combined value of Dental and Pediatrics. Give your answer in visits."}
+{"image": "../images/images/v2_612731_bar_000069.png", "question": "What is Physics plus Biology in Class A? Give your answer in points."}
+{"image": "../images/images/v2_612731_bar_000119.png", "question": "Which category has the highest value in Catalog?"}
+{"image": "../images/images/v2_612731_pie_000013.png", "question": "What is the absolute gap in percentage points between the labels for Wed and Sun?"}
+{"image": "../images/images/v2_612731_line_000085.png", "question": "Compare the series at Tue. Which one is largest?"}
+{"image": "../images/images/v2_612731_table_000086.png", "question": "In Payroll, subtract the combined value of Sep and Nov from the combined value of Jan and Aug. Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_pie_000002.png", "question": "What is the absolute gap in percentage points between the labels for Math and English?"}
+{"image": "../images/images/v2_612731_table_000065.png", "question": "In Bus, what is the absolute difference between Mon and Fri? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_bar_000023.png", "question": "Which category has the lowest value in Farm B?"}
+{"image": "../images/images/v2_612731_line_000093.png", "question": "For Morning, what is the combined value of Nutrition and Orthopedics? Give your answer in visits."}
+{"image": "../images/images/v2_612731_table_000095.png", "question": "For Building A, what is (February + May) minus (October + December)? Give your answer in kWh."}
+{"image": "../images/images/v2_612731_bar_000120.png", "question": "Does Rye have a higher value than Corn in Farm B?"}
+{"image": "../images/images/v2_612731_pie_000118.png", "question": "What is the absolute gap in percentage points between the labels for Metal and Plastic?"}
+{"image": "../images/images/v2_612731_line_000083.png", "question": "For Operations, which is larger, Oct or Dec?"}
+{"image": "../images/images/v2_612731_table_000087.png", "question": "What is Mon plus Fri in Rail? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_line_000090.png", "question": "For Lunch, what is (Salad + Noodles) minus (Stew + Flatbread)? Give your answer in meals."}
+{"image": "../images/images/v2_612731_bar_000017.png", "question": "In In-store, what is the ratio of West to Midtown, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_bar_000098.png", "question": "Compare the series at Omelet. Which one is largest?"}
+{"image": "../images/images/v2_612731_table_000071.png", "question": "For Dinner, what is the combined value of Rice bowl and Flatbread? Give your answer in meals."}
+{"image": "../images/images/v2_612731_pie_000029.png", "question": "Read the displayed percentage for Market."}
+{"image": "../images/images/v2_612731_line_000135.png", "question": "For Class B, what is (History + Geography) minus (Physics + Chemistry)? Give your answer in points."}
+{"image": "../images/images/v2_612731_table_000026.png", "question": "In Rail, what is the ratio of Mon to Sun, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_pie_000101.png", "question": "Read the displayed percentage for Thu."}
+{"image": "../images/images/v2_612731_line_000047.png", "question": "How far apart are the Lunch values for Pasta and Stew, in meals?"}
+{"image": "../images/images/v2_612731_pie_000018.png", "question": "Read the displayed percentage for Mon."}
+{"image": "../images/images/v2_612731_bar_000136.png", "question": "In Bus, what is the ratio of Thu to Wed, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_table_000045.png", "question": "For Team Red, what is (Week 1 + Week 3) minus (Week 4 + Week 5)? Give your answer in km."}
+{"image": "../images/images/v2_612731_line_000107.png", "question": "In Adults, what is the absolute difference between Oakridge and Fairview? Give your answer in people."}
+{"image": "../images/images/v2_612731_pie_000030.png", "question": "Read the displayed percentage for Feb."}
+{"image": "../images/images/v2_612731_bar_000051.png", "question": "For Building A, what is July's value divided by December's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_line_000112.png", "question": "For Morning, what is (Primary care + Cardiology) minus (Dermatology + Rehab)? Give your answer in visits."}
+{"image": "../images/images/v2_612731_pie_000091.png", "question": "What percentage is printed for Corn?"}
+{"image": "../images/images/v2_612731_table_000073.png", "question": "In Lunch, what is the absolute difference between Salad and Tacos? Give your answer in meals."}
+{"image": "../images/images/v2_612731_pie_000127.png", "question": "What percentage is printed for Mon?"}
+{"image": "../images/images/v2_612731_bar_000133.png", "question": "For Farm A, what is Rye's value divided by Oats's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_table_000010.png", "question": "In Team Red, subtract the combined value of Week 8 and Week 10 from the combined value of Week 3 and Week 6. Give your answer in km."}
+{"image": "../images/images/v2_612731_line_000031.png", "question": "How far apart are the Payroll values for Apr and Jun, in USD thousands?"}
+{"image": "../images/images/v2_612731_pie_000025.png", "question": "Read the displayed percentage for Uptown."}
+{"image": "../images/images/v2_612731_bar_000001.png", "question": "What is Science plus History in Class A? Give your answer in points."}
+{"image": "../images/images/v2_612731_pie_000128.png", "question": "What percentage is printed for Week 8?"}
+{"image": "../images/images/v2_612731_line_000082.png", "question": "In Warehouse East, subtract the combined value of Webcams and Routers from the combined value of Mice and Headsets. Give your answer in units."}
+{"image": "../images/images/v2_612731_table_000012.png", "question": "In Dinner, what is the ratio of Pasta to Soup, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_bar_000070.png", "question": "For Afternoon, what is the displayed value at Primary care? Give your answer in visits."}
+{"image": "../images/images/v2_612731_table_000053.png", "question": "In Team Red, what is the ratio of Week 10 to Week 2, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_pie_000067.png", "question": "Read the displayed percentage for Line D."}
+{"image": "../images/images/v2_612731_bar_000022.png", "question": "How far apart are the Morning values for Nutrition and Rehab, in visits?"}
+{"image": "../images/images/v2_612731_pie_000008.png", "question": "Use the printed percentages. Of Keyboards and Routers combined in Warehouse East, what percentage comes from Routers? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000134.png", "question": "For Morning, what is the combined value of Imaging and Cardiology? Give your answer in visits."}
+{"image": "../images/images/v2_612731_line_000110.png", "question": "For Adults, what is the displayed value at Brookfield? Give your answer in people."}
+{"image": "../images/images/v2_612731_bar_000068.png", "question": "For Site B, what is Textiles's value divided by Plastic's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_pie_000021.png", "question": "Use the printed percentages. Of Tue and Sun combined in Bus, what percentage comes from Sun? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000108.png", "question": "What value is shown for Omelet in Lunch? Give your answer in meals."}
+{"image": "../images/images/v2_612731_bar_000137.png", "question": "How far apart are the Warehouse West values for Mice and Headsets, in units?"}
+{"image": "../images/images/v2_612731_pie_000131.png", "question": "What percentage is printed for Mon?"}
+{"image": "../images/images/v2_612731_table_000115.png", "question": "In Shift 1, count the categories with values greater than the one for Line A."}
+{"image": "../images/images/v2_612731_table_000006.png", "question": "Sum the displayed columns in each row. What is the absolute difference between the totals for Week 3 and Week 7? Give your answer in km."}
+{"image": "../images/images/v2_612731_table_000111.png", "question": "In Bus, count the categories with values greater than the one for Wed."}
+{"image": "../images/images/v2_612731_table_000078.png", "question": "For Adults, what is the displayed value at Hillview? Give your answer in people."}
+{"image": "../images/images/v2_612731_table_000123.png", "question": "For Inland, what is Fri's value divided by Wed's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_table_000104.png", "question": "What value is shown for Week 3 in Team Blue? Give your answer in km."}
+{"image": "../images/images/v2_612731_pie_000079.png", "question": "Use the printed percentages. Of January and December combined in Building A, what percentage comes from December? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000117.png", "question": "How far apart are the Platform values for Mar and Dec, in tickets?"}
+{"image": "../images/images/v2_612731_table_000105.png", "question": "What value is shown for Stew in Dinner? Give your answer in meals."}
+{"image": "../images/images/v2_612731_table_000124.png", "question": "How many categories in Shift 1 exceed Line F's value?"}
+{"image": "../images/images/v2_612731_table_000132.png", "question": "What value is shown for Fri in Inland? Give your answer in mm."}
+{"image": "../images/images/v2_612731_table_000081.png", "question": "In Adults, what is the absolute difference between Riverside and Brookfield? Give your answer in people."}
+{"image": "../images/images/v2_612731_pie_000072.png", "question": "Use the printed percentages. Of Tue and Wed combined in Home, what percentage comes from Wed? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000114.png", "question": "How many categories in Online exceed Harbor's value?"}
+{"image": "../images/images/v2_612731_line_000106.png", "question": "For Catalog, which is larger, Wed or Sun?"}
+{"image": "../images/images/v2_612731_table_000064.png", "question": "For Catalog, what is the combined value of Fri and Sun? Give your answer in views."}
+{"image": "../images/images/v2_612731_pie_000059.png", "question": "Use the printed percentages. Of Week 3 and Week 5 combined in Web, what percentage comes from Week 5? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_line_000044.png", "question": "In Online, is Harbor greater than Market?"}
+{"image": "../images/images/v2_612731_bar_000139.png", "question": "How many categories in Home exceed Fri's value?"}
+{"image": "../images/images/v2_612731_line_000116.png", "question": "At Sun, which series has the highest value?"}
+{"image": "../images/images/v2_612731_pie_000126.png", "question": "What is the absolute gap in percentage points between the labels for Batteries and Organics?"}
+{"image": "../images/images/v2_612731_pie_000074.png", "question": "Use the printed percentages. Of Glass and Organics combined in Site A, what percentage comes from Organics? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_pie_000089.png", "question": "What is the absolute gap in percentage points between the labels for Corn and Barley?"}
+{"image": "../images/images/v2_612731_line_000066.png", "question": "Does History have a higher value than Geography in Class B?"}
+{"image": "../images/images/v2_612731_pie_000005.png", "question": "What is the absolute gap in percentage points between the labels for Dermatology and Orthopedics?"}
+{"image": "../images/images/v2_612731_bar_000015.png", "question": "At Wed, which series has the highest value?"}
+{"image": "../images/images/v2_612731_pie_000027.png", "question": "Use the printed percentages. Of Week 2 and Week 10 combined in Team Red, what percentage comes from Week 10? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_pie_000088.png", "question": "What is the absolute gap in percentage points between the labels for Chemistry and Biology?"}
+{"image": "../images/images/v2_612731_line_000130.png", "question": "Does Noodles have a higher value than Tacos in Lunch?"}
+{"image": "../images/images/v2_612731_pie_000109.png", "question": "Using the printed percentages, how many percentage points separate Laptops and Webcams?"}
+{"image": "../images/images/v2_612731_bar_000141.png", "question": "For Team Blue, which is larger, Week 5 or Week 8?"}
+{"image": "../images/images/v2_612731_pie_000129.png", "question": "Using the printed percentages, how many percentage points separate Rice bowl and Omelet?"}
+{"image": "../images/images/v2_612731_pie_000036.png", "question": "Use the printed percentages. Of Paper and Textiles combined in Site A, what percentage comes from Textiles? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000084.png", "question": "In Home, count the categories with values greater than the one for Wed."}
+{"image": "../images/images/v2_612731_line_000138.png", "question": "For Warehouse East, which is larger, Mice or Speakers?"}
+{"image": "../images/images/v2_612731_pie_000050.png", "question": "What is the absolute gap in percentage points between the labels for Salad and Stew?"}
+{"image": "../images/images/v2_612731_pie_000046.png", "question": "Use the printed percentages. Of Cardiology and Nutrition combined in Morning, what percentage comes from Nutrition? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_bar_000119.png", "question": "Compare the series at Sun. Which one is largest?"}
+{"image": "../images/images/v2_612731_table_000062.png", "question": "How many categories in Home exceed Sun's value?"}
+{"image": "../images/images/v2_612731_line_000055.png", "question": "Does Tacos have a higher value than Pasta in Dinner?"}
+{"image": "../images/images/v2_612731_pie_000057.png", "question": "What is the absolute gap in percentage points between the labels for Airport and Midtown?"}
+{"image": "../images/images/v2_612731_pie_000099.png", "question": "Use the printed percentages. Of West and Airport combined in Online, what percentage comes from Airport? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000033.png", "question": "In Home, count the categories with values greater than the one for Tue."}
+{"image": "../images/images/v2_612731_bar_000140.png", "question": "Does Brookfield have a higher value than Lakeside in Adults?"}
+{"image": "../images/images/v2_612731_pie_000080.png", "question": "Using the printed percentages, how many percentage points separate Jan and May?"}
+{"image": "../images/images/v2_612731_line_000007.png", "question": "At Noodles, which series has the highest value?"}
+{"image": "../images/images/v2_612731_bar_000075.png", "question": "In Farm A, subtract the combined value of Rice and Rye from the combined value of Wheat and Corn. Give your answer in tonnes."}
+{"image": "../images/images/v2_612731_line_000097.png", "question": "How far apart are the Farm A values for Barley and Oats, in tonnes?"}
+{"image": "../images/images/v2_612731_bar_000094.png", "question": "For Morning, which is larger, Dental or Imaging?"}
+{"image": "../images/images/v2_612731_line_000028.png", "question": "What is West plus Market in Online? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_bar_000120.png", "question": "For Farm B, which category ranks last by value?"}
+{"image": "../images/images/v2_612731_line_000043.png", "question": "How far apart are the Lunch values for Sandwich and Omelet, in meals?"}
+{"image": "../images/images/v2_612731_line_000009.png", "question": "In Site A, subtract the combined value of Batteries and Organics from the combined value of Paper and Cardboard. Give your answer in kg."}
+{"image": "../images/images/v2_612731_bar_000017.png", "question": "In Online, what is the absolute difference between South and Midtown? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_bar_000049.png", "question": "Does Dental have a higher value than Dermatology in Morning?"}
+{"image": "../images/images/v2_612731_line_000103.png", "question": "How far apart are the Farm B values for Peas and Canola, in tonnes?"}
+{"image": "../images/images/v2_612731_line_000093.png", "question": "For Morning, what is (Primary care + Pediatrics) minus (Eye care + Orthopedics)? Give your answer in visits."}
+{"image": "../images/images/v2_612731_bar_000048.png", "question": "Which has the greater value in Web: Week 5 or Week 7?"}
+{"image": "../images/images/v2_612731_bar_000060.png", "question": "In Payroll, what is the absolute difference between Jan and Nov? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_line_000011.png", "question": "Which category has the lowest value in Site B?"}
+{"image": "../images/images/v2_612731_bar_000056.png", "question": "For Site B, what is the combined value of Paper and Glass? Give your answer in kg."}
+{"image": "../images/images/v2_612731_line_000135.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_612731_bar_000133.png", "question": "How far apart are the Farm B values for Barley and Rye, in tonnes?"}
+{"image": "../images/images/v2_612731_line_000016.png", "question": "At Science, which series has the highest value?"}
+{"image": "../images/images/v2_612731_bar_000035.png", "question": "How far apart are the Lunch values for Pasta and Rice bowl, in meals?"}
+{"image": "../images/images/v2_612731_line_000042.png", "question": "Which category has the lowest value in Team Blue?"}
+{"image": "../images/images/v2_612731_table_000121.png", "question": "For Afternoon, what is (Dental + Imaging) minus (Cardiology + Dermatology)? Give your answer in visits."}
+{"image": "../images/images/v2_612731_bar_000069.png", "question": "In Class A, what is the absolute difference between Science and Biology? Give your answer in points."}
+{"image": "../images/images/v2_612731_line_000039.png", "question": "At Oct, which series has the highest value?"}
+{"image": "../images/images/v2_612731_bar_000125.png", "question": "In Coastal, what is the absolute difference between Wed and Sat? Give your answer in mm."}
+{"image": "../images/images/v2_612731_table_000040.png", "question": "For Home, which is larger, Tue or Thu?"}
+{"image": "../images/images/v2_612731_line_000038.png", "question": "In Team Blue, what is the absolute difference between Week 5 and Week 8? Give your answer in km."}
+{"image": "../images/images/v2_612731_table_000071.png", "question": "For Lunch, what is (Rice bowl + Noodles) minus (Omelet + Flatbread)? Give your answer in meals."}
+{"image": "../images/images/v2_612731_bar_000070.png", "question": "How far apart are the Afternoon values for Primary care and Nutrition, in visits?"}
+{"image": "../images/images/v2_612731_line_000004.png", "question": "In Platform, is Jul greater than Sep?"}
+{"image": "../images/images/v2_612731_bar_000136.png", "question": "How far apart are the Bus values for Thu and Fri, in passengers?"}
+{"image": "../images/images/v2_612731_line_000107.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_612731_bar_000102.png", "question": "For Lunch, which category ranks last by value?"}
+{"image": "../images/images/v2_612731_table_000095.png", "question": "What is March plus October in Building B? Give your answer in kWh."}
+{"image": "../images/images/v2_612731_line_000019.png", "question": "For Rail, which category ranks last by value?"}
+{"image": "../images/images/v2_612731_table_000065.png", "question": "In Bus, what is the ratio of Fri to Tue, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_pie_000091.png", "question": "Use the printed percentages. Of Rice and Soy combined in Farm A, what percentage comes from Soy? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_bar_000051.png", "question": "In Building A, what is the absolute difference between July and December? Give your answer in kWh."}
+{"image": "../images/images/v2_612731_line_000034.png", "question": "For Devices, which is larger, Nov or Dec?"}
+{"image": "../images/images/v2_612731_table_000020.png", "question": "How far apart are the Afternoon values for Dermatology and Rehab, in visits?"}
+{"image": "../images/images/v2_612731_bar_000023.png", "question": "Compare the series at Oats. Which one is largest?"}
+{"image": "../images/images/v2_612731_pie_000029.png", "question": "Use the printed percentages. Of Harbor and Midtown combined in Online, what percentage comes from Midtown? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000092.png", "question": "What is Oct plus Dec in Platform? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_line_000061.png", "question": "Compare the series at Week 6. Which one is largest?"}
+{"image": "../images/images/v2_612731_bar_000077.png", "question": "In Children, what is the ratio of Lakeside to Fairview, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_table_000086.png", "question": "What is Sep plus Nov in Payroll? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_line_000085.png", "question": "Which has the greater value in Bus: Fri or Sat?"}
+{"image": "../images/images/v2_612731_pie_000005.png", "question": "Use the printed percentages. Of Nutrition and Dermatology combined in Morning, what percentage comes from Dermatology? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_bar_000032.png", "question": "In Class A, what is the absolute difference between Science and Art? Give your answer in points."}
+{"image": "../images/images/v2_612731_line_000083.png", "question": "For Payroll, which category ranks last by value?"}
+{"image": "../images/images/v2_612731_table_000010.png", "question": "In Team Blue, what is the ratio of Week 5 to Week 8, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_pie_000126.png", "question": "Use the printed percentages. Of Metal and Organics combined in Site A, what percentage comes from Organics? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_bar_000098.png", "question": "In Dinner, is Pasta greater than Flatbread?"}
+{"image": "../images/images/v2_612731_table_000024.png", "question": "How far apart are the Team Blue values for Week 3 and Week 8, in km?"}
+{"image": "../images/images/v2_612731_line_000122.png", "question": "Which category has the lowest value in Adults?"}
+{"image": "../images/images/v2_612731_bar_000068.png", "question": "In Site B, what is the absolute difference between Paper and Metal? Give your answer in kg."}
+{"image": "../images/images/v2_612731_pie_000128.png", "question": "Use the printed percentages. Of Week 1 and Week 9 combined in Web, what percentage comes from Week 9? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000026.png", "question": "For Bus, what is the combined value of Thu and Fri? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_line_000090.png", "question": "For Lunch, what is the displayed value at Noodles? Give your answer in meals."}
+{"image": "../images/images/v2_612731_bar_000137.png", "question": "In Warehouse East, what is the ratio of Headsets to Webcams, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_table_000012.png", "question": "For Dinner, what is the displayed value at Omelet? Give your answer in meals."}
+{"image": "../images/images/v2_612731_pie_000109.png", "question": "Use the printed percentages. Of Laptops and Keyboards combined in Warehouse East, what percentage comes from Keyboards? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_line_000100.png", "question": "In Lunch, what is the absolute difference between Rice bowl and Flatbread? Give your answer in meals."}
+{"image": "../images/images/v2_612731_bar_000001.png", "question": "What value is shown for Art in Class A? Give your answer in points."}
+{"image": "../images/images/v2_612731_table_000105.png", "question": "In Lunch, what is the absolute difference between Tacos and Omelet? Give your answer in meals."}
+{"image": "../images/images/v2_612731_line_000112.png", "question": "How far apart are the Morning values for Primary care and Rehab, in visits?"}
+{"image": "../images/images/v2_612731_bar_000022.png", "question": "What value is shown for Nutrition in Afternoon? Give your answer in visits."}
+{"image": "../images/images/v2_612731_pie_000088.png", "question": "Use the printed percentages. Of History and Art combined in Class A, what percentage comes from Art? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000104.png", "question": "For Team Blue, what is Week 4's value divided by Week 7's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_bar_000054.png", "question": "For Bus, what is the displayed value at Thu? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_line_000082.png", "question": "How far apart are the Warehouse East values for Webcams and Routers, in units?"}
+{"image": "../images/images/v2_612731_pie_000129.png", "question": "Use the printed percentages. Of Soup and Tacos combined in Lunch, what percentage comes from Tacos? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000134.png", "question": "What value is shown for Eye care in Afternoon? Give your answer in visits."}
+{"image": "../images/images/v2_612731_line_000047.png", "question": "For Lunch, what is the combined value of Tacos and Stew? Give your answer in meals."}
+{"image": "../images/images/v2_612731_table_000053.png", "question": "What value is shown for Week 8 in Team Red? Give your answer in km."}
+{"image": "../images/images/v2_612731_bar_000003.png", "question": "In Warehouse East, what is the ratio of Mice to Webcams, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_pie_000118.png", "question": "Use the printed percentages. Of Paper and Organics combined in Site A, what percentage comes from Organics? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_line_000031.png", "question": "For Payroll, what is the combined value of May and Jun? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_table_000045.png", "question": "For Team Blue, what is the displayed value at Week 2? Give your answer in km."}
+{"image": "../images/images/v2_612731_table_000037.png", "question": "In Platform, what is the absolute difference between Apr and Oct? Give your answer in tickets."}
+{"image": "../images/images/v2_612731_table_000115.png", "question": "For Shift 1, what is the displayed value at Line F? Give your answer in items."}
+{"image": "../images/images/v2_612731_pie_000050.png", "question": "Use the printed percentages. Of Salad and Sandwich combined in Lunch, what percentage comes from Sandwich? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000108.png", "question": "What is Noodles plus Stew in Lunch? Give your answer in meals."}
+{"image": "../images/images/v2_612731_table_000124.png", "question": "What value is shown for Line J in Shift 1? Give your answer in items."}
+{"image": "../images/images/v2_612731_bar_000113.png", "question": "In Platform, count the categories with values greater than the one for May."}
+{"image": "../images/images/v2_612731_line_000110.png", "question": "In Adults, count the categories with values greater than the one for Hillview."}
+{"image": "../images/images/v2_612731_table_000073.png", "question": "For Lunch, what is the displayed value at Tacos? Give your answer in meals."}
+{"image": "../images/images/v2_612731_pie_000080.png", "question": "Use the printed percentages. Of Jan and Dec combined in Payroll, what percentage comes from Dec? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000123.png", "question": "What is Tue plus Sun in Coastal? Give your answer in mm."}
+{"image": "../images/images/v2_612731_table_000087.png", "question": "What value is shown for Wed in Bus? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_table_000006.png", "question": "For Team Red, what is Week 2's value divided by Week 3's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_612731_pie_000063.png", "question": "Use the printed percentages. Of History and Chemistry combined in Class A, what percentage comes from Chemistry? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000081.png", "question": "For Adults, what is the displayed value at Riverside? Give your answer in people."}
+{"image": "../images/images/v2_612731_table_000132.png", "question": "In Coastal, what is the absolute difference between Mon and Thu? Give your answer in mm."}
+{"image": "../images/images/v2_612731_table_000114.png", "question": "What value is shown for Airport in Online? Give your answer in USD thousands."}
+{"image": "../images/images/v2_612731_table_000111.png", "question": "What is Wed plus Sat in Bus? Give your answer in passengers."}
+{"image": "../images/images/v2_612731_pie_000089.png", "question": "Use the printed percentages. Of Barley and Peas combined in Farm A, what percentage comes from Peas? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_table_000117.png", "question": "How many categories in Platform exceed Dec's value?"}
+{"image": "../images/images/v2_612731_pie_000096.png", "question": "For Coastal, which is larger, Thu or Sun?"}
+{"image": "../images/images/v2_612731_table_000078.png", "question": "In Adults, count the categories with values greater than the one for Hillview."}
+{"image": "../images/images/v2_612731_pie_000036.png", "question": "For Site A, which is larger, Electronics or Batteries?"}
+{"image": "../images/images/v2_612731_pie_000057.png", "question": "Use the printed percentages. Of South and Airport combined in Online, what percentage comes from Airport? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_pie_000008.png", "question": "What is the absolute gap in percentage points between the labels for Keyboards and Docks?"}
+{"image": "../images/images/v2_612731_bar_000139.png", "question": "Which category has the highest value in Home?"}
+{"image": "../images/images/v2_612731_pie_000079.png", "question": "Using the printed percentages, how many percentage points separate June and September?"}
+{"image": "../images/images/v2_612731_pie_000067.png", "question": "What is the absolute gap in percentage points between the labels for Line B and Line D?"}
+{"image": "../images/images/v2_612731_line_000044.png", "question": "For In-store, which category ranks last by value?"}
+{"image": "../images/images/v2_612731_table_000064.png", "question": "Of Fri and Sun combined in Catalog, what percentage comes from Sun? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_pie_000072.png", "question": "What is the absolute gap in percentage points between the labels for Tue and Sun?"}
+{"image": "../images/images/v2_612731_bar_000141.png", "question": "Which category has the highest value in Team Blue?"}
+{"image": "../images/images/v2_612731_pie_000021.png", "question": "Using the printed percentages, how many percentage points separate Thu and Sun?"}
+{"image": "../images/images/v2_612731_pie_000052.png", "question": "Use the printed percentages. Of Line E and Line I combined in Shift 1, what percentage comes from Line I? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_line_000066.png", "question": "At Biology, which series has the highest value?"}
+{"image": "../images/images/v2_612731_pie_000074.png", "question": "Using the printed percentages, how many percentage points separate Glass and Organics?"}
+{"image": "../images/images/v2_612731_bar_000119.png", "question": "Which has the greater value in Catalog: Mon or Sun?"}
+{"image": "../images/images/v2_612731_pie_000025.png", "question": "Using the printed percentages, how many percentage points separate North and East?"}
+{"image": "../images/images/v2_612731_pie_000030.png", "question": "Use the printed percentages. Of Jun and Nov combined in Payroll, what percentage comes from Nov? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_pie_000127.png", "question": "What is the absolute gap in percentage points between the labels for Sat and Sun?"}
+{"image": "../images/images/v2_612731_line_000106.png", "question": "Which category has the highest value in Home?"}
+{"image": "../images/images/v2_612731_pie_000027.png", "question": "Using the printed percentages, how many percentage points separate Week 2 and Week 5?"}
+{"image": "../images/images/v2_612731_bar_000094.png", "question": "Compare the series at Rehab. Which one is largest?"}
+{"image": "../images/images/v2_612731_pie_000018.png", "question": "Use the printed percentages. Of Tue and Sat combined in Home, what percentage comes from Sat? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_pie_000059.png", "question": "Using the printed percentages, how many percentage points separate Week 3 and Week 8?"}
+{"image": "../images/images/v2_612731_line_000055.png", "question": "Which has the greater value in Dinner: Pasta or Omelet?"}
+{"image": "../images/images/v2_612731_pie_000131.png", "question": "What is the absolute gap in percentage points between the labels for Mon and Wed?"}
+{"image": "../images/images/v2_612731_table_000084.png", "question": "In Home, count the categories with values greater than the one for Tue."}
+{"image": "../images/images/v2_612731_bar_000015.png", "question": "For Catalog, which category ranks first by value?"}
+{"image": "../images/images/v2_612731_pie_000013.png", "question": "Use the printed percentages. Of Wed and Sun combined in Coastal, what percentage comes from Sun? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_pie_000046.png", "question": "Using the printed percentages, how many percentage points separate Dental and Cardiology?"}
+{"image": "../images/images/v2_612731_line_000116.png", "question": "Which has the greater value in Catalog: Mon or Thu?"}
+{"image": "../images/images/v2_612731_table_000033.png", "question": "How many categories in Home exceed Thu's value?"}
+{"image": "../images/images/v2_612731_pie_000002.png", "question": "Use the printed percentages. Of Math and Computing combined in Class A, what percentage comes from Computing? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_bar_000120.png", "question": "Which has the greater value in Farm B: Corn or Barley?"}
+{"image": "../images/images/v2_612731_pie_000101.png", "question": "Using the printed percentages, how many percentage points separate Tue and Sat?"}
+{"image": "../images/images/v2_612731_line_000011.png", "question": "Does Textiles have a higher value than Wood in Site B?"}
+{"image": "../images/images/v2_612731_table_000062.png", "question": "In Home, count the categories with values greater than the one for Tue."}
+{"image": "../images/images/v2_612731_pie_000099.png", "question": "Use the printed percentages. Of Airport and Uptown combined in Online, what percentage comes from Uptown? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_612731_bar_000140.png", "question": "Which has the greater value in Adults: Riverside or Fairview?"}
+{"image": "../images/images/v2_612731_line_000138.png", "question": "Which category has the highest value in Warehouse East?"}
+{"image": "../images/images/v2_612731_bar_000023.png", "question": "For Farm B, which category ranks first by value?"}
+{"image": "../images/images/v2_612731_line_000007.png", "question": "In Lunch, is Flatbread greater than Soup?"}
+{"image": "../images/images/v2_612731_bar_000048.png", "question": "Which category has the highest value in Mobile?"}
+{"image": "../images/images/v2_612731_line_000042.png", "question": "Which has the greater value in Team Red: Week 4 or Week 7?"}
+{"image": "../images/images/v2_612731_bar_000102.png", "question": "Compare the series at Sandwich. Which one is largest?"}
+{"image": "../images/images/v2_612731_line_000019.png", "question": "In Rail, is Wed greater than Fri?"}
+{"image": "../images/images/v2_612731_bar_000098.png", "question": "Which category has the lowest value in Lunch?"}
+{"image": "../images/images/v2_612731_line_000061.png", "question": "Which category has the lowest value in Team Blue?"}
+{"image": "../images/images/v2_612731_bar_000049.png", "question": "For Morning, which category ranks last by value?"}
+{"image": "../images/images/v2_612731_line_000004.png", "question": "Which category has the lowest value in Platform?"}
+{"image": "../images/images/v2_612731_line_000016.png", "question": "Which has the greater value in Class B: History or English?"}
+{"image": "../images/images/v2_612731_line_000083.png", "question": "At Jul, which series has the highest value?"}
+{"image": "../images/images/v2_612731_line_000122.png", "question": "Compare the series at Fairview. Which one is largest?"}
+{"image": "../images/images/v2_612731_line_000085.png", "question": "For Rail, which category ranks last by value?"}
+{"image": "../images/images/v2_612731_line_000039.png", "question": "For Operations, which is larger, Jul or Aug?"}
+{"image": "../images/images/v2_612731_line_000130.png", "question": "For Lunch, which category ranks first by value?"}
+{"image": "../images/images/v2_612731_table_000040.png", "question": "Which category has the highest value in Catalog?"}
+{"image": "../images/images/v2_612731_line_000034.png", "question": "At Dec, which series has the highest value?"}

@@ -1,0 +1,85 @@
+{
+  "sample_id": "bar_000020",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jun",
+    "Jul",
+    "Sep"
+  ],
+  "series": {
+    "Payroll": [
+      115,
+      308,
+      59
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      115,
+      308,
+      59
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      115,
+      308,
+      59
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.48873916825029345,
+    "line_width": 2.047260270282033,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 4134355229385221881,
+    "data": 13486795946577650150,
+    "style": 10911997784204430551,
+    "layout": 17447293495934149815,
+    "transform": 16990549601174422929,
+    "difficulty": 1481837663075192642
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000020.png",
+  "metadata_path": "metadata\\bar_000020.json",
+  "content_fingerprint": "7285fc5756ffe6c0a5ecb79c7f53c7b85154b30b07ee49b783dd4efe2a7434ea",
+  "image_sha256": "3bae0e850c2cf77e3163859130ade9b8633839013cb08d695163147305f50085"
+}

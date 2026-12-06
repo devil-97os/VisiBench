@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_612731_pie_000074",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Cardboard",
+    "Electronics",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      210,
+      115,
+      225,
+      215,
+      115,
+      310
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      210,
+      115,
+      225,
+      215,
+      115,
+      310
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      210,
+      115,
+      225,
+      215,
+      115,
+      310
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 107,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4630060396390987797,
+    "data": 11960370086051730423,
+    "style": 15101395487668292542,
+    "layout": 17064047738892539541,
+    "transform": 3590298949763464462,
+    "difficulty": 17977536751952865130
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    18.0,
+    10.0,
+    19.0,
+    18.0,
+    10.0,
+    26.0
+  ],
+  "image_path": "images\\v2_612731_pie_000074.png",
+  "metadata_path": "metadata\\v2_612731_pie_000074.json",
+  "content_fingerprint": "67c236f5abfa37054bfe2508c50f4a23d53bc1b62cdc21432c1194d02b0b3e80",
+  "image_sha256": "90a9f4f16369a079a08dcac6cf4b913e868cd7f2e34a23431223c7c92585c739"
+}

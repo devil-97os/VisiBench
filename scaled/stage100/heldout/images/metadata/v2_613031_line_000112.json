@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_613031_line_000112",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8"
+  ],
+  "series": {
+    "Web": [
+      610,
+      500,
+      400,
+      480,
+      595,
+      535
+    ],
+    "Mobile": [
+      405,
+      355,
+      300,
+      400,
+      365,
+      335
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      610,
+      500,
+      400,
+      480,
+      595,
+      535
+    ],
+    "Mobile": [
+      405,
+      355,
+      300,
+      400,
+      365,
+      335
+    ]
+  },
+  "display_values": {
+    "Web": [
+      610,
+      500,
+      400,
+      480,
+      595,
+      535
+    ],
+    "Mobile": [
+      405,
+      355,
+      300,
+      400,
+      365,
+      335
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11620718792037412271,
+    "data": 230344150217731248,
+    "style": 8487238476418959571,
+    "layout": 4474980349550639462,
+    "transform": 16589398826163959780,
+    "difficulty": 11348888266560993778
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "orders"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000112.png",
+  "metadata_path": "metadata\\v2_613031_line_000112.json",
+  "content_fingerprint": "ab16b35f6f4eea984f50228f1ef8d4b6eea40e86da44498a717564e5d8fd183f",
+  "image_sha256": "248eb0b0777db530f8eff5a5982fbb1bf0a2f4d553a936014ca78b1582184d6a"
+}

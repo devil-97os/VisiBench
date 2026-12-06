@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_548101_pie_000038",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Keyboards",
+    "Mice",
+    "Printers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      800,
+      180,
+      515,
+      730
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      800,
+      180,
+      515,
+      730
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      800,
+      180,
+      515,
+      730
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 142,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 18375794595551956005,
+    "data": 15319904587727022002,
+    "style": 11777417387557866559,
+    "layout": 6490339495814044179,
+    "transform": 4968014479218813232,
+    "difficulty": 4836528495504925845
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    36.0,
+    8.0,
+    23.0,
+    33.0
+  ],
+  "image_path": "images\\v2_548101_pie_000038.png",
+  "metadata_path": "metadata\\v2_548101_pie_000038.json",
+  "content_fingerprint": "5aafb149334ed2c533dabdf64037319b3fa2048a8611cbfac8fb5f51fe0772fd",
+  "image_sha256": "f53ae03499ef2974c9399bd240b8453f43e49b76c9dd7d4aa0b53fa4ea0d2d1d"
+}

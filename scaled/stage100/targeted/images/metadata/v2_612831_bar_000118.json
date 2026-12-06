@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_612831_bar_000118",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      37,
+      65,
+      95,
+      65
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      37,
+      65,
+      95,
+      65
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      37,
+      65,
+      95,
+      65
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7458862595512711489,
+    "data": 17867249467281068273,
+    "style": 13253198274317181941,
+    "layout": 3378635621913985646,
+    "transform": 6865953196313796849,
+    "difficulty": 2531238530837662759
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_bar_000118.png",
+  "metadata_path": "metadata\\v2_612831_bar_000118.json",
+  "content_fingerprint": "3460c248452d49edaa415ddc2ce851c7fd3f852add6ad0b7826ecc7d05abb15b",
+  "image_sha256": "5995f2145990d46c00d6dc7e1d9ff9dd3a3fb342a7b352f68e5d0b4cc54e8dfb"
+}

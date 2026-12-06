@@ -1,0 +1,99 @@
+{
+  "sample_id": "pie_000025",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      7378,
+      5890,
+      4581,
+      5488,
+      840,
+      4610
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      7378,
+      5890,
+      4581,
+      5488,
+      840,
+      4610
+    ]
+  },
+  "display_values": {
+    "Home": [
+      7378,
+      5890,
+      4581,
+      5488,
+      840,
+      4610
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6982308758512286,
+    "line_width": 2.2767533793348864,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 20,
+    "start_angle": 329,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 5813498151957156474,
+    "data": 6193660429279853302,
+    "style": 15937194594007162018,
+    "layout": 4168324963553136927,
+    "transform": 14053452052098634140,
+    "difficulty": 10598423178195577178
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000025.png",
+  "metadata_path": "metadata\\pie_000025.json",
+  "content_fingerprint": "2a6b59949eef75bf7bb51b783ce43a5426d10a4c52683f41785cec29884c7b05",
+  "image_sha256": "f484e4bb6ab3bb1d4be325688d849030e1718bcaf592f0b1397dfc155e134b14"
+}

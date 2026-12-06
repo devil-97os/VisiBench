@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_406001_bar_000099",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Noodles",
+    "Stew",
+    "Omelet"
+  ],
+  "series": {
+    "Lunch": [
+      250,
+      320,
+      205,
+      130,
+      140
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      250,
+      320,
+      205,
+      130,
+      140
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      250,
+      320,
+      205,
+      130,
+      140
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15621417451407063567,
+    "data": 17431276721251203341,
+    "style": 9708249517445501357,
+    "layout": 18430705987852999827,
+    "transform": 1855871254042755024,
+    "difficulty": 12868254765701729738
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "meals",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_bar_000099.png",
+  "metadata_path": "metadata\\v2_406001_bar_000099.json",
+  "content_fingerprint": "3d4256564fd6ece908deebf468dc965d92cb33267ebc576b3b5b6e96a8d6335b",
+  "image_sha256": "563a18afa9ac633da769c3e20fe512fdc4ef5e646145defa9ee12f1d5685468a"
+}

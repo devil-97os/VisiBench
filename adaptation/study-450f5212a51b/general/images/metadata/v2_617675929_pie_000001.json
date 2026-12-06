@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_617675929_pie_000001",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Dental",
+    "Imaging",
+    "Dermatology",
+    "Orthopedics"
+  ],
+  "series": {
+    "Morning": [
+      160,
+      100,
+      60,
+      270,
+      295
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      160,
+      100,
+      60,
+      270,
+      295
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      160,
+      100,
+      60,
+      270,
+      295
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 354,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4356263274559016124,
+    "data": 11076738452570581559,
+    "style": 4819202668095488167,
+    "layout": 11210490508907138045,
+    "transform": 13554792112846916182,
+    "difficulty": 6500760141901420367
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    18.0,
+    11.0,
+    7.0,
+    31.0,
+    33.0
+  ],
+  "image_path": "images/v2_617675929_pie_000001.png",
+  "metadata_path": "metadata/v2_617675929_pie_000001.json",
+  "content_fingerprint": "80ab1927544190cf17710c8c62ffba0e4a1a6a341615d37bac1d70f4ad22b9e7",
+  "image_sha256": "2369cc424acecd4db1c31ea555d700d150b9597b418d4f67a0e3d56235e86dba"
+}

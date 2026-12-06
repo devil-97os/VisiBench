@@ -1,0 +1,15 @@
+{
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "torch": "2.9.1+cu128",
+  "platform": "Windows",
+  "checkpoint_directory_name": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "image_sha256": "2bd74b3d5911b443b8c4c21e9efce1db802eccc349b1dcea1f981cee5a514ab8",
+  "question": "Add Mon and Thu in Home. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",
+  "raw_response": " 0.08.",
+  "load_seconds": 3.2273030999931507,
+  "inference_seconds": 14.099621100001968,
+  "parameter_bytes": 2029929216,
+  "sequence_length": 381
+}

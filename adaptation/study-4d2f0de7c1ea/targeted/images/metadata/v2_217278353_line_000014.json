@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_217278353_line_000014",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Lakeside",
+    "Oakridge",
+    "West End"
+  ],
+  "series": {
+    "Adults": [
+      965,
+      1395,
+      1350,
+      2130
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      965,
+      1395,
+      1350,
+      2130
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      965,
+      1395,
+      1350,
+      2130
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5181363184953006475,
+    "data": 5229439328889878078,
+    "style": 13263544126579113760,
+    "layout": 8109849735721875519,
+    "transform": 18125997082196476398,
+    "difficulty": 860024722673006899
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278353_line_000014.png",
+  "metadata_path": "metadata\\v2_217278353_line_000014.json",
+  "content_fingerprint": "6340a0e8650ef1b39dd1c8ad51a161e27161d26f4b13fc470722ffcd3fcb48b3",
+  "image_sha256": "c7b3b2f61ac4db3e4c1a36b60a4ecc568df37af796a6a15f0d452c76e6711836"
+}

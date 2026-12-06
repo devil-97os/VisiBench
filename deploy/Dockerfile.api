@@ -1,0 +1,12 @@
+FROM visibench:judge
+USER root
+COPY deploy/requirements-app.lock /tmp/app.lock
+RUN pip install --no-cache-dir -r /tmp/app.lock && mkdir -p interactive adaptation datasets /run/visibench && chown judge:judge interactive adaptation datasets /run/visibench
+COPY api api
+COPY deploy/prepare_history.py deploy/prepare_history.py
+RUN python -m deploy.prepare_history && chmod -R a+rX testing experiments
+ENV VISIBENCH_RECORDED_PANEL=1
+USER judge
+ENV VISIBENCH_QA_REGISTRY=/app/interactive/.qa_registry.json
+ENTRYPOINT ["python","-m","uvicorn","api.main:app","--uds","/run/visibench/api.sock","--no-proxy-headers"]
+HEALTHCHECK CMD python -c "import socket; s=socket.socket(socket.AF_UNIX); s.settimeout(3); s.connect('/run/visibench/api.sock'); s.sendall(b'GET /api/health HTTP/1.0\r\nHost: localhost\r\n\r\n'); assert b'200 OK' in s.recv(128)"

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "build",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 7.233642400009558,
+    "stdout": "",
+    "stderr": "rm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3\n#5 resolve docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3 0.1s done\n#5 DONE 0.1s\n\n#4 [internal] load build context\n#4 transferring context: 4.61MB 0.4s done\n#4 DONE 0.4s\n\n#6 [3/7] COPY requirements-core.lock .\n#6 CACHED\n\n#7 [2/7] WORKDIR /app\n#7 CACHED\n\n#8 [4/7] RUN pip install --no-cache-dir --only-binary=:all: -r requirements-core.lock && useradd -m -u 10001 judge && mkdir /app/output && chown judge:judge /app/output\n#8 CACHED\n\n#9 [5/7] COPY dataset_factory dataset_factory\n#9 DONE 1.6s\n\n#10 [6/7] COPY submission_tools/demo.py submission_tools/demo.py\n#10 DONE 0.1s\n\n#11 [7/7] COPY submission/model_evaluation submission/model_evaluation\n#11 DONE 0.2s\n\n#12 exporting to image\n#12 exporting layers\n#12 exporting layers 1.9s done\n#12 exporting manifest sha256:03e23154e43e1fb985d9ec35f2eb28dced0ec5494ff2721e79bb859314ae9148 0.1s done\n#12 exporting config sha256:45e56f440d04861be32ff8bb0fe1b8d33154b83bc053bb670645753741237607 0.0s done\n#12 exporting attestation manifest sha256:f65a534c43ea7cd669dd40b92df4da892f3dea27cc3e17a43ba27cf3984a9f26\n#12 exporting attestation manifest sha256:f65a534c43ea7cd669dd40b92df4da892f3dea27cc3e17a43ba27cf3984a9f26 0.0s done\n#12 exporting manifest list sha256:8beb7f51c253805e4c5646f3ffca9a2a09e09cc94dab7553c584c0ca5aa6747b 0.0s done\n#12 naming to docker.io/library/visibench:judge done\n#12 unpacking to docker.io/library/visibench:judge\n#12 unpacking to docker.io/library/visibench:judge 0.4s done\n#12 DONE 2.6s\n"
+  },
+  {
+    "name": "image",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 0.5147477999853436,
+    "stdout": "sha256:8beb7f51c253805e4c5646f3ffca9a2a09e09cc94dab7553c584c0ca5aa6747b 423858063 judge\n",
+    "stderr": ""
+  },
+  {
+    "name": "offline environment",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 1.4575501999934204,
+    "stdout": "10001\n",
+    "stderr": ""
+  },
+  {
+    "name": "health",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 5.165573499980383,
+    "stdout": "Core imports and packaged findings OK\n",
+    "stderr": ""
+  },
+  {
+    "name": "historical findings",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 4.840782399987802,
+    "stdout": "# Recorded model evaluation\n\nThese predictions belong to original_tasks.jsonl. Each sample joins by ID and image SHA-256. All complete models used the same 100 diagnostic questions. Groq's observed subset is shown separately.\n\n| Model | Correct / observed | Scheduled | Valid | Failures | Median latency |\n|---|---:|---:|---:|---:|---:|\n| SmolVLM base | 31/100 | 100 | 96.0% | 0 | 0.45 s |\n| SmolVLM adapted | 31/100 | 100 | 96.0% | 0 | 0.47 s |\n| Qwen local | 57/100 | 100 | 97.0% | 1 | 0.78 s |\n| Gemini | 67/100 | 100 | 79.0% | 0 | 2.07 s |\n| Groq | 34/57 | 100 | 93.0% | 0 | 0.45 s |\n\nfindings.json provides each revision, quantization where recorded, accuracy, invalidity and execution failures by group, and sample IDs for success and failure inspection. common_observed_subset.json recomputes all five models on the identical completed intersection. Latencies reflect historical runner and provider conditions.\n\nPhase 4's two independent held-out pilots returned 6/16 and 5/16 respectively for each of base, general and targeted models. Neither pilot changed a correctness decision. Phase 5's development probes are separate and its scaled-training verdict is pending.\n\n",
+    "stderr": ""
+  },
+  {
+    "name": "smoke",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 25.1052359000023,
+    "stdout": "{\"run\": \"demo-ceeabcecc76b\", \"mode\": \"offline CPU generation\", \"generator_version\": \"2.0\", \"seed\": 620061, \"images\": 8, \"verified\": {\"validated\": 24, \"images\": 8}, \"visual_types\": {\"pie\": 2, \"bar\": 2, \"table\": 2, \"line\": 2}, \"question_counts\": {\"visual_subtype\": {\"inventory\": 3, \"standard\": 6, \"categorical\": 6, \"vertical\": 6, \"numerical\": 3}, \"question_difficulty\": {\"medium\": 10, \"easy\": 9, \"hard\": 5}, \"question_category\": {\"ratios_percentages\": 5, \"extraction\": 3, \"multi_step\": 3, \"arithmetic\": 5, \"comparison\": 8}, \"visual_type\": {\"table\": 6, \"pie\": 6, \"line\": 6, \"bar\": 6}, \"semantic_domain\": {\"E-commerce\": 6, \"Website analytics\": 6, \"Technology\": 3, \"Education\": 3, \"Weather\": 3, \"Environmental statistics\": 3}}, \"question_shortfall\": 0, \"generation_rejections\": 0, \"fingerprint\": \"c00dc335a148ecc998bd29996eb6fe298c491e1827449c8f32f4123a40d395af\", \"seconds_before_archive\": 19.68813459599994, \"process_peak_rss_kib\": 122968}\n",
+    "stderr": "findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.\nfindfont: Failed to find font weight semibold for DejaVu Serif, now using 700.\n"
+  },
+  {
+    "name": "repeat",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 25.426267100003315,
+    "stdout": "{\"run\": \"demo-5c5be008c662\", \"mode\": \"offline CPU generation\", \"generator_version\": \"2.0\", \"seed\": 620061, \"images\": 8, \"verified\": {\"validated\": 24, \"images\": 8}, \"visual_types\": {\"pie\": 2, \"bar\": 2, \"table\": 2, \"line\": 2}, \"question_counts\": {\"question_category\": {\"ratios_percentages\": 5, \"extraction\": 3, \"multi_step\": 3, \"arithmetic\": 5, \"comparison\": 8}, \"question_difficulty\": {\"medium\": 10, \"easy\": 9, \"hard\": 5}, \"semantic_domain\": {\"E-commerce\": 6, \"Website analytics\": 6, \"Technology\": 3, \"Education\": 3, \"Weather\": 3, \"Environmental statistics\": 3}, \"visual_subtype\": {\"inventory\": 3, \"standard\": 6, \"categorical\": 6, \"vertical\": 6, \"numerical\": 3}, \"visual_type\": {\"table\": 6, \"pie\": 6, \"line\": 6, \"bar\": 6}}, \"question_shortfall\": 0, \"generation_rejections\": 0, \"fingerprint\": \"c00dc335a148ecc998bd29996eb6fe298c491e1827449c8f32f4123a40d395af\", \"seconds_before_archive\": 19.51160427900004, \"process_peak_rss_kib\": 119488}\n",
+    "stderr": "findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.\nfindfont: Failed to find font weight semibold for DejaVu Serif, now using 700.\n"
+  },
+  {
+    "name": "different",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 30.685836700024083,
+    "stdout": "{\"run\": \"demo-7594e984a4b4\", \"mode\": \"offline CPU generation\", \"generator_version\": \"2.0\", \"seed\": 620062, \"images\": 8, \"verified\": {\"validated\": 24, \"images\": 8}, \"visual_types\": {\"pie\": 2, \"bar\": 2, \"table\": 2, \"line\": 2}, \"question_counts\": {\"semantic_domain\": {\"Business and sales\": 6, \"Technology\": 6, \"Education\": 6, \"E-commerce\": 3, \"Finance\": 3}, \"question_category\": {\"arithmetic\": 5, \"comparison\": 7, \"ratios_percentages\": 5, \"extraction\": 3, \"multi_step\": 2, \"trend\": 2}, \"question_difficulty\": {\"medium\": 10, \"easy\": 10, \"hard\": 4}, \"visual_subtype\": {\"trend\": 3, \"numerical\": 3, \"vertical\": 3, \"standard\": 6, \"mixed\": 3, \"categorical\": 3, \"grouped\": 3}, \"visual_type\": {\"line\": 6, \"table\": 6, \"bar\": 6, \"pie\": 6}}, \"question_shortfall\": 0, \"generation_rejections\": 0, \"fingerprint\": \"7acaac941a034d6eb28a8c5f350b6dd32c8a0bbe1dbdb9d652bf5a222419c8ec\", \"seconds_before_archive\": 25.394726371000047, \"process_peak_rss_kib\": 120912}\n",
+    "stderr": "findfont: Failed to find font weight semibold for DejaVu Serif, now using 700.\nfindfont: Failed to find font weight semibold for DejaVu Sans, now using 700.\n"
+  },
+  {
+    "name": "repro",
+    "exit": 125,
+    "expected": 0,
+    "seconds": 62.827247700013686,
+    "stdout": "",
+    "stderr": ": '/app/output/demo-04ddf38e4e63/visuals/images/v2_620061_pie_000040.png'\nRejected v2_620061_pie_000040 attempt 10: [Errno 30] Read-only file system: '/app/output/demo-04ddf38e4e63/visuals/images/v2_620061_pie_000040.png'\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 203, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/submission_tools/demo.py\", line 116, in <module>\n    if __name__==\"__main__\":main()\n                            ~~~~^^\n  File \"/app/submission_tools/demo.py\", line 114, in main\n    result=validate(a.package) if a.action==\"validate\" else demo(a.output,a.count if a.count is not None else (8 if a.preset==\"smoke\" else 40),a.seed)\n                                                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/submission_tools/demo.py\", line 76, in demo\n    result=generate(cfg)\n  File \"/app/dataset_factory/pipeline.py\", line 113, in generate\n    with manifest_tmp.open(\"w\",encoding=\"utf-8\") as f:\n         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/pathlib/_local.py\", line 537, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 30] Read-only file system: '/app/output/demo-04ddf38e4e63/visuals/manifest.jsonl.tmp'\ntime=\"2026-12-02T19:31:36+05:30\" level=error msg=\"Error waiting for container: write /var/lib/desktop-containerd/daemon/io.containerd.metadata.v1.bolt/meta.db: read-only file system\"\n"
+  }
+]

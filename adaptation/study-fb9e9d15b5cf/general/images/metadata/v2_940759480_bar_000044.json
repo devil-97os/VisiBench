@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_940759480_bar_000044",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Monitors",
+    "Keyboards",
+    "Mice",
+    "Headsets",
+    "Webcams"
+  ],
+  "series": {
+    "Warehouse East": [
+      18,
+      385,
+      175,
+      375,
+      865
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      18,
+      385,
+      175,
+      375,
+      865
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      18,
+      385,
+      175,
+      375,
+      865
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 1183494297857402010,
+    "data": 3982279696768515994,
+    "style": 3949036198704347404,
+    "layout": 17028188621245500715,
+    "transform": 18180628333559950508,
+    "difficulty": 4037840963052514564
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "units"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759480_bar_000044.png",
+  "metadata_path": "metadata\\v2_940759480_bar_000044.json",
+  "content_fingerprint": "c16db0257be3c90c0be562c67cbd26f5d1319cd8308a57fbb239d5087b17cb63",
+  "image_sha256": "05f53ef5366d54eeb90d335501ea7c4a84cc4214b1ee0a26a57772296831e7de"
+}

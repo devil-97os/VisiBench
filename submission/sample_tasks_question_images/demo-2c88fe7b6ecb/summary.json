@@ -1,0 +1,57 @@
+{
+  "run": "demo-2c88fe7b6ecb",
+  "mode": "offline CPU generation",
+  "generator_version": "2.0",
+  "seed": 620061,
+  "images": 8,
+  "verified": {
+    "validated": 24,
+    "images": 8
+  },
+  "visual_types": {
+    "pie": 2,
+    "bar": 2,
+    "table": 2,
+    "line": 2
+  },
+  "question_counts": {
+    "question_category": {
+      "ratios_percentages": 5,
+      "extraction": 3,
+      "multi_step": 3,
+      "arithmetic": 5,
+      "comparison": 8
+    },
+    "question_difficulty": {
+      "medium": 10,
+      "easy": 9,
+      "hard": 5
+    },
+    "visual_type": {
+      "table": 6,
+      "pie": 6,
+      "line": 6,
+      "bar": 6
+    },
+    "visual_subtype": {
+      "inventory": 3,
+      "standard": 6,
+      "categorical": 6,
+      "vertical": 6,
+      "numerical": 3
+    },
+    "semantic_domain": {
+      "E-commerce": 6,
+      "Website analytics": 6,
+      "Technology": 3,
+      "Education": 3,
+      "Weather": 3,
+      "Environmental statistics": 3
+    }
+  },
+  "question_shortfall": 0,
+  "generation_rejections": 0,
+  "fingerprint": "10f5ac61a6493882630d625b91a822f7ada460951a1c0e03c46a21a5e7c57173",
+  "seconds_before_archive": 7.959767372999998,
+  "process_peak_rss_kib": 123760
+}

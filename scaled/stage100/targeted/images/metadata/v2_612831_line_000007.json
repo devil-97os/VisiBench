@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_612831_line_000007",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "East",
+    "West",
+    "Central",
+    "Airport",
+    "Market",
+    "Uptown",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      80,
+      90,
+      105,
+      60,
+      160,
+      100,
+      145
+    ],
+    "In-store": [
+      160,
+      165,
+      180,
+      160,
+      200,
+      145,
+      145
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      80,
+      90,
+      105,
+      60,
+      160,
+      100,
+      145
+    ],
+    "In-store": [
+      160,
+      165,
+      180,
+      160,
+      200,
+      145,
+      145
+    ]
+  },
+  "display_values": {
+    "Online": [
+      80,
+      90,
+      105,
+      60,
+      160,
+      100,
+      145
+    ],
+    "In-store": [
+      160,
+      165,
+      180,
+      160,
+      200,
+      145,
+      145
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5825320303461544815,
+    "data": 9188494531608436164,
+    "style": 18089458871283771965,
+    "layout": 9912826923082323300,
+    "transform": 2732596020742286401,
+    "difficulty": 5426751682919574855
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_line_000007.png",
+  "metadata_path": "metadata\\v2_612831_line_000007.json",
+  "content_fingerprint": "001d62121a72ab5ff8a46cd368e8d04fa97029cf48537cdfa439a0ec94349fce",
+  "image_sha256": "67fa426969a56f130a7c380e808e646a1718b0b093e23b16fb989788e16f358f"
+}

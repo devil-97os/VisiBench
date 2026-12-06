@@ -1,0 +1,523 @@
+{"image_id": "v2_620061_bar_000002", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Mar"]}}
+{"image_id": "v2_620061_bar_000002", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Oct"]}}
+{"image_id": "v2_620061_bar_000002", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Dec"]}}
+{"image_id": "v2_620061_bar_000002", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Platform", "categories": ["Aug"]}}
+{"image_id": "v2_620061_bar_000002", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Dec", "Oct"]}}
+{"image_id": "v2_620061_bar_000002", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Aug", "Dec"]}}
+{"image_id": "v2_620061_bar_000002", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Oct", "Mar"]}}
+{"image_id": "v2_620061_bar_000002", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Aug", "Oct"]}}
+{"image_id": "v2_620061_bar_000002", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Oct", "Dec"]}}
+{"image_id": "v2_620061_bar_000002", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Mar", "Aug"]}}
+{"image_id": "v2_620061_bar_000002", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Dec", "Mar"]}}
+{"image_id": "v2_620061_bar_000002", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Oct", "Aug"]}}
+{"image_id": "v2_620061_bar_000002", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Dec", "Aug"]}}
+{"image_id": "v2_620061_bar_000002", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Aug", "Mar"]}}
+{"image_id": "v2_620061_bar_000002", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Aug", "Oct"]}}
+{"image_id": "v2_620061_bar_000002", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Mar", "Aug"]}}
+{"image_id": "v2_620061_bar_000002", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Platform", "categories": ["Oct", "Dec"]}}
+{"image_id": "v2_620061_table_000003", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Web", "categories": ["Week 2"]}}
+{"image_id": "v2_620061_table_000003", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Web", "categories": ["Week 4"]}}
+{"image_id": "v2_620061_table_000003", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Web", "categories": ["Week 8"]}}
+{"image_id": "v2_620061_table_000003", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Web", "categories": ["Week 9"]}}
+{"image_id": "v2_620061_table_000003", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Web", "categories": ["Week 3"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 3", "Week 8"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 2", "Week 9"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 3", "Week 2"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 9", "Week 3"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 4", "Week 2"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 4", "Week 8"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 8", "Week 3"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 9", "Week 2"]}}
+{"image_id": "v2_620061_table_000003", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 4", "Week 9"]}}
+{"image_id": "v2_620061_table_000003", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Web", "categories": ["Week 4", "Week 8"]}}
+{"image_id": "v2_620061_table_000003", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Web", "categories": ["Week 3", "Week 9"]}}
+{"image_id": "v2_620061_table_000003", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Web", "categories": ["Week 2", "Week 4"]}}
+{"image_id": "v2_620061_table_000003", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Web", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_table_000003", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Web", "categories": ["Week 4", "Week 9"]}}
+{"image_id": "v2_620061_table_000003", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Web", "categories": ["Week 8", "Week 9"]}}
+{"image_id": "v2_620061_table_000003", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3"]}}
+{"image_id": "v2_620061_table_000003", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Web", "categories": ["Week 3", "Week 8"]}}
+{"image_id": "v2_620061_table_000003", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Web", "categories": ["Week 2", "Week 9"]}}
+{"image_id": "v2_620061_table_000003", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Web", "categories": ["Week 2", "Week 8"]}}
+{"image_id": "v2_620061_table_000003", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 4", "Week 8"]}}
+{"image_id": "v2_620061_table_000003", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_table_000003", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3"]}}
+{"image_id": "v2_620061_bar_000004", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Home", "categories": ["Mon"]}}
+{"image_id": "v2_620061_bar_000004", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Home", "categories": ["Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Home", "categories": ["Tue"]}}
+{"image_id": "v2_620061_bar_000004", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Home", "categories": ["Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Home", "categories": ["Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_620061_bar_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "sum_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_620061_bar_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "difference_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Mon", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Tue", "Mon"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Sun", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Thu", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Thu", "Mon"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Wed", "Mon"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Thu", "Tue"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Sun", "Tue"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Wed", "Tue"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Sun", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Sun", "Mon"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Mon", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue", "Thu", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Wed", "Thu", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue", "Wed", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Tue", "Wed", "Thu", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "groups_v2", "reason": "large arithmetic operand", "parameters": {"series": "Home", "categories": ["Mon", "Tue", "Wed", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "change_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Home", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_620061_bar_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Mon", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Mon", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Thu", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Tue", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Mon", "Tue"]}}
+{"image_id": "v2_620061_bar_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Tue", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Wed", "Sun"]}}
+{"image_id": "v2_620061_bar_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Wed", "Thu"]}}
+{"image_id": "v2_620061_bar_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Tue", "Wed"]}}
+{"image_id": "v2_620061_bar_000004", "template": "pair_share_v2", "reason": "invalid or excessive percentage operands", "parameters": {"series": "Home", "categories": ["Mon", "Sun"]}}
+{"image_id": "v2_620061_table_000005", "template": "highest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Class A", "categories": []}}
+{"image_id": "v2_620061_table_000005", "template": "higher_v2", "reason": "tied or visually close pair", "parameters": {"series": "Class A", "categories": ["Art", "Biology"]}}
+{"image_id": "v2_620061_table_000005", "template": "greater_v2", "reason": "tied or visually close pair", "parameters": {"series": "Class A", "categories": ["Art", "Biology"]}}
+{"image_id": "v2_620061_table_000005", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["Math"]}}
+{"image_id": "v2_620061_table_000005", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["Biology"]}}
+{"image_id": "v2_620061_table_000005", "template": "series_high_v2", "reason": "multiple series required", "parameters": {"series": "Class A", "categories": ["Art"]}}
+{"image_id": "v2_620061_table_000005", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Math", "Biology"]}}
+{"image_id": "v2_620061_table_000005", "template": "ratio_v2", "reason": "unnecessary hundredths", "parameters": {"series": "Class A", "categories": ["Math", "Art"]}}
+{"image_id": "v2_620061_table_000005", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Class A", "categories": ["Art", "Biology"]}}
+{"image_id": "v2_620061_table_000005", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Class A", "categories": ["Math", "Biology"]}}
+{"image_id": "v2_620061_table_000005", "template": "row_gap_v2", "reason": "limit cross-series work to two series", "parameters": {"series": "Class A", "categories": ["Math", "Art"]}}
+{"image_id": "v2_620061_table_000005", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Class A", "categories": ["Math", "Art"]}}
+{"image_id": "v2_620061_table_000005", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Class A", "categories": ["Art", "Biology"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "lowest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Site B", "categories": []}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site A", "categories": []}}
+{"image_id": "v2_620061_line_000006", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site B", "categories": []}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site A", "categories": ["Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site A", "categories": ["Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site B", "categories": ["Paper"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site A", "categories": ["Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site B", "categories": ["Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site B", "categories": ["Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site B", "categories": ["Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site A", "categories": ["Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site A", "categories": ["Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site A", "categories": ["Paper"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site B", "categories": ["Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site B", "categories": ["Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site B", "categories": []}}
+{"image_id": "v2_620061_line_000006", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Site A", "categories": []}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Batteries", "Paper"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Batteries", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Paper"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Paper"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Batteries", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Batteries", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Organics", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Paper"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Organics", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Batteries", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Organics", "Paper"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Wood", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Batteries", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Batteries", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Wood", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Plastic", "Cardboard", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Cardboard", "Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Wood", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Cardboard", "Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Cardboard", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Cardboard", "Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Plastic", "Cardboard", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Plastic", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Plastic", "Cardboard", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Wood", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Wood", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Wood", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Plastic", "Cardboard", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Plastic", "Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Plastic", "Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Plastic", "Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Wood", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Cardboard", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Cardboard", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Plastic", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Cardboard", "Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Plastic", "Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Cardboard", "Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Plastic", "Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Plastic", "Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Cardboard", "Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Cardboard", "Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Cardboard", "Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Cardboard", "Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "net_v2", "reason": "no clear net increase", "parameters": {"series": "Site A", "categories": []}}
+{"image_id": "v2_620061_line_000006", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Site B", "categories": ["Paper", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Site A", "categories": ["Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Site B", "categories": ["Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Site A", "categories": ["Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Site B", "categories": ["Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Site A", "categories": ["Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Site A", "categories": ["Paper", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Site B", "categories": ["Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Site A", "categories": ["Plastic", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "change_v2", "reason": "chronological axis required", "parameters": {"series": "Site B", "categories": ["Plastic", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Cardboard"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Paper", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Plastic", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Batteries", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Plastic"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Wood", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Plastic", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site B", "categories": ["Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Wood", "Organics"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Wood"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Paper", "Batteries"]}}
+{"image_id": "v2_620061_line_000006", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Site A", "categories": ["Cardboard", "Wood"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "lookup_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "lowest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Mobile", "categories": []}}
+{"image_id": "v2_620061_line_000008", "template": "lowest_v2", "reason": "tied or visually close extrema", "parameters": {"series": "Web", "categories": []}}
+{"image_id": "v2_620061_line_000008", "template": "higher_v2", "reason": "tied or visually close pair", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 4", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 4", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "sum_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 4", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 4", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "difference_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Mobile", "categories": []}}
+{"image_id": "v2_620061_line_000008", "template": "falls_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Web", "categories": []}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Web", "categories": ["Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Web", "categories": ["Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Mobile", "categories": ["Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Web", "categories": ["Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Mobile", "categories": ["Week 1"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Web", "categories": ["Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Mobile", "categories": ["Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Mobile", "categories": ["Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Web", "categories": ["Week 1"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Mobile", "categories": ["Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Web", "categories": ["Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Mobile", "categories": ["Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Mobile", "categories": ["Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "above_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Web", "categories": ["Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Mobile", "categories": []}}
+{"image_id": "v2_620061_line_000008", "template": "direction_v2", "reason": "too many adjacent comparisons", "parameters": {"series": "Web", "categories": []}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 7", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 7", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 7", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 6", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 7", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 7", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 5", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 1"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 5", "Week 1"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 7", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 1"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 6", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 4", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 6", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 7", "Week 1"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 6", "Week 1"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 4", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "ratio_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 5", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 3", "Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 4", "Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 2", "Week 3", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 4", "Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3", "Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 2", "Week 3", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 3", "Week 4", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 3", "Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 5", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 4", "Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 4", "Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 5", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 5", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 2", "Week 4", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 3", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 3", "Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 5", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 4", "Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 4", "Week 5", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3", "Week 4", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 3", "Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 2", "Week 3", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 3", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 2", "Week 4", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 4", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 4", "Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 2", "Week 3", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3", "Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 4", "Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "groups_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3", "Week 4", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 4", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "change_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 4", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 3", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 2"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 3"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 1", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 5", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 5", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 4", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 4"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 1", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Mobile", "categories": ["Week 2", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 5"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 6", "Week 7"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 3", "Week 6"]}}
+{"image_id": "v2_620061_line_000008", "template": "pair_share_v2", "reason": "exact values hidden", "parameters": {"series": "Web", "categories": ["Week 2", "Week 3"]}}

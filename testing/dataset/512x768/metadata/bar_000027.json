@@ -1,0 +1,149 @@
+{
+  "sample_id": "bar_000027",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Dental",
+    "Pediatrics",
+    "Imaging",
+    "Cardiology",
+    "Nutrition",
+    "Dermatology",
+    "Eye care",
+    "Orthopedics",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      81,
+      148,
+      251,
+      231,
+      113,
+      126,
+      169,
+      251,
+      30,
+      61
+    ],
+    "Afternoon": [
+      161,
+      146,
+      50,
+      24,
+      58,
+      146,
+      95,
+      215,
+      59,
+      242
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      81,
+      148,
+      251,
+      231,
+      113,
+      126,
+      169,
+      251,
+      30,
+      61
+    ],
+    "Afternoon": [
+      161,
+      146,
+      50,
+      24,
+      58,
+      146,
+      95,
+      215,
+      59,
+      242
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      81,
+      148,
+      251,
+      231,
+      113,
+      126,
+      169,
+      251,
+      30,
+      61
+    ],
+    "Afternoon": [
+      161,
+      146,
+      50,
+      24,
+      58,
+      146,
+      95,
+      215,
+      59,
+      242
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5229836260290354,
+    "line_width": 2.199846678946126,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 13102101478368178582,
+    "data": 8001733794815342,
+    "style": 18197567901247283485,
+    "layout": 12920821850202457948,
+    "transform": 6075260574475174103,
+    "difficulty": 18316695609700921850
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "visits",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000027.png",
+  "metadata_path": "metadata\\bar_000027.json",
+  "content_fingerprint": "39e34a1fbd7b3b5e8deae255f68d422fce402379c1825fe49de885f1dc151485",
+  "image_sha256": "22cdc0484efec886495947c3c7cdb7a8bba83a98ba6565a927630c77a614d826"
+}

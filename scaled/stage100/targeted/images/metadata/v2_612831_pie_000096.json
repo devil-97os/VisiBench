@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_612831_pie_000096",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "February",
+    "April",
+    "May",
+    "July",
+    "December"
+  ],
+  "series": {
+    "Building A": [
+      395,
+      195,
+      400,
+      355,
+      500,
+      470
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      395,
+      195,
+      400,
+      355,
+      500,
+      470
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      395,
+      195,
+      400,
+      355,
+      500,
+      470
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 323,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 9310968758593967777,
+    "data": 5593784881196434105,
+    "style": 13397207472762642430,
+    "layout": 12628859300619238697,
+    "transform": 12808458789625463674,
+    "difficulty": 10787719456647409948
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    17.0,
+    8.0,
+    17.0,
+    15.0,
+    22.0,
+    20.0
+  ],
+  "image_path": "images\\v2_612831_pie_000096.png",
+  "metadata_path": "metadata\\v2_612831_pie_000096.json",
+  "content_fingerprint": "6c00abd124d594c1c1b0663c3290a283cc22da8b52dc7d146a8c2a6435718a53",
+  "image_sha256": "ea302eb83dc7f7e16baf9c01b92c3b454efa6681833fc6450aa64af16c09ffd8"
+}

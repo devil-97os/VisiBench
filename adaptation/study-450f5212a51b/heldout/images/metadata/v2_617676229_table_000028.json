@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_617676229_table_000028",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Monitors",
+    "Webcams",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      690,
+      625,
+      80,
+      935,
+      85
+    ],
+    "Warehouse West": [
+      785,
+      905,
+      235,
+      95,
+      635
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      690,
+      625,
+      80,
+      935,
+      85
+    ],
+    "Warehouse West": [
+      785,
+      905,
+      235,
+      95,
+      635
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      690,
+      625,
+      80,
+      935,
+      85
+    ],
+    "Warehouse West": [
+      785,
+      905,
+      235,
+      95,
+      635
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 17922639678417989920,
+    "data": 15038776983507436692,
+    "style": 1857025637729445048,
+    "layout": 5253242875739246437,
+    "transform": 17602057151098307909,
+    "difficulty": 5387465586768096475
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676229_table_000028.png",
+  "metadata_path": "metadata/v2_617676229_table_000028.json",
+  "content_fingerprint": "2ad449c50198e91a849cf276ae85dc69c5e81ac17cb3dce3b78bd55f4677d3f4",
+  "image_sha256": "8c5676d5f99df377185bda20caf6cf062594c799c65c9fda6b22321b7f0f5209"
+}

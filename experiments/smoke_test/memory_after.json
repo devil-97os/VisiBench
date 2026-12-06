@@ -1,0 +1,26 @@
+{
+  "before_load": {
+    "allocated": 0,
+    "reserved": 0,
+    "peak_allocated": 1024181248,
+    "peak_reserved": 1031798784,
+    "device_free": 7362052096,
+    "device_total": 8518369280
+  },
+  "after_load": {
+    "allocated": 1020904448,
+    "reserved": 1031798784,
+    "peak_allocated": 1024181248,
+    "peak_reserved": 1031798784,
+    "device_free": 6330253312,
+    "device_total": 8518369280
+  },
+  "after_cleanup": {
+    "allocated": 9568256,
+    "reserved": 35651584,
+    "peak_allocated": 1172785152,
+    "peak_reserved": 1291845632,
+    "device_free": 7313817600,
+    "device_total": 8518369280
+  }
+}

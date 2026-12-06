@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_612931_line_000023",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Aug",
+    "Sep",
+    "Oct"
+  ],
+  "series": {
+    "Payroll": [
+      20,
+      135,
+      140
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      20,
+      135,
+      140
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      20,
+      135,
+      140
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11920209920371863062,
+    "data": 13297210000870886038,
+    "style": 13126209456363343583,
+    "layout": 13535724135756341137,
+    "transform": 4132348087634266171,
+    "difficulty": 10460074354466380068
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_line_000023.png",
+  "metadata_path": "metadata\\v2_612931_line_000023.json",
+  "content_fingerprint": "7601b4768df78e5d3b96b20b26fd1a610cb9c80e454e8df75fd7411b4fc00330",
+  "image_sha256": "6169191ca3158a22e009810421498d331289f996269c4a9d5c672ed6118833b2"
+}

@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_406001_pie_000087",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      215,
+      55,
+      335,
+      43,
+      250,
+      30
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      215,
+      55,
+      335,
+      43,
+      250,
+      30
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      215,
+      55,
+      335,
+      43,
+      250,
+      30
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 44,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8180957126729342008,
+    "data": 12387470391477094697,
+    "style": 17078720664950180690,
+    "layout": 15974325214071685609,
+    "transform": 10270586452925468412,
+    "difficulty": 5916326874394836927
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    23.0,
+    6.0,
+    36.0,
+    5.0,
+    27.0,
+    3.0
+  ],
+  "image_path": "images\\v2_406001_pie_000087.png",
+  "metadata_path": "metadata\\v2_406001_pie_000087.json",
+  "content_fingerprint": "688ac0bc4bbb3b45c28716f8d22e40c6e5afe64fa0f724de47db6c00af6f99f7",
+  "image_sha256": "871ba6a290d5041335cd49283e167b411a9d0d29c50339931d12affa9f65c8a0"
+}

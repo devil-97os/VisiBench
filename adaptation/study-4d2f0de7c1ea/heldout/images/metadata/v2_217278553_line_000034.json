@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_217278553_line_000034",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      44,
+      65,
+      34,
+      24,
+      65,
+      55,
+      24
+    ],
+    "Inland": [
+      60,
+      60,
+      19,
+      37,
+      70,
+      44,
+      23
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      44,
+      65,
+      34,
+      24,
+      65,
+      55,
+      24
+    ],
+    "Inland": [
+      60,
+      60,
+      19,
+      37,
+      70,
+      44,
+      23
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      44,
+      65,
+      34,
+      24,
+      65,
+      55,
+      24
+    ],
+    "Inland": [
+      60,
+      60,
+      19,
+      37,
+      70,
+      44,
+      23
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 1580829076942108147,
+    "data": 15432227013432095366,
+    "style": 5917758827269950403,
+    "layout": 1506287373710640188,
+    "transform": 475898991962237678,
+    "difficulty": 4480874385744872291
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "mm"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278553_line_000034.png",
+  "metadata_path": "metadata\\v2_217278553_line_000034.json",
+  "content_fingerprint": "0d63da490b2170d2b3e509b601d8fa694f54939261d0946580ac4a629f024c28",
+  "image_sha256": "7307ecd2554fffbfaa026522c42b1883564b6c9cbca91ef1d0982900e675b2a6"
+}

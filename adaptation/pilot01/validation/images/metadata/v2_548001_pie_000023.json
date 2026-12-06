@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_548001_pie_000023",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Glass",
+    "Metal",
+    "Cardboard",
+    "Electronics",
+    "Batteries",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      240,
+      155,
+      220,
+      70,
+      195,
+      205
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      240,
+      155,
+      220,
+      70,
+      195,
+      205
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      240,
+      155,
+      220,
+      70,
+      195,
+      205
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 184,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4894216414719154482,
+    "data": 11080247703150577500,
+    "style": 3930673212682293799,
+    "layout": 3152043087248861331,
+    "transform": 11731284086412813745,
+    "difficulty": 2992659681972170970
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    22.0,
+    14.0,
+    20.0,
+    6.0,
+    18.0,
+    19.0
+  ],
+  "image_path": "images\\v2_548001_pie_000023.png",
+  "metadata_path": "metadata\\v2_548001_pie_000023.json",
+  "content_fingerprint": "533d0f41b2e18d831f9be089a995675d03112f2b3f0da687e9cee95b2f00b318",
+  "image_sha256": "c56bca0a8704fddb6713c6302c6fef8e1d9bea1dc9c99abf1ad190cf15807875"
+}

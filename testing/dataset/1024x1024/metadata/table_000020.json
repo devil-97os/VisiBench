@@ -1,0 +1,89 @@
+{
+  "sample_id": "table_000020",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "West",
+    "Harbor",
+    "Market",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      189.6,
+      115.7,
+      25.6,
+      134.6
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      189.6,
+      115.7,
+      25.6,
+      134.6
+    ]
+  },
+  "display_values": {
+    "Online": [
+      189.6,
+      115.7,
+      25.6,
+      134.6
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6419368251125426,
+    "line_width": 2.5648897939232738,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 13043765720036271079,
+    "data": 18419593768005769431,
+    "style": 4930752810987907782,
+    "layout": 1604518884857681478,
+    "transform": 6991665379275619176,
+    "difficulty": 4535785214193861753
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000020.png",
+  "metadata_path": "metadata\\table_000020.json",
+  "content_fingerprint": "5eaa7e27eab41072c06b1b0448e55edb9170cb8c12532bde451e96c62ee51a98",
+  "image_sha256": "a9e1e123408ab99c8307bed9da262f23cebf9d8ab8cedc42d6b798ec384f444e"
+}

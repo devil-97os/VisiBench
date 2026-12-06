@@ -1,0 +1,131 @@
+{
+  "sample_id": "v2_620061_line_000008",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7"
+  ],
+  "series": {
+    "Web": [
+      195,
+      175,
+      185,
+      220,
+      280,
+      360,
+      435
+    ],
+    "Mobile": [
+      255,
+      215,
+      240,
+      205,
+      255,
+      420,
+      385
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      195,
+      175,
+      185,
+      220,
+      280,
+      360,
+      435
+    ],
+    "Mobile": [
+      255,
+      215,
+      240,
+      205,
+      255,
+      420,
+      385
+    ]
+  },
+  "display_values": {
+    "Web": [
+      195,
+      175,
+      185,
+      220,
+      280,
+      360,
+      435
+    ],
+    "Mobile": [
+      255,
+      215,
+      240,
+      205,
+      255,
+      420,
+      385
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#176994",
+      "#b54b12",
+      "#258269",
+      "#865092"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 13,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans",
+    "presentation_revision": "submission-1"
+  },
+  "seeds": {
+    "domain": 8362266661876070078,
+    "data": 8824346669804158145,
+    "style": 5070601249293999132,
+    "layout": 16767804073622440820,
+    "transform": 359509306966430271,
+    "difficulty": 18311900690837483574
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "orders"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_620061_line_000008.png",
+  "metadata_path": "metadata/v2_620061_line_000008.json",
+  "content_fingerprint": "7dd330f0504a5c597a3b8a8ca7f20f45992afa3261c4e68f2de61b14e31c127d",
+  "image_sha256": "43a4d4b9df03632a5eb7c92c5310fa4d99f9046a3f525baa8087080d2843c4db"
+}

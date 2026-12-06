@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_613031_table_000013",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      75,
+      14,
+      85,
+      14,
+      45,
+      39,
+      44
+    ],
+    "Inland": [
+      80,
+      40,
+      85,
+      39,
+      50,
+      75,
+      60
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      75,
+      14,
+      85,
+      14,
+      45,
+      39,
+      44
+    ],
+    "Inland": [
+      80,
+      40,
+      85,
+      39,
+      50,
+      75,
+      60
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      75,
+      14,
+      85,
+      14,
+      45,
+      39,
+      44
+    ],
+    "Inland": [
+      80,
+      40,
+      85,
+      39,
+      50,
+      75,
+      60
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10097983246697750056,
+    "data": 17270298363706566329,
+    "style": 12925194929181539523,
+    "layout": 14763090524405815036,
+    "transform": 2458078717868635443,
+    "difficulty": 18425592211028091854
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000013.png",
+  "metadata_path": "metadata\\v2_613031_table_000013.json",
+  "content_fingerprint": "8f481e55442aae189ec681f449f78995ec1598ab4df27a90e6c294c1f8850052",
+  "image_sha256": "a2fc8cd3ec4a23bf665cc090990aea96e313745f978a0da6ed47571155436193"
+}

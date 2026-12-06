@@ -1,0 +1,128 @@
+{
+  "sample_id": "table_000004",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Rice",
+    "Soy",
+    "Barley",
+    "Oats",
+    "Rye",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      138,
+      42,
+      132,
+      123,
+      145,
+      45,
+      117
+    ],
+    "Farm B": [
+      64.1,
+      70.2,
+      126.3,
+      29.8,
+      125.1,
+      142.3,
+      125.8
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      138,
+      42,
+      132,
+      123,
+      145,
+      45,
+      117
+    ],
+    "Farm B": [
+      64.1,
+      70.2,
+      126.3,
+      29.8,
+      125.1,
+      142.3,
+      125.8
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      138,
+      42,
+      132,
+      123,
+      145,
+      45,
+      117
+    ],
+    "Farm B": [
+      64.1,
+      70.2,
+      126.3,
+      29.8,
+      125.1,
+      142.3,
+      125.8
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 17,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.49794523601522156,
+    "line_width": 2.759412712553063,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 14694583177788005837,
+    "data": 15889073047247435146,
+    "style": 6470672928603816210,
+    "layout": 11644043211814153614,
+    "transform": 3747078615925599170,
+    "difficulty": 7966481063818760633
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000004.png",
+  "metadata_path": "metadata\\table_000004.json",
+  "content_fingerprint": "dae2f0f8672d30cf025191fea4ce57ef17efef3b9191f6b12c718e62ab22bf64",
+  "image_sha256": "28bfd7ecca3388af423cc3a993d3864003e7220db3c08590c883a36e3863ca15"
+}

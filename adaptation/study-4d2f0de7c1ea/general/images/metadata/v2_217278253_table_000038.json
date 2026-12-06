@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_217278253_table_000038",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Soup",
+    "Noodles",
+    "Tacos",
+    "Stew",
+    "Omelet",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      355,
+      105,
+      270,
+      90,
+      49,
+      360,
+      300,
+      55
+    ],
+    "Dinner": [
+      21,
+      225,
+      37,
+      225,
+      47,
+      75,
+      340,
+      41
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      355,
+      105,
+      270,
+      90,
+      49,
+      360,
+      300,
+      55
+    ],
+    "Dinner": [
+      21,
+      225,
+      37,
+      225,
+      47,
+      75,
+      340,
+      41
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      355,
+      105,
+      270,
+      90,
+      49,
+      360,
+      300,
+      55
+    ],
+    "Dinner": [
+      21,
+      225,
+      37,
+      225,
+      47,
+      75,
+      340,
+      41
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14471920655316139590,
+    "data": 2591639439071826586,
+    "style": 4285932906183316004,
+    "layout": 14540566058507064235,
+    "transform": 5074123332995389901,
+    "difficulty": 17300002388207495802
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_table_000038.png",
+  "metadata_path": "metadata\\v2_217278253_table_000038.json",
+  "content_fingerprint": "5808612b47dfe6d4f2e961828c4bc196b389995c692b6a1aa8487c92ed6434b1",
+  "image_sha256": "aadfe5e9c7d312a7a6d5464e5257d09ad124e0ad3de40b4ff1a450ad9da8c25e"
+}

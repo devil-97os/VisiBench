@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_612731_bar_000049",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Dental",
+    "Pediatrics",
+    "Imaging",
+    "Nutrition",
+    "Dermatology",
+    "Orthopedics",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      115,
+      120,
+      105,
+      175,
+      295,
+      36,
+      270,
+      285
+    ],
+    "Afternoon": [
+      170,
+      49,
+      230,
+      275,
+      60,
+      160,
+      295,
+      80
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      115,
+      120,
+      105,
+      175,
+      295,
+      36,
+      270,
+      285
+    ],
+    "Afternoon": [
+      170,
+      49,
+      230,
+      275,
+      60,
+      160,
+      295,
+      80
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      115,
+      120,
+      105,
+      175,
+      295,
+      36,
+      270,
+      285
+    ],
+    "Afternoon": [
+      170,
+      49,
+      230,
+      275,
+      60,
+      160,
+      295,
+      80
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15813600101546628386,
+    "data": 8439775566266102509,
+    "style": 12832588310615043605,
+    "layout": 7466093109309224281,
+    "transform": 4653808446088657353,
+    "difficulty": 17632685240483588392
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000049.png",
+  "metadata_path": "metadata\\v2_612731_bar_000049.json",
+  "content_fingerprint": "c21378de76133d3d75a92e8d7d5b50125ce308921e7f4a8f8105490808c6fdaa",
+  "image_sha256": "84637d355112909b2e74cb4408e2a7f706c6c298a1887cbb8df84fbf265ff907"
+}

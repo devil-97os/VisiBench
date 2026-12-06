@@ -1,0 +1,93 @@
+{
+  "sample_id": "v2_217278353_pie_000029",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Headsets",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      95,
+      620,
+      240
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      95,
+      620,
+      240
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      95,
+      620,
+      240
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 204,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10505723370027003976,
+    "data": 6872533219971368473,
+    "style": 2039429623542166054,
+    "layout": 16498310275182515584,
+    "transform": 5280168954954274240,
+    "difficulty": 151754488997607146
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    10.0,
+    65.0,
+    25.0
+  ],
+  "image_path": "images\\v2_217278353_pie_000029.png",
+  "metadata_path": "metadata\\v2_217278353_pie_000029.json",
+  "content_fingerprint": "4cb8c5004cc6ff8ac4e9fe0527bb8037d4ef0334aae0395e3445b45e2a397bba",
+  "image_sha256": "501adbc360c734ca86a1b85f48e6d53b8f7a85ff1beeefd59b88b7c1457c2af0"
+}

@@ -1,0 +1,166 @@
+{
+  "experiment_id": "a0956985deb0488ebc2b2a0cef1cfed0",
+  "started_at": "2026-11-30T16:41:05.030446+00:00",
+  "finished_at": "2026-11-30T16:41:19.181031+00:00",
+  "protocol": {
+    "dataset_path": "F:\\AI\\testing\\v2_audit\\questions",
+    "dataset_manifest_sha256": "d36915164798488bc2c5fb39b6036f885ed51fd22206f8f9bd4ac424d76e4e1c",
+    "dataset_fingerprint": "264d2068108c3d097db5598cd2262fd0046fbbdf32a8d4132362b842b27c69eb",
+    "panel": [
+      {
+        "sample_id": "diagnostic_v2_406001_bar_000065_q01",
+        "image_id": "v2_406001_bar_000065",
+        "image_sha256": "0e7b2afd330f453aa72a3e0f8eba6ac4516645e947ef4a006c408782d05d7baf",
+        "question": "In Building A, subtract the combined value of August and November from the combined value of March and April. Give your answer in kWh."
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_table_000004_q03",
+        "image_id": "v2_406001_table_000004",
+        "image_sha256": "eacbecf2156dfdb0969a9c747ab93dc24dd73347dc1f586d8da6693b2fedf2d6",
+        "question": "In Inland, what is the absolute difference between Wed and Fri? Give your answer in mm."
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_line_000020_q01",
+        "image_id": "v2_406001_line_000020",
+        "image_sha256": "e0e97afd1fe4c52fd98b4d0f990bbe7ae486ac1590b84af8734aac974a5553d3",
+        "question": "What value is shown for Wood in Site A? Give your answer in kg."
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_pie_000096_q03",
+        "image_id": "v2_406001_pie_000096",
+        "image_sha256": "6c4d812df1b6e0cecb00990f3ca35d6e586e9b0545aba63ce343a2861dedc610",
+        "question": "Using the printed percentages, how many percentage points separate Line E and Line J?"
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_bar_000010_q03",
+        "image_id": "v2_406001_bar_000010",
+        "image_sha256": "d216149431c21fad6c34111bd9a1c4e0d7355dfbd55dd35c97933dc7f9e17dcf",
+        "question": "Which has the greater value in Payroll: Apr or Sep?"
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_line_000015_q02",
+        "image_id": "v2_406001_line_000015",
+        "image_sha256": "fce22f999ccb14c3ed523372055a65bdd4589c322b621c4fc8278d2f17a01576",
+        "question": "Count the decreases between neighboring points in Warehouse East."
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_table_000080_q01",
+        "image_id": "v2_406001_table_000080",
+        "image_sha256": "ae4fb392686175c2b2d15c8cda140e04b0eb12b37d2a60a07145edb9909c91ed",
+        "question": "In Shift 2, subtract the combined value of Line G and Line H from the combined value of Line A and Line F. Give your answer in items."
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_pie_000008_q03",
+        "image_id": "v2_406001_pie_000008",
+        "image_sha256": "b974c6d9a957895f4104bc664380951e755751b9396c5aa38faf2cf96aee6f76",
+        "question": "What percentage is printed for Line J?"
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_pie_000051_q03",
+        "image_id": "v2_406001_pie_000051",
+        "image_sha256": "06570e3deb48f3fc7506c25bb856c71f57f942b594c906941dd38b183b678f2b",
+        "question": "Use the printed percentages. Of Monitors and Docks combined in Warehouse East, what percentage comes from Docks? Give the nearest whole percent (round halves up)."
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_table_000011_q01",
+        "image_id": "v2_406001_table_000011",
+        "image_sha256": "5a236b19e03f212e1c056aabef193afdef4acc1c88893dcb333177abe222d8b3",
+        "question": "Does Millet have a higher value than Canola in Farm B?"
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_bar_000025_q01",
+        "image_id": "v2_406001_bar_000025",
+        "image_sha256": "2550ecbf45fefdcd403d9d551d60eba00daf50de70df22a63525e4ce9a01c07b",
+        "question": "In Coastal, what is the absolute difference between Fri and Sat? Give your answer in mm."
+      },
+      {
+        "sample_id": "diagnostic_v2_406001_line_000093_q01",
+        "image_id": "v2_406001_line_000093",
+        "image_sha256": "405abb73846050b5b3ae292f18cc43f246ca854c4e1b68c7fc1ef8478b10fd9b",
+        "question": "Classify the successive steps of Farm A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."
+      }
+    ],
+    "selection": {
+      "dataset": "F:\\AI\\testing\\v2_audit\\questions",
+      "model": "smolvlm-500m",
+      "adapter": null,
+      "seed": 406003,
+      "count": 12,
+      "max_new_tokens": 24,
+      "num_beams": 1,
+      "batch_size": 1,
+      "visual_type": null,
+      "category": null,
+      "difficulty": null,
+      "exclude_images": []
+    },
+    "model_id": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "model_revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "adapter": null,
+    "processor": {
+      "_processor_class": "Idefics3Processor",
+      "image_processor_type": "Idefics3ImageProcessor",
+      "do_convert_rgb": true,
+      "do_resize": true,
+      "size": {
+        "longest_edge": 768
+      },
+      "resample": 1,
+      "do_image_splitting": true,
+      "max_image_size": {
+        "longest_edge": 512
+      },
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_normalize": true,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "do_pad": true
+    },
+    "image_seq_len": 64,
+    "context": 8192,
+    "prompt": {
+      "instruction": "Give only the answer requested.",
+      "template": "official multimodal user message + assistant generation prompt",
+      "template_sha256": "12462caec000542ca1bb73cd0ba25aaf320d90335fc46731fa6a8355ea34bd26"
+    },
+    "generation": {
+      "max_new_tokens": 24,
+      "num_beams": 1,
+      "do_sample": false,
+      "batch_size": 1
+    },
+    "environment": {
+      "python": "3.11.9",
+      "os": "Windows-10-10.0.26200-SP0",
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cuda": "12.8",
+      "capability": [
+        12,
+        0
+      ],
+      "packages": {
+        "torch": "2.9.1+cu128",
+        "transformers": "4.57.6",
+        "peft": "0.18.0",
+        "accelerate": "1.12.0",
+        "pillow": "13.0.0",
+        "tokenizers": "0.22.2"
+      }
+    },
+    "origin": "live"
+  },
+  "protocol_sha256": "52468bfbb93496e8674f36a83b786d4ea349b1d7377948d63ddd4d13463119c7",
+  "scorer_version": "1.0.2",
+  "scored_at": "2026-11-30T16:41:19.181031+00:00",
+  "raw_sha256": "de932721bd7bae3c353c932ac4db126ed888c67bbb28002f4296d9bb575beebf",
+  "predictions_sha256": "76923a27ecb182b290b9e8a706dd4af6f739599cef4fbcca44b438d29cdb41ad"
+}

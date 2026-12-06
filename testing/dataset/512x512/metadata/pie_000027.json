@@ -1,0 +1,111 @@
+{
+  "sample_id": "pie_000027",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "February",
+    "May",
+    "June",
+    "August",
+    "October",
+    "November"
+  ],
+  "series": {
+    "Building A": [
+      311,
+      294,
+      492,
+      370,
+      366,
+      505,
+      187
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      311,
+      294,
+      492,
+      370,
+      366,
+      505,
+      187
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      311,
+      294,
+      492,
+      370,
+      366,
+      505,
+      187
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 16,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5654041341804884,
+    "line_width": 2.0949533135043645,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 20,
+    "start_angle": 330,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 8592263909352116061,
+    "data": 10589356021640426422,
+    "style": 17375907481546253429,
+    "layout": 8814036651022937442,
+    "transform": 16399931706278996434,
+    "difficulty": 13538565222151804586
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    12.0,
+    12.0,
+    19.0,
+    15.0,
+    14.0,
+    20.0,
+    7.0
+  ],
+  "image_path": "images\\pie_000027.png",
+  "metadata_path": "metadata\\pie_000027.json",
+  "content_fingerprint": "bbe28599ccb77c4c1fc1067399d37550a574294fa3b9a135df8415aa016b1bbc",
+  "image_sha256": "2573f1b20b1ae90bc00afedbd0e5993a1a54814e25ca4561707b17695e5bb009"
+}

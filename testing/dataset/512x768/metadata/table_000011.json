@@ -1,0 +1,128 @@
+{
+  "sample_id": "table_000011",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line C",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line H",
+    "Line J"
+  ],
+  "series": {
+    "Shift 1": [
+      814,
+      192,
+      930,
+      996,
+      797,
+      365,
+      876
+    ],
+    "Shift 2": [
+      610,
+      625,
+      224,
+      507,
+      187,
+      378,
+      181
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      814,
+      192,
+      930,
+      996,
+      797,
+      365,
+      876
+    ],
+    "Shift 2": [
+      610,
+      625,
+      224,
+      507,
+      187,
+      378,
+      181
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      814,
+      192,
+      930,
+      996,
+      797,
+      365,
+      876
+    ],
+    "Shift 2": [
+      610,
+      625,
+      224,
+      507,
+      187,
+      378,
+      181
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6673062471283671,
+    "line_width": 1.9558926447538505,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 8553962992327686322,
+    "data": 92272968735473767,
+    "style": 16961549093913235095,
+    "layout": 10142355398167644986,
+    "transform": 11887641290387856646,
+    "difficulty": 5797556722205393453
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000011.png",
+  "metadata_path": "metadata\\table_000011.json",
+  "content_fingerprint": "e2b439906e374022cb79567c87ad1d47819344ae3e0d9160e36690dcd67399af",
+  "image_sha256": "5410396e6c4c191029d95bdb16ab4ceb938f86ed15aea80450812fe59844a0af"
+}

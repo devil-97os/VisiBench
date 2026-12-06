@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_613031_line_000108",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Bus": [
+      1365,
+      2040,
+      870,
+      1395,
+      2005,
+      760
+    ],
+    "Rail": [
+      1855,
+      1700,
+      765,
+      1710,
+      1745,
+      800
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1365,
+      2040,
+      870,
+      1395,
+      2005,
+      760
+    ],
+    "Rail": [
+      1855,
+      1700,
+      765,
+      1710,
+      1745,
+      800
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1365,
+      2040,
+      870,
+      1395,
+      2005,
+      760
+    ],
+    "Rail": [
+      1855,
+      1700,
+      765,
+      1710,
+      1745,
+      800
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12183301110401484525,
+    "data": 8061621625845071005,
+    "style": 16820756672841127701,
+    "layout": 14173103558430123320,
+    "transform": 2387720945631380050,
+    "difficulty": 8831433693256608226
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "passengers"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000108.png",
+  "metadata_path": "metadata\\v2_613031_line_000108.json",
+  "content_fingerprint": "0977e5c2e6d466bfb7e6662b96d32d5f034b0faa2a3539715a2f4697db2390c0",
+  "image_sha256": "82e31e8fb8856980bab87c34e88078a315efe84414ca824df1418a0e6533da67"
+}

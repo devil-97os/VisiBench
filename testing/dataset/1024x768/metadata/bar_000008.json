@@ -1,0 +1,128 @@
+{
+  "sample_id": "bar_000008",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Soup",
+    "Rice bowl",
+    "Sandwich",
+    "Stew",
+    "Omelet"
+  ],
+  "series": {
+    "Lunch": [
+      267,
+      27,
+      215,
+      167,
+      300,
+      122,
+      124
+    ],
+    "Dinner": [
+      90,
+      90,
+      217,
+      170,
+      23,
+      234,
+      291
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      267,
+      27,
+      215,
+      167,
+      300,
+      122,
+      124
+    ],
+    "Dinner": [
+      90,
+      90,
+      217,
+      170,
+      23,
+      234,
+      291
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      267,
+      27,
+      215,
+      167,
+      300,
+      122,
+      124
+    ],
+    "Dinner": [
+      90,
+      90,
+      217,
+      170,
+      23,
+      234,
+      291
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 14,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6738289396124633,
+    "line_width": 2.636420314501623,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 11284133814556296744,
+    "data": 1897331448276717947,
+    "style": 17268359101455860784,
+    "layout": 8545949699870512385,
+    "transform": 6106220674724719963,
+    "difficulty": 10374944485354535507
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000008.png",
+  "metadata_path": "metadata\\bar_000008.json",
+  "content_fingerprint": "6f265dafad4ec20e3a3c801a32afd58c22c92ba2817c70a9c9627c0863db0e89",
+  "image_sha256": "0a79d995faa4f927e898b7d991bd48f7afdb378ce3e8143ced0b5b21c6fb6786"
+}

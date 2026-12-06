@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_612731_pie_000005",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Nutrition",
+    "Dermatology",
+    "Orthopedics"
+  ],
+  "series": {
+    "Morning": [
+      190,
+      85,
+      65,
+      170
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      190,
+      85,
+      65,
+      170
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      190,
+      85,
+      65,
+      170
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 148,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11004815711273027154,
+    "data": 17303860537802492626,
+    "style": 8868991339694967520,
+    "layout": 1309503860793392398,
+    "transform": 10398761330465687050,
+    "difficulty": 11845930473826398804
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    37.0,
+    17.0,
+    13.0,
+    33.0
+  ],
+  "image_path": "images\\v2_612731_pie_000005.png",
+  "metadata_path": "metadata\\v2_612731_pie_000005.json",
+  "content_fingerprint": "84e0652018d392856d8e99d3af4aa78d076c8c0520a28b13e2f09f4fe760c0f4",
+  "image_sha256": "5b707bf95a869b2dbb72815215ab69c4b49c73c8335ac80cd96f17af4bbe03a8"
+}

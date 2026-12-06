@@ -1,0 +1,93 @@
+{
+  "sample_id": "v2_612831_pie_000009",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Soy",
+    "Millet",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      42,
+      125,
+      130
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      42,
+      125,
+      130
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      42,
+      125,
+      130
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 20,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 10597785475295557522,
+    "data": 11845469318098715152,
+    "style": 16039855803324795933,
+    "layout": 554456953826115021,
+    "transform": 4528519511430082201,
+    "difficulty": 9000791790383960738
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    14.0,
+    42.0,
+    44.0
+  ],
+  "image_path": "images\\v2_612831_pie_000009.png",
+  "metadata_path": "metadata\\v2_612831_pie_000009.json",
+  "content_fingerprint": "864103aeade983be6f38c626e6e9360e4da276434df06395b93af4adac690959",
+  "image_sha256": "8f9894cc15749c853cfb84c27923319ef620a6b4b82bddf3c6c19a7c7cebaec0"
+}

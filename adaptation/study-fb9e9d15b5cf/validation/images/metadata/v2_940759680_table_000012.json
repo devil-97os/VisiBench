@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_940759680_table_000012",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line C",
+    "Line D",
+    "Line F",
+    "Line G",
+    "Line H",
+    "Line I"
+  ],
+  "series": {
+    "Shift 1": [
+      825,
+      985,
+      800,
+      550,
+      770,
+      665,
+      995
+    ],
+    "Shift 2": [
+      100,
+      235,
+      865,
+      415,
+      840,
+      280,
+      630
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      825,
+      985,
+      800,
+      550,
+      770,
+      665,
+      995
+    ],
+    "Shift 2": [
+      100,
+      235,
+      865,
+      415,
+      840,
+      280,
+      630
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      825,
+      985,
+      800,
+      550,
+      770,
+      665,
+      995
+    ],
+    "Shift 2": [
+      100,
+      235,
+      865,
+      415,
+      840,
+      280,
+      630
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5426306964407677618,
+    "data": 9372485501516094833,
+    "style": 8056849437271271193,
+    "layout": 7954577019096162185,
+    "transform": 12117597123378312717,
+    "difficulty": 5815779856192830493
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759680_table_000012.png",
+  "metadata_path": "metadata\\v2_940759680_table_000012.json",
+  "content_fingerprint": "86253118ba9f1db86aaba63e78a064cb91e96cb92d1903aaec1a33c4b0be9b6e",
+  "image_sha256": "c6ccfaec82eeb0c1d476b6dd44a2053b70f5f49da5f902e6d3d529e9f9ed3975"
+}

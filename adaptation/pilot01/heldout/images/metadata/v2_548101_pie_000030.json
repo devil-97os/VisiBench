@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_548101_pie_000030",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Riverside",
+    "Hillview",
+    "Parkside",
+    "Oakridge"
+  ],
+  "series": {
+    "Adults": [
+      1590,
+      1435,
+      1680,
+      3345,
+      4020
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      1590,
+      1435,
+      1680,
+      3345,
+      4020
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      1590,
+      1435,
+      1680,
+      3345,
+      4020
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 287,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8992849113425498362,
+    "data": 7789616644561317968,
+    "style": 13649756893825884504,
+    "layout": 14989642757005039513,
+    "transform": 13924167300478413869,
+    "difficulty": 1330314859463317456
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    13.0,
+    12.0,
+    14.0,
+    28.0,
+    33.0
+  ],
+  "image_path": "images\\v2_548101_pie_000030.png",
+  "metadata_path": "metadata\\v2_548101_pie_000030.json",
+  "content_fingerprint": "0ed140b4a74dacf8dc683f36068343c7c9a586a320796a8a3ba00ee16aa54d79",
+  "image_sha256": "373a9a39013b46b66b20b7e0de2e95276df9f71b5c4d00d4fbc967a5db3d3e0a"
+}

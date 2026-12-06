@@ -1,0 +1,144 @@
+{
+  "sample_id": "v2_617675929_line_000047",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Metal",
+    "Plastic",
+    "Cardboard",
+    "Textiles",
+    "Electronics",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      195,
+      175,
+      220,
+      190,
+      115,
+      175,
+      110,
+      190,
+      95
+    ],
+    "Site B": [
+      235,
+      280,
+      180,
+      250,
+      175,
+      195,
+      240,
+      190,
+      245
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      195,
+      175,
+      220,
+      190,
+      115,
+      175,
+      110,
+      190,
+      95
+    ],
+    "Site B": [
+      235,
+      280,
+      180,
+      250,
+      175,
+      195,
+      240,
+      190,
+      245
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      195,
+      175,
+      220,
+      190,
+      115,
+      175,
+      110,
+      190,
+      95
+    ],
+    "Site B": [
+      235,
+      280,
+      180,
+      250,
+      175,
+      195,
+      240,
+      190,
+      245
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5464001766059965834,
+    "data": 14064476962781006707,
+    "style": 12354079847641820459,
+    "layout": 4827038719278401681,
+    "transform": 11956958973029394316,
+    "difficulty": 12749264191620845613
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_line_000047.png",
+  "metadata_path": "metadata/v2_617675929_line_000047.json",
+  "content_fingerprint": "b64a41491f9711401e45f68cf6a0348b4444874c3f5c5857ae47461ff1b7fc78",
+  "image_sha256": "b22b37fde835598b60ce1b3b1536b353b1aeee2caec9c9a5a18b39c546b425c8"
+}

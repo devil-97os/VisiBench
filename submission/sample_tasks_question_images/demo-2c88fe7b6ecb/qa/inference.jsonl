@@ -1,0 +1,24 @@
+{"image": "../visuals/images/v2_620061_table_000003.png", "question": "For Web, what is Week 9's value divided by Week 4's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../visuals/images/v2_620061_pie_000007.png", "question": "What percentage is printed for Sun?"}
+{"image": "../visuals/images/v2_620061_line_000008.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../visuals/images/v2_620061_bar_000002.png", "question": "What is Oct plus Dec in Platform? Give your answer in tickets."}
+{"image": "../visuals/images/v2_620061_bar_000004.png", "question": "In Home, is Wed greater than Mon?"}
+{"image": "../visuals/images/v2_620061_table_000005.png", "question": "In Class A, count the categories with values greater than the one for Math."}
+{"image": "../visuals/images/v2_620061_pie_000001.png", "question": "Use the printed percentages. Of Thu and Sun combined in Coastal, what percentage comes from Sun? Give the nearest whole percent (round halves up)."}
+{"image": "../visuals/images/v2_620061_line_000006.png", "question": "For Site A, which category ranks last by value?"}
+{"image": "../visuals/images/v2_620061_table_000005.png", "question": "In Class A, what is the absolute difference between Math and Biology? Give your answer in points."}
+{"image": "../visuals/images/v2_620061_bar_000004.png", "question": "For Home, what is the displayed value at Sun? Give your answer in views."}
+{"image": "../visuals/images/v2_620061_pie_000007.png", "question": "How many percentage points apart are the printed shares for Fri and Sun?"}
+{"image": "../visuals/images/v2_620061_table_000003.png", "question": "For Web, add Week 2 and Week 3, then subtract the total for Week 4 and Week 9. What is the result in orders?"}
+{"image": "../visuals/images/v2_620061_bar_000002.png", "question": "How far apart are the Platform values for Aug and Dec, in tickets?"}
+{"image": "../visuals/images/v2_620061_line_000008.png", "question": "Does Week 3 have a higher value than Week 2 in Mobile?"}
+{"image": "../visuals/images/v2_620061_pie_000001.png", "question": "How many percentage points apart are the printed shares for Wed and Sat?"}
+{"image": "../visuals/images/v2_620061_line_000006.png", "question": "For Site A, which is larger, Plastic or Batteries?"}
+{"image": "../visuals/images/v2_620061_bar_000002.png", "question": "For Platform, add Mar and Aug, then subtract the total for Oct and Dec. What is the result in tickets?"}
+{"image": "../visuals/images/v2_620061_table_000005.png", "question": "For Class A, what is the combined value of Math and Biology? Give your answer in points."}
+{"image": "../visuals/images/v2_620061_pie_000001.png", "question": "What percentage is printed for Wed?"}
+{"image": "../visuals/images/v2_620061_table_000003.png", "question": "What is Week 3 plus Week 4 in Web? Give your answer in orders."}
+{"image": "../visuals/images/v2_620061_line_000008.png", "question": "Compare the series at Week 5. Which one is largest?"}
+{"image": "../visuals/images/v2_620061_bar_000004.png", "question": "How many categories in Home exceed Wed's value?"}
+{"image": "../visuals/images/v2_620061_pie_000007.png", "question": "Use the printed percentages. Of Fri and Sun combined in Home, what percentage comes from Sun? Give the nearest whole percent (round halves up)."}
+{"image": "../visuals/images/v2_620061_line_000006.png", "question": "At Organics, which series has the highest value?"}

@@ -1,0 +1,13 @@
+sample_id,question,ground_truth,category,base_response,adapted_response,base_status,adapted_status,base_latency,adapted_latency
+diagnostic_bar_000200_q01,Does Week 8 have a higher value than Week 1 in Mobile?,True,comparison, Yes., Yes.,correct,correct,18.777621999994153,18.366738099983195
+diagnostic_bar_000181_q01,What is the sum of all displayed values in Rail?,3190,arithmetic, 2480., 2480.,incorrect,incorrect,0.6534681000048295,0.6836488000117242
+diagnostic_bar_000111_q01,"What percentage of the sum across Lunch is contributed by its highest category? Round to two decimal places, with exact halves rounded away from zero.",34.29,multi_step, 347., 347.,incorrect,incorrect,0.5285864000034053,0.59259590000147
+diagnostic_line_000177_q01,"For Class A, what is the displayed value at Chemistry?",81,extraction, 85., 85.,incorrect,incorrect,0.5026632000226527,0.5433027999824844
+diagnostic_line_000113_q01,"For Afternoon, which category ranks last by value?",Rehab,comparison, Orthopedics., Orthopedics.,incorrect,incorrect,0.5058653999876697,0.5335859000042547
+diagnostic_line_000035_q01,"For Coastal, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",36.67,multi_step, 60., 66.,incorrect,incorrect,0.48291180000524037,0.5315187000087462
+diagnostic_pie_000020_q01,What percentage is printed for Fri?,10,extraction, 10%., 10.,correct,correct,0.5022057000023779,0.49447040000814013
+diagnostic_pie_000027_q01,What is the absolute gap in percentage points between the labels for January and June?,3,ratios_percentages, 1%., 1%.,incorrect,incorrect,0.4460562000167556,0.44756229998893104
+diagnostic_pie_000070_q01,Which category has the lowest value in Shift 1?,Line I,comparison, Line A., Line A.,incorrect,incorrect,0.4501505000225734,0.47020470001734793
+diagnostic_table_000069_q01,"For Devices, what is the displayed value at Aug?",352,extraction, 352., 352.,correct,correct,0.5227903999912087,0.6260999999940395
+diagnostic_table_000068_q01,What is Plastic plus Electronics in Site B?,353,arithmetic, 39., 39.,incorrect,incorrect,0.46633379999548197,0.5435081000032369
+diagnostic_table_000121_q01,"Add Mon and Thu in Home. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",32.33,multi_step, 0.04., 0.04.,incorrect,incorrect,0.5461214999959338,0.665862299996661

@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_617676029_table_000015",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 9"
+  ],
+  "series": {
+    "Team Red": [
+      28,
+      18,
+      33,
+      60,
+      42,
+      39
+    ],
+    "Team Blue": [
+      70,
+      65,
+      41,
+      65,
+      44,
+      14
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      28,
+      18,
+      33,
+      60,
+      42,
+      39
+    ],
+    "Team Blue": [
+      70,
+      65,
+      41,
+      65,
+      44,
+      14
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      28,
+      18,
+      33,
+      60,
+      42,
+      39
+    ],
+    "Team Blue": [
+      70,
+      65,
+      41,
+      65,
+      44,
+      14
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3741543678051553839,
+    "data": 10196388138373643491,
+    "style": 6766166783277164559,
+    "layout": 16304519011307408382,
+    "transform": 11206809716811650783,
+    "difficulty": 948804599649446876
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676029_table_000015.png",
+  "metadata_path": "metadata/v2_617676029_table_000015.json",
+  "content_fingerprint": "e2377e9b842b194b4b44f857118c5a427021eb5b83ee804b2cb701fe6c9b8120",
+  "image_sha256": "5f468d35e938a53bb4d1435d88ca0396fe4d5e82a907f407c41e2c33bf7ed5f4"
+}

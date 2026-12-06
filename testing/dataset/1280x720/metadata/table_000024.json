@@ -1,0 +1,107 @@
+{
+  "sample_id": "table_000024",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Soy",
+    "Barley",
+    "Millet",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      20.8,
+      114.2,
+      36.5,
+      13.7
+    ],
+    "Farm B": [
+      85,
+      8,
+      28,
+      39
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      20.8,
+      114.2,
+      36.5,
+      13.7
+    ],
+    "Farm B": [
+      85,
+      8,
+      28,
+      39
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      20.8,
+      114.2,
+      36.5,
+      13.7
+    ],
+    "Farm B": [
+      85,
+      8,
+      28,
+      39
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5283843380736076,
+    "line_width": 1.8686647396169584,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 13478263853655451858,
+    "data": 15633155403072941162,
+    "style": 8933363004646908217,
+    "layout": 8313702766166102811,
+    "transform": 1639389902716809943,
+    "difficulty": 13846451773258861773
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000024.png",
+  "metadata_path": "metadata\\table_000024.json",
+  "content_fingerprint": "39f52439b606bb604c35637098f263c26cdade53e990a5a3512d015a29743d11",
+  "image_sha256": "f6a5a666f4d3b81eea59aae0f98130d4e31fe8829fc04e7b10fab557148eb24c"
+}

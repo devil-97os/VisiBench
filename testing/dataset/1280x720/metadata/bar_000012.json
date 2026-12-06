@@ -1,0 +1,128 @@
+{
+  "sample_id": "bar_000012",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Monitors",
+    "Mice",
+    "Docks",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      600,
+      283,
+      764,
+      134,
+      614,
+      927,
+      736
+    ],
+    "Warehouse West": [
+      45,
+      420,
+      141,
+      276,
+      932,
+      891,
+      739
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      600,
+      283,
+      764,
+      134,
+      614,
+      927,
+      736
+    ],
+    "Warehouse West": [
+      45,
+      420,
+      141,
+      276,
+      932,
+      891,
+      739
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      600,
+      283,
+      764,
+      134,
+      614,
+      927,
+      736
+    ],
+    "Warehouse West": [
+      45,
+      420,
+      141,
+      276,
+      932,
+      891,
+      739
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 15,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7205815893099722,
+    "line_width": 2.7772382079520153,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 6889910876171597353,
+    "data": 7937036615032053079,
+    "style": 1269865665386387895,
+    "layout": 12591290248279949114,
+    "transform": 14955538126008286161,
+    "difficulty": 1965826430556361981
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "units",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000012.png",
+  "metadata_path": "metadata\\bar_000012.json",
+  "content_fingerprint": "c571254fdc3edb91e72218ea3585ed0861d16d546eb3ed83b89ad55e02e730ca",
+  "image_sha256": "cca7eaafb72087f6a0d97fcc7e8d1b21b1917682589d652341418ed044d55f0b"
+}

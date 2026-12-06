@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_548001_line_000002",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Team Red": [
+      38,
+      55,
+      23,
+      42,
+      55,
+      22
+    ],
+    "Team Blue": [
+      49,
+      45,
+      24,
+      48,
+      48,
+      20
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      38,
+      55,
+      23,
+      42,
+      55,
+      22
+    ],
+    "Team Blue": [
+      49,
+      45,
+      24,
+      48,
+      48,
+      20
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      38,
+      55,
+      23,
+      42,
+      55,
+      22
+    ],
+    "Team Blue": [
+      49,
+      45,
+      24,
+      48,
+      48,
+      20
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3554371060747475597,
+    "data": 1297310706657710513,
+    "style": 7325570133460462245,
+    "layout": 2940494926739581300,
+    "transform": 16158186756485894557,
+    "difficulty": 1069253865359184308
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "km"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_548001_line_000002.png",
+  "metadata_path": "metadata\\v2_548001_line_000002.json",
+  "content_fingerprint": "2195f48854c62e5f7c1c29e129c342f1ec6e63e3fd290689c561c21c6d471d2c",
+  "image_sha256": "969ac98986fb8c9f7f301f35c912c91f20cd466338113a33922cde91b3ab7117"
+}

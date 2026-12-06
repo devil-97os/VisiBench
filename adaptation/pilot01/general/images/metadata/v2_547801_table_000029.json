@@ -1,0 +1,144 @@
+{
+  "sample_id": "v2_547801_table_000029",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line B",
+    "Line C",
+    "Line D",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line H",
+    "Line I"
+  ],
+  "series": {
+    "Shift 1": [
+      750,
+      940,
+      480,
+      705,
+      255,
+      310,
+      145,
+      460,
+      200
+    ],
+    "Shift 2": [
+      105,
+      705,
+      520,
+      1005,
+      400,
+      875,
+      1015,
+      440,
+      1030
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      750,
+      940,
+      480,
+      705,
+      255,
+      310,
+      145,
+      460,
+      200
+    ],
+    "Shift 2": [
+      105,
+      705,
+      520,
+      1005,
+      400,
+      875,
+      1015,
+      440,
+      1030
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      750,
+      940,
+      480,
+      705,
+      255,
+      310,
+      145,
+      460,
+      200
+    ],
+    "Shift 2": [
+      105,
+      705,
+      520,
+      1005,
+      400,
+      875,
+      1015,
+      440,
+      1030
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12010240144369936488,
+    "data": 18144986247672710356,
+    "style": 1433197780365095609,
+    "layout": 9385222290817555085,
+    "transform": 9376756003401938213,
+    "difficulty": 3498822466472274867
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_table_000029.png",
+  "metadata_path": "metadata\\v2_547801_table_000029.json",
+  "content_fingerprint": "f61823925b96f375bfdbc645395565be501f773a4989e6d4056db810a9d0beec",
+  "image_sha256": "4d3fd3612d8f5694824fc99193b194fc25525a40c53d61f9fbd18f018cc61f5c"
+}

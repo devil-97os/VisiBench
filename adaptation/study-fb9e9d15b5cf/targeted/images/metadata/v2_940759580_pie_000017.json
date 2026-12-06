@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_940759580_pie_000017",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Pediatrics",
+    "Imaging",
+    "Nutrition",
+    "Dermatology",
+    "Eye care",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      180,
+      195,
+      46,
+      260,
+      185,
+      240,
+      250
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      180,
+      195,
+      46,
+      260,
+      185,
+      240,
+      250
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      180,
+      195,
+      46,
+      260,
+      185,
+      240,
+      250
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 243,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4843044506356484226,
+    "data": 14249558941009018240,
+    "style": 7101870793620857813,
+    "layout": 12303632859004005125,
+    "transform": 2564405115837845349,
+    "difficulty": 9565224971226862729
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    13.0,
+    14.0,
+    3.0,
+    19.0,
+    14.0,
+    18.0,
+    18.0
+  ],
+  "image_path": "images\\v2_940759580_pie_000017.png",
+  "metadata_path": "metadata\\v2_940759580_pie_000017.json",
+  "content_fingerprint": "3d96325f712d4ceef24e38ed8b1dc94224a5e885f7e1963f872ba6f86ec74dbe",
+  "image_sha256": "e6ce8affe1e1f3c00c772c4b51dc49893292ef64bddd9e4719dc0102cd716dda"
+}

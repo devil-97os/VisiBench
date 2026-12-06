@@ -1,0 +1,128 @@
+{
+  "sample_id": "bar_000026",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Hillview",
+    "Lakeside",
+    "Brookfield",
+    "Oakridge",
+    "West End",
+    "Northgate"
+  ],
+  "series": {
+    "Adults": [
+      2490,
+      1385,
+      404,
+      3490,
+      3853,
+      1453,
+      3393
+    ],
+    "Children": [
+      3671,
+      1758,
+      3282,
+      1731,
+      2492,
+      2821,
+      3062
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      2490,
+      1385,
+      404,
+      3490,
+      3853,
+      1453,
+      3393
+    ],
+    "Children": [
+      3671,
+      1758,
+      3282,
+      1731,
+      2492,
+      2821,
+      3062
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      2490,
+      1385,
+      404,
+      3490,
+      3853,
+      1453,
+      3393
+    ],
+    "Children": [
+      3671,
+      1758,
+      3282,
+      1731,
+      2492,
+      2821,
+      3062
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#4285f4",
+      "#34a853",
+      "#fbbc04",
+      "#ea4335"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5182528496027159,
+    "line_width": 2.630909026204889,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 4816041258908773671,
+    "data": 15079452834576265715,
+    "style": 10609682335058089303,
+    "layout": 18434917677536577389,
+    "transform": 17301333649931996451,
+    "difficulty": 5597979256989297928
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000026.png",
+  "metadata_path": "metadata\\bar_000026.json",
+  "content_fingerprint": "6a1d21b2ad1a6dc33e443d7d4cd8691c9e78a7272f7c25a24db26cd4452db443",
+  "image_sha256": "30b53c9100e84371116d23078e76254a937de1880dab1c78002413b34d747c5a"
+}

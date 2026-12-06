@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_547801_pie_000038",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Plastic",
+    "Cardboard",
+    "Wood",
+    "Batteries",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      305,
+      41,
+      250,
+      160,
+      215
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      305,
+      41,
+      250,
+      160,
+      215
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      305,
+      41,
+      250,
+      160,
+      215
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 342,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 14083693857457919512,
+    "data": 4348153980301680210,
+    "style": 16110039400410813655,
+    "layout": 18136475868217713368,
+    "transform": 6747794338470740100,
+    "difficulty": 12983325389674176619
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    31.0,
+    4.0,
+    26.0,
+    16.0,
+    22.0
+  ],
+  "image_path": "images\\v2_547801_pie_000038.png",
+  "metadata_path": "metadata\\v2_547801_pie_000038.json",
+  "content_fingerprint": "d55195a26972dc9d94a7b331894dbf3a28ad1f5bca079eb70c589319465064cf",
+  "image_sha256": "fbb8d4be55b1f51a9220f66d1848a7cf2bc4ac4bba82db15e0f6aa5874a58675"
+}

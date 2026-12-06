@@ -1,0 +1,99 @@
+{
+  "sample_id": "pie_000025",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Headsets",
+    "Docks",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      886,
+      672,
+      767,
+      858,
+      116,
+      500
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      886,
+      672,
+      767,
+      858,
+      116,
+      500
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      886,
+      672,
+      767,
+      858,
+      116,
+      500
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#4285f4",
+      "#34a853",
+      "#fbbc04",
+      "#ea4335"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 13,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7195402058140021,
+    "line_width": 2.0280536336039785,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "start_angle": 80,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 17130738849078569095,
+    "data": 11615697041553377216,
+    "style": 9470574990206771869,
+    "layout": 16031235933220243182,
+    "transform": 8452076443912052660,
+    "difficulty": 4216684256936288072
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000025.png",
+  "metadata_path": "metadata\\pie_000025.json",
+  "content_fingerprint": "dc77a30682737eca063f9832eed3781b1a570569fcf2db5c1a7d2ccec6062695",
+  "image_sha256": "934c51ae94a442536b54cc0bafdb9b4064aab80be8b89bd7c9c069c9bcfa2233"
+}

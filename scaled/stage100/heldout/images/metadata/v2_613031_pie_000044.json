@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_613031_pie_000044",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Oct"
+  ],
+  "series": {
+    "Platform": [
+      45,
+      46,
+      400,
+      410,
+      290,
+      180,
+      120
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      45,
+      46,
+      400,
+      410,
+      290,
+      180,
+      120
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      45,
+      46,
+      400,
+      410,
+      290,
+      180,
+      120
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 18,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 16850193085950820228,
+    "data": 3092676126446226144,
+    "style": 9208706968723246337,
+    "layout": 2603616189454339582,
+    "transform": 4612142552590120085,
+    "difficulty": 679362391009847531
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    3.0,
+    3.0,
+    27.0,
+    27.0,
+    19.0,
+    12.0,
+    8.0
+  ],
+  "image_path": "images\\v2_613031_pie_000044.png",
+  "metadata_path": "metadata\\v2_613031_pie_000044.json",
+  "content_fingerprint": "7d51f56ce8465eb8e9f5c1cb56a631bdd9d0f99fd085aeb6c940d04b4854d102",
+  "image_sha256": "cc9ca48739670a4d52ee334da482cb2bbecadea86dfc5ffdea015ce554df9216"
+}

@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_617676129_pie_000006",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Thu",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      46,
+      49,
+      55,
+      43,
+      39
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      46,
+      49,
+      55,
+      43,
+      39
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      46,
+      49,
+      55,
+      43,
+      39
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 264,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 15521082972650990515,
+    "data": 17752426230048835204,
+    "style": 7595283181109199791,
+    "layout": 3513837449595209182,
+    "transform": 7233370614520982171,
+    "difficulty": 5244336201578453570
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    20.0,
+    21.0,
+    24.0,
+    19.0,
+    17.0
+  ],
+  "image_path": "images/v2_617676129_pie_000006.png",
+  "metadata_path": "metadata/v2_617676129_pie_000006.json",
+  "content_fingerprint": "cb83712e5cc1e48371ec2cc1ab03a6502fac1833d120e1d236453ee4f93867ac",
+  "image_sha256": "63b2485125c66396b1ad609604f9686a023110330d50c598eda3ac6320a3334c"
+}

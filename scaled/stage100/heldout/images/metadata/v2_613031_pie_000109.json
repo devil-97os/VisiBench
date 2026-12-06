@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_613031_pie_000109",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Metal",
+    "Cardboard",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      135,
+      170,
+      270,
+      155,
+      65
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      135,
+      170,
+      270,
+      155,
+      65
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      135,
+      170,
+      270,
+      155,
+      65
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 32,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14533313663930229096,
+    "data": 5929134141419565225,
+    "style": 12258168269596526564,
+    "layout": 12577061214854254327,
+    "transform": 6928213415494063651,
+    "difficulty": 17298636311170448452
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    17.0,
+    21.0,
+    34.0,
+    19.0,
+    8.0
+  ],
+  "image_path": "images\\v2_613031_pie_000109.png",
+  "metadata_path": "metadata\\v2_613031_pie_000109.json",
+  "content_fingerprint": "eefc6dcb464beed57e491c3468c38767bfc28f4812f18d1c14b0d50dfa775f2e",
+  "image_sha256": "ec10c42b1cb795c1a4f71e223dd8f50dd1b0518fa0040c255703ca2f04dae922"
+}

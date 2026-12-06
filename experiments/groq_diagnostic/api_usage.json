@@ -1,0 +1,12 @@
+{
+  "generation_attempts": 86,
+  "statuses": {
+    "ok": 59,
+    "rate_limit": 26,
+    "daily_quota": 1
+  },
+  "input_tokens_reported": 83938,
+  "output_tokens_reported": 237,
+  "cost_inr": 0,
+  "cost_basis": "operator-confirmed free-only account; standard inference without tools"
+}

@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_613031_bar_000199",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Corn",
+    "Rye",
+    "Millet",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      125,
+      120,
+      50,
+      125,
+      105
+    ],
+    "Farm B": [
+      95,
+      140,
+      115,
+      85,
+      120
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      125,
+      120,
+      50,
+      125,
+      105
+    ],
+    "Farm B": [
+      95,
+      140,
+      115,
+      85,
+      120
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      125,
+      120,
+      50,
+      125,
+      105
+    ],
+    "Farm B": [
+      95,
+      140,
+      115,
+      85,
+      120
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 2345317563119813685,
+    "data": 12506050333395124490,
+    "style": 16354622441121441884,
+    "layout": 11650258557951418265,
+    "transform": 7942912856297492432,
+    "difficulty": 17011102220655312398
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "tonnes",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000199.png",
+  "metadata_path": "metadata\\v2_613031_bar_000199.json",
+  "content_fingerprint": "37374933e4ec16ea66f9994b34358e80f6b6dfe4044687155866d4336d184c41",
+  "image_sha256": "86fcdea597b3ce850eb163d17139f00ca758bb598346d6f883584cb26c9e3e67"
+}

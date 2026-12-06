@@ -1,0 +1,123 @@
+{
+  "cases": [
+    {
+      "id": "M01",
+      "kind": "implementation",
+      "file": "dataset_factory/qa/reference.py",
+      "original": "F(str(value))==expected",
+      "broken": "True",
+      "detector": "test_questions.py::test_reference_rejects_wrong_answer",
+      "baseline": 0,
+      "exit": 1,
+      "failed_tests": [
+        "test_reference_rejects_wrong_answer"
+      ],
+      "outcome": "killed"
+    },
+    {
+      "id": "M02",
+      "kind": "implementation",
+      "file": "dataset_factory/qa/calibration.py",
+      "original": "100*b/(a+b)",
+      "broken": "100*b/a",
+      "detector": "test_submission.py::test_wrong_denominator",
+      "baseline": 0,
+      "exit": 1,
+      "failed_tests": [
+        "test_wrong_denominator"
+      ],
+      "outcome": "killed"
+    },
+    {
+      "id": "M03",
+      "kind": "implementation",
+      "file": "dataset_factory/qa/registry.py",
+      "original": "owners[key] == row[\"split\"]",
+      "broken": "True",
+      "detector": "test_questions.py::test_persistent_split_binding",
+      "baseline": 0,
+      "exit": 1,
+      "failed_tests": [
+        "test_persistent_split_binding"
+      ],
+      "outcome": "killed"
+    },
+    {
+      "id": "M04",
+      "kind": "implementation",
+      "file": "visibench/evaluation/scoring.py",
+      "original": "<= (tol*abs(expected)",
+      "broken": "<= (1+tol*abs(expected)",
+      "detector": "test_evaluation.py::test_score",
+      "baseline": 0,
+      "exit": 1,
+      "failed_tests": [
+        "test_score[0.1-decimal-0-extra23-incorrect]"
+      ],
+      "outcome": "killed"
+    },
+    {
+      "id": "M05",
+      "kind": "implementation",
+      "file": "visibench/evaluation/scoring.py",
+      "original": "correct = parsed.value is truth",
+      "broken": "correct = True",
+      "detector": "test_evaluation.py::test_score",
+      "baseline": 0,
+      "exit": 1,
+      "failed_tests": [
+        "test_score[No-boolean-True-extra28-incorrect]"
+      ],
+      "outcome": "killed"
+    },
+    {
+      "id": "M06",
+      "kind": "implementation",
+      "file": "visibench/evaluation/metrics.py",
+      "original": "overall_accuracy=counts[\"correct\"]/n if n else None",
+      "broken": "overall_accuracy=counts[\"correct\"]/valid if valid else None",
+      "detector": "test_evaluation.py::test_valid_and_scheduled_denominators",
+      "baseline": 0,
+      "exit": 1,
+      "failed_tests": [
+        "test_valid_and_scheduled_denominators"
+      ],
+      "outcome": "killed"
+    },
+    {
+      "id": "M07",
+      "kind": "implementation",
+      "file": "dataset_factory/validator.py",
+      "original": "if hashlib.sha256(image.read_bytes()).hexdigest() != record[\"image_sha256\"]:",
+      "broken": "if False:",
+      "detector": "test_audit_regressions.py::test_validation_detects_tampered_image",
+      "baseline": 0,
+      "exit": 1,
+      "failed_tests": [
+        "test_validation_detects_tampered_image"
+      ],
+      "outcome": "killed"
+    },
+    {
+      "id": "M08",
+      "kind": "implementation",
+      "file": "visibench/adapt/pilot.py",
+      "original": "fields=(\"sample_id\",\"question\"",
+      "broken": "fields=(\"question\"",
+      "detector": "test_submission.py::test_wrong_association",
+      "baseline": 0,
+      "exit": 1,
+      "failed_tests": [
+        "test_wrong_association"
+      ],
+      "outcome": "killed"
+    }
+  ],
+  "counts": {
+    "killed": 8,
+    "survived": 0,
+    "invalid": 0,
+    "equivalent": 0
+  },
+  "score": 1.0
+}

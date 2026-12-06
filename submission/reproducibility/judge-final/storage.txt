@@ -1,0 +1,12 @@
+
+DistributionName BasePath
+---------------- --------
+docker-desktop   \\?\F:\Docker\Data\main
+
+
+FullName                                 Length LastWriteTime
+--------                                 ------ -------------
+F:\Docker\Data\disk\docker_data.vhdx 7391412224 05-12-2026 21:16:29
+F:\Docker\Data\main\ext4.vhdx         100663296 05-12-2026 21:04:23
+
+Docker Desktop linux/x86_64 /var/lib/docker

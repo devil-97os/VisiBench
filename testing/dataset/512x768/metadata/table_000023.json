@@ -1,0 +1,114 @@
+{
+  "sample_id": "table_000023",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Mar",
+    "Jun",
+    "Aug",
+    "Sep",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      291,
+      165,
+      280,
+      118,
+      328
+    ],
+    "Operations": [
+      112.9,
+      91.8,
+      95.2,
+      361.1,
+      111.5
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      291,
+      165,
+      280,
+      118,
+      328
+    ],
+    "Operations": [
+      112.9,
+      91.8,
+      95.2,
+      361.1,
+      111.5
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      291,
+      165,
+      280,
+      118,
+      328
+    ],
+    "Operations": [
+      112.9,
+      91.8,
+      95.2,
+      361.1,
+      111.5
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6577687411276822,
+    "line_width": 1.9211766774110823,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 1370963712523510406,
+    "data": 11150608128483124796,
+    "style": 13534220008827665938,
+    "layout": 16086104940430329432,
+    "transform": 15733573850748300319,
+    "difficulty": 13384476488048549211
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000023.png",
+  "metadata_path": "metadata\\table_000023.json",
+  "content_fingerprint": "108406e286faab81521e7ee473d2bfda406f792b9db9142214ba69ea7d76f119",
+  "image_sha256": "9d5f0f80cd1906e21696d4760542346a3abde97f7436d339bd762e5f6b3f062d"
+}

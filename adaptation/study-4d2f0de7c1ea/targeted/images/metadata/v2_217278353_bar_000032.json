@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_217278353_bar_000032",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      2240,
+      470,
+      1285,
+      530,
+      340
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      2240,
+      470,
+      1285,
+      530,
+      340
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      2240,
+      470,
+      1285,
+      530,
+      340
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 17355571510368789680,
+    "data": 3898327871167395609,
+    "style": 17429806592045502478,
+    "layout": 35095945216767013,
+    "transform": 10791420368715961514,
+    "difficulty": 16552302950823577782
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "passengers"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278353_bar_000032.png",
+  "metadata_path": "metadata\\v2_217278353_bar_000032.json",
+  "content_fingerprint": "5500ac37b1375a42d0bb43503114409a58aff07a0cb540450d86a3ad38ffdd91",
+  "image_sha256": "f623daf83405ecd6107801ebe53b8a109dd361b64d793fefd01d2fdd246945a1"
+}

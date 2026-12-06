@@ -1,0 +1,104 @@
+[
+  {
+    "key": "smol",
+    "label": "SmolVLM Base",
+    "available": true,
+    "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "reason": "CPU inference"
+  },
+  {
+    "key": "lora",
+    "label": "SmolVLM LoRA",
+    "available": true,
+    "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "reason": "CPU inference \u00b7 12 optimizer steps"
+  },
+  {
+    "key": "adapt:pilot01:general",
+    "label": "pilot01 / general",
+    "available": true,
+    "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "reason": "CPU inference \u00b7 5 optimizer steps"
+  },
+  {
+    "key": "adapt:pilot01:targeted",
+    "label": "pilot01 / targeted",
+    "available": true,
+    "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "reason": "CPU inference \u00b7 5 optimizer steps"
+  },
+  {
+    "key": "adapt:study-4d2f0de7c1ea:general",
+    "label": "study-4d2f0de7c1ea / general",
+    "available": true,
+    "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "reason": "CPU inference \u00b7 5 optimizer steps"
+  },
+  {
+    "key": "adapt:study-4d2f0de7c1ea:targeted",
+    "label": "study-4d2f0de7c1ea / targeted",
+    "available": true,
+    "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "reason": "CPU inference \u00b7 5 optimizer steps"
+  },
+  {
+    "key": "adapt:study-4d2f0de7c1ea:targeted-d45ece4f",
+    "label": "study-4d2f0de7c1ea / targeted-d45ece4f",
+    "available": true,
+    "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "reason": "CPU inference \u00b7 1 optimizer steps"
+  },
+  {
+    "key": "adapt:study-fb9e9d15b5cf:targeted",
+    "label": "study-fb9e9d15b5cf / targeted",
+    "available": true,
+    "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "reason": "CPU inference \u00b7 5 optimizer steps"
+  },
+  {
+    "key": "ollama",
+    "label": "Qwen3-VL \u00b7 Ollama",
+    "available": true,
+    "revision": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "model": "qwen3-vl:4b-instruct-q4_K_M",
+    "reason": "Installed locally"
+  },
+  {
+    "key": "gemini",
+    "label": "Gemini",
+    "available": true,
+    "model": "gemini-3.5-flash-lite",
+    "revision": "3.5-flash-lite-07-2026",
+    "limits": [
+      10,
+      120000,
+      110,
+      400000
+    ],
+    "requests_24h": 0,
+    "reason": "Free-plan confirmation required"
+  },
+  {
+    "key": "groq",
+    "label": "Qwen \u00b7 Groq",
+    "available": true,
+    "model": "qwen/qwen3.8-27b",
+    "revision": "1786984846",
+    "limits": [
+      25,
+      8000,
+      110,
+      200000
+    ],
+    "requests_24h": 0,
+    "reason": "Free-plan confirmation required"
+  }
+]

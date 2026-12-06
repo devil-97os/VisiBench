@@ -1,0 +1,12 @@
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\1280x720\\images\\bar_000028.png", "question": "Does Week 8 have a higher value than Week 1 in Mobile?"}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\1280x720\\images\\bar_000009.png", "question": "What is the sum of all displayed values in Rail?"}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\768x768\\images\\bar_000023.png", "question": "What percentage of the sum across Lunch is contributed by its highest category? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\1280x720\\images\\line_000005.png", "question": "For Class A, what is the displayed value at Chemistry?"}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\768x768\\images\\line_000025.png", "question": "For Afternoon, which category ranks last by value?"}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\768x512\\images\\line_000003.png", "question": "For Coastal, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\512x512\\images\\pie_000020.png", "question": "What percentage is printed for Fri?"}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\512x512\\images\\pie_000027.png", "question": "What is the absolute gap in percentage points between the labels for January and June?"}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\512x768\\images\\pie_000010.png", "question": "Which category has the lowest value in Shift 1?"}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\512x768\\images\\table_000009.png", "question": "For Devices, what is the displayed value at Aug?"}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\512x768\\images\\table_000008.png", "question": "What is Plastic plus Electronics in Site B?"}
+{"image": "F:\\AI\\testing\\questions\\..\\dataset\\1024x768\\images\\table_000005.png", "question": "Add Mon and Thu in Home. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}

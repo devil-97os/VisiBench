@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_217278253_table_000034",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "South",
+    "East",
+    "Central",
+    "Market",
+    "Uptown",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      175,
+      155,
+      210,
+      185,
+      41,
+      48,
+      36
+    ],
+    "In-store": [
+      200,
+      125,
+      165,
+      220,
+      230,
+      120,
+      125
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      175,
+      155,
+      210,
+      185,
+      41,
+      48,
+      36
+    ],
+    "In-store": [
+      200,
+      125,
+      165,
+      220,
+      230,
+      120,
+      125
+    ]
+  },
+  "display_values": {
+    "Online": [
+      175,
+      155,
+      210,
+      185,
+      41,
+      48,
+      36
+    ],
+    "In-store": [
+      200,
+      125,
+      165,
+      220,
+      230,
+      120,
+      125
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 16147614740433837094,
+    "data": 11374111713828938595,
+    "style": 4530673436028502209,
+    "layout": 11765381814413149521,
+    "transform": 1930217851403619200,
+    "difficulty": 4487337766893939838
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_table_000034.png",
+  "metadata_path": "metadata\\v2_217278253_table_000034.json",
+  "content_fingerprint": "da91ca122683c6f214854d241000c67932aa5b4dfdbe99b88bef32554af23e60",
+  "image_sha256": "57003ab422774a78b9431a2e83972fe3d749b2b5483d487e56f311e3b901b5a9"
+}

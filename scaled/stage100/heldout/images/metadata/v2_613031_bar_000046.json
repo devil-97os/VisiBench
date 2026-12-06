@@ -1,0 +1,151 @@
+{
+  "sample_id": "v2_613031_bar_000046",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line B",
+    "Line C",
+    "Line D",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line H",
+    "Line I",
+    "Line J"
+  ],
+  "series": {
+    "Shift 1": [
+      430,
+      535,
+      870,
+      455,
+      730,
+      610,
+      470,
+      925,
+      1075,
+      180
+    ],
+    "Shift 2": [
+      965,
+      1000,
+      85,
+      665,
+      870,
+      485,
+      195,
+      275,
+      470,
+      230
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      430,
+      535,
+      870,
+      455,
+      730,
+      610,
+      470,
+      925,
+      1075,
+      180
+    ],
+    "Shift 2": [
+      965,
+      1000,
+      85,
+      665,
+      870,
+      485,
+      195,
+      275,
+      470,
+      230
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      430,
+      535,
+      870,
+      455,
+      730,
+      610,
+      470,
+      925,
+      1075,
+      180
+    ],
+    "Shift 2": [
+      965,
+      1000,
+      85,
+      665,
+      870,
+      485,
+      195,
+      275,
+      470,
+      230
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15786817740251098318,
+    "data": 14206014676433490289,
+    "style": 1421131692572789535,
+    "layout": 14517077858515966962,
+    "transform": 16422425288360062146,
+    "difficulty": 8735327348656765441
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "items"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000046.png",
+  "metadata_path": "metadata\\v2_613031_bar_000046.json",
+  "content_fingerprint": "03d0c87df1c133aa9632dd4db5f677310e72e79c1153e8c6932f3f460b010ccf",
+  "image_sha256": "43bb55a5bc70df27389876f6393462482404834dc1fe89f953a2716595679a49"
+}

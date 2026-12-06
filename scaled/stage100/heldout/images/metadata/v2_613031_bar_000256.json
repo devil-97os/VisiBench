@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_613031_bar_000256",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Science",
+    "Art",
+    "Geography",
+    "Chemistry",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      48,
+      80,
+      75,
+      40,
+      85,
+      65
+    ],
+    "Class B": [
+      80,
+      90,
+      65,
+      49,
+      75,
+      90
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      48,
+      80,
+      75,
+      40,
+      85,
+      65
+    ],
+    "Class B": [
+      80,
+      90,
+      65,
+      49,
+      75,
+      90
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      48,
+      80,
+      75,
+      40,
+      85,
+      65
+    ],
+    "Class B": [
+      80,
+      90,
+      65,
+      49,
+      75,
+      90
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 2008137518762445267,
+    "data": 8729879970147918469,
+    "style": 15976826272176324801,
+    "layout": 211431015486768630,
+    "transform": 4957990862687962911,
+    "difficulty": 5324483824385052981
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000256.png",
+  "metadata_path": "metadata\\v2_613031_bar_000256.json",
+  "content_fingerprint": "a57ea9ccd281405a1d23c801226e2ef76aaa46a253efe12992ddd2a6d5a66c4e",
+  "image_sha256": "0e97777f97078b456d0d90a81887dccf0edd5b55de2d5a72ddb235af1dfe7ed3"
+}

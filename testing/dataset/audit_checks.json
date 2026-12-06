@@ -1,0 +1,72 @@
+{
+  "coverage": {
+    "types": {
+      "pie": 50,
+      "bar": 50,
+      "table": 50,
+      "line": 50
+    },
+    "subtypes": {
+      "pie/standard": 33,
+      "bar/stacked": 6,
+      "table/financial": 11,
+      "line/categorical": 13,
+      "line/trend": 17,
+      "bar/grouped": 20,
+      "line/seasonal": 20,
+      "bar/horizontal": 17,
+      "table/mixed": 9,
+      "bar/vertical": 7,
+      "pie/exploded": 17,
+      "table/numerical": 17,
+      "table/inventory": 13
+    },
+    "difficulty": {
+      "hard": 65,
+      "medium": 74,
+      "easy": 61
+    },
+    "domains": {
+      "Business and sales": 12,
+      "Agriculture": 11,
+      "Weather": 13,
+      "Product inventories": 13,
+      "Education": 15,
+      "Energy consumption": 15,
+      "E-commerce": 11,
+      "Technology": 15,
+      "Sports": 7,
+      "Population statistics": 9,
+      "Website analytics": 16,
+      "Transportation": 12,
+      "Finance": 11,
+      "Environmental statistics": 8,
+      "Manufacturing": 7,
+      "Healthcare": 11,
+      "Food and nutrition": 14
+    },
+    "styles": {
+      "publication": 26,
+      "dark_dashboard": 21,
+      "corporate": 23,
+      "presentation": 20,
+      "minimalist": 27,
+      "academic": 14,
+      "infographic": 26,
+      "pastel": 24,
+      "spreadsheet": 19
+    },
+    "sizes": {
+      "512x512": 32,
+      "768x512": 28,
+      "512x768": 28,
+      "768x768": 28,
+      "1024x768": 28,
+      "1024x1024": 28,
+      "1280x720": 28
+    }
+  },
+  "text_bbox_flags": {},
+  "artist_failures": {},
+  "identical_replays": 200
+}

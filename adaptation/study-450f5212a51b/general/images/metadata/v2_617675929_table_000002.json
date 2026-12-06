@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_617675929_table_000002",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Hillview",
+    "Lakeside",
+    "Parkside"
+  ],
+  "series": {
+    "Adults": [
+      1840,
+      985,
+      2170,
+      1155
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      1840,
+      985,
+      2170,
+      1155
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      1840,
+      985,
+      2170,
+      1155
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 15964275445306653866,
+    "data": 3366435119034053694,
+    "style": 9992010392757727394,
+    "layout": 18218084334100990798,
+    "transform": 1662819755265793560,
+    "difficulty": 12356214658994363324
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_table_000002.png",
+  "metadata_path": "metadata/v2_617675929_table_000002.json",
+  "content_fingerprint": "0dc539bc8b9661c18b9a1f96475055e8272c8e281ff934e3b9dab1389364de9e",
+  "image_sha256": "d3e23ec9f77cbe1bd1d6d2507fc08a9e672172eae421c28ed468f1b8d50aa1a2"
+}

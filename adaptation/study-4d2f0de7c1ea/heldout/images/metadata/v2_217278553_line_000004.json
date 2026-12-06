@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_217278553_line_000004",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Soup",
+    "Noodles",
+    "Tacos",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      185,
+      270,
+      115,
+      185,
+      275
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      185,
+      270,
+      115,
+      185,
+      275
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      185,
+      270,
+      115,
+      185,
+      275
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4693161157677105627,
+    "data": 17839842014661604574,
+    "style": 14521667171350803990,
+    "layout": 3293527035860359406,
+    "transform": 5103623567415133270,
+    "difficulty": 5003131122987810697
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278553_line_000004.png",
+  "metadata_path": "metadata\\v2_217278553_line_000004.json",
+  "content_fingerprint": "1617b071a29812d7388ed5a3d0938ac713ff118fb73b5478d105890aac61151f",
+  "image_sha256": "2a91a682c3dd42b026b1918f04d1ceb696c2a82b3061f89b3a98736ea55ce26a"
+}

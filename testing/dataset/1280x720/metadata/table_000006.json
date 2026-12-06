@@ -1,0 +1,89 @@
+{
+  "sample_id": "table_000006",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Mice",
+    "Headsets",
+    "Printers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      671,
+      897,
+      938,
+      673
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      671,
+      897,
+      938,
+      673
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      671,
+      897,
+      938,
+      673
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 17,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.4852672433618251,
+    "line_width": 1.8227778375225676,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 12998127455252110534,
+    "data": 14530609410262191857,
+    "style": 5970112035059266330,
+    "layout": 8587520585730170832,
+    "transform": 2412821984109034760,
+    "difficulty": 2871303131302887467
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000006.png",
+  "metadata_path": "metadata\\table_000006.json",
+  "content_fingerprint": "d5816c16c5979635cb71d4c8270cac803792fd93e0e92a42d0bb478a6e24ce54",
+  "image_sha256": "55936f03f22622f61e17de5e9bb76327eebe4c3b57cb77934625bc56e2012fc1"
+}

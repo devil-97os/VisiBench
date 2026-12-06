@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-app-bg: #141216;
+  --color-app-sidebar: #1a171d;
+  --color-app-surface: #231e27;
+  --color-app-border: #3b303e;
+  --color-app-accent: #f3a8cb;
+  --color-app-secondary: #b9a5ef;
+  --color-app-text: #f8eff6;
+  --color-app-muted: #ad9bad;
+  --color-app-hover: #302633;
+
+  --color-model-gemini: #b9a5ef;
+  --color-model-groq: #e2c1a8;
+  --color-model-qwen: #98c9d7;
+  --color-model-smol: #f3a8cb;
+
+  --color-app-success: #86c9a5;
+  --color-app-danger: #ed8293;
+  --color-app-warning: #e2c18c;
+}
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #f8eff6;
+  background: #141216;
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+button, a, input, select {
+  transition: all 150ms ease;
+}
+
+::selection {
+  background: #f3a8cb;
+  color: #141216;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #493c4c;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141216;
+}

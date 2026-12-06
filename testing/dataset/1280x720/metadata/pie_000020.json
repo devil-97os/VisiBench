@@ -1,0 +1,106 @@
+{
+  "sample_id": "pie_000020",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Soup",
+    "Rice bowl",
+    "Sandwich",
+    "Noodles",
+    "Tacos"
+  ],
+  "series": {
+    "Lunch": [
+      152,
+      107,
+      97,
+      225,
+      129,
+      358
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      152,
+      107,
+      97,
+      225,
+      129,
+      358
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      152,
+      107,
+      97,
+      225,
+      129,
+      358
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5622294908116587,
+    "line_width": 1.9313169879226337,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 35,
+    "start_angle": 10,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 4664281871603549929,
+    "data": 13337444982819177694,
+    "style": 18238919595129909298,
+    "layout": 4389438543469182629,
+    "transform": 13604225295973860787,
+    "difficulty": 8997067254958588108
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    14.0,
+    10.0,
+    9.0,
+    21.0,
+    12.0,
+    34.0
+  ],
+  "image_path": "images\\pie_000020.png",
+  "metadata_path": "metadata\\pie_000020.json",
+  "content_fingerprint": "14e171e5f9f90cfccb152c38c7dc4322d80c9ce6c256595aed276f067925f681",
+  "image_sha256": "8a43a652de7b010e3c56c965f191ebf9b0f48499ff41d85757cadf755bdc7979"
+}

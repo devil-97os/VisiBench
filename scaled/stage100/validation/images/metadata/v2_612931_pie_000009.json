@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_612931_pie_000009",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Fri",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      4635,
+      5375,
+      1505,
+      3560,
+      3905
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      4635,
+      5375,
+      1505,
+      3560,
+      3905
+    ]
+  },
+  "display_values": {
+    "Home": [
+      4635,
+      5375,
+      1505,
+      3560,
+      3905
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 225,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 3125904839061421278,
+    "data": 10297688031752179312,
+    "style": 7713744777296877318,
+    "layout": 11069609281918341353,
+    "transform": 10452417064254521722,
+    "difficulty": 15873542127819972243
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    24.0,
+    28.0,
+    8.0,
+    19.0,
+    21.0
+  ],
+  "image_path": "images\\v2_612931_pie_000009.png",
+  "metadata_path": "metadata\\v2_612931_pie_000009.json",
+  "content_fingerprint": "37813dbeaa75b5731a9aeaa62e9999f3821eace68801a9ab8a0ad4fd40b92a6b",
+  "image_sha256": "2b7d180255fc690a48d182b12e71eeb5932922daf998516bfe16b2a8c94ef269"
+}

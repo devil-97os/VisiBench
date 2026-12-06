@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_940759780_pie_000037",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      1200,
+      1010,
+      1960,
+      890,
+      1375,
+      1035
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1200,
+      1010,
+      1960,
+      890,
+      1375,
+      1035
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1200,
+      1010,
+      1960,
+      890,
+      1375,
+      1035
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 285,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 5795480997865481867,
+    "data": 6149705183765444093,
+    "style": 113638169620844849,
+    "layout": 4824934685031125312,
+    "transform": 6551643819775612272,
+    "difficulty": 5382897467523074525
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    16.0,
+    14.0,
+    26.0,
+    12.0,
+    18.0,
+    14.0
+  ],
+  "image_path": "images\\v2_940759780_pie_000037.png",
+  "metadata_path": "metadata\\v2_940759780_pie_000037.json",
+  "content_fingerprint": "5c449381fd4ab8994d858f0e1523776735276ca6a60d809fb270af7923afc081",
+  "image_sha256": "5e3cab20bd205d02231df095cc184b3fe08c5a2979d258eddbbf6bf0e2af0c4f"
+}

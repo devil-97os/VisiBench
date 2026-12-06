@@ -1,0 +1,105 @@
+{
+  "requested": 192,
+  "accepted": 183,
+  "source_images": 48,
+  "images_with_questions": 48,
+  "distributions": {
+    "question_difficulty": {
+      "medium": 82,
+      "easy": 65,
+      "hard": 36
+    },
+    "visual_subtype": {
+      "trend": 20,
+      "mixed": 12,
+      "exploded": 28,
+      "horizontal": 20,
+      "categorical": 12,
+      "financial": 16,
+      "grouped": 12,
+      "inventory": 8,
+      "standard": 20,
+      "numerical": 12,
+      "vertical": 4,
+      "seasonal": 16,
+      "stacked": 3
+    },
+    "semantic_domain": {
+      "Business and sales": 16,
+      "Environmental statistics": 4,
+      "Technology": 12,
+      "Food and nutrition": 12,
+      "Agriculture": 8,
+      "Finance": 13,
+      "Website analytics": 16,
+      "Weather": 12,
+      "Sports": 16,
+      "Population statistics": 16,
+      "E-commerce": 8,
+      "Healthcare": 12,
+      "Energy consumption": 5,
+      "Product inventories": 12,
+      "Manufacturing": 9,
+      "Transportation": 12
+    },
+    "visual_type": {
+      "line": 48,
+      "table": 48,
+      "pie": 48,
+      "bar": 39
+    },
+    "question_category": {
+      "arithmetic": 38,
+      "comparison": 46,
+      "ratios_percentages": 46,
+      "extraction": 27,
+      "trend": 10,
+      "multi_step": 16
+    }
+  },
+  "rejections": {
+    "multiple series required": 66,
+    "unnecessary hundredths": 379,
+    "limit cross-series work to two series": 45,
+    "chronological axis required": 100,
+    "exact values hidden": 1458,
+    "tied or visually close extrema": 16,
+    "too many adjacent comparisons": 244,
+    "no clear net increase": 4,
+    "tied or visually close pair": 13,
+    "large arithmetic operand": 153,
+    "invalid or excessive percentage operands": 35,
+    "tied or visually close series": 4
+  },
+  "rejected_candidates": 2517,
+  "target_weights": {
+    "question_difficulty": {
+      "easy": 35,
+      "medium": 45,
+      "hard": 20
+    }
+  },
+  "eligible_capacity_by_target": {
+    "question_difficulty": {
+      "easy": 183,
+      "medium": 148,
+      "hard": 134
+    }
+  },
+  "shortfall": 9,
+  "shortfall_reason": "bounded eligible instances exhausted",
+  "target_deviations": {
+    "question_difficulty": {
+      "easy": -2.2,
+      "medium": -4.4,
+      "hard": -2.4
+    }
+  },
+  "quota_notes": [
+    "question_difficulty=easy: competing targets, uniqueness and per-image limits",
+    "question_difficulty=medium: competing targets, uniqueness and per-image limits",
+    "question_difficulty=hard: competing targets, uniqueness and per-image limits"
+  ],
+  "seconds": 14.067139499995392,
+  "questions_per_second": 13.009041390402075
+}

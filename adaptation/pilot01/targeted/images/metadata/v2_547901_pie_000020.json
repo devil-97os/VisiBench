@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_547901_pie_000020",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      25,
+      80,
+      75,
+      39,
+      85,
+      3
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      25,
+      80,
+      75,
+      39,
+      85,
+      3
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      25,
+      80,
+      75,
+      39,
+      85,
+      3
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 170,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7232321632897253603,
+    "data": 13441819538946113209,
+    "style": 17343788367653108144,
+    "layout": 728958353314956789,
+    "transform": 9124647945628861804,
+    "difficulty": 17536869935870514173
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    8.0,
+    26.0,
+    24.0,
+    13.0,
+    28.0,
+    1.0
+  ],
+  "image_path": "images\\v2_547901_pie_000020.png",
+  "metadata_path": "metadata\\v2_547901_pie_000020.json",
+  "content_fingerprint": "15e1808288e0d8e0cc6a2199aeb98c43a32aa83625ec3739deba74c403740eba",
+  "image_sha256": "ca07b6ed3f9911ed4872c3aeff1e2e581348510c7441a4fcb8845fdfcc541df2"
+}

@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_620061_pie_000028",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Cardiology",
+    "Nutrition",
+    "Orthopedics"
+  ],
+  "series": {
+    "Morning": [
+      65,
+      275,
+      165,
+      27
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      65,
+      275,
+      165,
+      27
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      65,
+      275,
+      165,
+      27
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 41,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14166287128555060704,
+    "data": 16645369380054354507,
+    "style": 5271687294797903770,
+    "layout": 15050205920475867617,
+    "transform": 7327733479538295805,
+    "difficulty": 10028085019553122677
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    12.0,
+    52.0,
+    31.0,
+    5.0
+  ],
+  "image_path": "images/v2_620061_pie_000028.png",
+  "metadata_path": "metadata/v2_620061_pie_000028.json",
+  "content_fingerprint": "ace0dd5204deb7654485252c35c3a34b4589ba224b1c60c1dac2c4e465ae9625",
+  "image_sha256": "d3615f488c165a1b850517b06c4c217394a193ad3796449198b9d1b2ba73a056"
+}

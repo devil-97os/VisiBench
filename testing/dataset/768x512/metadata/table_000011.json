@@ -1,0 +1,121 @@
+{
+  "sample_id": "table_000011",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Pediatrics",
+    "Imaging",
+    "Cardiology",
+    "Dermatology",
+    "Orthopedics",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      207,
+      111,
+      173,
+      210,
+      156,
+      167
+    ],
+    "Afternoon": [
+      251,
+      206,
+      64,
+      112,
+      239,
+      239
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      207,
+      111,
+      173,
+      210,
+      156,
+      167
+    ],
+    "Afternoon": [
+      251,
+      206,
+      64,
+      112,
+      239,
+      239
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      207,
+      111,
+      173,
+      210,
+      156,
+      167
+    ],
+    "Afternoon": [
+      251,
+      206,
+      64,
+      112,
+      239,
+      239
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5275955604449214,
+    "line_width": 2.370399549414659,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 7276242265306592889,
+    "data": 9878365068230163607,
+    "style": 13147401744235533458,
+    "layout": 7325278931646480038,
+    "transform": 16907237509353505181,
+    "difficulty": 7564890393377609826
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000011.png",
+  "metadata_path": "metadata\\table_000011.json",
+  "content_fingerprint": "b1694db1c8775c9cccdb4c6c5b57bd4ed4aaeef613a593a6734adff28a2b6dc3",
+  "image_sha256": "f22a1e975108512775be523b4d3d188e02a6348a2f06d7dc2d942a158413151a"
+}

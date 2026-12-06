@@ -1,0 +1,5 @@
+{
+  "state": "cancelled",
+  "arm": "general",
+  "error": "Cancelled at optimizer boundary"
+}

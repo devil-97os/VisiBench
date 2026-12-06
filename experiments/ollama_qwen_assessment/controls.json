@@ -1,0 +1,10 @@
+{
+  "red": {
+    "raw_response": "red",
+    "latency_seconds": 19.037953999999445
+  },
+  "blue": {
+    "raw_response": "blue",
+    "latency_seconds": 0.6877247999655083
+  }
+}

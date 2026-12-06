@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_613031_pie_000098",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Dental",
+    "Pediatrics",
+    "Cardiology",
+    "Nutrition",
+    "Eye care"
+  ],
+  "series": {
+    "Morning": [
+      24,
+      175,
+      95,
+      210,
+      65
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      24,
+      175,
+      95,
+      210,
+      65
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      24,
+      175,
+      95,
+      210,
+      65
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 302,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 10851612801295076452,
+    "data": 7630416546642831429,
+    "style": 3364279210388064972,
+    "layout": 11079639734655223034,
+    "transform": 6189349874290864436,
+    "difficulty": 8194188429508104024
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    4.0,
+    31.0,
+    17.0,
+    37.0,
+    11.0
+  ],
+  "image_path": "images\\v2_613031_pie_000098.png",
+  "metadata_path": "metadata\\v2_613031_pie_000098.json",
+  "content_fingerprint": "c8523a154886fdd882f10a1085d8cf3717dbb683e34ff0e005264f5364b68ad9",
+  "image_sha256": "168860ebed5028ede9545e4d5891dc650a33f1ce322ca7ffa065c0da000a361b"
+}

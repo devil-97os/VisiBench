@@ -1,0 +1,11 @@
+**
+!Dockerfile.cpu
+!visibench/
+!visibench/*.py
+!visibench/models/
+!visibench/models/*.py
+!visibench/evaluation/
+!visibench/evaluation/*.py
+!submission_tools/
+!submission_tools/cpu_inference.py
+

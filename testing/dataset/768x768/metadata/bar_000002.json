@@ -1,0 +1,121 @@
+{
+  "sample_id": "bar_000002",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Plastic",
+    "Textiles",
+    "Electronics",
+    "Wood",
+    "Batteries",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      109.2,
+      79.9,
+      42.5,
+      74.3,
+      182.6,
+      78.0
+    ],
+    "Site B": [
+      21,
+      24,
+      233,
+      238,
+      208,
+      309
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      109.2,
+      79.9,
+      42.5,
+      74.3,
+      182.6,
+      78.0
+    ],
+    "Site B": [
+      21,
+      24,
+      233,
+      238,
+      208,
+      309
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      109.2,
+      79.9,
+      42.5,
+      74.3,
+      182.6,
+      78.0
+    ],
+    "Site B": [
+      21,
+      24,
+      233,
+      238,
+      208,
+      309
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#4285f4",
+      "#34a853",
+      "#fbbc04",
+      "#ea4335"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 17,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6210749673630022,
+    "line_width": 2.041024220664337,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 3052005836911848259,
+    "data": 7963235665091667301,
+    "style": 3854309122223017831,
+    "layout": 36405889687235159,
+    "transform": 3049704688363738919,
+    "difficulty": 16472333987157981306
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000002.png",
+  "metadata_path": "metadata\\bar_000002.json",
+  "content_fingerprint": "dad1a4a3b4496acae00a1eb95f268a789af40bbd1570465ba9d0b4973f055894",
+  "image_sha256": "1b74f6a0ffce7671e576ff1bd5b3521590c16a172f7552dca20da767fddeda0c"
+}

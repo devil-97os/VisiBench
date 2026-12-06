@@ -1,0 +1,109 @@
+{
+  "sample_id": "v2_613031_table_000162",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Metal",
+    "Textiles",
+    "Electronics",
+    "Wood"
+  ],
+  "series": {
+    "Site A": [
+      245,
+      245,
+      60,
+      255
+    ],
+    "Site B": [
+      285,
+      135,
+      115,
+      50
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      245,
+      245,
+      60,
+      255
+    ],
+    "Site B": [
+      285,
+      135,
+      115,
+      50
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      245,
+      245,
+      60,
+      255
+    ],
+    "Site B": [
+      285,
+      135,
+      115,
+      50
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15510187145262700806,
+    "data": 3890289466477745782,
+    "style": 8925789007590171631,
+    "layout": 5480034373488367882,
+    "transform": 3794429194698470122,
+    "difficulty": 7502486297536694429
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000162.png",
+  "metadata_path": "metadata\\v2_613031_table_000162.json",
+  "content_fingerprint": "84679d4cc07cbd3533f672ec28c1d9e137fb714416d763ba6af84a62f489972a",
+  "image_sha256": "c49b45faf570e13fcd4e64c86835e2f4642f2a8ddf36dd00f2aebb77f8caefe9"
+}

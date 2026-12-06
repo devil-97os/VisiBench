@@ -1,0 +1,232 @@
+{
+  "experiment_id": "884c3ef9ec084f2cb97e75942fe1bcf2",
+  "started_at": "2026-11-30T11:22:44.571177+00:00",
+  "finished_at": "2026-11-30T11:22:44.967364+00:00",
+  "protocol": {
+    "dataset_path": "F:\\AI\\testing\\questions",
+    "dataset_manifest_sha256": "e1cffb7dd0b67afcc6f37b313f0ad24c5aab3ec7f7365a8df6fe9fb8b65e04a1",
+    "dataset_fingerprint": "82da0f47d69cf95028a126df9292da554ad5f83c078ac55e73c307c53409d4a6",
+    "panel": [
+      {
+        "sample_id": "diagnostic_bar_000200_q01",
+        "image_id": "bar_000200",
+        "image_sha256": "1986c975b731dd48f6bd3055f15d820a16ed4347aca83e13c36f880e2975b3ff",
+        "question": "Does Week 8 have a higher value than Week 1 in Mobile?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000181_q01",
+        "image_id": "bar_000181",
+        "image_sha256": "6d3f2a5b89b5d9bb81531a75a5f77aa7b602fef9514b1500e041a0b4304ecd37",
+        "question": "What is the sum of all displayed values in Rail?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000111_q01",
+        "image_id": "bar_000111",
+        "image_sha256": "cc753da93e29d486b9cea6666245d1174d5f2f32a3a79ac19f9620a120185ea1",
+        "question": "What percentage of the sum across Lunch is contributed by its highest category? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_line_000177_q01",
+        "image_id": "line_000177",
+        "image_sha256": "cbef31c9bf710cd77f1c25cd2c6804a72b161dba4d1964d92004cb60ce21cc69",
+        "question": "For Class A, what is the displayed value at Chemistry?"
+      },
+      {
+        "sample_id": "diagnostic_line_000113_q01",
+        "image_id": "line_000113",
+        "image_sha256": "d5890591d02e954e9066b5e3a35d94a7fb6a23068e70b566f33d988d62425a59",
+        "question": "For Afternoon, which category ranks last by value?"
+      },
+      {
+        "sample_id": "diagnostic_line_000035_q01",
+        "image_id": "line_000035",
+        "image_sha256": "727d9920f38e5526fd09243c5afd93fb7a895160cf6b3cdf49ead60bc62672a7",
+        "question": "For Coastal, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000020_q01",
+        "image_id": "pie_000020",
+        "image_sha256": "19fa8bd63c7fdf27e2d10dfd65763d4d5787080861543e81fb1ba7614a28650c",
+        "question": "What percentage is printed for Fri?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000027_q01",
+        "image_id": "pie_000027",
+        "image_sha256": "2573f1b20b1ae90bc00afedbd0e5993a1a54814e25ca4561707b17695e5bb009",
+        "question": "What is the absolute gap in percentage points between the labels for January and June?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000070_q01",
+        "image_id": "pie_000070",
+        "image_sha256": "1cdf1d2a9a5492115134ebc1f1e9a0b1de3bfffaab66d42bec0b92f6257ea929",
+        "question": "Which category has the lowest value in Shift 1?"
+      },
+      {
+        "sample_id": "diagnostic_table_000069_q01",
+        "image_id": "table_000069",
+        "image_sha256": "cbfdc2997eddeebfba004b6f3728e773f5038b27a88180ee854807b6cddcf846",
+        "question": "For Devices, what is the displayed value at Aug?"
+      },
+      {
+        "sample_id": "diagnostic_table_000068_q01",
+        "image_id": "table_000068",
+        "image_sha256": "787a5152cf0e9d14e202c764bd0639a94157f2835479cbeef2624d9ef733dbbf",
+        "question": "What is Plastic plus Electronics in Site B?"
+      },
+      {
+        "sample_id": "diagnostic_table_000121_q01",
+        "image_id": "table_000121",
+        "image_sha256": "2bd74b3d5911b443b8c4c21e9efce1db802eccc349b1dcea1f981cee5a514ab8",
+        "question": "Add Mon and Thu in Home. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."
+      }
+    ],
+    "selection": {
+      "adapter": null,
+      "num_beams": 1,
+      "batch_size": 1,
+      "seed": null
+    },
+    "model_id": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "model_revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "adapter": null,
+    "processor": {
+      "_processor_class": "Idefics3Processor",
+      "image_processor_type": "Idefics3ImageProcessor",
+      "do_convert_rgb": true,
+      "do_resize": true,
+      "size": {
+        "longest_edge": 768
+      },
+      "resample": 1,
+      "do_image_splitting": true,
+      "max_image_size": {
+        "longest_edge": 512
+      },
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_normalize": true,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "do_pad": true
+    },
+    "image_seq_len": 64,
+    "context": 8192,
+    "prompt": {
+      "instruction": "Give only the answer requested.",
+      "template": "official multimodal user message + assistant generation prompt",
+      "template_sha256": "12462caec000542ca1bb73cd0ba25aaf320d90335fc46731fa6a8355ea34bd26"
+    },
+    "generation": {
+      "max_new_tokens": 24,
+      "num_beams": 1,
+      "do_sample": false,
+      "batch_size": 1
+    },
+    "environment": {
+      "os": "Windows-10-10.0.26200-SP0",
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "torch": "2.9.1+cu128",
+      "cuda": "12.8",
+      "arch_list": [
+        "sm_70",
+        "sm_75",
+        "sm_80",
+        "sm_86",
+        "sm_90",
+        "sm_100",
+        "sm_120"
+      ],
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "capability": [
+        12,
+        0
+      ],
+      "vram_bytes": 8518369280,
+      "bf16_supported": true,
+      "autograd_gradient_norm": 2.0,
+      "ram": {
+        "total": 16438054912,
+        "available": 2016993280,
+        "percent": 87.7,
+        "used": 14421061632,
+        "free": 2016993280
+      },
+      "disk_free": 30859505664,
+      "packages": {
+        "accelerate": "1.12.0",
+        "aiohappyeyeballs": "2.7.1",
+        "aiohttp": "3.14.5",
+        "aiosignal": "1.4.0",
+        "anyio": "4.16.0",
+        "attrs": "26.1.0",
+        "certifi": "2026.11.20",
+        "charset-normalizer": "3.5.3",
+        "colorama": "0.4.6",
+        "datasets": "4.4.1",
+        "dill": "0.4.0",
+        "docopt": "0.6.2",
+        "filelock": "4.2.4",
+        "frozenlist": "1.8.0",
+        "fsspec": "2025.10.0",
+        "h11": "0.16.0",
+        "httpcore": "1.0.9",
+        "httpx": "0.29.0",
+        "huggingface_hub": "0.36.2",
+        "idna": "3.20",
+        "iniconfig": "2.3.1",
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "mpmath": "1.3.0",
+        "multidict": "7.2.1",
+        "multiprocess": "0.70.18",
+        "networkx": "3.6.1",
+        "num2words": "0.5.14",
+        "numpy": "2.4.6",
+        "packaging": "26.4",
+        "pandas": "3.1.1",
+        "peft": "0.18.0",
+        "pillow": "13.0.0",
+        "pip": "24.0",
+        "pluggy": "1.7.0",
+        "propcache": "0.5.4",
+        "psutil": "7.2.2",
+        "pyarrow": "26.0.1",
+        "Pygments": "2.21.0",
+        "pytest": "9.2.0",
+        "python-dateutil": "4.0.0",
+        "PyYAML": "6.0.4",
+        "regex": "2026.11.25",
+        "requests": "2.34.2",
+        "safetensors": "0.8.0",
+        "setuptools": "65.5.0",
+        "sympy": "1.14.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.9.1+cu128",
+        "torchvision": "0.24.1+cu128",
+        "tqdm": "4.70.1",
+        "transformers": "4.57.6",
+        "typing_extensions": "4.16.0",
+        "tzdata": "2026.6",
+        "urllib3": "2.8.0",
+        "xxhash": "4.1.0",
+        "yarl": "1.25.1"
+      },
+      "nvidia_smi": "Mon Nov 30 11:12:02 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 621.24                 KMD Version: 621.24        CUDA UMD Version: 13.5     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 5060 ...  WDDM  |   00000000:01:00.0 Off |                  N/A |\n| N/A   40C    P8              4W /   55W |     248MiB /   8151MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            7632    C+G   ...ayRenderer-Win64-Shipping.exe      N/A      |\n|    0   N/A  N/A           18364    C+G   ...m Files (x86)\\Steam\\steam.exe      N/A      |\n|    0   N/A  N/A           25056      C   ...s\\Python\\Python311\\python.exe      N/A      |\n|    0   N/A  N/A           25844    C+G   ...s\\Win64\\EpicGamesLauncher.exe      N/A      |\n|    0   N/A  N/A           35848    C+G   ...Browser\\Application\\brave.exe      N/A      |\n|    0   N/A  N/A           37452    C+G   ...Browser\\Application\\brave.exe      N/A      |\n+-----------------------------------------------------------------------------------------+\n"
+    },
+    "origin": "phase3_import",
+    "source_log_sha256": "2408db6355dba2a74667e990eeea8e717caafcc3d1de9f05cd5d2b8b92146f51"
+  },
+  "protocol_sha256": "f431874fec4283ccc5c565889b8a262dcbda255f5ff4361abb1a74449e3a0dde",
+  "scorer_version": "1.0.2",
+  "scored_at": "2026-11-30T11:30:27.595124+00:00",
+  "raw_sha256": "5e82641457c8f4a5a06e7bf56272fddfbdd684e2007f956457bf5744d3869c5d",
+  "predictions_sha256": "0bce47f8c80c31d9673ccbe0e324ad0caf1de71c2876c34b5b158cdfdc171096"
+}

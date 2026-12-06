@@ -1,0 +1,6 @@
+{
+  "exact_overlap": 0,
+  "shape_pairs_checked": 1,
+  "shape_matches": [],
+  "rule": "Same domain, ordered categories and column lengths; maximum scaled point distance <= 0.02"
+}

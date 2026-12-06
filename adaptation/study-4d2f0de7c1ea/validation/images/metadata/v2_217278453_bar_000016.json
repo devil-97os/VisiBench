@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_217278453_bar_000016",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Keyboards",
+    "Headsets",
+    "Webcams",
+    "Printers",
+    "Routers"
+  ],
+  "series": {
+    "Warehouse East": [
+      205,
+      240,
+      36,
+      36,
+      170,
+      450
+    ],
+    "Warehouse West": [
+      75,
+      140,
+      470,
+      805,
+      505,
+      315
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      205,
+      240,
+      36,
+      36,
+      170,
+      450
+    ],
+    "Warehouse West": [
+      75,
+      140,
+      470,
+      805,
+      505,
+      315
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      205,
+      240,
+      36,
+      36,
+      170,
+      450
+    ],
+    "Warehouse West": [
+      75,
+      140,
+      470,
+      805,
+      505,
+      315
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5130238811278798281,
+    "data": 1159218699536415510,
+    "style": 2933019010264209152,
+    "layout": 1630730313186244129,
+    "transform": 8227239083154029711,
+    "difficulty": 5159256911273595326
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "units"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278453_bar_000016.png",
+  "metadata_path": "metadata\\v2_217278453_bar_000016.json",
+  "content_fingerprint": "ad26dfa9fe673f28bc102e2ab6dcba7850989efd0261f68c3f6d0a836280c0de",
+  "image_sha256": "8d40a123cf8b8e9b394781f628a03fdccf958590b597da16d7136dcb23bea86a"
+}

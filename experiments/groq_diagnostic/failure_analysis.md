@@ -1,0 +1,25 @@
+# Observed errors
+
+- diagnostic_bar_000185_q01: '25.0'; expected '26.04' (outside declared tolerance).
+- diagnostic_line_000198_q01: 'mixed (all other patterns)'; expected 'mixed' (response is outside the listed choices).
+- diagnostic_bar_000018_q01: '-13'; expected -116 (outside declared tolerance).
+- diagnostic_table_000110_q03: '14.15'; expected '17.05' (outside declared tolerance).
+- diagnostic_line_000038_q02: '1'; expected 9 (outside declared tolerance).
+- diagnostic_table_000170_q03: 'Jan'; expected 'Feb' (answer differs).
+- diagnostic_bar_000151_q01: '25.0'; expected '28.60' (outside declared tolerance).
+- diagnostic_table_000168_q01: '100.3'; expected '134.3' (outside declared tolerance).
+- diagnostic_line_000146_q02: 'mixed (all other patterns)'; expected 'mixed' (response is outside the listed choices).
+- diagnostic_line_000097_q01: '-0.00'; expected '37.80' (outside declared tolerance).
+- diagnostic_line_000044_q01: 'mixed (all other patterns)'; expected 'mixed' (response is outside the listed choices).
+- diagnostic_bar_000082_q03: '34.81'; expected '39.32' (outside declared tolerance).
+- diagnostic_table_000051_q01: '-157.5'; expected '-229.1' (outside declared tolerance).
+- diagnostic_line_000004_q01: '80'; expected 82 (outside declared tolerance).
+- diagnostic_line_000067_q03: 'mixed (all other patterns)'; expected 'mixed' (response is outside the listed choices).
+- diagnostic_bar_000103_q03: '18.0'; expected '199.1' (outside declared tolerance).
+- diagnostic_table_000159_q03: '10'; expected 43 (outside declared tolerance).
+- diagnostic_table_000003_q02: '52.38'; expected '60.69' (outside declared tolerance).
+- diagnostic_line_000115_q03: '15.93'; expected '18.31' (outside declared tolerance).
+- diagnostic_line_000189_q01: '3'; expected 4 (outside declared tolerance).
+- diagnostic_table_000125_q02: '50.33'; expected '51.51' (outside declared tolerance).
+- diagnostic_table_000071_q01: '680'; expected 686 (outside declared tolerance).
+- diagnostic_line_000062_q02: '-19'; expected -77 (outside declared tolerance).

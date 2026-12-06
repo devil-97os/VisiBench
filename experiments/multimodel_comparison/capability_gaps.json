@@ -1,0 +1,723 @@
+[
+  {
+    "sample_id": "diagnostic_pie_000048_q01",
+    "question": "For Building A, which is larger, May or November?",
+    "truth": "November",
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " May.",
+      "SmolVLM adapted": " May.",
+      "Qwen local": "November",
+      "Gemini": "November",
+      "Groq": "November"
+    }
+  },
+  {
+    "sample_id": "diagnostic_bar_000185_q01",
+    "question": "For Inland, express Wed as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",
+    "truth": "26.04",
+    "correct_models": [],
+    "invalid_models": [
+      "Gemini"
+    ],
+    "responses": {
+      "SmolVLM base": " 46.5.",
+      "SmolVLM adapted": " 46.5.",
+      "Qwen local": "50.00",
+      "Gemini": "To find Wed as a percentage of the sum across categories for Inland:\n\n1. **Find the Inland values for each day:**\n   - Mon: 60\n   - Tue: 22\n   - Wed: 50\n   - Thu: 2\n   - Fri: 22\n   - Sat: 32\n   - Sun: 4\n\n2. **Calculate the sum across all categories:**\n   $$\\text{Sum} = 60 + 22 + 50 + 2 + 22 + 32 + 4",
+      "Groq": "25.0"
+    }
+  },
+  {
+    "sample_id": "diagnostic_table_000063_q03",
+    "question": "What is Fri plus Sat in Bus?",
+    "truth": 2503,
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 436.",
+      "SmolVLM adapted": " 436.",
+      "Qwen local": "2503",
+      "Gemini": "2503",
+      "Groq": "2503"
+    }
+  },
+  {
+    "sample_id": "diagnostic_line_000167_q03",
+    "question": "For Adults, what is the displayed value at Northgate?",
+    "truth": 2329,
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 228.",
+      "SmolVLM adapted": " 228.",
+      "Qwen local": "2329",
+      "Gemini": "2329",
+      "Groq": "2329"
+    }
+  },
+  {
+    "sample_id": "diagnostic_line_000198_q01",
+    "question": "How does Catalog behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",
+    "truth": "mixed",
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini"
+    ],
+    "invalid_models": [
+      "Groq"
+    ],
+    "responses": {
+      "SmolVLM base": " Mixed.",
+      "SmolVLM adapted": " Mixed.",
+      "Qwen local": "mixed",
+      "Gemini": "mixed",
+      "Groq": "mixed (all other patterns)"
+    }
+  },
+  {
+    "sample_id": "diagnostic_bar_000018_q01",
+    "question": "In Devices, subtract the combined value of Aug and Oct from the combined value of Apr and May.",
+    "truth": -116,
+    "correct_models": [],
+    "invalid_models": [
+      "Gemini"
+    ],
+    "responses": {
+      "SmolVLM base": " 181.",
+      "SmolVLM adapted": " 181.",
+      "Qwen local": "107",
+      "Gemini": "To find the answer, we look at the **Devices** data (represented by the light purple bars):\n* **Apr:** 99\n* **May:** 340\n* **Aug:** 207\n* **Oct:** 348\n\n1. **Combined value of Apr and May:** $99 + 340 = 439$\n2. **Combined value of Aug and Oct:** $207 + 348 = 555$\n3. **Subtract the second sum from the first:** $439 -",
+      "Groq": "-13"
+    }
+  },
+  {
+    "sample_id": "diagnostic_table_000110_q03",
+    "question": "What percentage of the displayed total for Rail comes from Sat? Round to two decimal places, with exact halves rounded away from zero.",
+    "truth": "17.05",
+    "correct_models": [],
+    "invalid_models": [
+      "Gemini"
+    ],
+    "responses": {
+      "SmolVLM base": " 0.04.",
+      "SmolVLM adapted": " 0.04.",
+      "Qwen local": "14.78",
+      "Gemini": "To find the percentage of the total Rail passengers that come from Saturday, we first calculate the total number of Rail passengers:\n\n$$\\text{Total Rail} = 1434 + 395 + 909 + 2537 + 1415 + 1610 = 8300$$\n\nNext, we take the Rail passenger count for Saturday ($1415$) and divide it by the total:\n\n$$\\text{Percentage} = \\left(\\frac{1415}{8300}\\right) \\times 1",
+      "Groq": "14.15"
+    }
+  },
+  {
+    "sample_id": "diagnostic_pie_000141_q02",
+    "question": "Which category has the highest value in Home?",
+    "truth": "Mon",
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " Mon.",
+      "SmolVLM adapted": " Mon.",
+      "Qwen local": "Mon",
+      "Gemini": "Mon",
+      "Groq": " Mon"
+    }
+  },
+  {
+    "sample_id": "diagnostic_bar_000194_q01",
+    "question": "What value is shown for Aug in Platform?",
+    "truth": 50,
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 50.",
+      "SmolVLM adapted": " 50.",
+      "Qwen local": "50",
+      "Gemini": "50",
+      "Groq": "50"
+    }
+  },
+  {
+    "sample_id": "diagnostic_line_000038_q02",
+    "question": "How far apart are the Warehouse East values for Monitors and Speakers, in units?",
+    "truth": 9,
+    "correct_models": [
+      "Gemini"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 100.",
+      "SmolVLM adapted": " 100.",
+      "Qwen local": "59",
+      "Gemini": "9",
+      "Groq": "1"
+    }
+  },
+  {
+    "sample_id": "diagnostic_table_000170_q03",
+    "question": "After adding the displayed series within each category, which category has the largest total?",
+    "truth": "Feb",
+    "correct_models": [],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " Payroll.",
+      "SmolVLM adapted": " Payroll.",
+      "Qwen local": "Payroll",
+      "Gemini": "Payroll",
+      "Groq": "Jan"
+    }
+  },
+  {
+    "sample_id": "diagnostic_pie_000046_q03",
+    "question": "Which has the greater value in Warehouse East: Laptops or Speakers?",
+    "truth": "Laptops",
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " Laptops.",
+      "SmolVLM adapted": " Laptops.",
+      "Qwen local": "Laptops",
+      "Gemini": "Laptops",
+      "Groq": "Laptops"
+    }
+  },
+  {
+    "sample_id": "diagnostic_line_000007_q01",
+    "question": "Identify the start and end labels of the largest upward step in Online, in that order.",
+    "truth": [
+      "West",
+      "Airport"
+    ],
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " Market, Airport.",
+      "SmolVLM adapted": " Market, Airport.",
+      "Qwen local": "West, Airport",
+      "Gemini": "West, Airport",
+      "Groq": "West, Airport"
+    }
+  },
+  {
+    "sample_id": "diagnostic_table_000191_q01",
+    "question": "What value is shown for Central in Online?",
+    "truth": 183,
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 183.",
+      "SmolVLM adapted": " 183.",
+      "Qwen local": "183",
+      "Gemini": "183",
+      "Groq": "183"
+    }
+  },
+  {
+    "sample_id": "diagnostic_bar_000151_q01",
+    "question": "For Online, what percentage of the displayed total is contributed by Airport and Uptown together? Round to two decimal places, with exact halves rounded away from zero.",
+    "truth": "28.60",
+    "correct_models": [],
+    "invalid_models": [
+      "Gemini"
+    ],
+    "responses": {
+      "SmolVLM base": " 55.",
+      "SmolVLM adapted": " 56.",
+      "Qwen local": "27.78",
+      "Gemini": "To find the percentage contributed by Airport and Uptown together:\n\n1. **Revenue from Airport:** 105.0\n2. **Revenue from Uptown:** 47.4\n3. **Combined Airport and Uptown Revenue:** $105.0 + 47.4 = 152.4$\n\n4. **Total Revenue (Sum of all categories):**\n   - South: 118.2\n   - East: 238.9\n   - Airport: 105.0\n   - Market: 23.3",
+      "Groq": "25.0"
+    }
+  },
+  {
+    "sample_id": "diagnostic_pie_000122_q01",
+    "question": "What is the absolute gap in percentage points between the labels for Nutrition and Eye care?",
+    "truth": 33,
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 10.",
+      "SmolVLM adapted": " 10.",
+      "Qwen local": "33",
+      "Gemini": "33",
+      "Groq": "33"
+    }
+  },
+  {
+    "sample_id": "diagnostic_table_000168_q01",
+    "question": "Sum the displayed columns in each row. What is the absolute difference between the totals for Jun and Jul?",
+    "truth": "134.3",
+    "correct_models": [],
+    "invalid_models": [
+      "Qwen local",
+      "Gemini"
+    ],
+    "responses": {
+      "SmolVLM base": " 100.",
+      "SmolVLM adapted": " 100.",
+      "Qwen local": "To solve this, we need to:\n\n1. Sum the values in the \"Payroll\" column for each row.",
+      "Gemini": "To find the absolute difference between the totals for Jun and Jul:\n\n1. **Calculate the total for Jun:**\n   - Payroll (Jun): 27\n   - Operations (Jun): 365.4\n   - **Total Jun =** 27 + 365.4 = 392.4\n\n2. **Calculate the total for Jul:**\n   - Payroll (Jul): 331\n   - Operations (Jul): 195.7\n   - **Total Jul =** 331 + 195.7",
+      "Groq": "100.3"
+    }
+  },
+  {
+    "sample_id": "diagnostic_line_000146_q02",
+    "question": "How does Site A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",
+    "truth": "mixed",
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local"
+    ],
+    "invalid_models": [
+      "Gemini",
+      "Groq"
+    ],
+    "responses": {
+      "SmolVLM base": " Mixed.",
+      "SmolVLM adapted": " Mixed.",
+      "Qwen local": "mixed",
+      "Gemini": "mixed (all other patterns)",
+      "Groq": "mixed (all other patterns)"
+    }
+  },
+  {
+    "sample_id": "diagnostic_bar_000158_q01",
+    "question": "In Children, is Northgate greater than Fairview?",
+    "truth": true,
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " Yes.",
+      "SmolVLM adapted": " Yes.",
+      "Qwen local": "Yes",
+      "Gemini": "Yes",
+      "Groq": "Yes"
+    }
+  },
+  {
+    "sample_id": "diagnostic_pie_000145_q02",
+    "question": "Read the displayed percentage for Week 9.",
+    "truth": 22,
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 22%.",
+      "SmolVLM adapted": " 22%.",
+      "Qwen local": "22%",
+      "Gemini": "22%",
+      "Groq": "22%"
+    }
+  },
+  {
+    "sample_id": "diagnostic_table_000102_q02",
+    "question": "What is the signed percentage change in Payroll from Oct to Nov? Round to two decimal places, with exact halves rounded away from zero.",
+    "truth": "-7.56",
+    "correct_models": [
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 0.00.",
+      "SmolVLM adapted": " 0.00.",
+      "Qwen local": "-8.33",
+      "Gemini": "-7.56%",
+      "Groq": "-7.56"
+    }
+  },
+  {
+    "sample_id": "diagnostic_bar_000106_q01",
+    "question": "For Mobile, what is the combined value of Week 3 and Week 8?",
+    "truth": 1276,
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 1291.",
+      "SmolVLM adapted": " 1291.",
+      "Qwen local": "1276",
+      "Gemini": "1276",
+      "Groq": "1276"
+    }
+  },
+  {
+    "sample_id": "diagnostic_line_000097_q01",
+    "question": "For Home, what percentage of the displayed total is contributed by Wed and Sat together? Round to two decimal places, with exact halves rounded away from zero.",
+    "truth": "37.80",
+    "correct_models": [],
+    "invalid_models": [
+      "Gemini"
+    ],
+    "responses": {
+      "SmolVLM base": " 3.33.",
+      "SmolVLM adapted": " 3.33.",
+      "Qwen local": "38.57",
+      "Gemini": "To find the percentage contributed by Wed and Sat together to the total for Home:\n\n1. **Sum the Home values:**\n   - Mon: 6467\n   - Tue: 5004\n   - Wed: 6696\n   - Thu: 6049\n   - Fri: 5612\n   - Sat: 7361\n   - **Total Home views** = $6467 + 5004 + 6696 + 6049 + 5612 +",
+      "Groq": "-0.00"
+    }
+  },
+  {
+    "sample_id": "diagnostic_pie_000092_q02",
+    "question": "Which has the greater value in Home: Thu or Fri?",
+    "truth": "Thu",
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " Fri.",
+      "SmolVLM adapted": " Fri.",
+      "Qwen local": "Thu",
+      "Gemini": "Thu",
+      "Groq": " Thu"
+    }
+  },
+  {
+    "sample_id": "diagnostic_line_000044_q01",
+    "question": "How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",
+    "truth": "mixed",
+    "correct_models": [],
+    "invalid_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "responses": {
+      "SmolVLM base": " Strictly decreasing.",
+      "SmolVLM adapted": " Strictly decreasing.",
+      "Qwen local": "mixed (all other patterns)",
+      "Gemini": "mixed (all other patterns)",
+      "Groq": "mixed (all other patterns)"
+    }
+  },
+  {
+    "sample_id": "diagnostic_table_000174_q03",
+    "question": "What value is shown for Eye care in Morning?",
+    "truth": 109,
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 109.",
+      "SmolVLM adapted": " 109.",
+      "Qwen local": "109",
+      "Gemini": "109",
+      "Groq": "109"
+    }
+  },
+  {
+    "sample_id": "diagnostic_bar_000082_q03",
+    "question": "For Class A, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",
+    "truth": "39.32",
+    "correct_models": [
+      "Gemini"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 92.",
+      "SmolVLM adapted": " 92.",
+      "Qwen local": "92.00",
+      "Gemini": "39.32%",
+      "Groq": "34.81"
+    }
+  },
+  {
+    "sample_id": "diagnostic_pie_000052_q03",
+    "question": "What is the absolute gap in percentage points between the labels for April and July?",
+    "truth": 14,
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 10.",
+      "SmolVLM adapted": " 10.",
+      "Qwen local": "14",
+      "Gemini": "14",
+      "Groq": "14"
+    }
+  },
+  {
+    "sample_id": "diagnostic_table_000171_q02",
+    "question": "How far apart are the totals for Feb and Jun after adding each row's numeric cells?",
+    "truth": 30,
+    "correct_models": [
+      "Groq"
+    ],
+    "invalid_models": [
+      "Gemini"
+    ],
+    "responses": {
+      "SmolVLM base": " 10.",
+      "SmolVLM adapted": " 10.",
+      "Qwen local": "133",
+      "Gemini": "To find how far apart the totals for Feb and Jun are:\n\n1. **Calculate the total for Feb:**\n   $$\\text{Platform} (158) + \\text{Devices} (103) = 261$$\n\n2. **Calculate the total for Jun:**\n   $$\\text{Platform} (25) + \\text{Devices} (266) = 291$$\n\n3. **Find the difference between the two totals:**\n   $$|291 - 261| = 30$$\n\n30",
+      "Groq": "30"
+    }
+  },
+  {
+    "sample_id": "diagnostic_line_000041_q02",
+    "question": "Identify the two ends of the largest downward step in In-store, from left to right.",
+    "truth": [
+      "Market",
+      "Uptown"
+    ],
+    "correct_models": [
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " Airport, Market.",
+      "SmolVLM adapted": " Airport, Market.",
+      "Qwen local": "North, Midtown",
+      "Gemini": "Harbor, Market",
+      "Groq": " Market to Uptown"
+    }
+  },
+  {
+    "sample_id": "diagnostic_bar_000140_q01",
+    "question": "Does Oakridge have a higher value than Central in Adults?",
+    "truth": true,
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " Yes.",
+      "SmolVLM adapted": " Yes.",
+      "Qwen local": "Yes",
+      "Gemini": "Yes",
+      "Groq": " Yes"
+    }
+  },
+  {
+    "sample_id": "diagnostic_pie_000017_q02",
+    "question": "Read the displayed percentage for Laptops.",
+    "truth": 11,
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 11%.",
+      "SmolVLM adapted": " 11%.",
+      "Qwen local": "11%",
+      "Gemini": "11%",
+      "Groq": "11%"
+    }
+  },
+  {
+    "sample_id": "diagnostic_table_000051_q01",
+    "question": "In Building A, subtract the combined value of April and June from the combined value of February and March.",
+    "truth": "-229.1",
+    "correct_models": [],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 192.3.",
+      "SmolVLM adapted": " 192.3.",
+      "Qwen local": "108.4",
+      "Gemini": "-227.1",
+      "Groq": "-157.5"
+    }
+  },
+  {
+    "sample_id": "diagnostic_line_000004_q01",
+    "question": "How far apart are the Warehouse East values for Docks and Speakers, in units?",
+    "truth": 82,
+    "correct_models": [
+      "Gemini"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 100.",
+      "SmolVLM adapted": " 100.",
+      "Qwen local": "77",
+      "Gemini": "82",
+      "Groq": "80"
+    }
+  },
+  {
+    "sample_id": "diagnostic_bar_000114_q02",
+    "question": "For Coastal, what is Tue's value divided by Wed's value? Round to two decimal places, with exact halves rounded away from zero.",
+    "truth": "0.47",
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 0.5.",
+      "SmolVLM adapted": " 0.5.",
+      "Qwen local": "0.47",
+      "Gemini": "0.47",
+      "Groq": "0.47"
+    }
+  },
+  {
+    "sample_id": "diagnostic_pie_000173_q01",
+    "question": "For Platform, which is larger, Feb or Nov?",
+    "truth": "Feb",
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " Nov.",
+      "SmolVLM adapted": " Nov.",
+      "Qwen local": "Feb",
+      "Gemini": "Feb",
+      "Groq": "Feb"
+    }
+  },
+  {
+    "sample_id": "diagnostic_line_000067_q03",
+    "question": "How does Morning behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",
+    "truth": "mixed",
+    "correct_models": [
+      "Qwen local"
+    ],
+    "invalid_models": [
+      "Gemini",
+      "Groq"
+    ],
+    "responses": {
+      "SmolVLM base": " Strictly decreasing.",
+      "SmolVLM adapted": " Strictly decreasing.",
+      "Qwen local": "mixed",
+      "Gemini": "mixed (all other patterns)",
+      "Groq": "mixed (all other patterns)"
+    }
+  },
+  {
+    "sample_id": "diagnostic_table_000057_q03",
+    "question": "For Platform, what is the displayed value at Apr?",
+    "truth": 258,
+    "correct_models": [
+      "SmolVLM base",
+      "SmolVLM adapted",
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 258.",
+      "SmolVLM adapted": " 258.",
+      "Qwen local": "258",
+      "Gemini": "258",
+      "Groq": "258"
+    }
+  },
+  {
+    "sample_id": "diagnostic_bar_000103_q03",
+    "question": "For Online, what is (Central + Airport) minus (Harbor + Market)?",
+    "truth": "199.1",
+    "correct_models": [],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 183.",
+      "SmolVLM adapted": " 183.",
+      "Qwen local": "43.7",
+      "Gemini": "195.9",
+      "Groq": "18.0"
+    }
+  },
+  {
+    "sample_id": "diagnostic_pie_000150_q02",
+    "question": "What is the absolute gap in percentage points between the labels for Week 1 and Week 7?",
+    "truth": 7,
+    "correct_models": [
+      "Qwen local",
+      "Gemini",
+      "Groq"
+    ],
+    "invalid_models": [],
+    "responses": {
+      "SmolVLM base": " 11%.",
+      "SmolVLM adapted": " 11%.",
+      "Qwen local": "7",
+      "Gemini": "7",
+      "Groq": "7"
+    }
+  }
+]

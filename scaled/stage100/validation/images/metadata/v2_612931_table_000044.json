@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612931_table_000044",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line B",
+    "Line C",
+    "Line D",
+    "Line E",
+    "Line I"
+  ],
+  "series": {
+    "Shift 1": [
+      805,
+      425,
+      265,
+      910,
+      715,
+      260
+    ],
+    "Shift 2": [
+      520,
+      610,
+      795,
+      285,
+      455,
+      975
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      805,
+      425,
+      265,
+      910,
+      715,
+      260
+    ],
+    "Shift 2": [
+      520,
+      610,
+      795,
+      285,
+      455,
+      975
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      805,
+      425,
+      265,
+      910,
+      715,
+      260
+    ],
+    "Shift 2": [
+      520,
+      610,
+      795,
+      285,
+      455,
+      975
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 18282918875786663458,
+    "data": 14224302768149266260,
+    "style": 10599570913442238804,
+    "layout": 12012667083581737660,
+    "transform": 9315507714112323847,
+    "difficulty": 1622905724534805617
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_table_000044.png",
+  "metadata_path": "metadata\\v2_612931_table_000044.json",
+  "content_fingerprint": "e8a7fec41a778a73567a240a558a7c0ca1dd18e779d9d713d592362b25edd7ef",
+  "image_sha256": "ed18af57ebc187797ec0feb64f2684bb3a98279eb60478a8a95fde3df15e4978"
+}

@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_620061_line_000019",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Parkside",
+    "Brookfield",
+    "West End",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      3005,
+      3165,
+      2925,
+      3505,
+      2480,
+      3465
+    ],
+    "Children": [
+      3000,
+      2570,
+      2810,
+      2730,
+      1690,
+      2790
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3005,
+      3165,
+      2925,
+      3505,
+      2480,
+      3465
+    ],
+    "Children": [
+      3000,
+      2570,
+      2810,
+      2730,
+      1690,
+      2790
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3005,
+      3165,
+      2925,
+      3505,
+      2480,
+      3465
+    ],
+    "Children": [
+      3000,
+      2570,
+      2810,
+      2730,
+      1690,
+      2790
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 9294406940441236233,
+    "data": 1663145115730217704,
+    "style": 12197174167971367615,
+    "layout": 13413521145140186778,
+    "transform": 6424268520297961187,
+    "difficulty": 9835382421857121337
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_620061_line_000019.png",
+  "metadata_path": "metadata/v2_620061_line_000019.json",
+  "content_fingerprint": "91b37a92f14c06533a8ffc41494b5208b26468f1c191ac2eaccd166fd9edc4ee",
+  "image_sha256": "81daf1a35ba36533575552e691e9ebeaa2aebf218c3165732c96daec1c97a9c6"
+}

@@ -1,0 +1,85 @@
+{
+  "sample_id": "line_000007",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Cardiology",
+    "Nutrition"
+  ],
+  "series": {
+    "Morning": [
+      127,
+      74,
+      126
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      127,
+      74,
+      126
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      127,
+      74,
+      126
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 18,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7505559450341475,
+    "line_width": 2.524844940470511,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 3587754696931643396,
+    "data": 7738525438329605950,
+    "style": 10320422202195139204,
+    "layout": 8845991639417142875,
+    "transform": 13614622511430152482,
+    "difficulty": 6808147757949029929
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000007.png",
+  "metadata_path": "metadata\\line_000007.json",
+  "content_fingerprint": "d01d09a255e0a7d46bcb4758a94ccc2139b140fd65d9642be7d7f5da0ddba94f",
+  "image_sha256": "78cbf93400631434ee6f3f592e0a0644cc2ead35f3d8077caa71d123ebf538bc"
+}

@@ -1,0 +1,151 @@
+{
+  "sample_id": "v2_548101_table_000015",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Dental",
+    "Pediatrics",
+    "Imaging",
+    "Cardiology",
+    "Nutrition",
+    "Dermatology",
+    "Eye care",
+    "Orthopedics",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      230,
+      270,
+      255,
+      240,
+      180,
+      210,
+      195,
+      27,
+      75,
+      240
+    ],
+    "Afternoon": [
+      135,
+      115,
+      155,
+      240,
+      90,
+      60,
+      155,
+      250,
+      140,
+      105
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      230,
+      270,
+      255,
+      240,
+      180,
+      210,
+      195,
+      27,
+      75,
+      240
+    ],
+    "Afternoon": [
+      135,
+      115,
+      155,
+      240,
+      90,
+      60,
+      155,
+      250,
+      140,
+      105
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      230,
+      270,
+      255,
+      240,
+      180,
+      210,
+      195,
+      27,
+      75,
+      240
+    ],
+    "Afternoon": [
+      135,
+      115,
+      155,
+      240,
+      90,
+      60,
+      155,
+      250,
+      140,
+      105
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4684263061637826475,
+    "data": 8025046272457476005,
+    "style": 13562353234678277335,
+    "layout": 7651650563545508684,
+    "transform": 12763133681408213079,
+    "difficulty": 9918126003136042828
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_548101_table_000015.png",
+  "metadata_path": "metadata\\v2_548101_table_000015.json",
+  "content_fingerprint": "0880c49872e298a4e595d778efa362b03b9d4f0d8d78c821e9fc5a904afa54c8",
+  "image_sha256": "e5f703d5969a24125e670fcb97c76d64a7d25663e2b243678d53b64fda0d2b2d"
+}

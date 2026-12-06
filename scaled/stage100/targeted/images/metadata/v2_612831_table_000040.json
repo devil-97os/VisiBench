@@ -1,0 +1,144 @@
+{
+  "sample_id": "v2_612831_table_000040",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Riverside",
+    "Hillview",
+    "Lakeside",
+    "Parkside",
+    "Brookfield",
+    "West End",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      3545,
+      1150,
+      1575,
+      1280,
+      1090,
+      2705,
+      2790,
+      3070,
+      2625
+    ],
+    "Children": [
+      3680,
+      2890,
+      1360,
+      4125,
+      2660,
+      2745,
+      410,
+      3280,
+      2365
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3545,
+      1150,
+      1575,
+      1280,
+      1090,
+      2705,
+      2790,
+      3070,
+      2625
+    ],
+    "Children": [
+      3680,
+      2890,
+      1360,
+      4125,
+      2660,
+      2745,
+      410,
+      3280,
+      2365
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3545,
+      1150,
+      1575,
+      1280,
+      1090,
+      2705,
+      2790,
+      3070,
+      2625
+    ],
+    "Children": [
+      3680,
+      2890,
+      1360,
+      4125,
+      2660,
+      2745,
+      410,
+      3280,
+      2365
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13116154652213247712,
+    "data": 7793615987119947687,
+    "style": 15811827359221612942,
+    "layout": 5583274202775262805,
+    "transform": 1973070332269999101,
+    "difficulty": 15555645991870878747
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_table_000040.png",
+  "metadata_path": "metadata\\v2_612831_table_000040.json",
+  "content_fingerprint": "f289687ee7ee86663914fc4f6e87370b9ec2d2553c7e1d1fd7ca289d2ede71d7",
+  "image_sha256": "3365afd10eb5cf074f2073c2f6b7e6de6ccc4f7f7b28d33c469d54f0375d7fb5"
+}

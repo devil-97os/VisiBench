@@ -1,0 +1,151 @@
+{
+  "sample_id": "v2_612931_bar_000024",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Soup",
+    "Rice bowl",
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Stew",
+    "Omelet",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      315,
+      80,
+      245,
+      245,
+      190,
+      305,
+      34,
+      225,
+      195,
+      170
+    ],
+    "Dinner": [
+      190,
+      240,
+      130,
+      190,
+      235,
+      85,
+      180,
+      305,
+      285,
+      325
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      315,
+      80,
+      245,
+      245,
+      190,
+      305,
+      34,
+      225,
+      195,
+      170
+    ],
+    "Dinner": [
+      190,
+      240,
+      130,
+      190,
+      235,
+      85,
+      180,
+      305,
+      285,
+      325
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      315,
+      80,
+      245,
+      245,
+      190,
+      305,
+      34,
+      225,
+      195,
+      170
+    ],
+    "Dinner": [
+      190,
+      240,
+      130,
+      190,
+      235,
+      85,
+      180,
+      305,
+      285,
+      325
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3182167992714259271,
+    "data": 4212596681384348461,
+    "style": 11198711405567255739,
+    "layout": 8104584193245956568,
+    "transform": 14576310685916517141,
+    "difficulty": 1702171956191785333
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_bar_000024.png",
+  "metadata_path": "metadata\\v2_612931_bar_000024.json",
+  "content_fingerprint": "1b58156e98ff65ca45a43f2b1ca4d2de7e31ba1351ef34b2ae5105b0e83a3770",
+  "image_sha256": "bf06aaa2b95b138c9ccd2157ba6ed7358aa7587495b4a2bc0cfd8d144f3525e0"
+}

@@ -1,0 +1,121 @@
+{
+  "sample_id": "table_000028",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 5",
+    "Week 6",
+    "Week 7"
+  ],
+  "series": {
+    "Web": [
+      214,
+      529,
+      575,
+      275,
+      303,
+      65
+    ],
+    "Mobile": [
+      495,
+      572,
+      459,
+      129,
+      239,
+      359
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      214,
+      529,
+      575,
+      275,
+      303,
+      65
+    ],
+    "Mobile": [
+      495,
+      572,
+      459,
+      129,
+      239,
+      359
+    ]
+  },
+  "display_values": {
+    "Web": [
+      214,
+      529,
+      575,
+      275,
+      303,
+      65
+    ],
+    "Mobile": [
+      495,
+      572,
+      459,
+      129,
+      239,
+      359
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6141415318471244,
+    "line_width": 2.3798206001677946,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 15380143431115966233,
+    "data": 10052077574708567298,
+    "style": 10720636896527071315,
+    "layout": 4519786705976352611,
+    "transform": 1836013086088935673,
+    "difficulty": 14564563497956925360
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000028.png",
+  "metadata_path": "metadata\\table_000028.json",
+  "content_fingerprint": "c01b371131bbc5bdc998516e2f8b15d2fcbca2f9849fe8ec2e7d38037400d7c7",
+  "image_sha256": "478dc860bf33c72ef0c3c04d424d21174ec493882b6d4ff6385c9ba8870ba996"
+}

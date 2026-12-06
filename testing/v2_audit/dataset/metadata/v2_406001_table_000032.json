@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_406001_table_000032",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Keyboards",
+    "Printers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      800,
+      690,
+      770
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      800,
+      690,
+      770
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      800,
+      690,
+      770
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4801368832038328496,
+    "data": 11533646446043404003,
+    "style": 13273439629713251449,
+    "layout": 14659124583352496858,
+    "transform": 16655050511843676503,
+    "difficulty": 1507187924041583861
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_table_000032.png",
+  "metadata_path": "metadata\\v2_406001_table_000032.json",
+  "content_fingerprint": "fc597ed2b179b27fe4eb1f051855bcbd8e6f8e8c08a0bac82263c0b91dee1dad",
+  "image_sha256": "8f93b1f568d2098bf794db3940ad31509314827e950fca3b5acab36c6e85f785"
+}

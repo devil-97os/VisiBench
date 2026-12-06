@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_613031_bar_000237",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "History",
+    "Physics",
+    "Chemistry"
+  ],
+  "series": {
+    "Class A": [
+      42,
+      80,
+      90,
+      39,
+      80
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      42,
+      80,
+      90,
+      39,
+      80
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      42,
+      80,
+      90,
+      39,
+      80
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10782295605739672910,
+    "data": 16018003679794448580,
+    "style": 10573545295511844464,
+    "layout": 16869748570849375490,
+    "transform": 3939731954317692023,
+    "difficulty": 15211287823391105065
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "points",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000237.png",
+  "metadata_path": "metadata\\v2_613031_bar_000237.json",
+  "content_fingerprint": "1963c0045e735d7a3a1e0e845e048d3084b1cf371700cc03cd686f334ef71353",
+  "image_sha256": "ce42c9f2bbc4ec006afd8265c0438eb124f24daf38e026eef0e9c10987390520"
+}

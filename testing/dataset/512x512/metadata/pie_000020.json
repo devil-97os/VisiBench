@@ -1,0 +1,106 @@
+{
+  "sample_id": "pie_000020",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      1067,
+      7910,
+      5371,
+      7289,
+      2484,
+      1612
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      1067,
+      7910,
+      5371,
+      7289,
+      2484,
+      1612
+    ]
+  },
+  "display_values": {
+    "Home": [
+      1067,
+      7910,
+      5371,
+      7289,
+      2484,
+      1612
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 13,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5712290259417618,
+    "line_width": 2.3018861207114365,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 35,
+    "start_angle": 110,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 8828692034988837349,
+    "data": 8782942882949617225,
+    "style": 4561926820076325904,
+    "layout": 11184870070356689004,
+    "transform": 2736188138666639726,
+    "difficulty": 9530370825486455715
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    4.0,
+    31.0,
+    21.0,
+    28.0,
+    10.0,
+    6.0
+  ],
+  "image_path": "images\\pie_000020.png",
+  "metadata_path": "metadata\\pie_000020.json",
+  "content_fingerprint": "4b00531f5134aa8ea7bc901448f360edf3473171313b80976adf51cdc0ef2183",
+  "image_sha256": "19fa8bd63c7fdf27e2d10dfd65763d4d5787080861543e81fb1ba7614a28650c"
+}

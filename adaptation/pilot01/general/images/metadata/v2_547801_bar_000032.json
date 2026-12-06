@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_547801_bar_000032",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Metal",
+    "Textiles",
+    "Wood",
+    "Batteries",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      245,
+      275,
+      21,
+      150,
+      240,
+      175,
+      100
+    ],
+    "Site B": [
+      235,
+      26,
+      55,
+      145,
+      22,
+      95,
+      19
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      245,
+      275,
+      21,
+      150,
+      240,
+      175,
+      100
+    ],
+    "Site B": [
+      235,
+      26,
+      55,
+      145,
+      22,
+      95,
+      19
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      245,
+      275,
+      21,
+      150,
+      240,
+      175,
+      100
+    ],
+    "Site B": [
+      235,
+      26,
+      55,
+      145,
+      22,
+      95,
+      19
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15750420752493408148,
+    "data": 14197882512468550701,
+    "style": 7089299540387761314,
+    "layout": 16655156705237994228,
+    "transform": 18166934661438901139,
+    "difficulty": 7020009503900700025
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_bar_000032.png",
+  "metadata_path": "metadata\\v2_547801_bar_000032.json",
+  "content_fingerprint": "ef4377bdfb4a92e5d8fc35b32f10187c8ff32e624b0980cdf25921ac2f3e1f43",
+  "image_sha256": "832d2e6a941212f30f042043ee1a1c966f06e14b3e6396a32f2406e17ce14e2d"
+}

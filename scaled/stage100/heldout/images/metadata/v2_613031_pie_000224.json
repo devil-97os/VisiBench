@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_613031_pie_000224",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      1840,
+      875,
+      1665,
+      2295,
+      785,
+      430,
+      1625
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1840,
+      875,
+      1665,
+      2295,
+      785,
+      430,
+      1625
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1840,
+      875,
+      1665,
+      2295,
+      785,
+      430,
+      1625
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 243,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 5810512140151676250,
+    "data": 14691129220321316640,
+    "style": 10380769272547138368,
+    "layout": 15053344612308380714,
+    "transform": 7246267413366747921,
+    "difficulty": 11885332331904232243
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    19.0,
+    9.0,
+    17.0,
+    24.0,
+    8.0,
+    5.0,
+    17.0
+  ],
+  "image_path": "images\\v2_613031_pie_000224.png",
+  "metadata_path": "metadata\\v2_613031_pie_000224.json",
+  "content_fingerprint": "862b0b2679b13fc9d38e0e145a6f3435e72f9cbfe314df4007ef518e00def95f",
+  "image_sha256": "d08a77109f149731f13f920794db5bee9debbbcd3aa376affff53286cb034e85"
+}

@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_612831_bar_000018",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Dental",
+    "Imaging",
+    "Nutrition",
+    "Dermatology",
+    "Eye care",
+    "Orthopedics"
+  ],
+  "series": {
+    "Morning": [
+      105,
+      185,
+      80,
+      135,
+      190,
+      190,
+      275
+    ],
+    "Afternoon": [
+      70,
+      65,
+      155,
+      50,
+      125,
+      60,
+      210
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      105,
+      185,
+      80,
+      135,
+      190,
+      190,
+      275
+    ],
+    "Afternoon": [
+      70,
+      65,
+      155,
+      50,
+      125,
+      60,
+      210
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      105,
+      185,
+      80,
+      135,
+      190,
+      190,
+      275
+    ],
+    "Afternoon": [
+      70,
+      65,
+      155,
+      50,
+      125,
+      60,
+      210
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 520420458699050171,
+    "data": 13631678025983008686,
+    "style": 10440647030931067593,
+    "layout": 1885408734028821823,
+    "transform": 12749576744119699289,
+    "difficulty": 4949293919456165403
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_bar_000018.png",
+  "metadata_path": "metadata\\v2_612831_bar_000018.json",
+  "content_fingerprint": "f13e97d154d02cd30f7d869f57077a44d1551a39597c4578fa13aff3a6367491",
+  "image_sha256": "a85e20d29279bc6b20c0fd2a0e011f9051e7d9d6d300d599db9718ce92becaba"
+}

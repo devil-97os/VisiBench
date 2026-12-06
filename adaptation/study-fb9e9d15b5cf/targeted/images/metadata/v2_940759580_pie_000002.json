@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_940759580_pie_000002",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "South",
+    "Central",
+    "Airport",
+    "Harbor",
+    "Uptown"
+  ],
+  "series": {
+    "Online": [
+      205,
+      225,
+      45,
+      140,
+      155,
+      70
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      205,
+      225,
+      45,
+      140,
+      155,
+      70
+    ]
+  },
+  "display_values": {
+    "Online": [
+      205,
+      225,
+      45,
+      140,
+      155,
+      70
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 90,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5039929931802729456,
+    "data": 3664997942582915071,
+    "style": 941134118823364384,
+    "layout": 7500828158723039164,
+    "transform": 9365733972205397908,
+    "difficulty": 11635603971207983999
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    24.0,
+    27.0,
+    5.0,
+    17.0,
+    18.0,
+    8.0
+  ],
+  "image_path": "images\\v2_940759580_pie_000002.png",
+  "metadata_path": "metadata\\v2_940759580_pie_000002.json",
+  "content_fingerprint": "2bab05bd052c9867f9f65e365f5626e645d50b688b3d76e00e32d711b1f4ccd2",
+  "image_sha256": "86a055308387244c3ff907199fe540b3c0c8ae0a7a19cb6fb32bf0813b44c66d"
+}

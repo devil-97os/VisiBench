@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_548101_line_000027",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Cardiology",
+    "Nutrition",
+    "Dermatology",
+    "Eye care",
+    "Orthopedics",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      150,
+      230,
+      130,
+      105,
+      230,
+      190,
+      90
+    ],
+    "Afternoon": [
+      230,
+      205,
+      95,
+      140,
+      240,
+      150,
+      90
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      150,
+      230,
+      130,
+      105,
+      230,
+      190,
+      90
+    ],
+    "Afternoon": [
+      230,
+      205,
+      95,
+      140,
+      240,
+      150,
+      90
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      150,
+      230,
+      130,
+      105,
+      230,
+      190,
+      90
+    ],
+    "Afternoon": [
+      230,
+      205,
+      95,
+      140,
+      240,
+      150,
+      90
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 13967821957111263096,
+    "data": 5866654506547201409,
+    "style": 18083678898873507975,
+    "layout": 9792483320980136492,
+    "transform": 17701491107783391806,
+    "difficulty": 6067322984367570870
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_548101_line_000027.png",
+  "metadata_path": "metadata\\v2_548101_line_000027.json",
+  "content_fingerprint": "45e872a3bc08085029ec323485141da2f894307ff80f231c9513bb31c89e8e90",
+  "image_sha256": "12fe07f663e607c37d283c34635c3424efa035746a1074deaef88b6035fe2067"
+}

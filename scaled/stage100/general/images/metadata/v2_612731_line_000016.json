@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612731_line_000016",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Science",
+    "History",
+    "English",
+    "Geography",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      85,
+      65,
+      85,
+      70,
+      65,
+      49
+    ],
+    "Class B": [
+      75,
+      65,
+      75,
+      85,
+      75,
+      70
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      85,
+      65,
+      85,
+      70,
+      65,
+      49
+    ],
+    "Class B": [
+      75,
+      65,
+      75,
+      85,
+      75,
+      70
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      85,
+      65,
+      85,
+      70,
+      65,
+      49
+    ],
+    "Class B": [
+      75,
+      65,
+      75,
+      85,
+      75,
+      70
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4434212240553942673,
+    "data": 16538380895571858877,
+    "style": 6590905456479054848,
+    "layout": 6980742236694327797,
+    "transform": 7621981869153477497,
+    "difficulty": 5277817199377177024
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_line_000016.png",
+  "metadata_path": "metadata\\v2_612731_line_000016.json",
+  "content_fingerprint": "4c5913d0fa437dfceedc3a7b41cb8d6bccaf0bf354f3d6cf6347661942d6ca08",
+  "image_sha256": "4221f91f8cbe7c942b1e2a73f7d7733aaa4bb5af974f94a8ef10da4ca31f6ee8"
+}

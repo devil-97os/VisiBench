@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_613031_pie_000211",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Home": [
+      8440,
+      7345,
+      7365,
+      3595
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      8440,
+      7345,
+      7365,
+      3595
+    ]
+  },
+  "display_values": {
+    "Home": [
+      8440,
+      7345,
+      7365,
+      3595
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 296,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3765015536798188357,
+    "data": 325292140203269108,
+    "style": 14258661668051554267,
+    "layout": 12446286845599056688,
+    "transform": 14014607852363416894,
+    "difficulty": 9787925558674120153
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    32.0,
+    27.0,
+    28.0,
+    13.0
+  ],
+  "image_path": "images\\v2_613031_pie_000211.png",
+  "metadata_path": "metadata\\v2_613031_pie_000211.json",
+  "content_fingerprint": "d1b117920ce9423cafef2ee305102e8179a1b73ed207ff7e25712c1d4369c962",
+  "image_sha256": "3618744965881da61009ca22f36f405805a8dc68da538fb1bfc065d546fb1ba3"
+}

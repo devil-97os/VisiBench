@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_547901_pie_000032",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Jun",
+    "Aug",
+    "Sep",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      295,
+      335,
+      95,
+      190,
+      375
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      295,
+      335,
+      95,
+      190,
+      375
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      295,
+      335,
+      95,
+      190,
+      375
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 150,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 16078985410662920196,
+    "data": 4224767236755770412,
+    "style": 5058466557228887379,
+    "layout": 4027951596318246472,
+    "transform": 378857050599732893,
+    "difficulty": 5703632066489545195
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    23.0,
+    26.0,
+    7.0,
+    15.0,
+    29.0
+  ],
+  "image_path": "images\\v2_547901_pie_000032.png",
+  "metadata_path": "metadata\\v2_547901_pie_000032.json",
+  "content_fingerprint": "7152e4c6c9cec46a364430d444bc00c0c983eb35a92cce113673cc7824cd08df",
+  "image_sha256": "d3374b1da4aee645e6333e95c4d846b4462d44242856bd00826b0623c28b85f0"
+}

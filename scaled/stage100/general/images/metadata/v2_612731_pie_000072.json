@@ -1,0 +1,93 @@
+{
+  "sample_id": "v2_612731_pie_000072",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Tue",
+    "Wed",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      7850,
+      3300,
+      3190
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      7850,
+      3300,
+      3190
+    ]
+  },
+  "display_values": {
+    "Home": [
+      7850,
+      3300,
+      3190
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 233,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14357705141176475328,
+    "data": 9900752166342148435,
+    "style": 10639073346911697064,
+    "layout": 8836842334711476138,
+    "transform": 17401233878172491277,
+    "difficulty": 309398643157259617
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    55.0,
+    23.0,
+    22.0
+  ],
+  "image_path": "images\\v2_612731_pie_000072.png",
+  "metadata_path": "metadata\\v2_612731_pie_000072.json",
+  "content_fingerprint": "1b7f5ae45434afa42f29ee6b1bd15ef731694083ce87f1697c0f7d94af99666f",
+  "image_sha256": "f3e65fe3502ae72a289f2471332a0965254d331477f757be360d923e35c140ed"
+}

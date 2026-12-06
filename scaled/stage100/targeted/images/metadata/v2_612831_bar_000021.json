@@ -1,0 +1,144 @@
+{
+  "sample_id": "v2_612831_bar_000021",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "English",
+    "Art",
+    "Geography",
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      75,
+      50,
+      60,
+      75,
+      45,
+      60,
+      50,
+      90,
+      43
+    ],
+    "Class B": [
+      70,
+      100,
+      75,
+      60,
+      49,
+      100,
+      55,
+      70,
+      55
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      75,
+      50,
+      60,
+      75,
+      45,
+      60,
+      50,
+      90,
+      43
+    ],
+    "Class B": [
+      70,
+      100,
+      75,
+      60,
+      49,
+      100,
+      55,
+      70,
+      55
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      75,
+      50,
+      60,
+      75,
+      45,
+      60,
+      50,
+      90,
+      43
+    ],
+    "Class B": [
+      70,
+      100,
+      75,
+      60,
+      49,
+      100,
+      55,
+      70,
+      55
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4304683811071641093,
+    "data": 15611631794813318649,
+    "style": 1593595796187514505,
+    "layout": 7149870962450690966,
+    "transform": 11477286939676752730,
+    "difficulty": 6994698341252563705
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_bar_000021.png",
+  "metadata_path": "metadata\\v2_612831_bar_000021.json",
+  "content_fingerprint": "84c3028feb3bf7ad3c89fab2347274230176f22ab75b21120b20268876879f36",
+  "image_sha256": "40ba2e88b503f01e27fcd4d995d51966aae14e48b5b52d1a2b841c2cd8a70524"
+}

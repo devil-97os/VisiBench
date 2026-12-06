@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_940759780_table_000030",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Physics",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      50,
+      95,
+      75,
+      38
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      50,
+      95,
+      75,
+      38
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      50,
+      95,
+      75,
+      38
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5740657514797161180,
+    "data": 15391169878281885850,
+    "style": 11089024655483051086,
+    "layout": 6937193415995615497,
+    "transform": 15506900759853590403,
+    "difficulty": 14273102657955339551
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759780_table_000030.png",
+  "metadata_path": "metadata\\v2_940759780_table_000030.json",
+  "content_fingerprint": "93dd607a6a84b0b6994231497359950b898489c98c3a36acefd1926cddabf160",
+  "image_sha256": "41f38fcf458dda19c2f604fd88bcad42437a2e04eaeaaed37a6543edd8510d77"
+}

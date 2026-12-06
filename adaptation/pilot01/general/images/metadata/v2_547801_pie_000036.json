@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_547801_pie_000036",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Team Red": [
+      60,
+      22,
+      50,
+      60,
+      19,
+      9,
+      47
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      60,
+      22,
+      50,
+      60,
+      19,
+      9,
+      47
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      60,
+      22,
+      50,
+      60,
+      19,
+      9,
+      47
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 288,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 9011436644911996721,
+    "data": 12114641387615035202,
+    "style": 12785897975246968758,
+    "layout": 17269776391154204914,
+    "transform": 432972218189420029,
+    "difficulty": 965854861291030054
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    22.0,
+    8.0,
+    19.0,
+    22.0,
+    7.0,
+    3.0,
+    18.0
+  ],
+  "image_path": "images\\v2_547801_pie_000036.png",
+  "metadata_path": "metadata\\v2_547801_pie_000036.json",
+  "content_fingerprint": "82d3d2bc90ce67b63231c34d0da7459e18d60aeb215b098a82383d3aa84cdead",
+  "image_sha256": "306950edda2addca05c62fd0afa93c06098d64630c61e0e54dd7b79da493c3bc"
+}

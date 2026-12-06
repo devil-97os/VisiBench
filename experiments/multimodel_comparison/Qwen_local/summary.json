@@ -1,0 +1,745 @@
+{
+  "model": "Qwen local",
+  "config": {
+    "dataset_path": "F:\\AI\\testing\\questions",
+    "dataset_manifest_sha256": "e1cffb7dd0b67afcc6f37b313f0ad24c5aab3ec7f7365a8df6fe9fb8b65e04a1",
+    "dataset_fingerprint": "82da0f47d69cf95028a126df9292da554ad5f83c078ac55e73c307c53409d4a6",
+    "panel": [
+      {
+        "sample_id": "diagnostic_pie_000048_q01",
+        "image_id": "pie_000048",
+        "image_sha256": "bdbcb32a2739808de2c9947c2396ea8f5ec9b89b7633eed873e78efc974ac851",
+        "question": "For Building A, which is larger, May or November?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000185_q01",
+        "image_id": "bar_000185",
+        "image_sha256": "9f098c5ab3b75c5f5a0fa7bd30005bad9e947e3d28f337e8d444423b24eec7e2",
+        "question": "For Inland, express Wed as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_table_000063_q03",
+        "image_id": "table_000063",
+        "image_sha256": "a53b1bbbdd14347ea514e979ae43f7ac40335817257aecd240ee26a00681b9dd",
+        "question": "What is Fri plus Sat in Bus?"
+      },
+      {
+        "sample_id": "diagnostic_line_000167_q03",
+        "image_id": "line_000167",
+        "image_sha256": "d6203a270b3d23c47687d600918c7355957c4dedea09c00f3347328fb4525bdd",
+        "question": "For Adults, what is the displayed value at Northgate?"
+      },
+      {
+        "sample_id": "diagnostic_line_000198_q01",
+        "image_id": "line_000198",
+        "image_sha256": "c4f8ee025d9d19d039b059dd9744b80a7c17447bc43427e93cd79ee74b1eea7f",
+        "question": "How does Catalog behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."
+      },
+      {
+        "sample_id": "diagnostic_bar_000018_q01",
+        "image_id": "bar_000018",
+        "image_sha256": "5933e52aa17c3e0a2e7dbf6f048dec54977753efee4256e05d5083744d2af2ad",
+        "question": "In Devices, subtract the combined value of Aug and Oct from the combined value of Apr and May."
+      },
+      {
+        "sample_id": "diagnostic_table_000110_q03",
+        "image_id": "table_000110",
+        "image_sha256": "a9775cf3b4f190d8b169e6da9232c0187d4747d797d1e89ce6f325628b8c3ad9",
+        "question": "What percentage of the displayed total for Rail comes from Sat? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000141_q02",
+        "image_id": "pie_000141",
+        "image_sha256": "f484e4bb6ab3bb1d4be325688d849030e1718bcaf592f0b1397dfc155e134b14",
+        "question": "Which category has the highest value in Home?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000194_q01",
+        "image_id": "bar_000194",
+        "image_sha256": "a3bc17a8a8fe0eef9bf161262b09e2d463cff72389be698c4eba4ab77b258448",
+        "question": "What value is shown for Aug in Platform?"
+      },
+      {
+        "sample_id": "diagnostic_line_000038_q02",
+        "image_id": "line_000038",
+        "image_sha256": "f41274120aaf24ab8940a8e61a1d5c9e6e0e1223d2e142f8625268d65e6cec4c",
+        "question": "How far apart are the Warehouse East values for Monitors and Speakers, in units?"
+      },
+      {
+        "sample_id": "diagnostic_table_000170_q03",
+        "image_id": "table_000170",
+        "image_sha256": "1960cea16f15df999627c50b06067f83694a72321d362fb6c5f1c7f41f3a6bfb",
+        "question": "After adding the displayed series within each category, which category has the largest total?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000046_q03",
+        "image_id": "pie_000046",
+        "image_sha256": "58ab1ccf5b7843d0b74b58d9faea4496fcafbdd0d72f0516641d604b85be3b4c",
+        "question": "Which has the greater value in Warehouse East: Laptops or Speakers?"
+      },
+      {
+        "sample_id": "diagnostic_line_000007_q01",
+        "image_id": "line_000007",
+        "image_sha256": "c7ebe26b8555aa9054c8c4aa223efeb73dad417b8e038c4f2abda62f64307b43",
+        "question": "Identify the start and end labels of the largest upward step in Online, in that order."
+      },
+      {
+        "sample_id": "diagnostic_table_000191_q01",
+        "image_id": "table_000191",
+        "image_sha256": "55e2643fc9d3f75bfba0adb4ea33745f38276c6d34856e4bcef0048f3a5ec291",
+        "question": "What value is shown for Central in Online?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000151_q01",
+        "image_id": "bar_000151",
+        "image_sha256": "9032f1c4facf46eb6caa7b55ba06de2302ffe2ebbbe5ada1a70950b81c7d4a6e",
+        "question": "For Online, what percentage of the displayed total is contributed by Airport and Uptown together? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000122_q01",
+        "image_id": "pie_000122",
+        "image_sha256": "8083f66347c4cf2d7ffe24889fe4c52c1306546a653ee082557f0709bda30216",
+        "question": "What is the absolute gap in percentage points between the labels for Nutrition and Eye care?"
+      },
+      {
+        "sample_id": "diagnostic_table_000168_q01",
+        "image_id": "table_000168",
+        "image_sha256": "9e09a3c2ecb61b2a900e0270fd402ba90e724a68022f5e29d97576f56dab6d89",
+        "question": "Sum the displayed columns in each row. What is the absolute difference between the totals for Jun and Jul?"
+      },
+      {
+        "sample_id": "diagnostic_line_000146_q02",
+        "image_id": "line_000146",
+        "image_sha256": "31146db772964f9e51947a0b640e2d6e537ade929135212f0322adf3f1eeb441",
+        "question": "How does Site A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."
+      },
+      {
+        "sample_id": "diagnostic_bar_000158_q01",
+        "image_id": "bar_000158",
+        "image_sha256": "f7192784eb9477a8848395ccbfb6cba26d18f2eae23273cc14c2d27d50c3b44c",
+        "question": "In Children, is Northgate greater than Fairview?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000145_q02",
+        "image_id": "pie_000145",
+        "image_sha256": "22ed66892be5e83a2f7a8f34bdce1b8b47e973e65376dea44a2b2dca7766f00e",
+        "question": "Read the displayed percentage for Week 9."
+      },
+      {
+        "sample_id": "diagnostic_table_000102_q02",
+        "image_id": "table_000102",
+        "image_sha256": "da5a496104c3cfe0d264132130189d28dff89e856d1ab4178c72bcba366492f6",
+        "question": "What is the signed percentage change in Payroll from Oct to Nov? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_bar_000106_q01",
+        "image_id": "bar_000106",
+        "image_sha256": "a74e979a7e9a1fa6816219948ffd6de6f6e24a26b53355a1bd37547a2637afcd",
+        "question": "For Mobile, what is the combined value of Week 3 and Week 8?"
+      },
+      {
+        "sample_id": "diagnostic_line_000097_q01",
+        "image_id": "line_000097",
+        "image_sha256": "beb58da3728ecd50893ae927d75ea1259f98057d8f402a1ca1e62d0aa0e942a8",
+        "question": "For Home, what percentage of the displayed total is contributed by Wed and Sat together? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000092_q02",
+        "image_id": "pie_000092",
+        "image_sha256": "572fefa65e1425aee5ee361e70a44903dc2912016721b8608fdc1c5079d14641",
+        "question": "Which has the greater value in Home: Thu or Fri?"
+      },
+      {
+        "sample_id": "diagnostic_line_000044_q01",
+        "image_id": "line_000044",
+        "image_sha256": "d0caeac23598f3602d0cdb270af36d58189a05a428b33599b64442d871243991",
+        "question": "How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."
+      },
+      {
+        "sample_id": "diagnostic_table_000174_q03",
+        "image_id": "table_000174",
+        "image_sha256": "d63a77304bcf0a623eeac2db687251be1a2f27d452ac262f2414c5bb5330e3fa",
+        "question": "What value is shown for Eye care in Morning?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000082_q03",
+        "image_id": "bar_000082",
+        "image_sha256": "6b0501ccdd79f04e1393ef865be1ea9c8ee6a281f019d52a4cbe85a6de8f69ac",
+        "question": "For Class A, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000052_q03",
+        "image_id": "pie_000052",
+        "image_sha256": "eadebd11def67c3b93ed88f8907d898229c93c4c97c1ad0f56769590cfc0c6da",
+        "question": "What is the absolute gap in percentage points between the labels for April and July?"
+      },
+      {
+        "sample_id": "diagnostic_table_000171_q02",
+        "image_id": "table_000171",
+        "image_sha256": "9c184bc432f20cbc1d34d939bd4f7bcea83800de348164b9d8865f8348ab0522",
+        "question": "How far apart are the totals for Feb and Jun after adding each row's numeric cells?"
+      },
+      {
+        "sample_id": "diagnostic_line_000041_q02",
+        "image_id": "line_000041",
+        "image_sha256": "9430c16b4725827262b2aec6e04dfc3010bb50da2e6b582fd9f14fde87fc0503",
+        "question": "Identify the two ends of the largest downward step in In-store, from left to right."
+      },
+      {
+        "sample_id": "diagnostic_bar_000140_q01",
+        "image_id": "bar_000140",
+        "image_sha256": "4d32da4a451f6a326342bd628bfd253046307bf76172d85d7781ec31abcdadd8",
+        "question": "Does Oakridge have a higher value than Central in Adults?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000017_q02",
+        "image_id": "pie_000017",
+        "image_sha256": "c3b2f1f1137bafa4f6a06642f936fe4da4369cbd4a41f1492b23dc1d888db062",
+        "question": "Read the displayed percentage for Laptops."
+      },
+      {
+        "sample_id": "diagnostic_table_000051_q01",
+        "image_id": "table_000051",
+        "image_sha256": "5da5c63a53f8737b2ec4d3b33183dfd074e294a1cad293c44ad6cb2386412435",
+        "question": "In Building A, subtract the combined value of April and June from the combined value of February and March."
+      },
+      {
+        "sample_id": "diagnostic_line_000004_q01",
+        "image_id": "line_000004",
+        "image_sha256": "a0dfb168fa1563b9bf9cc6bd85ae2f61caa5fb1e476c37b5298d9f256da170f0",
+        "question": "How far apart are the Warehouse East values for Docks and Speakers, in units?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000114_q02",
+        "image_id": "bar_000114",
+        "image_sha256": "5b1ab1629f726fd129f1d7593454408e4e086d0eb37f348df8707b532262a6aa",
+        "question": "For Coastal, what is Tue's value divided by Wed's value? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000173_q01",
+        "image_id": "pie_000173",
+        "image_sha256": "11b5e7ac7ab508bf3e260da85a6c87bb167403353794effbefcd9e066f115883",
+        "question": "For Platform, which is larger, Feb or Nov?"
+      },
+      {
+        "sample_id": "diagnostic_line_000067_q03",
+        "image_id": "line_000067",
+        "image_sha256": "78cbf93400631434ee6f3f592e0a0644cc2ead35f3d8077caa71d123ebf538bc",
+        "question": "How does Morning behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."
+      },
+      {
+        "sample_id": "diagnostic_table_000057_q03",
+        "image_id": "table_000057",
+        "image_sha256": "520270915cc83085f6512ed69b4357a19b87ac12882c73975f4a9660ba030443",
+        "question": "For Platform, what is the displayed value at Apr?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000103_q03",
+        "image_id": "bar_000103",
+        "image_sha256": "6bb1d9e09e00f30868c60d03a3cde9959e8dc83dd75be6f028f0c11b66651541",
+        "question": "For Online, what is (Central + Airport) minus (Harbor + Market)?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000150_q02",
+        "image_id": "pie_000150",
+        "image_sha256": "25e8000057331f584b5a2feae034c7d9dfc7976cdf3ad7b27f6aa52012a54cf6",
+        "question": "What is the absolute gap in percentage points between the labels for Week 1 and Week 7?"
+      },
+      {
+        "sample_id": "diagnostic_table_000159_q03",
+        "image_id": "table_000159",
+        "image_sha256": "49e7ee89b85fd2574a09e1c9af4fba2428e043cb55f0e6cd375af063e3d48e80",
+        "question": "How far apart are the totals for Pasta and Stew after adding each row's numeric cells?"
+      },
+      {
+        "sample_id": "diagnostic_line_000005_q01",
+        "image_id": "line_000005",
+        "image_sha256": "3dd78b43da28b4c9ca19789def9f04056919dca9cbc75482d655d7b07f1e0c0e",
+        "question": "Between which adjacent categories does Class A rise the most? Give the two labels in left-to-right order."
+      },
+      {
+        "sample_id": "diagnostic_bar_000131_q01",
+        "image_id": "bar_000131",
+        "image_sha256": "74978f45f4448abd4fa51836eb0cf3dd4e5c545c61e695cbad44fe2a177e79b1",
+        "question": "What value is shown for Computing in Class A?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000001_q01",
+        "image_id": "pie_000001",
+        "image_sha256": "2d79676535f9ae14e934144c2e5b71f93445c101df9d61535670a2695a19511d",
+        "question": "Which has the greater value in Online: North or West?"
+      },
+      {
+        "sample_id": "diagnostic_table_000003_q02",
+        "image_id": "table_000003",
+        "image_sha256": "ded7f6c050663dd3840c962d99245dbfe866af1c15a40a96447b8b71ef345876",
+        "question": "Add Mon and Wed in Coastal. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_line_000115_q03",
+        "image_id": "line_000115",
+        "image_sha256": "68024f8265b753018e469bfd029c4d45a896918e50a823e875d85117d323ba9b",
+        "question": "For Inland, express Tue as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_bar_000148_q02",
+        "image_id": "bar_000148",
+        "image_sha256": "3e380a27a23dddd2343915308a322f3b390ea8c146f45875bfabe9e063c05f77",
+        "question": "What is Wheat plus Soy in Farm A?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000118_q01",
+        "image_id": "pie_000118",
+        "image_sha256": "880a4dcd78f891cea39d43bc4736cd92568d885de7943c1c4e2bf1b80efe920d",
+        "question": "Which has the greater value in Building A: April or October?"
+      },
+      {
+        "sample_id": "diagnostic_line_000189_q01",
+        "image_id": "line_000189",
+        "image_sha256": "14e09e57e259e01a62502066a5b03f819646b5ccd5b2938a3f939709eb04cf94",
+        "question": "Moving left to right, how many adjacent steps in Dinner go down?"
+      },
+      {
+        "sample_id": "diagnostic_table_000125_q02",
+        "image_id": "table_000125",
+        "image_sha256": "bd8ed46414644835a055df54857184525cc887aaba65b054da3ea210a4723ec0",
+        "question": "For Building A, what percentage of the displayed total is contributed by April and May together? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_bar_000064_q02",
+        "image_id": "bar_000064",
+        "image_sha256": "3f89eb6043e900ad8adce0abefde16ed1fe9a967d498e53d88132dd6d614bbf5",
+        "question": "What value is shown for Thu in Catalog?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000066_q01",
+        "image_id": "pie_000066",
+        "image_sha256": "2f836d8fcd193d64efc69dd07b7fb8347c47b1f13f43b1414943c2b05951c37e",
+        "question": "Using the printed percentages, how many percentage points separate Airport and Harbor?"
+      },
+      {
+        "sample_id": "diagnostic_table_000071_q01",
+        "image_id": "table_000071",
+        "image_sha256": "5410396e6c4c191029d95bdb16ab4ceb938f86ed15aea80450812fe59844a0af",
+        "question": "How far apart are the totals for Line C and Line F after adding each row's numeric cells?"
+      },
+      {
+        "sample_id": "diagnostic_line_000180_q02",
+        "image_id": "line_000180",
+        "image_sha256": "0bee86708bea4f1a5d611dd8f3d1c1f6623f14273b779314d6521cc97b5dc82b",
+        "question": "Identify the two ends of the largest downward step in Class B, from left to right."
+      },
+      {
+        "sample_id": "diagnostic_bar_000008_q02",
+        "image_id": "bar_000008",
+        "image_sha256": "5e797a1b50721de050f295172afa2fee6e471e3c21e4800d7c79a62ff3b55607",
+        "question": "Does Week 5 have a higher value than Week 1 in Mobile?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000188_q01",
+        "image_id": "pie_000188",
+        "image_sha256": "50595a531048a38a508748842f434cd8a3d09db31c604d32527648cf66969d05",
+        "question": "Read the displayed percentage for Tue."
+      },
+      {
+        "sample_id": "diagnostic_line_000062_q02",
+        "image_id": "line_000062",
+        "image_sha256": "b0d9dedc7655a001db8b2cbcd2d1b33221f1f5f73f8fb40daa1eb65a1fe10fbe",
+        "question": "In Devices, subtract the combined value of Aug and Nov from the combined value of Jun and Jul."
+      },
+      {
+        "sample_id": "diagnostic_table_000083_q01",
+        "image_id": "table_000083",
+        "image_sha256": "9d5f0f80cd1906e21696d4760542346a3abde97f7436d339bd762e5f6b3f062d",
+        "question": "What is Jun plus Aug in Operations?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000034_q01",
+        "image_id": "bar_000034",
+        "image_sha256": "0c972cd0dab63bc1e31ec35181b7d04ef3edbef7ffff8978a3f9cdb0b09229eb",
+        "question": "What percentage of the displayed total for In-store comes from Midtown? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000088_q01",
+        "image_id": "pie_000088",
+        "image_sha256": "5152b2df54c0fb3b0776dc042ffa287188bd24100f500e75dbca6990a92cf43a",
+        "question": "Which has the greater value in Farm A: Wheat or Canola?"
+      },
+      {
+        "sample_id": "diagnostic_line_000074_q02",
+        "image_id": "line_000074",
+        "image_sha256": "c6bb0f43828745c931574c65b0a0189a1f53a4db5dab7d471be1b68ffc23fccd",
+        "question": "Between which adjacent categories does Building B rise the most? Give the two labels in left-to-right order."
+      },
+      {
+        "sample_id": "diagnostic_table_000187_q02",
+        "image_id": "table_000187",
+        "image_sha256": "0ea85b63283855c31460823c18edd22000d7d8a5538ccb3559364202d8dd8255",
+        "question": "What value is shown for Mar in Payroll?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000117_q01",
+        "image_id": "bar_000117",
+        "image_sha256": "e1ad9fd9b519357d455981fb2e4703127a9fef6bbb3305b331d57c4487fdd3f9",
+        "question": "For Class B, what is (History + Art) minus (Chemistry + Biology)?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000193_q01",
+        "image_id": "pie_000193",
+        "image_sha256": "f08e1edb7b1bd51109215238530b57c197abece2690d8e770ce3c37aea902782",
+        "question": "Using the printed percentages, how many percentage points separate Apr and Aug?"
+      },
+      {
+        "sample_id": "diagnostic_table_000075_q03",
+        "image_id": "table_000075",
+        "image_sha256": "133c9a18c6be94d6d002f208690e402ecc1b576b5950fc3206d25cb8eefbee56",
+        "question": "Add the displayed values across all categories for Building A."
+      },
+      {
+        "sample_id": "diagnostic_line_000055_q02",
+        "image_id": "line_000055",
+        "image_sha256": "30dc1dcd57ba26b3c4c972cafb928cbc108f735938e10f4fb8ee64c16c0da7a1",
+        "question": "Identify the two ends of the largest downward step in Class A, from left to right."
+      },
+      {
+        "sample_id": "diagnostic_bar_000010_q02",
+        "image_id": "bar_000010",
+        "image_sha256": "459dc0371591c57396006a7cbc5fa46d1e626b05e2de71344606349bb2229ddd",
+        "question": "At Week 7, which series has the highest value?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000192_q01",
+        "image_id": "pie_000192",
+        "image_sha256": "8a43a652de7b010e3c56c965f191ebf9b0f48499ff41d85757cadf755bdc7979",
+        "question": "What percentage is printed for Noodles?"
+      },
+      {
+        "sample_id": "diagnostic_line_000013_q02",
+        "image_id": "line_000013",
+        "image_sha256": "d8b5994052387908252e5a84d12d36a4d7ba84c70181f85f8660ad609b27c710",
+        "question": "From the leftmost to the rightmost point, which series has the largest net increase?"
+      },
+      {
+        "sample_id": "diagnostic_table_000129_q03",
+        "image_id": "table_000129",
+        "image_sha256": "fa2d32d6b58cabd073265eb049f55afc7730a0f6d2470d6c3f78da70fb892438",
+        "question": "For Inland, express Thu as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_bar_000124_q01",
+        "image_id": "bar_000124",
+        "image_sha256": "0a79d995faa4f927e898b7d991bd48f7afdb378ce3e8143ced0b5b21c6fb6786",
+        "question": "Across the displayed categories, what is the average value in Lunch? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000104_q03",
+        "image_id": "pie_000104",
+        "image_sha256": "bb8db6a51d0cbd9a41c433b70fc37f3d53f55a3d85a02208b3de6e72da08b39d",
+        "question": "Which has the greater value in Building A: June or December?"
+      },
+      {
+        "sample_id": "diagnostic_line_000009_q01",
+        "image_id": "line_000009",
+        "image_sha256": "589f5ca95d1e21d39dcb649fdec1ea02a14eb51377fb30f6be602f831614a74c",
+        "question": "Classify the successive steps of Platform. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."
+      },
+      {
+        "sample_id": "diagnostic_table_000100_q01",
+        "image_id": "table_000100",
+        "image_sha256": "d93e7368c1ae1a40a7f9a73cfa94d6aea58d5a001e93b0fe5941df28407e9351",
+        "question": "Add History and Computing in Class A. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000126_q01",
+        "image_id": "pie_000126",
+        "image_sha256": "95af3b0a4fb3a80ae9e466ff9c54fdf32df33edf7ecebc806ab38f7dd1d357c5",
+        "question": "What percentage is printed for Market?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000190_q02",
+        "image_id": "bar_000190",
+        "image_sha256": "ebf2a45d2f31d7e0aa0950deb215007c612d5097f22a8bb2fbda61c8f9ec8a7c",
+        "question": "Does Line A have a higher value than Line E in Shift 2?"
+      },
+      {
+        "sample_id": "diagnostic_line_000152_q03",
+        "image_id": "line_000152",
+        "image_sha256": "8e01db9689136d51bd89538814c0b5c812a492b15a99cdb934c3431842eb37b6",
+        "question": "What percentage of the displayed total for Bus comes from Tue? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_table_000019_q01",
+        "image_id": "table_000019",
+        "image_sha256": "3bab0163ae5601165b253b7feeb8e3e9011a6f5495321a51abafba8853706aea",
+        "question": "In Platform, what is the absolute difference between Apr and Oct?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000163_q02",
+        "image_id": "pie_000163",
+        "image_sha256": "c4e0a1b4564b025c4292e69e3107d89ca7f9c6824a15ffaa85400ecfa0d4c83f",
+        "question": "Read the displayed percentage for Tacos."
+      },
+      {
+        "sample_id": "diagnostic_bar_000153_q01",
+        "image_id": "bar_000153",
+        "image_sha256": "4c7f46e0c8b0fe527b2e128a354139159d4d8cd60474ade3017661f2866b2044",
+        "question": "Which category has the tallest complete stack?"
+      },
+      {
+        "sample_id": "diagnostic_line_000012_q02",
+        "image_id": "line_000012",
+        "image_sha256": "b93c7375375d6ef41f5fd63d38e80adeb060dd29e268fa90d24b03b6d0c8d810",
+        "question": "Identify the two ends of the largest downward step in Building A, from left to right."
+      },
+      {
+        "sample_id": "diagnostic_table_000011_q02",
+        "image_id": "table_000011",
+        "image_sha256": "7d22d5222848cf25ceab150fb08d1c6069e7abf84915803c317c0c713afea009",
+        "question": "In Class B, subtract the combined value of Chemistry and Biology from the combined value of Art and Geography."
+      },
+      {
+        "sample_id": "diagnostic_pie_000165_q02",
+        "image_id": "pie_000165",
+        "image_sha256": "5c15448804aa4c0462a639b2327d3be552608a49a260f29017402b32fcf319a9",
+        "question": "What is the absolute gap in percentage points between the labels for Feb and Apr?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000078_q01",
+        "image_id": "bar_000078",
+        "image_sha256": "9ed35f76027397bf15919320732d307e3919b388f52f7404702be76e8828b7ab",
+        "question": "Does Stew have a higher value than Noodles in Lunch?"
+      },
+      {
+        "sample_id": "diagnostic_line_000134_q01",
+        "image_id": "line_000134",
+        "image_sha256": "4a770b263e16531934d595c81e822e042fb9fe2c6d44076515e790f8bf4e1fea",
+        "question": "What is the arithmetic mean of the displayed values in Shift 1? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_table_000029_q02",
+        "image_id": "table_000029",
+        "image_sha256": "0ad8372007e786219ad599af1e0466493b309054034a0808159a56448b13f9d7",
+        "question": "For Adults, what percentage of the displayed total is contributed by Brookfield and Fairview together? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000091_q01",
+        "image_id": "pie_000091",
+        "image_sha256": "86ad66f71f7933e013af7af68222a97be725b77ec95a630ed83194b0beb11973",
+        "question": "What percentage is printed for Physics?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000087_q02",
+        "image_id": "bar_000087",
+        "image_sha256": "22cdc0484efec886495947c3c7cdb7a8bba83a98ba6565a927630c77a614d826",
+        "question": "Which has the greater value in Afternoon: Primary care or Dental?"
+      },
+      {
+        "sample_id": "diagnostic_line_000136_q02",
+        "image_id": "line_000136",
+        "image_sha256": "78f4c5182329a8b4f84e375a294d8dc236fe8a9ff3d085f99d7c8802afc9564c",
+        "question": "Between which adjacent categories does Operations rise the most? Give the two labels in left-to-right order."
+      },
+      {
+        "sample_id": "diagnostic_table_000101_q01",
+        "image_id": "table_000101",
+        "image_sha256": "899746ac328864a3927737e242400314d67837dc0dd2df8fa290cf7019313648",
+        "question": "What percentage of the displayed total for Shift 1 comes from Line I? Round to two decimal places, with exact halves rounded away from zero."
+      },
+      {
+        "sample_id": "diagnostic_pie_000108_q02",
+        "image_id": "pie_000108",
+        "image_sha256": "f490f9dda477d42f81185ee9dc6a8e82997a222010c52197306d6b9b8b748530",
+        "question": "Read the displayed percentage for Tue."
+      },
+      {
+        "sample_id": "diagnostic_bar_000037_q01",
+        "image_id": "bar_000037",
+        "image_sha256": "dcc3d937877f6d879e0359b9ffa67dea420a381e5b0b006dafe8e8827eb1cd1f",
+        "question": "For Class B, which is larger, Math or Geography?"
+      },
+      {
+        "sample_id": "diagnostic_line_000025_q02",
+        "image_id": "line_000025",
+        "image_sha256": "22e7908596c3d410d6c583f02d6f4e70503db0fb7b00ada456b4f269bf9c893c",
+        "question": "Classify the successive steps of Building A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."
+      },
+      {
+        "sample_id": "diagnostic_table_000178_q03",
+        "image_id": "table_000178",
+        "image_sha256": "55936f03f22622f61e17de5e9bb76327eebe4c3b57cb77934625bc56e2012fc1",
+        "question": "How far apart are the Warehouse East values for Headsets and Printers, in units?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000015_q02",
+        "image_id": "pie_000015",
+        "image_sha256": "b89b881ca72cae79a6e001c36ca12d5c33c2921e88268cce141d693fa1991169",
+        "question": "What is the absolute gap in percentage points between the labels for Wed and Sun?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000156_q02",
+        "image_id": "bar_000156",
+        "image_sha256": "47d43ccedc2693ef31b2c110bc1d4cd1eada2cc1ccb947345dd18e195eb2830f",
+        "question": "Does Thu have a higher value than Fri in Coastal?"
+      },
+      {
+        "sample_id": "diagnostic_line_000084_q01",
+        "image_id": "line_000084",
+        "image_sha256": "ae90507db7fe31a8c0306e1233bd7a815dbbb437deff559edcc65b8dfa40d6e0",
+        "question": "Compare each series' final value minus its initial value. Which has the greatest positive change?"
+      },
+      {
+        "sample_id": "diagnostic_table_000021_q02",
+        "image_id": "table_000021",
+        "image_sha256": "2594dd21cc88f7dd81588acda546641fa29ce6d10c4530de07142bba24148d25",
+        "question": "What is Thu plus Sun in Catalog?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000031_q02",
+        "image_id": "pie_000031",
+        "image_sha256": "62b9404a8331cee607b83398b71510259f83e5d4ff978dd223aeff27ac760e15",
+        "question": "What percentage is printed for Routers?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000195_q02",
+        "image_id": "bar_000195",
+        "image_sha256": "25b963a19af49180564ee242da4c9c825711432bb3d1a52e6a9350f4cb50ae82",
+        "question": "At Week 6, which series has the highest value?"
+      }
+    ],
+    "selection": {
+      "dataset": "F:\\AI\\testing\\questions",
+      "model": "ollama-qwen3-vl-4b",
+      "adapter": null,
+      "seed": 42,
+      "count": 100,
+      "max_new_tokens": 24,
+      "num_beams": 1,
+      "batch_size": 1,
+      "visual_type": null,
+      "category": null,
+      "difficulty": null,
+      "exclude_images": [
+        "1986c975b731dd48f6bd3055f15d820a16ed4347aca83e13c36f880e2975b3ff",
+        "19fa8bd63c7fdf27e2d10dfd65763d4d5787080861543e81fb1ba7614a28650c",
+        "1cdf1d2a9a5492115134ebc1f1e9a0b1de3bfffaab66d42bec0b92f6257ea929",
+        "2573f1b20b1ae90bc00afedbd0e5993a1a54814e25ca4561707b17695e5bb009",
+        "2bd74b3d5911b443b8c4c21e9efce1db802eccc349b1dcea1f981cee5a514ab8",
+        "6d3f2a5b89b5d9bb81531a75a5f77aa7b602fef9514b1500e041a0b4304ecd37",
+        "727d9920f38e5526fd09243c5afd93fb7a895160cf6b3cdf49ead60bc62672a7",
+        "787a5152cf0e9d14e202c764bd0639a94157f2835479cbeef2624d9ef733dbbf",
+        "cbef31c9bf710cd77f1c25cd2c6804a72b161dba4d1964d92004cb60ce21cc69",
+        "cbfdc2997eddeebfba004b6f3728e773f5038b27a88180ee854807b6cddcf846",
+        "cc753da93e29d486b9cea6666245d1174d5f2f32a3a79ac19f9620a120185ea1",
+        "d5890591d02e954e9066b5e3a35d94a7fb6a23068e70b566f33d988d62425a59"
+      ]
+    },
+    "model_id": "qwen3-vl:4b-instruct-q4_K_M",
+    "model_revision": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "adapter": null,
+    "processor": {
+      "backend": "ollama",
+      "details": {
+        "parent_model": "dhiltgen/qwen3-vl:4b-instruct-q4_K_M-llamacpp",
+        "format": "gguf",
+        "family": "qwen3vl",
+        "families": [
+          "qwen3vl",
+          "clip"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "runner": "llamacpp"
+      },
+      "projector": {
+        "clip.has_vision_encoder": true,
+        "clip.projector_type": "qwen3vl_merger",
+        "clip.use_gelu": true,
+        "clip.vision.attention.head_count": 16,
+        "clip.vision.attention.layer_norm_epsilon": 1e-06,
+        "clip.vision.block_count": 24,
+        "clip.vision.deepstack_visual_indexes": [
+          5,
+          11,
+          17
+        ],
+        "clip.vision.embedding_length": 1024,
+        "clip.vision.feed_forward_length": 4096,
+        "clip.vision.image_mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "clip.vision.image_size": 768,
+        "clip.vision.image_std": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "clip.vision.max_pixels": 16777216,
+        "clip.vision.min_pixels": 65536,
+        "clip.vision.num_channels": 3,
+        "clip.vision.patch_size": 16,
+        "clip.vision.projection_dim": 2560,
+        "clip.vision.rope.freq_base": 10000,
+        "clip.vision.spatial_merge_size": 2,
+        "clip.vision.temporal_patch_size": 2,
+        "general.architecture": "clip",
+        "general.parameter_count": 415347712
+      }
+    },
+    "image_seq_len": null,
+    "context": 4096,
+    "prompt": {
+      "instruction": "Give only the answer requested.",
+      "template": "Ollama model chat template",
+      "template_sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315"
+    },
+    "generation": {
+      "max_new_tokens": 24,
+      "num_beams": 1,
+      "do_sample": false,
+      "batch_size": 1,
+      "ollama_options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 24
+      }
+    },
+    "environment": {
+      "ollama": "0.40.19",
+      "os": "Windows-11-10.0.26200-SP0",
+      "python": "3.13.15"
+    },
+    "origin": "experimental"
+  },
+  "metrics": {
+    "count": 100,
+    "correct": 57,
+    "incorrect": 40,
+    "invalid": 2,
+    "failed_inference": 1,
+    "statuses": {
+      "correct": 57,
+      "incorrect": 40,
+      "inference_failure": 1,
+      "unparseable": 2
+    },
+    "overall_accuracy": 0.57,
+    "parsed_accuracy": 0.5876288659793815,
+    "validity_rate": 0.97,
+    "failure_rate": 0.01,
+    "invalid_response_rate": 0.02,
+    "latency_count": 100,
+    "latency_mean": 1.1153433300025062,
+    "latency_median": 0.784987649996765,
+    "latency_p95": 1.2059679999947548,
+    "inference_seconds": 111.53433300025063,
+    "low_support": false
+  },
+  "usage": {
+    "input_tokens_reported": null,
+    "output_tokens_reported": null,
+    "provider_cost_inr": 0
+  }
+}

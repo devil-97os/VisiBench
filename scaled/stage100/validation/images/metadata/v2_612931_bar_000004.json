@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612931_bar_000004",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 6",
+    "Week 7",
+    "Week 8",
+    "Week 9"
+  ],
+  "series": {
+    "Web": [
+      495,
+      650,
+      380,
+      455,
+      515,
+      645
+    ],
+    "Mobile": [
+      375,
+      485,
+      495,
+      245,
+      675,
+      265
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      495,
+      650,
+      380,
+      455,
+      515,
+      645
+    ],
+    "Mobile": [
+      375,
+      485,
+      495,
+      245,
+      675,
+      265
+    ]
+  },
+  "display_values": {
+    "Web": [
+      495,
+      650,
+      380,
+      455,
+      515,
+      645
+    ],
+    "Mobile": [
+      375,
+      485,
+      495,
+      245,
+      675,
+      265
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14623462028955281653,
+    "data": 13981370416272347516,
+    "style": 8641610859051529725,
+    "layout": 15906560090521277999,
+    "transform": 17470149371822924780,
+    "difficulty": 13407939535234263406
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "orders"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_bar_000004.png",
+  "metadata_path": "metadata\\v2_612931_bar_000004.json",
+  "content_fingerprint": "9a7ee6b90a1a348e6b70315b2a6bc947704dabe4d30b2d3c1c75b8dc3ac49b98",
+  "image_sha256": "4d45f26763ef04bcf2111e028a29ebee4b73908584c03ec67e02b5774d32fc50"
+}

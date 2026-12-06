@@ -1,0 +1,118 @@
+{
+  "SmolVLM base": {
+    "count": 57,
+    "correct": 16,
+    "incorrect": 40,
+    "invalid": 1,
+    "failed_inference": 0,
+    "statuses": {
+      "correct": 16,
+      "incorrect": 40,
+      "unparseable": 1
+    },
+    "overall_accuracy": 0.2807017543859649,
+    "parsed_accuracy": 0.2857142857142857,
+    "validity_rate": 0.9824561403508771,
+    "failure_rate": 0.0,
+    "invalid_response_rate": 0.017543859649122806,
+    "latency_count": 57,
+    "latency_mean": 0.7033567578979082,
+    "latency_median": 0.4711168000358157,
+    "latency_p95": 0.6525686000240967,
+    "inference_seconds": 40.091335200180765,
+    "low_support": false
+  },
+  "SmolVLM adapted": {
+    "count": 57,
+    "correct": 16,
+    "incorrect": 40,
+    "invalid": 1,
+    "failed_inference": 0,
+    "statuses": {
+      "correct": 16,
+      "incorrect": 40,
+      "unparseable": 1
+    },
+    "overall_accuracy": 0.2807017543859649,
+    "parsed_accuracy": 0.2857142857142857,
+    "validity_rate": 0.9824561403508771,
+    "failure_rate": 0.0,
+    "invalid_response_rate": 0.017543859649122806,
+    "latency_count": 57,
+    "latency_mean": 0.5175284052608747,
+    "latency_median": 0.4656247000093572,
+    "latency_p95": 0.6893953999970108,
+    "inference_seconds": 29.49911909986986,
+    "low_support": false
+  },
+  "Qwen local": {
+    "count": 57,
+    "correct": 32,
+    "incorrect": 23,
+    "invalid": 2,
+    "failed_inference": 0,
+    "statuses": {
+      "correct": 32,
+      "incorrect": 23,
+      "unparseable": 2
+    },
+    "overall_accuracy": 0.5614035087719298,
+    "parsed_accuracy": 0.5818181818181818,
+    "validity_rate": 0.9649122807017544,
+    "failure_rate": 0.0,
+    "invalid_response_rate": 0.03508771929824561,
+    "latency_count": 57,
+    "latency_mean": 0.8357826157936646,
+    "latency_median": 0.7767982999794185,
+    "latency_p95": 1.1592150999931619,
+    "inference_seconds": 47.639609100238886,
+    "low_support": false
+  },
+  "Gemini": {
+    "count": 57,
+    "correct": 35,
+    "incorrect": 7,
+    "invalid": 15,
+    "failed_inference": 0,
+    "statuses": {
+      "ambiguous": 12,
+      "correct": 35,
+      "incorrect": 7,
+      "unparseable": 3
+    },
+    "overall_accuracy": 0.6140350877192983,
+    "parsed_accuracy": 0.8333333333333334,
+    "validity_rate": 0.7368421052631579,
+    "failure_rate": 0.0,
+    "invalid_response_rate": 0.2631578947368421,
+    "latency_count": 57,
+    "latency_mean": 2.2669180403508817,
+    "latency_median": 2.086251700000048,
+    "latency_p95": 3.516255800000181,
+    "inference_seconds": 129.21432830000026,
+    "low_support": false
+  },
+  "Groq": {
+    "count": 57,
+    "correct": 34,
+    "incorrect": 19,
+    "invalid": 4,
+    "failed_inference": 0,
+    "statuses": {
+      "correct": 34,
+      "incorrect": 19,
+      "unparseable": 4
+    },
+    "overall_accuracy": 0.5964912280701754,
+    "parsed_accuracy": 0.6415094339622641,
+    "validity_rate": 0.9298245614035088,
+    "failure_rate": 0.0,
+    "invalid_response_rate": 0.07017543859649122,
+    "latency_count": 57,
+    "latency_mean": 0.4916009561403179,
+    "latency_median": 0.4526750999998512,
+    "latency_p95": 0.7293137999999999,
+    "inference_seconds": 28.021254499998122,
+    "low_support": false
+  }
+}

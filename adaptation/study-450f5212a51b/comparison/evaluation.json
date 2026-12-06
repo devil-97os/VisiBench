@@ -1,0 +1,12 @@
+{
+  "panel": "06bdbf99c0ce95d91186e3ec6c0ce0dad1597e9086fe613c2152c8c9bc4e01aa",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "neutral_instruction": "Give only the answer requested.",
+  "scorer": "1.0.2",
+  "max_new_tokens": 24,
+  "greedy": true,
+  "adapters": {
+    "general": "af63f46f9970c37b8925e932edae7a10fdc0daba1d4a3810f42ce8df8e722288",
+    "targeted": "2b92452a01a01ba50c258724637a3da9d116ef50e60b77f83b56dc5c9fa0d6a5"
+  }
+}

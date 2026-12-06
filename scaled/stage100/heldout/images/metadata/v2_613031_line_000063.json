@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_613031_line_000063",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      205,
+      280,
+      130,
+      220,
+      285,
+      135
+    ],
+    "Operations": [
+      250,
+      235,
+      130,
+      250,
+      230,
+      125
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      205,
+      280,
+      130,
+      220,
+      285,
+      135
+    ],
+    "Operations": [
+      250,
+      235,
+      130,
+      250,
+      230,
+      125
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      205,
+      280,
+      130,
+      220,
+      285,
+      135
+    ],
+    "Operations": [
+      250,
+      235,
+      130,
+      250,
+      230,
+      125
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 17582200820905302295,
+    "data": 13932171030154156027,
+    "style": 17814816444444347098,
+    "layout": 13724506888629581764,
+    "transform": 6126677907800796948,
+    "difficulty": 3153480823182988900
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000063.png",
+  "metadata_path": "metadata\\v2_613031_line_000063.json",
+  "content_fingerprint": "8d2650e274c3ae3c025e6447e7d095d9aa69a693d6af38e9e6359a96a7e9d67f",
+  "image_sha256": "8cb67bb4e423bef0b3ac3ebde8c788f8392237456a306f070e683a6e3fb54843"
+}

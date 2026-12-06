@@ -1,0 +1,107 @@
+{
+  "sample_id": "table_000021",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "South",
+    "Central",
+    "Harbor",
+    "Market"
+  ],
+  "series": {
+    "Online": [
+      230,
+      80,
+      128,
+      112
+    ],
+    "In-store": [
+      169,
+      31,
+      111,
+      120
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      230,
+      80,
+      128,
+      112
+    ],
+    "In-store": [
+      169,
+      31,
+      111,
+      120
+    ]
+  },
+  "display_values": {
+    "Online": [
+      230,
+      80,
+      128,
+      112
+    ],
+    "In-store": [
+      169,
+      31,
+      111,
+      120
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6479531966793473,
+    "line_width": 1.9905102297249464,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 10446070020272084836,
+    "data": 9552817474795133610,
+    "style": 10817262427296753413,
+    "layout": 15327108526830461750,
+    "transform": 17129506256601506049,
+    "difficulty": 13873221892871204878
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000021.png",
+  "metadata_path": "metadata\\table_000021.json",
+  "content_fingerprint": "a44032b1e6f740575efc7faf5cdd622cc12b5afff9ccb64e94c2a47b9207b1fc",
+  "image_sha256": "eb3cbdad27bf68f52e2856b45a19bd2f1c21c389fd658afb6a2a4ac7b6cd4854"
+}

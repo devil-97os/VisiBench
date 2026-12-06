@@ -1,0 +1,101 @@
+{
+  "sample_id": "pie_000005",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "History",
+    "Geography",
+    "Chemistry",
+    "Biology"
+  ],
+  "series": {
+    "Class A": [
+      41,
+      39,
+      90,
+      48,
+      51
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      41,
+      39,
+      90,
+      48,
+      51
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      41,
+      39,
+      90,
+      48,
+      51
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.678634240244346,
+    "line_width": 1.9092139973082465,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 336,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 13316806662511846924,
+    "data": 4036547964074041061,
+    "style": 1864641818782075924,
+    "layout": 11533156633183377172,
+    "transform": 1039042087395311565,
+    "difficulty": 9828332775556745894
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    15.0,
+    14.0,
+    33.0,
+    18.0,
+    19.0
+  ],
+  "image_path": "images\\pie_000005.png",
+  "metadata_path": "metadata\\pie_000005.json",
+  "content_fingerprint": "8b39a82512b787ec400ade5d400f39a94147fc1df8036f990c597764783a7495",
+  "image_sha256": "0384d703af96a4bd96299bb56341ea1a0771d155dd5cf5d8bee2ea31b774dfb3"
+}

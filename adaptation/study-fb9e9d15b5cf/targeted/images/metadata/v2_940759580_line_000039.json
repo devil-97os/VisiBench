@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_940759580_line_000039",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8",
+    "Week 9"
+  ],
+  "series": {
+    "Team Red": [
+      40,
+      55,
+      39,
+      24,
+      39,
+      55,
+      39,
+      24
+    ],
+    "Team Blue": [
+      50,
+      55,
+      28,
+      25,
+      50,
+      50,
+      31,
+      23
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      40,
+      55,
+      39,
+      24,
+      39,
+      55,
+      39,
+      24
+    ],
+    "Team Blue": [
+      50,
+      55,
+      28,
+      25,
+      50,
+      50,
+      31,
+      23
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      40,
+      55,
+      39,
+      24,
+      39,
+      55,
+      39,
+      24
+    ],
+    "Team Blue": [
+      50,
+      55,
+      28,
+      25,
+      50,
+      50,
+      31,
+      23
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13011198895998103115,
+    "data": 7742711030165031686,
+    "style": 10058826765438685771,
+    "layout": 5257190386225381287,
+    "transform": 2394701952239338871,
+    "difficulty": 10220967564590886157
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "km"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759580_line_000039.png",
+  "metadata_path": "metadata\\v2_940759580_line_000039.json",
+  "content_fingerprint": "d996ec47546026b0dd7a91596f4cfdd1318b51abbdde4fc81598d1dc9b498b20",
+  "image_sha256": "3bdf7a5562be9020ac819befb6bfb3a4532cc5347ac85223c9c65f36bee6cc83"
+}

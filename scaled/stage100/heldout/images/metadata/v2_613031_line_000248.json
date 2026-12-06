@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_613031_line_000248",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8"
+  ],
+  "series": {
+    "Web": [
+      360,
+      495,
+      220,
+      375
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      360,
+      495,
+      220,
+      375
+    ]
+  },
+  "display_values": {
+    "Web": [
+      360,
+      495,
+      220,
+      375
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 16264329261358798898,
+    "data": 1913729588685445021,
+    "style": 2073633844727867557,
+    "layout": 2746396983268687365,
+    "transform": 824123115117532545,
+    "difficulty": 499745481194594579
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "orders"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000248.png",
+  "metadata_path": "metadata\\v2_613031_line_000248.json",
+  "content_fingerprint": "5a3be155ad5621589e5df72efa10823735ff8cd658fcb736c5fcbfe4a63eedd5",
+  "image_sha256": "cdb92d7ea6c2046fc0c5d68278d4c86eb19fada11f03eaab1c814c8fc81a4f75"
+}

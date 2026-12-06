@@ -1,0 +1,85 @@
+{
+  "sample_id": "line_000008",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed"
+  ],
+  "series": {
+    "Bus": [
+      1982,
+      1957,
+      1945
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1982,
+      1957,
+      1945
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1982,
+      1957,
+      1945
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.556279537689909,
+    "line_width": 2.6491435499706126,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 5180881714337771438,
+    "data": 1272331916370058507,
+    "style": 2848782628364049397,
+    "layout": 4237766863314494418,
+    "transform": 9404059524949631932,
+    "difficulty": 2283683988846703686
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "passengers"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000008.png",
+  "metadata_path": "metadata\\line_000008.json",
+  "content_fingerprint": "d6d38241277aafa9285ba6fbd3e2e1626b41862d9c55b9e8b6aa121417b0e55f",
+  "image_sha256": "8e01db9689136d51bd89538814c0b5c812a492b15a99cdb934c3431842eb37b6"
+}

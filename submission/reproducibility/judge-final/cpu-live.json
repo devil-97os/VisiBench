@@ -1,0 +1,15 @@
+{
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "torch": "2.9.1+cpu",
+  "platform": "Linux",
+  "checkpoint_directory_name": "weights",
+  "image_sha256": "bdbcb32a2739808de2c9947c2396ea8f5ec9b89b7633eed873e78efc974ac851",
+  "question": "For Building A, which is larger, May or November?",
+  "raw_response": " May.",
+  "load_seconds": 11.627148964999947,
+  "inference_seconds": 11.124831106000101,
+  "parameter_bytes": 2029929216,
+  "sequence_length": 360
+}

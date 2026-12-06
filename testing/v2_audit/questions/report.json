@@ -1,0 +1,102 @@
+{
+  "requested": 300,
+  "accepted": 300,
+  "source_images": 100,
+  "images_with_questions": 99,
+  "distributions": {
+    "semantic_domain": {
+      "Weather": 26,
+      "Environmental statistics": 14,
+      "Manufacturing": 27,
+      "Product inventories": 30,
+      "Technology": 12,
+      "Website analytics": 24,
+      "Finance": 35,
+      "Population statistics": 15,
+      "Healthcare": 23,
+      "Energy consumption": 19,
+      "Sports": 7,
+      "Business and sales": 16,
+      "Transportation": 15,
+      "Agriculture": 12,
+      "Food and nutrition": 9,
+      "E-commerce": 10,
+      "Education": 6
+    },
+    "visual_subtype": {
+      "vertical": 21,
+      "categorical": 22,
+      "exploded": 30,
+      "mixed": 16,
+      "horizontal": 22,
+      "grouped": 26,
+      "seasonal": 27,
+      "standard": 45,
+      "trend": 27,
+      "inventory": 9,
+      "numerical": 30,
+      "financial": 21,
+      "stacked": 4
+    },
+    "visual_type": {
+      "bar": 73,
+      "line": 76,
+      "pie": 75,
+      "table": 76
+    },
+    "question_category": {
+      "arithmetic": 58,
+      "extraction": 56,
+      "ratios_percentages": 57,
+      "comparison": 58,
+      "trend": 28,
+      "multi_step": 43
+    },
+    "question_difficulty": {
+      "medium": 135,
+      "easy": 105,
+      "hard": 60
+    }
+  },
+  "rejections": {
+    "multiple series required": 133,
+    "unnecessary hundredths": 1335,
+    "limit cross-series work to two series": 69,
+    "chronological axis required": 244,
+    "tied or visually close extrema": 20,
+    "tied or visually close pair": 18,
+    "exact values hidden": 568,
+    "tied or visually close series": 4,
+    "too many adjacent comparisons": 414,
+    "no clear net increase": 6,
+    "large arithmetic operand": 479,
+    "invalid or excessive percentage operands": 158
+  },
+  "rejected_candidates": 3448,
+  "target_weights": {
+    "question_difficulty": {
+      "easy": 35,
+      "medium": 45,
+      "hard": 20
+    }
+  },
+  "eligible_capacity_by_target": {
+    "question_difficulty": {
+      "easy": 479,
+      "medium": 438,
+      "hard": 392
+    }
+  },
+  "shortfall": 0,
+  "shortfall_reason": null,
+  "target_deviations": {
+    "question_difficulty": {
+      "easy": 0.0,
+      "medium": 0.0,
+      "hard": 0.0
+    }
+  },
+  "quota_notes": [],
+  "seconds": 39.23681400000078,
+  "questions_per_second": 7.645880728236346
+}

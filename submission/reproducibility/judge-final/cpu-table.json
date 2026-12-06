@@ -1,0 +1,15 @@
+{
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "torch": "2.9.1+cpu",
+  "platform": "Linux",
+  "checkpoint_directory_name": "weights",
+  "image_sha256": "a53b1bbbdd14347ea514e979ae43f7ac40335817257aecd240ee26a00681b9dd",
+  "question": "What is Fri plus Sat in Bus?",
+  "raw_response": " 103.",
+  "load_seconds": 12.309561433999988,
+  "inference_seconds": 18.048149577000004,
+  "parameter_bytes": 2029929216,
+  "sequence_length": 356
+}

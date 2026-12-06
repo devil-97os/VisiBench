@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_406001_line_000001",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Riverside",
+    "Parkside",
+    "Northgate"
+  ],
+  "series": {
+    "Adults": [
+      1110,
+      1740,
+      1505
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      1110,
+      1740,
+      1505
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      1110,
+      1740,
+      1505
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 14999879390554124424,
+    "data": 11767034149339743592,
+    "style": 4247040044585202795,
+    "layout": 11058965078181947189,
+    "transform": 14649674852147921454,
+    "difficulty": 1601684536084833426
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_line_000001.png",
+  "metadata_path": "metadata\\v2_406001_line_000001.json",
+  "content_fingerprint": "772d303dbe387e81f087f46f99fc754b75c7e2cde936e690f741ba581f995401",
+  "image_sha256": "d0245eca3346bb9e587432d8eff34dd825e0607883aa66fd9cdf224d7440b2a0"
+}

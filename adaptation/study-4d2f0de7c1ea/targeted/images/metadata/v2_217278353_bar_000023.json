@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_217278353_bar_000023",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Feb",
+    "Mar",
+    "Apr",
+    "Jun",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      125,
+      200,
+      315,
+      22,
+      120,
+      75,
+      175
+    ],
+    "Operations": [
+      125,
+      150,
+      360,
+      100,
+      375,
+      350,
+      105
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      125,
+      200,
+      315,
+      22,
+      120,
+      75,
+      175
+    ],
+    "Operations": [
+      125,
+      150,
+      360,
+      100,
+      375,
+      350,
+      105
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      125,
+      200,
+      315,
+      22,
+      120,
+      75,
+      175
+    ],
+    "Operations": [
+      125,
+      150,
+      360,
+      100,
+      375,
+      350,
+      105
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12496520013807717089,
+    "data": 10219226387984250370,
+    "style": 11024097281018733190,
+    "layout": 12367691322108245351,
+    "transform": 13105992905849833386,
+    "difficulty": 14329889916413006735
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "USD thousands",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278353_bar_000023.png",
+  "metadata_path": "metadata\\v2_217278353_bar_000023.json",
+  "content_fingerprint": "1618427fab670be42f76f5e0eeed0b2e24dfc51c093a28c7de15db80e3e2993b",
+  "image_sha256": "77fee443e834b43405a7e1745fa8999660c18c97eb20d396c2d27ded2e221697"
+}

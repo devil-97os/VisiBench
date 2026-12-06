@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_613031_table_000093",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "East",
+    "West",
+    "Central",
+    "Airport"
+  ],
+  "series": {
+    "Online": [
+      115,
+      70,
+      160,
+      125,
+      25
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      115,
+      70,
+      160,
+      125,
+      25
+    ]
+  },
+  "display_values": {
+    "Online": [
+      115,
+      70,
+      160,
+      125,
+      25
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7602403228308271070,
+    "data": 5301353417415002918,
+    "style": 7708384491716720249,
+    "layout": 18362940494359628554,
+    "transform": 9985298888287810361,
+    "difficulty": 13463988517734477232
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000093.png",
+  "metadata_path": "metadata\\v2_613031_table_000093.json",
+  "content_fingerprint": "7869c52239f259654106d752172a52435bc942a40caba6b7ffd93077518f0c2d",
+  "image_sha256": "6589418e13cb5bbcf45671412973359a02ce5b0d9e3b2bec64f2f7b773982e58"
+}

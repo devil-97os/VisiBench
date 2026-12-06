@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_612831_pie_000133",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Riverside",
+    "Hillview",
+    "Parkside",
+    "Brookfield",
+    "West End",
+    "Northgate"
+  ],
+  "series": {
+    "Adults": [
+      3935,
+      4025,
+      1060,
+      880,
+      2860,
+      1590,
+      1875
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3935,
+      4025,
+      1060,
+      880,
+      2860,
+      1590,
+      1875
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3935,
+      4025,
+      1060,
+      880,
+      2860,
+      1590,
+      1875
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 14,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 18433697483514295684,
+    "data": 12443947565182830904,
+    "style": 8126918050559828675,
+    "layout": 2054650603748552990,
+    "transform": 7344972440427476957,
+    "difficulty": 15453956256305531654
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    24.0,
+    25.0,
+    7.0,
+    5.0,
+    18.0,
+    10.0,
+    12.0
+  ],
+  "image_path": "images\\v2_612831_pie_000133.png",
+  "metadata_path": "metadata\\v2_612831_pie_000133.json",
+  "content_fingerprint": "957b7479ae493820f8619db4fb17f75b362ff63909fa5a2af20b50ab7a84e351",
+  "image_sha256": "a0319729b4a2cb5d237c6aa48c73c6d06ee88d02c775b203d094042153de8466"
+}

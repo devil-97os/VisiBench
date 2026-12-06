@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_547801_bar_000041",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Sep",
+    "Oct",
+    "Dec"
+  ],
+  "series": {
+    "Platform": [
+      135,
+      70,
+      250,
+      135,
+      220,
+      385
+    ],
+    "Devices": [
+      135,
+      285,
+      47,
+      165,
+      235,
+      27
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      135,
+      70,
+      250,
+      135,
+      220,
+      385
+    ],
+    "Devices": [
+      135,
+      285,
+      47,
+      165,
+      235,
+      27
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      135,
+      70,
+      250,
+      135,
+      220,
+      385
+    ],
+    "Devices": [
+      135,
+      285,
+      47,
+      165,
+      235,
+      27
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 447049987528570660,
+    "data": 1135158345751920252,
+    "style": 14762409785185404087,
+    "layout": 8719009201203446505,
+    "transform": 17393233231272033518,
+    "difficulty": 61458527473053202
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tickets"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_bar_000041.png",
+  "metadata_path": "metadata\\v2_547801_bar_000041.json",
+  "content_fingerprint": "83fb198c8d1e455acd2fa30dd7e91f9ef9764c6347161028ff399cd1421d5876",
+  "image_sha256": "a00d49184d14d61b1047b47a490c38a6e7b8ddf0a786f1d36ed8b516ad9a3c88"
+}

@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_217278253_table_000015",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Mar",
+    "May",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Nov",
+    "Dec"
+  ],
+  "series": {
+    "Platform": [
+      145,
+      80,
+      385,
+      225,
+      345,
+      240,
+      65
+    ],
+    "Devices": [
+      85,
+      125,
+      155,
+      325,
+      75,
+      415,
+      365
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      145,
+      80,
+      385,
+      225,
+      345,
+      240,
+      65
+    ],
+    "Devices": [
+      85,
+      125,
+      155,
+      325,
+      75,
+      415,
+      365
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      145,
+      80,
+      385,
+      225,
+      345,
+      240,
+      65
+    ],
+    "Devices": [
+      85,
+      125,
+      155,
+      325,
+      75,
+      415,
+      365
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11766963238721614306,
+    "data": 4029535345913019812,
+    "style": 14193991152016741529,
+    "layout": 796003762563221520,
+    "transform": 17252022996427876776,
+    "difficulty": 5921125147170366337
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_table_000015.png",
+  "metadata_path": "metadata\\v2_217278253_table_000015.json",
+  "content_fingerprint": "055e2b6474cd6c37afef56798e84b62846db967155ca20b49e22eb8a5c76bdae",
+  "image_sha256": "32f818fb7bd3736bb72ba8d73a65fbead87530c635c8096161213b1022f8fa1f"
+}

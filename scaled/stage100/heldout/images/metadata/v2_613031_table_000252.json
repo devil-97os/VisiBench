@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_613031_table_000252",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "South",
+    "East",
+    "Central",
+    "Airport",
+    "Harbor",
+    "Market",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      200,
+      175,
+      230,
+      26,
+      37,
+      110,
+      220,
+      165
+    ],
+    "In-store": [
+      45,
+      225,
+      150,
+      18,
+      125,
+      170,
+      50,
+      60
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      200,
+      175,
+      230,
+      26,
+      37,
+      110,
+      220,
+      165
+    ],
+    "In-store": [
+      45,
+      225,
+      150,
+      18,
+      125,
+      170,
+      50,
+      60
+    ]
+  },
+  "display_values": {
+    "Online": [
+      200,
+      175,
+      230,
+      26,
+      37,
+      110,
+      220,
+      165
+    ],
+    "In-store": [
+      45,
+      225,
+      150,
+      18,
+      125,
+      170,
+      50,
+      60
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10556846949932387645,
+    "data": 15414446100260131581,
+    "style": 2101052044510491625,
+    "layout": 16887838980172227228,
+    "transform": 13509242714981275292,
+    "difficulty": 9246813003315745322
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000252.png",
+  "metadata_path": "metadata\\v2_613031_table_000252.json",
+  "content_fingerprint": "c4e2a466539eb266fe3a02948867a46a231402fcd7a3c2874a104c1e6234a2fe",
+  "image_sha256": "77bfb20393b11b398474b3fd1c3dfa46ecb2a4dfcd8d2c24400477d447ba348c"
+}

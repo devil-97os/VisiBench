@@ -1,0 +1,13 @@
+{
+  "seed": 620063,
+  "sample_ids": [
+    "diagnostic_v2_620061_bar_000005_q03",
+    "diagnostic_v2_620061_pie_000040_q03",
+    "diagnostic_v2_620061_bar_000013_q01",
+    "diagnostic_v2_620061_line_000029_q03",
+    "diagnostic_v2_620061_pie_000033_q01",
+    "diagnostic_v2_620061_bar_000003_q01",
+    "diagnostic_v2_620061_line_000037_q03",
+    "diagnostic_v2_620061_line_000038_q01"
+  ]
+}

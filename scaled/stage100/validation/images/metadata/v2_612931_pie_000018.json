@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_612931_pie_000018",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Soup",
+    "Rice bowl",
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Stew",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      120,
+      105,
+      110,
+      100,
+      200,
+      205,
+      41
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      120,
+      105,
+      110,
+      100,
+      200,
+      205,
+      41
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      120,
+      105,
+      110,
+      100,
+      200,
+      205,
+      41
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 102,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11634809762134954972,
+    "data": 5002080331440056793,
+    "style": 8534944043647226230,
+    "layout": 13146978602292431819,
+    "transform": 12212499040650335029,
+    "difficulty": 9835024193333077979
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    14.0,
+    12.0,
+    12.0,
+    11.0,
+    23.0,
+    23.0,
+    5.0
+  ],
+  "image_path": "images\\v2_612931_pie_000018.png",
+  "metadata_path": "metadata\\v2_612931_pie_000018.json",
+  "content_fingerprint": "940d91d376b95665b41905a1a48cc1c843f5d7c35a33c1b2e13b81136ef3d7ac",
+  "image_sha256": "24f9947be4f8dc3d9220a1bb6367c4248d614d3d109da9a509e40a767e7717a2"
+}

@@ -1,0 +1,9 @@
+sample_id,image_path,visual_type,question_category,question_difficulty,question,display_answer,answer_unit
+validation_bar_000004_q01,../validation/images/bar_000004.png,bar,comparison,easy,"In Payroll, is Nov greater than Jun?",false,
+validation_pie_000012_q01,../validation/images/pie_000012.png,pie,extraction,easy,What percentage is printed for Thu?,30,%
+validation_line_000014_q01,../validation/images/line_000014.png,line,extraction,easy,What value is shown for Cardboard in Site A?,244,kg
+validation_table_000013_q01,../validation/images/table_000013.png,table,comparison,easy,Which has the greater value in Class A: English or Physics?,Physics,
+validation_bar_000007_q01,../validation/images/bar_000007.png,bar,comparison,easy,"For Online, which is larger, Market or Midtown?",Market,
+validation_table_000008_q01,../validation/images/table_000008.png,table,extraction,easy,What value is shown for Plastic in Site A?,140.6,kg
+validation_pie_000003_q01,../validation/images/pie_000003.png,pie,extraction,easy,What percentage is printed for Line B?,38,%
+validation_line_000009_q01,../validation/images/line_000009.png,line,comparison,easy,Does Jan have a higher value than Feb in Platform?,false,

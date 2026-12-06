@@ -1,0 +1,187 @@
+{
+  "sample_id": "v2_613031_line_000131",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Web": [
+      235,
+      245,
+      240,
+      220,
+      395,
+      355,
+      420,
+      380,
+      395,
+      545
+    ],
+    "Mobile": [
+      140,
+      150,
+      305,
+      355,
+      300,
+      295,
+      350,
+      540,
+      405,
+      500
+    ],
+    "Marketplace": [
+      625,
+      440,
+      480,
+      505,
+      340,
+      460,
+      485,
+      240,
+      150,
+      190
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      235,
+      245,
+      240,
+      220,
+      395,
+      355,
+      420,
+      380,
+      395,
+      545
+    ],
+    "Mobile": [
+      140,
+      150,
+      305,
+      355,
+      300,
+      295,
+      350,
+      540,
+      405,
+      500
+    ],
+    "Marketplace": [
+      625,
+      440,
+      480,
+      505,
+      340,
+      460,
+      485,
+      240,
+      150,
+      190
+    ]
+  },
+  "display_values": {
+    "Web": [
+      235,
+      245,
+      240,
+      220,
+      395,
+      355,
+      420,
+      380,
+      395,
+      545
+    ],
+    "Mobile": [
+      140,
+      150,
+      305,
+      355,
+      300,
+      295,
+      350,
+      540,
+      405,
+      500
+    ],
+    "Marketplace": [
+      625,
+      440,
+      480,
+      505,
+      340,
+      460,
+      485,
+      240,
+      150,
+      190
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10791648139023272989,
+    "data": 392076209183234667,
+    "style": 14571185497037745964,
+    "layout": 5717643497701240846,
+    "transform": 962336570992718360,
+    "difficulty": 15745233647073605530
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "orders"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000131.png",
+  "metadata_path": "metadata\\v2_613031_line_000131.json",
+  "content_fingerprint": "c1e88982d90e0970983073f3186906860cd38204d3e0de4ec2c1e26aa021f2b5",
+  "image_sha256": "a4b21b2176b374845563ca938a899c9427641ca36a12f6655ff146757f6160ce"
+}

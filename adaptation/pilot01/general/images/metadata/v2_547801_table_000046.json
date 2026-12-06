@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_547801_table_000046",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Pediatrics",
+    "Imaging",
+    "Cardiology",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      150,
+      110,
+      280,
+      110
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      150,
+      110,
+      280,
+      110
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      150,
+      110,
+      280,
+      110
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13772768890668327282,
+    "data": 317232918753540510,
+    "style": 12606278835505396566,
+    "layout": 11980802281614803603,
+    "transform": 8926646985346123691,
+    "difficulty": 13031914745138465683
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_table_000046.png",
+  "metadata_path": "metadata\\v2_547801_table_000046.json",
+  "content_fingerprint": "63803999c02fc0860bcc4e8a4b1405939119b3ba4daf216e67b019db4d76b0fa",
+  "image_sha256": "00a1a95fcb3b8d3d70acf8f7761b85b0b6d926a2f229a4da3921ba1e707cf179"
+}

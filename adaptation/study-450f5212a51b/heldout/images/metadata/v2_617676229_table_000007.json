@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_617676229_table_000007",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      2400,
+      1855,
+      385,
+      610,
+      270,
+      1435
+    ],
+    "Rail": [
+      1585,
+      1230,
+      2205,
+      1220,
+      1785,
+      1760
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      2400,
+      1855,
+      385,
+      610,
+      270,
+      1435
+    ],
+    "Rail": [
+      1585,
+      1230,
+      2205,
+      1220,
+      1785,
+      1760
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      2400,
+      1855,
+      385,
+      610,
+      270,
+      1435
+    ],
+    "Rail": [
+      1585,
+      1230,
+      2205,
+      1220,
+      1785,
+      1760
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 9023532997078717127,
+    "data": 7959484126708402831,
+    "style": 14142797993422961608,
+    "layout": 2565596713112918621,
+    "transform": 12400145193648735661,
+    "difficulty": 18292324085440212216
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676229_table_000007.png",
+  "metadata_path": "metadata/v2_617676229_table_000007.json",
+  "content_fingerprint": "167439634256568c794bad7b453ea620743e7c59574f86ac67e92aa1ff1cd8b2",
+  "image_sha256": "03fffd9396189548359c105a182b46982ac19994e5293d64623c5ff0166adc73"
+}

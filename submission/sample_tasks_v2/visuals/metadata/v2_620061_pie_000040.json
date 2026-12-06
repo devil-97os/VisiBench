@@ -1,0 +1,114 @@
+{
+  "sample_id": "v2_620061_pie_000040",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Metal",
+    "Cardboard",
+    "Wood",
+    "Batteries",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      235,
+      175,
+      125,
+      225,
+      205,
+      230,
+      125
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      235,
+      175,
+      125,
+      225,
+      205,
+      230,
+      125
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      235,
+      175,
+      125,
+      225,
+      205,
+      230,
+      125
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 13,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 154,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans",
+    "presentation_revision": "submission-1"
+  },
+  "seeds": {
+    "domain": 4566824443208825819,
+    "data": 5961561394773533015,
+    "style": 5478154393641809119,
+    "layout": 13872106905844976950,
+    "transform": 11337522429089813279,
+    "difficulty": 9128909194019541219
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    18.0,
+    13.0,
+    9.0,
+    17.0,
+    16.0,
+    17.0,
+    9.0
+  ],
+  "image_path": "images/v2_620061_pie_000040.png",
+  "metadata_path": "metadata/v2_620061_pie_000040.json",
+  "content_fingerprint": "854ffb010c574af3ab9dfea7122451f319c19b949b9e9fba3379802136969a91",
+  "image_sha256": "eaf7f5e6e6aec4e17d9ccb307c8542c63c557a17e86872349ac6bcb291c533c7"
+}

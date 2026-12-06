@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_406001_bar_000006",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Monitors",
+    "Keyboards",
+    "Docks",
+    "Printers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      190,
+      685,
+      940,
+      950,
+      590
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      190,
+      685,
+      940,
+      950,
+      590
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      190,
+      685,
+      940,
+      950,
+      590
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 285580418832373771,
+    "data": 13155922014684826960,
+    "style": 15750180956195479948,
+    "layout": 8069867072577465512,
+    "transform": 16622401376627315025,
+    "difficulty": 4780949876043598557
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "units",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_bar_000006.png",
+  "metadata_path": "metadata\\v2_406001_bar_000006.json",
+  "content_fingerprint": "1dd2372e6874e6cfdc80561917b4e451429e35ae5916f00a0e660b2496a2bb3a",
+  "image_sha256": "86b81f75b61e9dc5d6af20a5337dba4472cd15229004b5b6c1b4ef9c91778c4d"
+}

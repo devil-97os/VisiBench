@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_612931_pie_000047",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Cardiology",
+    "Nutrition",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      140,
+      120,
+      195,
+      205
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      140,
+      120,
+      195,
+      205
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      140,
+      120,
+      195,
+      205
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 165,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 16778504625026782957,
+    "data": 15820852323934056819,
+    "style": 430066130882490114,
+    "layout": 16975383570212205962,
+    "transform": 8809294243402161091,
+    "difficulty": 9140333386856024741
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    21.0,
+    18.0,
+    30.0,
+    31.0
+  ],
+  "image_path": "images\\v2_612931_pie_000047.png",
+  "metadata_path": "metadata\\v2_612931_pie_000047.json",
+  "content_fingerprint": "6261e45cabb9ac27726ca39c8cd6647299a18213940b9348b0ff3ce88936bd0c",
+  "image_sha256": "6fe63a2dfed27267f8432d6862fbf88b8c0997f86e5c17909ac0ea96bcb16e87"
+}

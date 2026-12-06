@@ -1,0 +1,93 @@
+{
+  "sample_id": "line_000007",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Hillview",
+    "Lakeside",
+    "Parkside",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      2157,
+      3217,
+      1527,
+      2415,
+      3148
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      2157,
+      3217,
+      1527,
+      2415,
+      3148
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      2157,
+      3217,
+      1527,
+      2415,
+      3148
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6754561981115098,
+    "line_width": 2.2297447461854585,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 8275142803973693964,
+    "data": 1828591738514227195,
+    "style": 18365321010877212347,
+    "layout": 6336709476731910346,
+    "transform": 11485336509909002271,
+    "difficulty": 10828412453828259268
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000007.png",
+  "metadata_path": "metadata\\line_000007.json",
+  "content_fingerprint": "f7170de62f63b8e446737bbd33d75c4af580867ff3bdb81428f3c9c6130d2f16",
+  "image_sha256": "db8eb022a629e65e2de952348950993b63f33f3665e2ea45ba6eba2902f1bf32"
+}

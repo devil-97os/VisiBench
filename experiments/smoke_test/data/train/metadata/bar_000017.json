@@ -1,0 +1,85 @@
+{
+  "sample_id": "bar_000017",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "East",
+    "Central",
+    "Market"
+  ],
+  "series": {
+    "Online": [
+      64,
+      89,
+      193
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      64,
+      89,
+      193
+    ]
+  },
+  "display_values": {
+    "Online": [
+      64,
+      89,
+      193
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5281766245599444,
+    "line_width": 2.2731729574947837,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 11636937642581101592,
+    "data": 5956314448474000256,
+    "style": 7036899404994822095,
+    "layout": 16757657766122844464,
+    "transform": 16571034351085123021,
+    "difficulty": 6379608138359164047
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "USD thousands",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000017.png",
+  "metadata_path": "metadata\\bar_000017.json",
+  "content_fingerprint": "7be58f375cbd5bc692e62e1e800bfe8f2caa8389bd0c2253de380d09cf8add7e",
+  "image_sha256": "8d371e457c401e2e733e60c1fb9f7830a078f266bcbfa6ca4833e268de6498c6"
+}

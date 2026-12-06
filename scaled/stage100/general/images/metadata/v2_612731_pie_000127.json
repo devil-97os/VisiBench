@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_612731_pie_000127",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Thu",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      1620,
+      2090,
+      625,
+      840,
+      2255
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1620,
+      2090,
+      625,
+      840,
+      2255
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1620,
+      2090,
+      625,
+      840,
+      2255
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 76,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 17075583935559983711,
+    "data": 3828116800020898069,
+    "style": 1570829673504226188,
+    "layout": 14713514418014001678,
+    "transform": 5625028917722539625,
+    "difficulty": 3126173074020118744
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    22.0,
+    28.0,
+    8.0,
+    11.0,
+    30.0
+  ],
+  "image_path": "images\\v2_612731_pie_000127.png",
+  "metadata_path": "metadata\\v2_612731_pie_000127.json",
+  "content_fingerprint": "50423e8d5c1783094e10b8ac09af36fa60a7cec624b4a787fc5137879f786a15",
+  "image_sha256": "87aa4a6c03bd1a98cc53f1260e44e5dd4847187d3ca11d68486e39193fe469ee"
+}

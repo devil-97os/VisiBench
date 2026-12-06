@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_612731_line_000106",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      3230,
+      2840,
+      4785,
+      4610,
+      4400,
+      5300,
+      5470
+    ],
+    "Catalog": [
+      6370,
+      5720,
+      7180,
+      5870,
+      6635,
+      7015,
+      6235
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      3230,
+      2840,
+      4785,
+      4610,
+      4400,
+      5300,
+      5470
+    ],
+    "Catalog": [
+      6370,
+      5720,
+      7180,
+      5870,
+      6635,
+      7015,
+      6235
+    ]
+  },
+  "display_values": {
+    "Home": [
+      3230,
+      2840,
+      4785,
+      4610,
+      4400,
+      5300,
+      5470
+    ],
+    "Catalog": [
+      6370,
+      5720,
+      7180,
+      5870,
+      6635,
+      7015,
+      6235
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 6450049986230845273,
+    "data": 9308385055751950025,
+    "style": 15378266560099672926,
+    "layout": 16257802100797769180,
+    "transform": 13190921849091250737,
+    "difficulty": 10198835183249426854
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "views"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_line_000106.png",
+  "metadata_path": "metadata\\v2_612731_line_000106.json",
+  "content_fingerprint": "8f47695f2b9a82bf69ac5b6fdbed178654e35b953d623565449b9e732748e243",
+  "image_sha256": "299cde661bd2fddc855ef28dd5c24729b4d9afe83392e9e395acd62609a2906e"
+}

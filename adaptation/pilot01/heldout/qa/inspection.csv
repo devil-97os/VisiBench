@@ -1,0 +1,158 @@
+sample_id,image_path,visual_type,question_category,question_difficulty,question,display_answer,answer_unit
+benchmark_v2_548101_pie_000002_q01,../images/images/v2_548101_pie_000002.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Laptops and Headsets?,21,percentage points
+benchmark_v2_548101_table_000015_q01,../images/images/v2_548101_table_000015.png,table,comparison,easy,Which has the greater value in Afternoon: Pediatrics or Nutrition?,Pediatrics,
+benchmark_v2_548101_bar_000035_q01,../images/images/v2_548101_bar_000035.png,bar,multi_step,hard,"In Payroll, subtract the combined value of Sep and Nov from the combined value of Feb and Apr. Give your answer in USD thousands.",5,USD thousands
+benchmark_v2_548101_line_000037_q01,../images/images/v2_548101_line_000037.png,line,arithmetic,medium,"In Team Red, what is the absolute difference between Week 8 and Week 10? Give your answer in km.",18,km
+benchmark_v2_548101_pie_000006_q01,../images/images/v2_548101_pie_000006.png,pie,extraction,easy,What percentage is printed for Week 1?,16,%
+benchmark_v2_548101_line_000014_q01,../images/images/v2_548101_line_000014.png,line,trend,medium,"How does Warehouse East behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+benchmark_v2_548101_bar_000007_q01,../images/images/v2_548101_bar_000007.png,bar,multi_step,hard,"For Platform, what is (Jan + Mar) minus (May + Aug)? Give your answer in tickets.",-60,tickets
+benchmark_v2_548101_table_000012_q01,../images/images/v2_548101_table_000012.png,table,comparison,easy,Which has the greater value in Dinner: Omelet or Flatbread?,Omelet,
+benchmark_v2_548101_table_000024_q01,../images/images/v2_548101_table_000024.png,table,arithmetic,medium,"In Team Blue, what is the absolute difference between Week 4 and Week 10? Give your answer in km.",0,km
+benchmark_v2_548101_pie_000018_q01,../images/images/v2_548101_pie_000018.png,pie,extraction,easy,What percentage is printed for Line F?,20,%
+benchmark_v2_548101_bar_000001_q01,../images/images/v2_548101_bar_000001.png,bar,ratios_percentages,medium,"In Platform, what is the ratio of Aug to Apr, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.10,ratio
+benchmark_v2_548101_line_000033_q01,../images/images/v2_548101_line_000033.png,line,ratios_percentages,hard,"Of Math and History combined in Class A, what percentage comes from History? Give the nearest whole percent (round halves up).",55,%
+benchmark_v2_548101_line_000017_q01,../images/images/v2_548101_line_000017.png,line,trend,medium,"Classify the successive steps of Payroll. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",strictly decreasing,
+benchmark_v2_548101_pie_000010_q01,../images/images/v2_548101_pie_000010.png,pie,comparison,easy,"For Class A, which is larger, Math or Chemistry?",Math,
+benchmark_v2_548101_table_000011_q01,../images/images/v2_548101_table_000011.png,table,arithmetic,medium,What is Feb plus Aug in Operations? Give your answer in USD thousands.,580,USD thousands
+benchmark_v2_548101_bar_000009_q01,../images/images/v2_548101_bar_000009.png,bar,extraction,easy,What value is shown for Keyboards in Warehouse West? Give your answer in units.,560,units
+benchmark_v2_548101_table_000022_q01,../images/images/v2_548101_table_000022.png,table,multi_step,hard,"In Inland, subtract the combined value of Thu and Sat from the combined value of Tue and Wed. Give your answer in mm.",45,mm
+benchmark_v2_548101_line_000025_q01,../images/images/v2_548101_line_000025.png,line,trend,medium,"Moving left to right, how many adjacent steps in Shift 1 go down?",1,steps
+benchmark_v2_548101_bar_000034_q01,../images/images/v2_548101_bar_000034.png,bar,comparison,easy,Which category has the highest value in Devices?,Aug,
+benchmark_v2_548101_pie_000038_q01,../images/images/v2_548101_pie_000038.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Mice and Speakers?,25,percentage points
+benchmark_v2_548101_table_000008_q01,../images/images/v2_548101_table_000008.png,table,arithmetic,medium,"For In-store, what is the combined value of North and East? Give your answer in USD thousands.",380,USD thousands
+benchmark_v2_548101_bar_000021_q01,../images/images/v2_548101_bar_000021.png,bar,extraction,easy,"For Site A, what is the displayed value at Plastic? Give your answer in kg.",165,kg
+benchmark_v2_548101_line_000026_q01,../images/images/v2_548101_line_000026.png,line,multi_step,hard,"From the leftmost to the rightmost point, which series has the largest net increase?",Morning,
+benchmark_v2_548101_pie_000019_q01,../images/images/v2_548101_pie_000019.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Wed and Thu?,15,percentage points
+benchmark_v2_548101_line_000036_q01,../images/images/v2_548101_line_000036.png,line,comparison,easy,"For Rail, which is larger, Mon or Tue?",Tue,
+benchmark_v2_548101_table_000004_q01,../images/images/v2_548101_table_000004.png,table,arithmetic,medium,"How far apart are the Adults values for Brookfield and Northgate, in people?",360,people
+benchmark_v2_548101_table_000031_q01,../images/images/v2_548101_table_000031.png,table,multi_step,hard,"In Shift 2, subtract the combined value of Line F and Line I from the combined value of Line A and Line B. Give your answer in items.",520,items
+benchmark_v2_548101_pie_000030_q01,../images/images/v2_548101_pie_000030.png,pie,extraction,easy,What percentage is printed for Riverside?,12,%
+benchmark_v2_548101_bar_000020_q01,../images/images/v2_548101_bar_000020.png,bar,comparison,medium,"In Payroll, count the categories with values greater than the one for Oct.",1,categories
+benchmark_v2_548101_pie_000032_q01,../images/images/v2_548101_pie_000032.png,pie,extraction,easy,What percentage is printed for Week 7?,10,%
+benchmark_v2_548101_table_000013_q01,../images/images/v2_548101_table_000013.png,table,ratios_percentages,medium,"In Shift 1, what is the ratio of Line J to Line A, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",0.80,ratio
+benchmark_v2_548101_table_000028_q01,../images/images/v2_548101_table_000028.png,table,arithmetic,hard,How far apart are the totals for Mon and Tue after adding each row's numeric cells? Give your answer in mm.,53,mm
+benchmark_v2_548101_pie_000039_q01,../images/images/v2_548101_pie_000039.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Line D and Line H?",8,percentage points
+benchmark_v2_548101_line_000040_q01,../images/images/v2_548101_line_000040.png,line,comparison,easy,"For Web, which category ranks last by value?",Week 8,
+benchmark_v2_548101_pie_000005_q01,../images/images/v2_548101_pie_000005.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Rye and Millet?",15,percentage points
+benchmark_v2_548101_bar_000023_q01,../images/images/v2_548101_bar_000023.png,bar,comparison,easy,Which category has the lowest value in Afternoon?,Pediatrics,
+benchmark_v2_548101_line_000014_q02,../images/images/v2_548101_line_000014.png,line,multi_step,hard,"For Warehouse East, what is (Laptops + Keyboards) minus (Mice + Docks)? Give your answer in units.",-305,units
+benchmark_v2_548101_line_000037_q02,../images/images/v2_548101_line_000037.png,line,trend,medium,"Moving left to right, how many adjacent steps in Team Red go down?",1,steps
+benchmark_v2_548101_bar_000003_q01,../images/images/v2_548101_bar_000003.png,bar,comparison,easy,"At Wed, which series has the highest value?",Coastal,
+benchmark_v2_548101_line_000025_q02,../images/images/v2_548101_line_000025.png,line,trend,medium,"Classify the successive steps of Shift 1. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+benchmark_v2_548101_bar_000029_q01,../images/images/v2_548101_bar_000029.png,bar,comparison,easy,Which category has the tallest complete stack?,Stew,
+benchmark_v2_548101_line_000017_q02,../images/images/v2_548101_line_000017.png,line,trend,medium,Count the decreases between neighboring points in Payroll.,3,steps
+benchmark_v2_548101_table_000015_q02,../images/images/v2_548101_table_000015.png,table,arithmetic,hard,How far apart are the totals for Pediatrics and Orthopedics after adding each row's numeric cells? Give your answer in visits.,195,visits
+benchmark_v2_548101_bar_000035_q02,../images/images/v2_548101_bar_000035.png,bar,arithmetic,medium,What is Feb plus Dec in Payroll? Give your answer in USD thousands.,650,USD thousands
+benchmark_v2_548101_line_000016_q01,../images/images/v2_548101_line_000016.png,line,comparison,easy,"In Dinner, is Noodles greater than Salad?",true,
+benchmark_v2_548101_pie_000006_q02,../images/images/v2_548101_pie_000006.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Week 7 and Week 10?",6,percentage points
+benchmark_v2_548101_table_000011_q02,../images/images/v2_548101_table_000011.png,table,multi_step,hard,"In Operations, subtract the combined value of Sep and Nov from the combined value of Jan and Mar. Give your answer in USD thousands.",-30,USD thousands
+benchmark_v2_548101_line_000027_q01,../images/images/v2_548101_line_000027.png,line,comparison,easy,"For Morning, which is larger, Primary care or Cardiology?",Cardiology,
+benchmark_v2_548101_bar_000009_q02,../images/images/v2_548101_bar_000009.png,bar,arithmetic,medium,"How far apart are the Warehouse East values for Monitors and Keyboards, in units?",450,units
+benchmark_v2_548101_pie_000010_q02,../images/images/v2_548101_pie_000010.png,pie,extraction,easy,What percentage is printed for Chemistry?,13,%
+benchmark_v2_548101_bar_000034_q02,../images/images/v2_548101_bar_000034.png,bar,ratios_percentages,medium,"In Devices, what is the ratio of May to Jan, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",0.90,ratio
+benchmark_v2_548101_table_000012_q02,../images/images/v2_548101_table_000012.png,table,multi_step,hard,"For Lunch, what is (Salad + Rice bowl) minus (Tacos + Stew)? Give your answer in meals.",-246,meals
+benchmark_v2_548101_table_000022_q02,../images/images/v2_548101_table_000022.png,table,arithmetic,medium,"In Coastal, what is the absolute difference between Tue and Wed? Give your answer in mm.",9,mm
+benchmark_v2_548101_pie_000019_q02,../images/images/v2_548101_pie_000019.png,pie,extraction,easy,Read the displayed percentage for Mon.,26,%
+benchmark_v2_548101_bar_000007_q02,../images/images/v2_548101_bar_000007.png,bar,arithmetic,medium,"In Platform, what is the absolute difference between May and Aug? Give your answer in tickets.",220,tickets
+benchmark_v2_548101_pie_000005_q02,../images/images/v2_548101_pie_000005.png,pie,extraction,easy,Read the displayed percentage for Rye.,10,%
+benchmark_v2_548101_line_000033_q02,../images/images/v2_548101_line_000033.png,line,multi_step,hard,"In Class B, subtract the combined value of English and Physics from the combined value of Math and History. Give your answer in points.",30,points
+benchmark_v2_548101_table_000031_q02,../images/images/v2_548101_table_000031.png,table,ratios_percentages,medium,"In Shift 1, what is the ratio of Line H to Line A, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",0.50,ratio
+benchmark_v2_548101_bar_000001_q02,../images/images/v2_548101_bar_000001.png,bar,extraction,easy,What value is shown for May in Platform? Give your answer in tickets.,390,tickets
+benchmark_v2_548101_pie_000032_q02,../images/images/v2_548101_pie_000032.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Week 1 and Week 6?",35,percentage points
+benchmark_v2_548101_table_000028_q02,../images/images/v2_548101_table_000028.png,table,multi_step,hard,"In Coastal, subtract the combined value of Wed and Fri from the combined value of Mon and Tue. Give your answer in mm.",9,mm
+benchmark_v2_548101_bar_000020_q02,../images/images/v2_548101_bar_000020.png,bar,extraction,easy,What value is shown for Sep in Payroll? Give your answer in USD thousands.,300,USD thousands
+benchmark_v2_548101_table_000004_q02,../images/images/v2_548101_table_000004.png,table,arithmetic,medium,What is Lakeside plus Brookfield in Adults? Give your answer in people.,2830,people
+benchmark_v2_548101_pie_000018_q02,../images/images/v2_548101_pie_000018.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Line G and Line H?,33,percentage points
+benchmark_v2_548101_pie_000039_q02,../images/images/v2_548101_pie_000039.png,pie,extraction,easy,Read the displayed percentage for Line H.,24,%
+benchmark_v2_548101_bar_000021_q02,../images/images/v2_548101_bar_000021.png,bar,arithmetic,medium,"For Site A, what is the combined value of Plastic and Organics? Give your answer in kg.",380,kg
+benchmark_v2_548101_line_000036_q02,../images/images/v2_548101_line_000036.png,line,multi_step,hard,"From the leftmost to the rightmost point, which series has the largest net increase?",Bus,
+benchmark_v2_548101_line_000026_q02,../images/images/v2_548101_line_000026.png,line,comparison,easy,Compare the series at Dental. Which one is largest?,Afternoon,
+benchmark_v2_548101_table_000024_q02,../images/images/v2_548101_table_000024.png,table,arithmetic,medium,"For Team Red, what is the combined value of Week 7 and Week 8? Give your answer in km.",130,km
+benchmark_v2_548101_pie_000038_q02,../images/images/v2_548101_pie_000038.png,pie,extraction,easy,What percentage is printed for Keyboards?,36,%
+benchmark_v2_548101_table_000008_q02,../images/images/v2_548101_table_000008.png,table,ratios_percentages,medium,"For Online, what is Uptown's value divided by Airport's value? Round to two decimal places, with exact halves rounded away from zero.",1.00,ratio
+benchmark_v2_548101_table_000013_q02,../images/images/v2_548101_table_000013.png,table,multi_step,hard,"In Shift 1, subtract the combined value of Line D and Line J from the combined value of Line A and Line B. Give your answer in items.",185,items
+benchmark_v2_548101_pie_000030_q02,../images/images/v2_548101_pie_000030.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Hillview and Parkside?,14,percentage points
+benchmark_v2_548101_line_000040_q02,../images/images/v2_548101_line_000040.png,line,comparison,easy,"For Mobile, which category ranks first by value?",Week 6,
+benchmark_v2_548101_pie_000002_q02,../images/images/v2_548101_pie_000002.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Docks and Routers?,18,percentage points
+benchmark_v2_548101_bar_000023_q02,../images/images/v2_548101_bar_000023.png,bar,comparison,easy,Compare the series at Pediatrics. Which one is largest?,Morning,
+benchmark_v2_548101_bar_000001_q03,../images/images/v2_548101_bar_000001.png,bar,multi_step,hard,"For Devices, what is (Feb + Apr) minus (Aug + Oct)? Give your answer in tickets.",35,tickets
+benchmark_v2_548101_line_000014_q03,../images/images/v2_548101_line_000014.png,line,trend,medium,Count the decreases between neighboring points in Warehouse East.,1,steps
+benchmark_v2_548101_line_000016_q02,../images/images/v2_548101_line_000016.png,line,comparison,easy,"At Omelet, which series has the highest value?",Lunch,
+benchmark_v2_548101_line_000037_q03,../images/images/v2_548101_line_000037.png,line,trend,medium,"Classify the successive steps of Team Red. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+benchmark_v2_548101_bar_000003_q02,../images/images/v2_548101_bar_000003.png,bar,comparison,easy,"In Inland, is Tue greater than Thu?",false,
+benchmark_v2_548101_table_000015_q03,../images/images/v2_548101_table_000015.png,table,multi_step,hard,"For Afternoon, what is (Dental + Nutrition) minus (Orthopedics + Rehab)? Give your answer in visits.",-70,visits
+benchmark_v2_548101_bar_000009_q03,../images/images/v2_548101_bar_000009.png,bar,arithmetic,medium,What is Monitors plus Speakers in Warehouse East? Give your answer in units.,1280,units
+benchmark_v2_548101_table_000011_q03,../images/images/v2_548101_table_000011.png,table,arithmetic,medium,"In Payroll, what is the absolute difference between Jun and Aug? Give your answer in USD thousands.",55,USD thousands
+benchmark_v2_548101_line_000027_q02,../images/images/v2_548101_line_000027.png,line,comparison,easy,Compare the series at Orthopedics. Which one is largest?,Morning,
+benchmark_v2_548101_pie_000010_q03,../images/images/v2_548101_pie_000010.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Science and Computing?,3,percentage points
+benchmark_v2_548101_bar_000034_q03,../images/images/v2_548101_bar_000034.png,bar,multi_step,hard,"For Devices, what is (Jan + May) minus (Jun + Aug)? Give your answer in tickets.",-30,tickets
+benchmark_v2_548101_pie_000002_q03,../images/images/v2_548101_pie_000002.png,pie,extraction,easy,What percentage is printed for Printers?,22,%
+benchmark_v2_548101_table_000012_q03,../images/images/v2_548101_table_000012.png,table,arithmetic,medium,"For Lunch, what is the combined value of Soup and Flatbread? Give your answer in meals.",415,meals
+benchmark_v2_548101_bar_000007_q03,../images/images/v2_548101_bar_000007.png,bar,extraction,easy,"For Platform, what is the displayed value at May? Give your answer in tickets.",155,tickets
+benchmark_v2_548101_line_000017_q03,../images/images/v2_548101_line_000017.png,line,ratios_percentages,medium,"For Payroll, what is Aug's value divided by Jun's value? Round to two decimal places, with exact halves rounded away from zero.",0.70,ratio
+benchmark_v2_548101_table_000004_q03,../images/images/v2_548101_table_000004.png,table,multi_step,hard,"In Adults, subtract the combined value of West End and Northgate from the combined value of Lakeside and Brookfield. Give your answer in people.",-595,people
+benchmark_v2_548101_line_000025_q03,../images/images/v2_548101_line_000025.png,line,arithmetic,medium,"In Shift 1, what is the absolute difference between Line A and Line F? Give your answer in items.",265,items
+benchmark_v2_548101_bar_000035_q03,../images/images/v2_548101_bar_000035.png,bar,extraction,easy,What value is shown for Dec in Payroll? Give your answer in USD thousands.,295,USD thousands
+benchmark_v2_548101_line_000033_q03,../images/images/v2_548101_line_000033.png,line,ratios_percentages,medium,"In Class A, what is the ratio of Physics to History, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.00,ratio
+benchmark_v2_548101_table_000022_q03,../images/images/v2_548101_table_000022.png,table,extraction,easy,"For Coastal, what is the displayed value at Wed? Give your answer in mm.",15,mm
+benchmark_v2_548101_bar_000021_q03,../images/images/v2_548101_bar_000021.png,bar,multi_step,hard,"In Site A, subtract the combined value of Wood and Organics from the combined value of Glass and Plastic. Give your answer in kg.",-25,kg
+benchmark_v2_548101_table_000028_q03,../images/images/v2_548101_table_000028.png,table,comparison,medium,"In Inland, count the categories with values greater than the one for Fri.",1,categories
+benchmark_v2_548101_pie_000005_q03,../images/images/v2_548101_pie_000005.png,pie,comparison,easy,"For Farm A, which is larger, Soy or Rye?",Rye,
+benchmark_v2_548101_bar_000020_q03,../images/images/v2_548101_bar_000020.png,bar,arithmetic,medium,"For Payroll, what is the combined value of Jun and Oct? Give your answer in USD thousands.",370,USD thousands
+benchmark_v2_548101_pie_000039_q03,../images/images/v2_548101_pie_000039.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Line D and Line H combined in Shift 1, what percentage comes from Line H? Give the nearest whole percent (round halves up).",43,%
+benchmark_v2_548101_table_000008_q03,../images/images/v2_548101_table_000008.png,table,extraction,easy,"For Online, what is the displayed value at Uptown? Give your answer in USD thousands.",205,USD thousands
+benchmark_v2_548101_table_000031_q03,../images/images/v2_548101_table_000031.png,table,arithmetic,medium,"For Shift 1, what is the combined value of Line H and Line I? Give your answer in items.",550,items
+benchmark_v2_548101_table_000013_q03,../images/images/v2_548101_table_000013.png,table,arithmetic,medium,"How far apart are the Shift 1 values for Line A and Line J, in items?",95,items
+benchmark_v2_548101_pie_000030_q03,../images/images/v2_548101_pie_000030.png,pie,comparison,easy,"For Adults, which category ranks first by value?",Oakridge,
+benchmark_v2_548101_table_000024_q03,../images/images/v2_548101_table_000024.png,table,ratios_percentages,medium,"In Team Blue, what is the ratio of Week 10 to Week 3, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",3.10,ratio
+benchmark_v2_548101_pie_000018_q03,../images/images/v2_548101_pie_000018.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Line G and Line H combined in Shift 1, what percentage comes from Line H? Give the nearest whole percent (round halves up).",88,%
+benchmark_v2_548101_line_000036_q03,../images/images/v2_548101_line_000036.png,line,comparison,easy,Compare the series at Wed. Which one is largest?,Bus,
+benchmark_v2_548101_pie_000038_q03,../images/images/v2_548101_pie_000038.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Keyboards and Printers?",13,percentage points
+benchmark_v2_548101_bar_000023_q03,../images/images/v2_548101_bar_000023.png,bar,comparison,easy,"For Morning, which is larger, Primary care or Rehab?",Primary care,
+benchmark_v2_548101_pie_000032_q03,../images/images/v2_548101_pie_000032.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Week 2 and Week 3?",7,percentage points
+benchmark_v2_548101_pie_000006_q03,../images/images/v2_548101_pie_000006.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Week 2 and Week 5 combined in Web, what percentage comes from Week 5? Give the nearest whole percent (round halves up).",65,%
+benchmark_v2_548101_pie_000019_q03,../images/images/v2_548101_pie_000019.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Mon and Thu?,10,percentage points
+benchmark_v2_548101_line_000040_q03,../images/images/v2_548101_line_000040.png,line,comparison,easy,"At Week 7, which series has the highest value?",Web,
+benchmark_v2_548101_line_000017_q04,../images/images/v2_548101_line_000017.png,line,arithmetic,medium,"How far apart are the Payroll values for Jun and Jul, in USD thousands?",55,USD thousands
+benchmark_v2_548101_bar_000003_q03,../images/images/v2_548101_bar_000003.png,bar,comparison,easy,"For Coastal, which category ranks last by value?",Mon,
+benchmark_v2_548101_line_000037_q04,../images/images/v2_548101_line_000037.png,line,multi_step,hard,"In Team Red, subtract the combined value of Week 9 and Week 10 from the combined value of Week 7 and Week 8. Give your answer in km.",32,km
+benchmark_v2_548101_bar_000001_q04,../images/images/v2_548101_bar_000001.png,bar,arithmetic,medium,"How far apart are the Platform values for Feb and Mar, in tickets?",25,tickets
+benchmark_v2_548101_line_000026_q03,../images/images/v2_548101_line_000026.png,line,comparison,easy,Does Cardiology have a higher value than Dental in Morning?,true,
+benchmark_v2_548101_bar_000034_q04,../images/images/v2_548101_bar_000034.png,bar,arithmetic,medium,"How far apart are the Devices values for May and Aug, in tickets?",80,tickets
+benchmark_v2_548101_line_000016_q03,../images/images/v2_548101_line_000016.png,line,comparison,easy,Which has the greater value in Dinner: Rice bowl or Omelet?,Rice bowl,
+benchmark_v2_548101_table_000008_q04,../images/images/v2_548101_table_000008.png,table,multi_step,hard,"In Online, subtract the combined value of Market and Uptown from the combined value of East and Airport. Give your answer in USD thousands.",-188,USD thousands
+benchmark_v2_548101_bar_000021_q04,../images/images/v2_548101_bar_000021.png,bar,arithmetic,medium,"How far apart are the Site A values for Plastic and Cardboard, in kg?",20,kg
+benchmark_v2_548101_line_000033_q04,../images/images/v2_548101_line_000033.png,line,arithmetic,medium,"For Class A, what is the combined value of Math and Computing? Give your answer in points.",120,points
+benchmark_v2_548101_line_000027_q03,../images/images/v2_548101_line_000027.png,line,comparison,easy,"In Afternoon, is Eye care greater than Nutrition?",true,
+benchmark_v2_548101_table_000011_q04,../images/images/v2_548101_table_000011.png,table,ratios_percentages,medium,"In Payroll, what is the ratio of Jul to Nov, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",0.80,ratio
+benchmark_v2_548101_bar_000009_q04,../images/images/v2_548101_bar_000009.png,bar,multi_step,hard,"For Warehouse East, what is (Laptops + Monitors) minus (Headsets + Speakers)? Give your answer in units.",80,units
+benchmark_v2_548101_table_000015_q04,../images/images/v2_548101_table_000015.png,table,extraction,easy,What value is shown for Primary care in Morning? Give your answer in visits.,230,visits
+benchmark_v2_548101_bar_000020_q04,../images/images/v2_548101_bar_000020.png,bar,arithmetic,medium,"How far apart are the Payroll values for Sep and Oct, in USD thousands?",5,USD thousands
+benchmark_v2_548101_table_000012_q04,../images/images/v2_548101_table_000012.png,table,extraction,easy,"For Dinner, what is the displayed value at Rice bowl? Give your answer in meals.",115,meals
+benchmark_v2_548101_line_000025_q04,../images/images/v2_548101_line_000025.png,line,ratios_percentages,medium,"In Shift 1, what is the ratio of Line A to Line H, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.70,ratio
+benchmark_v2_548101_table_000024_q04,../images/images/v2_548101_table_000024.png,table,multi_step,hard,"In Team Blue, subtract the combined value of Week 5 and Week 7 from the combined value of Week 1 and Week 4. Give your answer in km.",5,km
+benchmark_v2_548101_bar_000035_q04,../images/images/v2_548101_bar_000035.png,bar,arithmetic,medium,"How far apart are the Payroll values for Nov and Dec, in USD thousands?",5,USD thousands
+benchmark_v2_548101_line_000014_q04,../images/images/v2_548101_line_000014.png,line,extraction,easy,"For Warehouse East, what is the displayed value at Mice? Give your answer in units.",345,units
+benchmark_v2_548101_bar_000007_q04,../images/images/v2_548101_bar_000007.png,bar,comparison,medium,How many categories in Platform exceed Mar's value?,3,categories
+benchmark_v2_548101_table_000028_q04,../images/images/v2_548101_table_000028.png,table,extraction,easy,"For Inland, what is the displayed value at Thu? Give your answer in mm.",30,mm
+benchmark_v2_548101_pie_000010_q04,../images/images/v2_548101_pie_000010.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Geography and Computing combined in Class A, what percentage comes from Computing? Give the nearest whole percent (round halves up).",42,%
+benchmark_v2_548101_table_000013_q04,../images/images/v2_548101_table_000013.png,table,arithmetic,medium,What is Line B plus Line D in Shift 2? Give your answer in items.,1385,items
+benchmark_v2_548101_table_000031_q04,../images/images/v2_548101_table_000031.png,table,extraction,easy,"For Shift 2, what is the displayed value at Line G? Give your answer in items.",590,items
+benchmark_v2_548101_table_000022_q04,../images/images/v2_548101_table_000022.png,table,ratios_percentages,medium,"For Coastal, what is Tue's value divided by Wed's value? Round to two decimal places, with exact halves rounded away from zero.",1.60,ratio
+benchmark_v2_548101_pie_000002_q04,../images/images/v2_548101_pie_000002.png,pie,comparison,easy,"For Warehouse East, which is larger, Laptops or Speakers?",Speakers,
+benchmark_v2_548101_pie_000038_q04,../images/images/v2_548101_pie_000038.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Keyboards and Printers combined in Warehouse East, what percentage comes from Printers? Give the nearest whole percent (round halves up).",39,%
+benchmark_v2_548101_table_000004_q04,../images/images/v2_548101_table_000004.png,table,ratios_percentages,medium,"For Adults, what is Lakeside's value divided by Northgate's value? Round to two decimal places, with exact halves rounded away from zero.",1.40,ratio
+benchmark_v2_548101_pie_000039_q04,../images/images/v2_548101_pie_000039.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Line D and Line G?,5,percentage points
+benchmark_v2_548101_pie_000030_q04,../images/images/v2_548101_pie_000030.png,pie,comparison,easy,Which has the greater value in Adults: Parkside or Oakridge?,Oakridge,
+benchmark_v2_548101_pie_000018_q04,../images/images/v2_548101_pie_000018.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Line D and Line J?",11,percentage points
+benchmark_v2_548101_pie_000032_q04,../images/images/v2_548101_pie_000032.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Week 1 and Week 10 combined in Web, what percentage comes from Week 10? Give the nearest whole percent (round halves up).",38,%
+benchmark_v2_548101_line_000036_q04,../images/images/v2_548101_line_000036.png,line,comparison,easy,Which category has the lowest value in Bus?,Sat,
+benchmark_v2_548101_pie_000006_q04,../images/images/v2_548101_pie_000006.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Week 5 and Week 10?",30,percentage points
+benchmark_v2_548101_bar_000023_q04,../images/images/v2_548101_bar_000023.png,bar,comparison,easy,Does Rehab have a higher value than Nutrition in Afternoon?,false,
+benchmark_v2_548101_pie_000005_q04,../images/images/v2_548101_pie_000005.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Peas and Canola?",1,percentage points
+benchmark_v2_548101_pie_000019_q04,../images/images/v2_548101_pie_000019.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Mon and Fri combined in Bus, what percentage comes from Fri? Give the nearest whole percent (round halves up).",47,%
+benchmark_v2_548101_line_000040_q04,../images/images/v2_548101_line_000040.png,line,comparison,easy,"In Web, is Week 8 greater than Week 6?",false,
+benchmark_v2_548101_bar_000003_q04,../images/images/v2_548101_bar_000003.png,bar,comparison,easy,"For Inland, which is larger, Tue or Wed?",Tue,
+benchmark_v2_548101_line_000026_q04,../images/images/v2_548101_line_000026.png,line,comparison,easy,"For Afternoon, which category ranks last by value?",Eye care,
+benchmark_v2_548101_line_000027_q04,../images/images/v2_548101_line_000027.png,line,comparison,easy,"For Morning, which category ranks last by value?",Rehab,
+benchmark_v2_548101_line_000016_q04,../images/images/v2_548101_line_000016.png,line,comparison,easy,Which category has the lowest value in Lunch?,Sandwich,

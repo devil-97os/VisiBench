@@ -1,0 +1,128 @@
+{
+  "sample_id": "table_000032",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Metal",
+    "Plastic",
+    "Cardboard",
+    "Electronics",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      216.7,
+      127.8,
+      233.3,
+      214.1,
+      189.9,
+      45.7,
+      229.4
+    ],
+    "Site B": [
+      171,
+      71,
+      230,
+      184,
+      59,
+      28,
+      263
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      216.7,
+      127.8,
+      233.3,
+      214.1,
+      189.9,
+      45.7,
+      229.4
+    ],
+    "Site B": [
+      171,
+      71,
+      230,
+      184,
+      59,
+      28,
+      263
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      216.7,
+      127.8,
+      233.3,
+      214.1,
+      189.9,
+      45.7,
+      229.4
+    ],
+    "Site B": [
+      171,
+      71,
+      230,
+      184,
+      59,
+      28,
+      263
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7051132133160382,
+    "line_width": 2.700181822552646,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 12183678782233912748,
+    "data": 10426247374825539061,
+    "style": 8764734298951036664,
+    "layout": 17269720110150787976,
+    "transform": 9803523182696471112,
+    "difficulty": 14122310038377493262
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000032.png",
+  "metadata_path": "metadata\\table_000032.json",
+  "content_fingerprint": "fd2b1ee1dbb7611deeb5df6ba1024c2c6b6490200f33ead33c2bd12a76962723",
+  "image_sha256": "eb1386aa0bd18b96e5fe6345002517ee7197ab366c01cb3686f08ba8a963267d"
+}

@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_612731_table_000134",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Dental",
+    "Pediatrics",
+    "Imaging",
+    "Cardiology",
+    "Nutrition",
+    "Dermatology",
+    "Eye care"
+  ],
+  "series": {
+    "Morning": [
+      75,
+      255,
+      225,
+      165,
+      175,
+      145,
+      26
+    ],
+    "Afternoon": [
+      230,
+      130,
+      280,
+      70,
+      245,
+      105,
+      180
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      75,
+      255,
+      225,
+      165,
+      175,
+      145,
+      26
+    ],
+    "Afternoon": [
+      230,
+      130,
+      280,
+      70,
+      245,
+      105,
+      180
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      75,
+      255,
+      225,
+      165,
+      175,
+      145,
+      26
+    ],
+    "Afternoon": [
+      230,
+      130,
+      280,
+      70,
+      245,
+      105,
+      180
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10265197082295477973,
+    "data": 9492674624517756494,
+    "style": 14904810946572250204,
+    "layout": 7182048365591329376,
+    "transform": 11697275066617964769,
+    "difficulty": 13123651792463833001
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_table_000134.png",
+  "metadata_path": "metadata\\v2_612731_table_000134.json",
+  "content_fingerprint": "d3ee209ba017de1411a24bef6ef2e633754f7bd81c45f947db102f92ce8abb02",
+  "image_sha256": "407e005e3d4b8313ce5d38d9b5af774cb1830c8baf266c3268ad3e0042487f3d"
+}

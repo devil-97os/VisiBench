@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_217278253_line_000028",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "History",
+    "English",
+    "Art",
+    "Geography",
+    "Physics",
+    "Biology"
+  ],
+  "series": {
+    "Class A": [
+      65,
+      45,
+      60,
+      65,
+      65,
+      60
+    ],
+    "Class B": [
+      85,
+      90,
+      80,
+      75,
+      65,
+      60
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      65,
+      45,
+      60,
+      65,
+      65,
+      60
+    ],
+    "Class B": [
+      85,
+      90,
+      80,
+      75,
+      65,
+      60
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      65,
+      45,
+      60,
+      65,
+      65,
+      60
+    ],
+    "Class B": [
+      85,
+      90,
+      80,
+      75,
+      65,
+      60
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13794665091611024423,
+    "data": 8361682601777343623,
+    "style": 978883081080953929,
+    "layout": 10326955843234488406,
+    "transform": 8542384167129174882,
+    "difficulty": 942644608867299141
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_line_000028.png",
+  "metadata_path": "metadata\\v2_217278253_line_000028.json",
+  "content_fingerprint": "aa23bf501d8ea7e9c9b77bee2e77d4bd532edd46a22c570629697f32f8e0c5c0",
+  "image_sha256": "bd1febb32abb45d42cd121ad0b023f2696be0225db75f6ce0aac5188cd812e11"
+}

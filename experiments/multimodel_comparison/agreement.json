@@ -1,0 +1,82 @@
+[
+  {
+    "first": "SmolVLM base",
+    "second": "SmolVLM adapted",
+    "count": 100,
+    "same_correctness": 100,
+    "both_valid": 96,
+    "same_parsed_value": 91
+  },
+  {
+    "first": "SmolVLM base",
+    "second": "Qwen local",
+    "count": 100,
+    "same_correctness": 70,
+    "both_valid": 93,
+    "same_parsed_value": 34
+  },
+  {
+    "first": "SmolVLM base",
+    "second": "Gemini",
+    "count": 100,
+    "same_correctness": 60,
+    "both_valid": 76,
+    "same_parsed_value": 31
+  },
+  {
+    "first": "SmolVLM base",
+    "second": "Groq",
+    "count": 57,
+    "same_correctness": 35,
+    "both_valid": 52,
+    "same_parsed_value": 15
+  },
+  {
+    "first": "SmolVLM adapted",
+    "second": "Qwen local",
+    "count": 100,
+    "same_correctness": 70,
+    "both_valid": 93,
+    "same_parsed_value": 34
+  },
+  {
+    "first": "SmolVLM adapted",
+    "second": "Gemini",
+    "count": 100,
+    "same_correctness": 60,
+    "both_valid": 76,
+    "same_parsed_value": 31
+  },
+  {
+    "first": "SmolVLM adapted",
+    "second": "Groq",
+    "count": 57,
+    "same_correctness": 35,
+    "both_valid": 52,
+    "same_parsed_value": 15
+  },
+  {
+    "first": "Qwen local",
+    "second": "Gemini",
+    "count": 100,
+    "same_correctness": 86,
+    "both_valid": 78,
+    "same_parsed_value": 57
+  },
+  {
+    "first": "Qwen local",
+    "second": "Groq",
+    "count": 57,
+    "same_correctness": 49,
+    "both_valid": 52,
+    "same_parsed_value": 29
+  },
+  {
+    "first": "Gemini",
+    "second": "Groq",
+    "count": 57,
+    "same_correctness": 50,
+    "both_valid": 41,
+    "same_parsed_value": 31
+  }
+]

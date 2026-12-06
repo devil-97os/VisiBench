@@ -1,0 +1,12 @@
+**
+!frontend/
+!frontend/src/**
+!frontend/public/**
+!frontend/*.json
+!frontend/*.ts
+!frontend/index.html
+!deploy/
+!deploy/site.conf
+frontend/node_modules
+frontend/dist
+frontend/.env*

@@ -1,0 +1,106 @@
+{
+  "sample_id": "pie_000017",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Rice bowl",
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Omelet"
+  ],
+  "series": {
+    "Lunch": [
+      288,
+      216,
+      238,
+      351,
+      57,
+      156
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      288,
+      216,
+      238,
+      351,
+      57,
+      156
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      288,
+      216,
+      238,
+      351,
+      57,
+      156
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6741104694960748,
+    "line_width": 1.718072377870122,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 35,
+    "start_angle": 183,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 4796836349643721486,
+    "data": 8690911617576410992,
+    "style": 8101679037604102185,
+    "layout": 6210305279935819982,
+    "transform": 1848183955036241908,
+    "difficulty": 6857797653512340007
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    22.0,
+    17.0,
+    18.0,
+    27.0,
+    4.0,
+    12.0
+  ],
+  "image_path": "images\\pie_000017.png",
+  "metadata_path": "metadata\\pie_000017.json",
+  "content_fingerprint": "cd7462c73f91bd2f4b7050989c4d61b09a780e8afe54d32a21220957e7363cd5",
+  "image_sha256": "ed74ee3735bedebe116d14f36a2a2d625f259357b1c705f8b4073d799b3e6810"
+}

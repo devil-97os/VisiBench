@@ -1,0 +1,93 @@
+{
+  "sample_id": "v2_617676129_pie_000010",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Science",
+    "English",
+    "Physics"
+  ],
+  "series": {
+    "Class A": [
+      60,
+      36,
+      44
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      60,
+      36,
+      44
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      60,
+      36,
+      44
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 246,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15120756886893462533,
+    "data": 640581477122148714,
+    "style": 9200221535615004356,
+    "layout": 1980421212648405322,
+    "transform": 2003939357282997260,
+    "difficulty": 5480456357194380286
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    43.0,
+    26.0,
+    31.0
+  ],
+  "image_path": "images/v2_617676129_pie_000010.png",
+  "metadata_path": "metadata/v2_617676129_pie_000010.json",
+  "content_fingerprint": "6b5825066738cde0ebd564bd28eb14a5a68e2ad6aea74c3cd1a805dc7ffebafa",
+  "image_sha256": "64295b3778116f20a65a36d2919ee7de08f9eeb750369418d758c8c041fee797"
+}

@@ -1,0 +1,167 @@
+{
+  "sample_id": "v2_547901_bar_000012",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Web": [
+      470,
+      605,
+      630,
+      395,
+      540,
+      245,
+      265,
+      700
+    ],
+    "Mobile": [
+      440,
+      275,
+      595,
+      470,
+      260,
+      360,
+      130,
+      220
+    ],
+    "Marketplace": [
+      500,
+      190,
+      610,
+      255,
+      700,
+      225,
+      570,
+      205
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      470,
+      605,
+      630,
+      395,
+      540,
+      245,
+      265,
+      700
+    ],
+    "Mobile": [
+      440,
+      275,
+      595,
+      470,
+      260,
+      360,
+      130,
+      220
+    ],
+    "Marketplace": [
+      500,
+      190,
+      610,
+      255,
+      700,
+      225,
+      570,
+      205
+    ]
+  },
+  "display_values": {
+    "Web": [
+      470,
+      605,
+      630,
+      395,
+      540,
+      245,
+      265,
+      700
+    ],
+    "Mobile": [
+      440,
+      275,
+      595,
+      470,
+      260,
+      360,
+      130,
+      220
+    ],
+    "Marketplace": [
+      500,
+      190,
+      610,
+      255,
+      700,
+      225,
+      570,
+      205
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 14056919200255506549,
+    "data": 11749067060362081141,
+    "style": 11206419104351422,
+    "layout": 14536983291016083307,
+    "transform": 6152565323822750629,
+    "difficulty": 1641678214209423750
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "orders",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547901_bar_000012.png",
+  "metadata_path": "metadata\\v2_547901_bar_000012.json",
+  "content_fingerprint": "2f37d5e81453191a63ea3c90f5cf9d28e44858721e4162402be8d075f1f82e5f",
+  "image_sha256": "8e03bdf0124f62d4713a312be3cbf7a9b2b5e72285f2d231e2d5843630ee4294"
+}

@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_217278353_pie_000022",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Tue",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      245,
+      2305,
+      790,
+      450,
+      340
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      245,
+      2305,
+      790,
+      450,
+      340
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      245,
+      2305,
+      790,
+      450,
+      340
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 208,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12223284317190569361,
+    "data": 7596363292333852519,
+    "style": 2012982444297750530,
+    "layout": 17205523328068561966,
+    "transform": 18325586514099415291,
+    "difficulty": 5354264863649960638
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    6.0,
+    56.0,
+    19.0,
+    11.0,
+    8.0
+  ],
+  "image_path": "images\\v2_217278353_pie_000022.png",
+  "metadata_path": "metadata\\v2_217278353_pie_000022.json",
+  "content_fingerprint": "275ce3ea604f114a2760995375c4e49b5933f8fd7fd1d6245e72e08d40d23dc2",
+  "image_sha256": "3eca0bfe988c88f45a1c34fb83016b5ae89042ea0cea1c0a6b7c1cc0526c14fc"
+}

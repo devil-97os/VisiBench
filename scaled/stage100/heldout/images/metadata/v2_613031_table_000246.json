@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_613031_table_000246",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      8025,
+      1395,
+      3680,
+      4785,
+      7995,
+      4515,
+      3760
+    ],
+    "Catalog": [
+      5415,
+      950,
+      2960,
+      3010,
+      3975,
+      3900,
+      2960
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      8025,
+      1395,
+      3680,
+      4785,
+      7995,
+      4515,
+      3760
+    ],
+    "Catalog": [
+      5415,
+      950,
+      2960,
+      3010,
+      3975,
+      3900,
+      2960
+    ]
+  },
+  "display_values": {
+    "Home": [
+      8025,
+      1395,
+      3680,
+      4785,
+      7995,
+      4515,
+      3760
+    ],
+    "Catalog": [
+      5415,
+      950,
+      2960,
+      3010,
+      3975,
+      3900,
+      2960
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 1273633970703718766,
+    "data": 16765393486631070597,
+    "style": 14539728426277742148,
+    "layout": 16501219479648812107,
+    "transform": 9987141179756768342,
+    "difficulty": 13380208364095084131
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000246.png",
+  "metadata_path": "metadata\\v2_613031_table_000246.json",
+  "content_fingerprint": "959d42a640785cd72c885cbb8a7fc53c8d846dfc30f3504796823500c1cf0aa0",
+  "image_sha256": "4f49879f847355cb53eae75ee35bec73c6cc2706084cd8ef63b25fcba9077e58"
+}

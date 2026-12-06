@@ -1,0 +1,128 @@
+{
+  "sample_id": "table_000011",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Art",
+    "Geography",
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      68.2,
+      83.3,
+      97.7,
+      80.2,
+      97.5,
+      59.9,
+      86.7
+    ],
+    "Class B": [
+      67.3,
+      56.6,
+      93.6,
+      87.8,
+      82.3,
+      43.2,
+      39.7
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      68.2,
+      83.3,
+      97.7,
+      80.2,
+      97.5,
+      59.9,
+      86.7
+    ],
+    "Class B": [
+      67.3,
+      56.6,
+      93.6,
+      87.8,
+      82.3,
+      43.2,
+      39.7
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      68.2,
+      83.3,
+      97.7,
+      80.2,
+      97.5,
+      59.9,
+      86.7
+    ],
+    "Class B": [
+      67.3,
+      56.6,
+      93.6,
+      87.8,
+      82.3,
+      43.2,
+      39.7
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6844908701532187,
+    "line_width": 1.7465413755524288,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 5862055773547620858,
+    "data": 17820802702485165285,
+    "style": 8090613650484766238,
+    "layout": 16217283833766946646,
+    "transform": 16716279359403028862,
+    "difficulty": 969223492410291956
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000011.png",
+  "metadata_path": "metadata\\table_000011.json",
+  "content_fingerprint": "24259781602f2962944dd384c3f6bebe1dd208d604d2197e2717d7e974aa3dd0",
+  "image_sha256": "7d22d5222848cf25ceab150fb08d1c6069e7abf84915803c317c0c713afea009"
+}

@@ -1,0 +1,96 @@
+{
+  "sample_id": "pie_000001",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Oct"
+  ],
+  "series": {
+    "Payroll": [
+      138,
+      133,
+      239,
+      167
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      138,
+      133,
+      239,
+      167
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      138,
+      133,
+      239,
+      167
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 15,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6922140760632551,
+    "line_width": 2.0159750124388065,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 168,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 16407417191447453161,
+    "data": 5148008572459166064,
+    "style": 12680380778267814566,
+    "layout": 466574922463952851,
+    "transform": 581268666047529072,
+    "difficulty": 13507326135937092502
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    20.0,
+    20.0,
+    35.0,
+    25.0
+  ],
+  "image_path": "images\\pie_000001.png",
+  "metadata_path": "metadata\\pie_000001.json",
+  "content_fingerprint": "26a6ca3e023b80498bd48e404ff7a2107f838e38d2a361105e08abb1b52c835d",
+  "image_sha256": "b87161dacb10c4ece62e8c159ef7c0a3ace200a598fea530b00d0d707cfde2b5"
+}

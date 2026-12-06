@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612931_table_000016",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Corn",
+    "Rice",
+    "Barley",
+    "Rye",
+    "Peas",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      65,
+      120,
+      65,
+      60,
+      32,
+      13
+    ],
+    "Farm B": [
+      140,
+      80,
+      100,
+      60,
+      20,
+      150
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      65,
+      120,
+      65,
+      60,
+      32,
+      13
+    ],
+    "Farm B": [
+      140,
+      80,
+      100,
+      60,
+      20,
+      150
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      65,
+      120,
+      65,
+      60,
+      32,
+      13
+    ],
+    "Farm B": [
+      140,
+      80,
+      100,
+      60,
+      20,
+      150
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8645286455375959340,
+    "data": 13004908851030364430,
+    "style": 10951465989294115422,
+    "layout": 5455357089940181448,
+    "transform": 15634400775079137990,
+    "difficulty": 14106189484967422130
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_table_000016.png",
+  "metadata_path": "metadata\\v2_612931_table_000016.json",
+  "content_fingerprint": "9523bede72e34717f4d90ba28092e752f1acef7f0c2c8eab68e7995659da7e09",
+  "image_sha256": "08ebba1a34a83ac01893b7f81089a4033adeb186daf759d8adbdd108850d85e0"
+}

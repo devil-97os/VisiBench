@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_406001_bar_000024",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Dental",
+    "Cardiology",
+    "Nutrition",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      155,
+      230,
+      50,
+      190,
+      50
+    ],
+    "Afternoon": [
+      80,
+      85,
+      205,
+      125,
+      260
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      155,
+      230,
+      50,
+      190,
+      50
+    ],
+    "Afternoon": [
+      80,
+      85,
+      205,
+      125,
+      260
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      155,
+      230,
+      50,
+      190,
+      50
+    ],
+    "Afternoon": [
+      80,
+      85,
+      205,
+      125,
+      260
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 1110329692782015224,
+    "data": 3493248616072766536,
+    "style": 1194713374179946276,
+    "layout": 9428780272948564708,
+    "transform": 8551328098371228568,
+    "difficulty": 15684305968092754093
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_bar_000024.png",
+  "metadata_path": "metadata\\v2_406001_bar_000024.json",
+  "content_fingerprint": "49916ada8bdf4bd8ddcf54a110062d6452fb7e4ef2f89b52215775474608a74f",
+  "image_sha256": "b8011460dc623e9ea60c5c49715df7a7cbada5f85c7c15666ca578d2de409cf7"
+}

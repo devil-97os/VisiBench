@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_617675929_table_000045",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Apr",
+    "Jun",
+    "Sep",
+    "Nov",
+    "Dec"
+  ],
+  "series": {
+    "Payroll": [
+      265,
+      110,
+      305,
+      310,
+      90,
+      37
+    ],
+    "Operations": [
+      275,
+      100,
+      265,
+      325,
+      300,
+      290
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      265,
+      110,
+      305,
+      310,
+      90,
+      37
+    ],
+    "Operations": [
+      275,
+      100,
+      265,
+      325,
+      300,
+      290
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      265,
+      110,
+      305,
+      310,
+      90,
+      37
+    ],
+    "Operations": [
+      275,
+      100,
+      265,
+      325,
+      300,
+      290
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13311052356422188881,
+    "data": 6400040135413466561,
+    "style": 17045995030860185819,
+    "layout": 11459729565529418393,
+    "transform": 10800405945047512369,
+    "difficulty": 14305223101333614353
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_table_000045.png",
+  "metadata_path": "metadata/v2_617675929_table_000045.json",
+  "content_fingerprint": "b657dfe6548290c4b1d9f980dc6da939f709bf40e94ee2e27b3b789d675f78af",
+  "image_sha256": "79c1615cda294d16e05223f9aa6c790027171ec6736e51132decc3300b57508e"
+}

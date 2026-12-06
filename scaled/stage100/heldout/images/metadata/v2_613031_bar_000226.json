@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_613031_bar_000226",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Fri",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      33,
+      12,
+      75,
+      2,
+      49
+    ],
+    "Inland": [
+      30,
+      45,
+      25,
+      32,
+      60
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      33,
+      12,
+      75,
+      2,
+      49
+    ],
+    "Inland": [
+      30,
+      45,
+      25,
+      32,
+      60
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      33,
+      12,
+      75,
+      2,
+      49
+    ],
+    "Inland": [
+      30,
+      45,
+      25,
+      32,
+      60
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5500310257711918820,
+    "data": 14345036675986823481,
+    "style": 14258004751584344507,
+    "layout": 4741448426690730292,
+    "transform": 4930496499798215357,
+    "difficulty": 13415388042271532862
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "mm"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000226.png",
+  "metadata_path": "metadata\\v2_613031_bar_000226.json",
+  "content_fingerprint": "625d6d7b2c50c0a98f082a127cf7d8dafc8737abbe2b1b40a6d5bffdd72431ae",
+  "image_sha256": "73c74efd19c241775d0e67759affdcba9aa36940cc31ce9383533f98a4d9d6f8"
+}

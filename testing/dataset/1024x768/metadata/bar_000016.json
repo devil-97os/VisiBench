@@ -1,0 +1,107 @@
+{
+  "sample_id": "bar_000016",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Rice bowl",
+    "Stew",
+    "Omelet"
+  ],
+  "series": {
+    "Lunch": [
+      260,
+      114,
+      49,
+      309
+    ],
+    "Dinner": [
+      340,
+      232,
+      124,
+      95
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      260,
+      114,
+      49,
+      309
+    ],
+    "Dinner": [
+      340,
+      232,
+      124,
+      95
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      260,
+      114,
+      49,
+      309
+    ],
+    "Dinner": [
+      340,
+      232,
+      124,
+      95
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7617631366808642,
+    "line_width": 2.7278420208592937,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 9492802356482791625,
+    "data": 11802694438021434778,
+    "style": 14400268026830429697,
+    "layout": 6010131755889691760,
+    "transform": 10854783644905490787,
+    "difficulty": 14760376152741034000
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "meals",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000016.png",
+  "metadata_path": "metadata\\bar_000016.json",
+  "content_fingerprint": "7fa9f4b00092b4356b3f3d83eaf9c0d56f436eb8fe831fe955c400aa53962114",
+  "image_sha256": "6e0f9844751d7fc987119dde43874d0d10e37cab053dc9fa9e7bcaf9354dc670"
+}

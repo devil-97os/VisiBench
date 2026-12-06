@@ -1,0 +1,86 @@
+{
+  "id": "36443052504dc80e2c4cee57a49eb73f",
+  "status": "completed",
+  "stage": "Finished",
+  "results": [
+    {
+      "key": "adapt:study-450f5212a51b:targeted",
+      "raw_response": " Category.",
+      "generated_token_ids": [
+        23926,
+        30,
+        49279
+      ],
+      "latency_seconds": 3.3148431380000147,
+      "memory": {
+        "allocated": 1048832000,
+        "reserved": 1254096896,
+        "peak_allocated": 1172741120,
+        "peak_reserved": 1254096896,
+        "device_free": 6084886528,
+        "device_total": 8518369280
+      },
+      "input_stats": {
+        "original_size": [
+          1024,
+          768
+        ],
+        "pixel_shape": [
+          1,
+          5,
+          3,
+          512,
+          512
+        ],
+        "tiles": 5,
+        "visual_tokens": 320,
+        "text_and_control_tokens": 38,
+        "sequence_length": 358,
+        "splitting": true
+      },
+      "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "configuration": {
+        "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+        "processor": {
+          "_processor_class": "Idefics3Processor",
+          "image_processor_type": "Idefics3ImageProcessor",
+          "do_convert_rgb": true,
+          "do_resize": true,
+          "size": {
+            "longest_edge": 768
+          },
+          "resample": 1,
+          "do_image_splitting": true,
+          "max_image_size": {
+            "longest_edge": 512
+          },
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "do_pad": true
+        },
+        "image_seq_len": 64,
+        "max_new_tokens": 24,
+        "do_sample": false,
+        "neutral_instruction": "Give only the answer requested.",
+        "context": 8192
+      },
+      "adapter_sha256": "2b92452a01a01ba50c258724637a3da9d116ef50e60b77f83b56dc5c9fa0d6a5",
+      "reference_type": "unverified",
+      "reference": null,
+      "scoring": null
+    }
+  ]
+}

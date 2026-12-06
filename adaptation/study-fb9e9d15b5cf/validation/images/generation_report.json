@@ -1,0 +1,38 @@
+{
+  "requested": 24,
+  "generated": 24,
+  "rejected": 1,
+  "duplicates": 0,
+  "generation_time_seconds": 5.84,
+  "images_per_second": 4.11,
+  "by_visual_type": {
+    "table": 6,
+    "line": 6,
+    "pie": 6,
+    "bar": 6
+  },
+  "by_difficulty": {
+    "medium": 9,
+    "hard": 6,
+    "easy": 9
+  },
+  "by_semantic_domain": {
+    "Agriculture": 2,
+    "Healthcare": 4,
+    "Transportation": 2,
+    "Product inventories": 2,
+    "Technology": 1,
+    "Population statistics": 3,
+    "E-commerce": 1,
+    "Manufacturing": 1,
+    "Website analytics": 2,
+    "Finance": 2,
+    "Energy consumption": 1,
+    "Education": 2,
+    "Environmental statistics": 1
+  },
+  "resolution_distribution": {
+    "768x512": 24
+  },
+  "validation_failures": 0
+}

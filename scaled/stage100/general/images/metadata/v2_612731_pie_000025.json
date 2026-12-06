@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_612731_pie_000025",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "South",
+    "East",
+    "West",
+    "Harbor",
+    "Market",
+    "Uptown"
+  ],
+  "series": {
+    "Online": [
+      23,
+      130,
+      175,
+      180,
+      120,
+      125,
+      100
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      23,
+      130,
+      175,
+      180,
+      120,
+      125,
+      100
+    ]
+  },
+  "display_values": {
+    "Online": [
+      23,
+      130,
+      175,
+      180,
+      120,
+      125,
+      100
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 340,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14432342836786473053,
+    "data": 15414644140999802401,
+    "style": 16475512625926024943,
+    "layout": 4001250504887918531,
+    "transform": 12169361696357699191,
+    "difficulty": 17974223702271614639
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    3.0,
+    15.0,
+    21.0,
+    21.0,
+    14.0,
+    15.0,
+    12.0
+  ],
+  "image_path": "images\\v2_612731_pie_000025.png",
+  "metadata_path": "metadata\\v2_612731_pie_000025.json",
+  "content_fingerprint": "d96424b08a710ae80685f01c49274458f71255dad71a2a8ca6c36b99d9ff4ec7",
+  "image_sha256": "f109a1276c6bf54d94ffa70b85be4851f9690159b02dbb8bcf16151329af6029"
+}

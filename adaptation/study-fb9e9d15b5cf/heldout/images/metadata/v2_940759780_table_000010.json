@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_940759780_table_000010",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Rice",
+    "Soy",
+    "Oats",
+    "Rye",
+    "Millet",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      155,
+      120,
+      135,
+      33,
+      60,
+      115,
+      35
+    ],
+    "Farm B": [
+      85,
+      160,
+      135,
+      95,
+      140,
+      70,
+      7
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      155,
+      120,
+      135,
+      33,
+      60,
+      115,
+      35
+    ],
+    "Farm B": [
+      85,
+      160,
+      135,
+      95,
+      140,
+      70,
+      7
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      155,
+      120,
+      135,
+      33,
+      60,
+      115,
+      35
+    ],
+    "Farm B": [
+      85,
+      160,
+      135,
+      95,
+      140,
+      70,
+      7
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 18254889696387873127,
+    "data": 1268074893095799994,
+    "style": 7168899267942230246,
+    "layout": 16188039126401468129,
+    "transform": 2161866349614937201,
+    "difficulty": 15586697013402838686
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759780_table_000010.png",
+  "metadata_path": "metadata\\v2_940759780_table_000010.json",
+  "content_fingerprint": "4e8efd6372412474724756280bfdaf3ca2e146c31ffe616d3811627b32f1ba92",
+  "image_sha256": "7c9d07deb4578351df29e8e99a23e9b2a5e32eaf08d024061a3aa62f9b699e5d"
+}

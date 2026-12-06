@@ -1,0 +1,89 @@
+{
+  "sample_id": "table_000013",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "English",
+    "Art",
+    "Physics",
+    "Biology"
+  ],
+  "series": {
+    "Class A": [
+      51.2,
+      46.8,
+      61.3,
+      36.4
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      51.2,
+      46.8,
+      61.3,
+      36.4
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      51.2,
+      46.8,
+      61.3,
+      36.4
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 16,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6827795873398446,
+    "line_width": 2.2341565282316926,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 5279075845878780782,
+    "data": 3867467029685744063,
+    "style": 5253417058761700458,
+    "layout": 16599440139100122675,
+    "transform": 7063477470311045439,
+    "difficulty": 3310934958356624566
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000013.png",
+  "metadata_path": "metadata\\table_000013.json",
+  "content_fingerprint": "b98c1c494346f4c06a3886ec38366037566377f37747bf3b3727bab93adeab0d",
+  "image_sha256": "71d3efd137eacfa83c2878cf5029318c90eba9a45a8c0d0129d109762bae7a8f"
+}

@@ -1,0 +1,12 @@
+FROM visibench:judge
+USER root
+RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.9.1 torchvision==0.24.1 && pip install --no-cache-dir transformers==4.57.6
+COPY visibench/__init__.py visibench/common.py visibench/
+COPY visibench/models/__init__.py visibench/models/adapter.py visibench/models/gpu_guard.py visibench/models/
+COPY  visibench/evaluation/storage.py visibench/evaluation/
+COPY submission_tools/cpu_inference.py submission_tools/cpu_inference.py
+USER judge
+ENTRYPOINT ["python","-m","submission_tools.cpu_inference"]
+CMD ["--help"]
+
+

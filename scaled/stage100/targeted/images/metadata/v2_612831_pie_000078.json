@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_612831_pie_000078",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Mar",
+    "Apr",
+    "Jun",
+    "Sep",
+    "Oct"
+  ],
+  "series": {
+    "Platform": [
+      405,
+      330,
+      335,
+      385,
+      275
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      405,
+      330,
+      335,
+      385,
+      275
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      405,
+      330,
+      335,
+      385,
+      275
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 78,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 414724356788544699,
+    "data": 11550106679123282580,
+    "style": 14217564840273188087,
+    "layout": 4539675939156578342,
+    "transform": 744472207414758796,
+    "difficulty": 466362605270367645
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    23.0,
+    19.0,
+    19.0,
+    22.0,
+    16.0
+  ],
+  "image_path": "images\\v2_612831_pie_000078.png",
+  "metadata_path": "metadata\\v2_612831_pie_000078.json",
+  "content_fingerprint": "4a5ce3f285438b082126d28c1773503adc94c17eeb56c75f5591cdf58ceba791",
+  "image_sha256": "6204a370ae84e47066e046601cd6d11a28036bbd622aa074129a87d82478bf9f"
+}

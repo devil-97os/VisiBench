@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_940759580_pie_000013",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "series": {
+    "Bus": [
+      1160,
+      1215,
+      995,
+      1035
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1160,
+      1215,
+      995,
+      1035
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1160,
+      1215,
+      995,
+      1035
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 303,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7506318532886812975,
+    "data": 1901097948685424663,
+    "style": 16820028369670392928,
+    "layout": 6703863408482409247,
+    "transform": 6675076903199764593,
+    "difficulty": 17271549615027321574
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    26.0,
+    28.0,
+    23.0,
+    23.0
+  ],
+  "image_path": "images\\v2_940759580_pie_000013.png",
+  "metadata_path": "metadata\\v2_940759580_pie_000013.json",
+  "content_fingerprint": "9e8b3a3137d27c06c58355578c11841fe6f305adf4b0ac4b654f2a3d6a441a42",
+  "image_sha256": "b3aaa9059600cf1e56945acfded3bb411d206c68250ecf233a89f64942cbcd12"
+}

@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_217278553_pie_000028",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Corn",
+    "Oats",
+    "Rye",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      110,
+      44,
+      135,
+      95,
+      100
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      110,
+      44,
+      135,
+      95,
+      100
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      110,
+      44,
+      135,
+      95,
+      100
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 152,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7831939780920209878,
+    "data": 3530653174271851095,
+    "style": 14301243458552347319,
+    "layout": 10671222022384089126,
+    "transform": 13960293808782222716,
+    "difficulty": 12332106244506257101
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    23.0,
+    9.0,
+    28.0,
+    20.0,
+    21.0
+  ],
+  "image_path": "images\\v2_217278553_pie_000028.png",
+  "metadata_path": "metadata\\v2_217278553_pie_000028.json",
+  "content_fingerprint": "91adad7e25a5b453f0f2d65979b7f727aeadf67b607de09e5994106d12139815",
+  "image_sha256": "f2e52b18a78847730b3ab6b84deea6c6d8dec727d8f34a07f2a5e76f59b7d2f3"
+}

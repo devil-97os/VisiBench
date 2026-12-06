@@ -1,0 +1,142 @@
+{
+  "sample_id": "line_000027",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Corn",
+    "Rice",
+    "Soy",
+    "Oats",
+    "Rye",
+    "Millet",
+    "Peas",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      89,
+      120,
+      90,
+      47,
+      53,
+      104,
+      121,
+      75,
+      36
+    ],
+    "Farm B": [
+      111.6,
+      127.3,
+      71.4,
+      40.1,
+      77.1,
+      123.1,
+      102.6,
+      48.5,
+      57.3
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      89,
+      120,
+      90,
+      47,
+      53,
+      104,
+      121,
+      75,
+      36
+    ],
+    "Farm B": [
+      111.6,
+      127.3,
+      71.4,
+      40.1,
+      77.1,
+      123.1,
+      102.6,
+      48.5,
+      57.3
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      89,
+      120,
+      90,
+      47,
+      53,
+      104,
+      121,
+      75,
+      36
+    ],
+    "Farm B": [
+      111.6,
+      127.3,
+      71.4,
+      40.1,
+      77.1,
+      123.1,
+      102.6,
+      48.5,
+      57.3
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6167743547583682,
+    "line_width": 2.4599896014922384,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 12922491258063771002,
+    "data": 17852095435876416531,
+    "style": 1876633610645789561,
+    "layout": 1832050619883822322,
+    "transform": 15632171611524121907,
+    "difficulty": 834224380354930018
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000027.png",
+  "metadata_path": "metadata\\line_000027.json",
+  "content_fingerprint": "3d00dcc18a2792238ac7bc4b719d88d191bbe9fc2aa77ea347ebac2fe3c38272",
+  "image_sha256": "993841bdff0b461388fb740789447efd0853bee412b336514fa16172aa5a2f71"
+}

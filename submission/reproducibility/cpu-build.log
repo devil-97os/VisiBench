@@ -1,0 +1,41 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.cpu
+#1 transferring dockerfile: 918B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/visibench:submission-v2
+#2 DONE 0.1s
+
+#3 [1/6] FROM docker.io/library/visibench:submission-v2@sha256:98cd9963bd85a6ffa9e3cdf53ca726518281237bf8eebc6c2bf33f602d539d40
+#3 resolve docker.io/library/visibench:submission-v2@sha256:98cd9963bd85a6ffa9e3cdf53ca726518281237bf8eebc6c2bf33f602d539d40
+#3 resolve docker.io/library/visibench:submission-v2@sha256:98cd9963bd85a6ffa9e3cdf53ca726518281237bf8eebc6c2bf33f602d539d40 0.0s done
+#3 CANCELED
+
+#4 [internal] load build context
+#4 transferring context: 14.79kB 0.0s done
+#4 DONE 0.0s
+
+#5 [4/6] COPY visibench/models/__init__.py visibench/models/adapter.py visibench/models/gpu_guard.py visibench/models/
+#5 CACHED
+
+#6 [2/6] RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.9.1 torchvision==0.24.1 && pip install --no-cache-dir transformers==4.57.6
+#6 CACHED
+
+#7 [3/6] COPY visibench/__init__.py visibench/common.py visibench/
+#7 CACHED
+
+#8 [5/6] COPY visibench/evaluation/__init__.py visibench/evaluation/storage.py visibench/evaluation/
+#8 ERROR: failed to calculate checksum of ref kr8cp4prp0c8n2dyp4nr69nhd::xwncbzd4z44xwgznwt74ovle3: "/visibench/evaluation/__init__.py": not found
+------
+ > [5/6] COPY visibench/evaluation/__init__.py visibench/evaluation/storage.py visibench/evaluation/:
+------
+Dockerfile.cpu:6
+--------------------
+   4 |     COPY visibench/__init__.py visibench/common.py visibench/
+   5 |     COPY visibench/models/__init__.py visibench/models/adapter.py visibench/models/gpu_guard.py visibench/models/
+   6 | >>> COPY visibench/evaluation/__init__.py visibench/evaluation/storage.py visibench/evaluation/
+   7 |     COPY submission_tools/cpu_inference.py submission_tools/cpu_inference.py
+   8 |     USER judge
+--------------------
+ERROR: failed to build: failed to solve: failed to compute cache key: failed to calculate checksum of ref kr8cp4prp0c8n2dyp4nr69nhd::xwncbzd4z44xwgznwt74ovle3: "/visibench/evaluation/__init__.py": not found

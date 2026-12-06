@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_612931_table_000014",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Tue",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      65,
+      40,
+      90
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      65,
+      40,
+      90
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      65,
+      40,
+      90
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4705291110409450495,
+    "data": 18024386421603477405,
+    "style": 7126301915825034002,
+    "layout": 2015050971741847619,
+    "transform": 15049556999934212510,
+    "difficulty": 7460014459838009608
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_table_000014.png",
+  "metadata_path": "metadata\\v2_612931_table_000014.json",
+  "content_fingerprint": "b11053a939eee2a85142f1ed388a594aed34d2046ae934a9a295ea1f34a326ef",
+  "image_sha256": "7d60cd3304471f0d7d8ca9915ac30a6e15882c1e6fe6e622469a5a32ffe730d9"
+}

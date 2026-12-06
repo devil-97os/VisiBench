@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_406001_pie_000060",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Keyboards",
+    "Mice",
+    "Webcams",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      870,
+      245,
+      760,
+      245,
+      45,
+      120
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      870,
+      245,
+      760,
+      245,
+      45,
+      120
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      870,
+      245,
+      760,
+      245,
+      45,
+      120
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 286,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4168757134918585583,
+    "data": 17884570485484683702,
+    "style": 16792143184275592166,
+    "layout": 16900945110219050921,
+    "transform": 3942263514656216174,
+    "difficulty": 3574421119797286457
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    38.0,
+    11.0,
+    33.0,
+    11.0,
+    2.0,
+    5.0
+  ],
+  "image_path": "images\\v2_406001_pie_000060.png",
+  "metadata_path": "metadata\\v2_406001_pie_000060.json",
+  "content_fingerprint": "6aff2739ac3add852837aa5b16d855fff3c8a0abcd8ee0e10694bea24eb0df02",
+  "image_sha256": "6cfe3f8ee6231cc8d5454d56db268c59b0b097c0984ade3635a3d3a187be99aa"
+}

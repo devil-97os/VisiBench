@@ -1,0 +1,128 @@
+{
+  "sample_id": "table_000006",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Corn",
+    "Rice",
+    "Oats",
+    "Rye",
+    "Millet",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      71,
+      89,
+      72,
+      95,
+      50,
+      80,
+      143
+    ],
+    "Farm B": [
+      54.9,
+      61.5,
+      80.8,
+      29.4,
+      7.7,
+      65.3,
+      101.0
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      71,
+      89,
+      72,
+      95,
+      50,
+      80,
+      143
+    ],
+    "Farm B": [
+      54.9,
+      61.5,
+      80.8,
+      29.4,
+      7.7,
+      65.3,
+      101.0
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      71,
+      89,
+      72,
+      95,
+      50,
+      80,
+      143
+    ],
+    "Farm B": [
+      54.9,
+      61.5,
+      80.8,
+      29.4,
+      7.7,
+      65.3,
+      101.0
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5562876959294624,
+    "line_width": 1.9573823817172824,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 4318995439381737537,
+    "data": 11247315709608164244,
+    "style": 74847063425980292,
+    "layout": 16252169060099702186,
+    "transform": 118897329308872655,
+    "difficulty": 14977454882288155223
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000006.png",
+  "metadata_path": "metadata\\table_000006.json",
+  "content_fingerprint": "6b93662b134cca77eafa3376d634ea9e52cae05d38d7e04e78a148c10828526d",
+  "image_sha256": "f1c3234037c91123fb38bba16c310e826b69bd47df753791f208c5b148f810bf"
+}

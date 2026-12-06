@@ -1,0 +1,103 @@
+sample_id,question,ground_truth,category,base_response,adapted_response,base_status,adapted_status,base_latency,adapted_latency
+diagnostic_pie_000048_q01,"For Building A, which is larger, May or November?",November,comparison, May.,November,incorrect,correct,13.715735499979928,1.0070501000154763
+diagnostic_bar_000185_q01,"For Inland, express Wed as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",26.04,ratios_percentages, 46.5.,50.00,incorrect,incorrect,0.6525686000240967,0.8112511999788694
+diagnostic_table_000063_q03,What is Fri plus Sat in Bus?,2503,arithmetic, 436.,2503,incorrect,correct,0.5164897999493405,0.7931144000031054
+diagnostic_line_000167_q03,"For Adults, what is the displayed value at Northgate?",2329,extraction, 228.,2329,incorrect,correct,0.537437199964188,0.7534473999985494
+diagnostic_line_000198_q01,"How does Catalog behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,trend, Mixed.,mixed,correct,correct,0.3643020000308752,0.7623953999718651
+diagnostic_bar_000018_q01,"In Devices, subtract the combined value of Aug and Oct from the combined value of Apr and May.",-116,multi_step, 181.,107,incorrect,incorrect,0.4918504999950528,0.7696186000248417
+diagnostic_table_000110_q03,"What percentage of the displayed total for Rail comes from Sat? Round to two decimal places, with exact halves rounded away from zero.",17.05,ratios_percentages, 0.04.,14.78,incorrect,incorrect,0.547523099987302,0.7914041999611072
+diagnostic_pie_000141_q02,Which category has the highest value in Home?,Mon,comparison, Mon.,Mon,correct,correct,0.3590853000059724,0.7472692999872379
+diagnostic_bar_000194_q01,What value is shown for Aug in Platform?,50,extraction, 50.,50,correct,correct,0.47748300002422184,0.7536144999903627
+diagnostic_line_000038_q02,"How far apart are the Warehouse East values for Monitors and Speakers, in units?",9,arithmetic, 100.,59,incorrect,incorrect,0.48908979998668656,0.9794806999852881
+diagnostic_table_000170_q03,"After adding the displayed series within each category, which category has the largest total?",Feb,multi_step, Payroll.,Payroll,incorrect,incorrect,0.42152630002237856,0.8389129000133835
+diagnostic_pie_000046_q03,Which has the greater value in Warehouse East: Laptops or Speakers?,Laptops,comparison, Laptops.,Laptops,correct,correct,0.4374841999961063,1.1592150999931619
+diagnostic_line_000007_q01,"Identify the start and end labels of the largest upward step in Online, in that order.","[""West"", ""Airport""]",trend," Market, Airport.","West, Airport",incorrect,correct,0.45929799997247756,0.7420237000333145
+diagnostic_table_000191_q01,What value is shown for Central in Online?,183,extraction, 183.,183,correct,correct,0.5361070000217296,0.7975026000058278
+diagnostic_bar_000151_q01,"For Online, what percentage of the displayed total is contributed by Airport and Uptown together? Round to two decimal places, with exact halves rounded away from zero.",28.60,multi_step, 55.,27.78,incorrect,incorrect,0.487719000026118,0.8320019000093453
+diagnostic_pie_000122_q01,What is the absolute gap in percentage points between the labels for Nutrition and Eye care?,33,ratios_percentages, 10.,33,incorrect,correct,0.48968820000300184,0.7600255000288598
+diagnostic_table_000168_q01,Sum the displayed columns in each row. What is the absolute difference between the totals for Jun and Jul?,134.3,arithmetic, 100.,"To solve this, we need to:
+
+1. Sum the values in the ""Payroll"" column for each row.",incorrect,unparseable,0.5775868000346236,0.9777196000213735
+diagnostic_line_000146_q02,"How does Site A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,trend, Mixed.,mixed,correct,correct,0.39100530004361644,0.6944396000471897
+diagnostic_bar_000158_q01,"In Children, is Northgate greater than Fairview?",True,comparison, Yes.,Yes,correct,correct,0.3971233999473043,0.6710379999713041
+diagnostic_pie_000145_q02,Read the displayed percentage for Week 9.,22,extraction, 22%.,22%,correct,correct,0.5100608000066131,0.7142666999716312
+diagnostic_table_000102_q02,"What is the signed percentage change in Payroll from Oct to Nov? Round to two decimal places, with exact halves rounded away from zero.",-7.56,ratios_percentages, 0.00.,-8.33,incorrect,incorrect,0.5413341000094078,0.7443469000281766
+diagnostic_bar_000106_q01,"For Mobile, what is the combined value of Week 3 and Week 8?",1276,arithmetic, 1291.,1276,incorrect,correct,0.5538929000031203,0.754911899974104
+diagnostic_line_000097_q01,"For Home, what percentage of the displayed total is contributed by Wed and Sat together? Round to two decimal places, with exact halves rounded away from zero.",37.80,multi_step, 3.33.,38.57,incorrect,incorrect,0.5514622000046074,0.7653861999860965
+diagnostic_pie_000092_q02,Which has the greater value in Home: Thu or Fri?,Thu,comparison, Fri.,Thu,incorrect,correct,0.3637062000343576,0.6959461000515148
+diagnostic_line_000044_q01,"How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,trend, Strictly decreasing.,mixed (all other patterns),incorrect,unparseable,0.44628089998150244,0.8244760999805294
+diagnostic_table_000174_q03,What value is shown for Eye care in Morning?,109,extraction, 109.,109,correct,correct,0.5310646999860182,0.8938385000219569
+diagnostic_bar_000082_q03,"For Class A, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",39.32,multi_step, 92.,92.00,incorrect,incorrect,0.40083810000214726,0.8149841999984346
+diagnostic_pie_000052_q03,What is the absolute gap in percentage points between the labels for April and July?,14,ratios_percentages, 10.,14,incorrect,correct,0.4293483000365086,1.2059679999947548
+diagnostic_table_000171_q02,How far apart are the totals for Feb and Jun after adding each row's numeric cells?,30,arithmetic, 10.,133,incorrect,incorrect,0.4675582000054419,1.7759147000033408
+diagnostic_line_000041_q02,"Identify the two ends of the largest downward step in In-store, from left to right.","[""Market"", ""Uptown""]",trend," Airport, Market.","North, Midtown",incorrect,incorrect,0.43967009999323636,1.0540699000121094
+diagnostic_bar_000140_q01,Does Oakridge have a higher value than Central in Adults?,True,comparison, Yes.,Yes,correct,correct,0.35730879998300225,0.9225613999878988
+diagnostic_pie_000017_q02,Read the displayed percentage for Laptops.,11,extraction, 11%.,11%,correct,correct,0.4545079999952577,1.145289000007324
+diagnostic_table_000051_q01,"In Building A, subtract the combined value of April and June from the combined value of February and March.",-229.1,multi_step, 192.3.,108.4,incorrect,incorrect,0.5657589000184089,0.8659897000179626
+diagnostic_line_000004_q01,"How far apart are the Warehouse East values for Docks and Speakers, in units?",82,arithmetic, 100.,77,incorrect,incorrect,0.5015677000046708,1.0732779999962077
+diagnostic_bar_000114_q02,"For Coastal, what is Tue's value divided by Wed's value? Round to two decimal places, with exact halves rounded away from zero.",0.47,ratios_percentages, 0.5.,0.47,incorrect,correct,0.4877180999610573,0.7467024000361562
+diagnostic_pie_000173_q01,"For Platform, which is larger, Feb or Nov?",Feb,comparison, Nov.,Feb,incorrect,correct,0.3367039000149816,0.7723647999810055
+diagnostic_line_000067_q03,"How does Morning behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,trend, Strictly decreasing.,mixed,incorrect,correct,0.425950400007423,0.7784250000258908
+diagnostic_table_000057_q03,"For Platform, what is the displayed value at Apr?",258,extraction, 258.,258,correct,correct,0.4711168000358157,0.7872354999999516
+diagnostic_bar_000103_q03,"For Online, what is (Central + Airport) minus (Harbor + Market)?",199.1,multi_step, 183.,43.7,incorrect,incorrect,0.49149379995651543,0.7786982999532484
+diagnostic_pie_000150_q02,What is the absolute gap in percentage points between the labels for Week 1 and Week 7?,7,ratios_percentages, 11%.,7,incorrect,correct,0.46220190002350137,0.7103376000304706
+diagnostic_table_000159_q03,How far apart are the totals for Pasta and Stew after adding each row's numeric cells?,43,arithmetic, 10.,310,incorrect,incorrect,0.4869360000011511,0.7311982999672182
+diagnostic_line_000005_q01,Between which adjacent categories does Class A rise the most? Give the two labels in left-to-right order.,"[""English"", ""Geography""]",trend, History.,"English, Geography",unparseable,correct,0.35805650003021583,0.7231594999902882
+diagnostic_bar_000131_q01,What value is shown for Computing in Class A?,94,extraction, 94.,94,correct,correct,0.4432102999999188,0.7394092000322416
+diagnostic_pie_000001_q01,Which has the greater value in Online: North or West?,North,comparison, North.,North,correct,correct,0.3708559999940917,0.7133137000491843
+diagnostic_table_000003_q02,"Add Mon and Wed in Coastal. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",60.69,multi_step, 29.5.,88.00,incorrect,incorrect,0.7381621000240557,0.7676334999850951
+diagnostic_line_000115_q03,"For Inland, express Tue as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",18.31,ratios_percentages, 33.3.,58.80,incorrect,incorrect,0.6250712999608368,0.7654357000137679
+diagnostic_bar_000148_q02,What is Wheat plus Soy in Farm A?,272,arithmetic, 119.,273,incorrect,incorrect,0.5833196999737993,0.7319408000330441
+diagnostic_pie_000118_q01,Which has the greater value in Building A: April or October?,April,comparison, April.,April,correct,correct,0.4059670999995433,0.7445850999793038
+diagnostic_line_000189_q01,"Moving left to right, how many adjacent steps in Dinner go down?",4,trend, 2.,2,incorrect,incorrect,0.4921796999988146,0.7957650999887846
+diagnostic_table_000125_q02,"For Building A, what percentage of the displayed total is contributed by April and May together? Round to two decimal places, with exact halves rounded away from zero.",51.51,multi_step, 0.8.,58.33,incorrect,incorrect,0.4965766000095755,0.7767982999794185
+diagnostic_bar_000064_q02,What value is shown for Thu in Catalog?,1637,extraction, 6005.,1637,incorrect,correct,0.4933757000253536,0.7704505000147037
+diagnostic_pie_000066_q01,"Using the printed percentages, how many percentage points separate Airport and Harbor?",38,ratios_percentages, 5.,38,incorrect,correct,0.3671948999981396,0.8333834999939427
+diagnostic_table_000071_q01,How far apart are the totals for Line C and Line F after adding each row's numeric cells?,686,arithmetic, 187.,133,incorrect,incorrect,0.4419387000380084,0.7613292000023648
+diagnostic_line_000180_q02,"Identify the two ends of the largest downward step in Class B, from left to right.","[""Science"", ""English""]",trend," Physics, Chemistry.","75, 50",incorrect,incorrect,0.4259446000214666,0.8413218000205234
+diagnostic_bar_000008_q02,Does Week 5 have a higher value than Week 1 in Mobile?,False,comparison, No.,No,correct,correct,0.3546589000034146,0.7067674000281841
+diagnostic_pie_000188_q01,Read the displayed percentage for Tue.,8,extraction, 80.,8%,incorrect,correct,0.4249929999932647,0.8531055000494234
+diagnostic_line_000062_q02,"In Devices, subtract the combined value of Aug and Nov from the combined value of Jun and Jul.",-77,multi_step, 340.,105,incorrect,incorrect,0.4442463000304997,0.917496400012169
+diagnostic_table_000083_q01,What is Jun plus Aug in Operations?,187,arithmetic, 173.,187,incorrect,correct,0.4360324000008404,0.7844088000128977
+diagnostic_bar_000034_q01,"What percentage of the displayed total for In-store comes from Midtown? Round to two decimal places, with exact halves rounded away from zero.",14.29,ratios_percentages, 25.,18.33,incorrect,incorrect,0.40368609997676685,0.850072100001853
+diagnostic_pie_000088_q01,Which has the greater value in Farm A: Wheat or Canola?,Canola,comparison, Wheat.,Canola,incorrect,correct,0.3094777999795042,0.8260134000447579
+diagnostic_line_000074_q02,Between which adjacent categories does Building B rise the most? Give the two labels in left-to-right order.,"[""May"", ""June""]",trend," April, May.","August, September",incorrect,incorrect,0.4178636000142433,0.9193754000007175
+diagnostic_table_000187_q02,What value is shown for Mar in Payroll?,359.7,extraction, 359.7.,359.7,correct,correct,0.5371727999881841,0.9722914000158198
+diagnostic_bar_000117_q01,"For Class B, what is (History + Art) minus (Chemistry + Biology)?",-1,multi_step, 20.,10.5,incorrect,incorrect,0.4294112999923527,1.1626859999960288
+diagnostic_pie_000193_q01,"Using the printed percentages, how many percentage points separate Apr and Aug?",7,ratios_percentages, 10.,7,incorrect,correct,0.42885369999567047,1.1594925000099465
+diagnostic_table_000075_q03,Add the displayed values across all categories for Building A.,1608,arithmetic, 820.,1528,incorrect,incorrect,0.4682823999901302,0.9591663000173867
+diagnostic_line_000055_q02,"Identify the two ends of the largest downward step in Class A, from left to right.","[""Geography"", ""Chemistry""]",trend, 90 100.,"History, Geography",unparseable,incorrect,0.8649488000082783,0.7855664999806322
+diagnostic_bar_000010_q02,"At Week 7, which series has the highest value?",Team Red,comparison, Week 10.,Team Red,incorrect,correct,0.5504240999580361,0.7348878000047989
+diagnostic_pie_000192_q01,What percentage is printed for Noodles?,12,extraction, 12%.,12%,correct,correct,0.47306540003046393,0.802650400029961
+diagnostic_line_000013_q02,"From the leftmost to the rightmost point, which series has the largest net increase?",Adults,multi_step, Central.,Adults,incorrect,correct,0.3580750999972224,0.8048221000353806
+diagnostic_table_000129_q03,"For Inland, express Thu as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",31.76,ratios_percentages, 74/100 * 100 = 74%,74.00,ambiguous,incorrect,0.9876873000175692,0.8247721999650821
+diagnostic_bar_000124_q01,"Across the displayed categories, what is the average value in Lunch? Round to two decimal places, with exact halves rounded away from zero.",174.57,arithmetic, 253.5.,172.50,incorrect,incorrect,0.57551070000045,0.9071810999885201
+diagnostic_pie_000104_q03,Which has the greater value in Building A: June or December?,December,comparison, December.,December,correct,correct,0.3358388000051491,0.7669668000307865
+diagnostic_line_000009_q01,"Classify the successive steps of Platform. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,trend, Mixed.,mixed,correct,correct,0.33012429997324944,0.8383012000122108
+diagnostic_table_000100_q01,"Add History and Computing in Class A. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",45.00,multi_step, 94.1.,97.00,incorrect,incorrect,0.5220301999943331,1.3523877000552602
+diagnostic_pie_000126_q01,What percentage is printed for Market?,26,extraction, 26%.,26%,correct,correct,0.4756907999981195,0.825443500012625
+diagnostic_bar_000190_q02,Does Line A have a higher value than Line E in Shift 2?,True,comparison, Yes.,No,correct,incorrect,0.32474439998622984,0.7792312999954447
+diagnostic_line_000152_q03,"What percentage of the displayed total for Bus comes from Tue? Round to two decimal places, with exact halves rounded away from zero.",33.26,ratios_percentages, 0.04.,45.45,incorrect,incorrect,0.5321713000303134,0.8122743999701925
+diagnostic_table_000019_q01,"In Platform, what is the absolute difference between Apr and Oct?",10,arithmetic, 17.,10,incorrect,correct,0.41940219997195527,0.7475006000022404
+diagnostic_pie_000163_q02,Read the displayed percentage for Tacos.,9,extraction, 9%.,9%,correct,correct,0.40104329999303445,0.7092755999765359
+diagnostic_bar_000153_q01,Which category has the tallest complete stack?,Mon,comparison, Mon.,Mon,correct,correct,0.34778489999007434,0.7115711999940686
+diagnostic_line_000012_q02,"Identify the two ends of the largest downward step in Building A, from left to right.","[""November"", ""December""]",trend, October November.,"August, December",unparseable,incorrect,0.38136579998536035,0.7245799999800511
+diagnostic_table_000011_q02,"In Class B, subtract the combined value of Chemistry and Biology from the combined value of Art and Geography.",24.7,multi_step, 43.2.,10.7,incorrect,incorrect,0.5245072999969125,0.7589460000162944
+diagnostic_pie_000165_q02,What is the absolute gap in percentage points between the labels for Feb and Apr?,27,ratios_percentages, 10.,27,incorrect,correct,0.4264762000530027,0.7284725999925286
+diagnostic_bar_000078_q01,Does Stew have a higher value than Noodles in Lunch?,False,comparison, No.,No,correct,correct,0.3112296999897808,0.7503272999892943
+diagnostic_line_000134_q01,"What is the arithmetic mean of the displayed values in Shift 1? Round to two decimal places, with exact halves rounded away from zero.",697.80,arithmetic, 710.67.,735.00,incorrect,incorrect,0.6205990000162274,0.8081434000050649
+diagnostic_table_000029_q02,"For Adults, what percentage of the displayed total is contributed by Brookfield and Fairview together? Round to two decimal places, with exact halves rounded away from zero.",42.06,multi_step, 0.7.,38.33,incorrect,incorrect,0.49737749999621883,0.7557149999774992
+diagnostic_pie_000091_q01,What percentage is printed for Physics?,36,extraction, 36%.,36%,correct,correct,0.43044409999856725,0.7529883999959566
+diagnostic_bar_000087_q02,Which has the greater value in Afternoon: Primary care or Dental?,Primary care,comparison, Primary care.,Primary care,correct,correct,0.38045970001257956,0.7955306999501772
+diagnostic_line_000136_q02,Between which adjacent categories does Operations rise the most? Give the two labels in left-to-right order.,"[""Feb"", ""Mar""]",trend," Apr, May.","Apr, May",incorrect,incorrect,0.4369237000355497,0.8046470999834128
+diagnostic_table_000101_q01,"What percentage of the displayed total for Shift 1 comes from Line I? Round to two decimal places, with exact halves rounded away from zero.",23.88,ratios_percentages, 0.04.,23.33,incorrect,incorrect,0.5889508999534883,0.800397899991367
+diagnostic_pie_000108_q02,Read the displayed percentage for Tue.,13,extraction, 13%.,13%,correct,correct,0.43379079998703673,0.9247530999709852
+diagnostic_bar_000037_q01,"For Class B, which is larger, Math or Geography?",Math,comparison, Math.,Math,correct,correct,0.3571864999830723,1.7390365999890491
+diagnostic_line_000025_q02,"Classify the successive steps of Building A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,trend, Mixed.,,correct,inference_failure,0.3335279999882914,12.779291999991983
+diagnostic_table_000178_q03,"How far apart are the Warehouse East values for Headsets and Printers, in units?",41,arithmetic, 19.,41,incorrect,correct,0.42293150001205504,16.458304900035728
+diagnostic_pie_000015_q02,What is the absolute gap in percentage points between the labels for Wed and Sun?,18,ratios_percentages, 10.,18,incorrect,correct,0.4357198000070639,0.6969897999661043
+diagnostic_bar_000156_q02,Does Thu have a higher value than Fri in Coastal?,True,comparison, Yes.,Yes,correct,correct,0.39416179998079315,0.6574852999765426
+diagnostic_line_000084_q01,Compare each series' final value minus its initial value. Which has the greatest positive change?,Bus,multi_step, Rail.,Rail,incorrect,incorrect,0.3637527000391856,0.7457393000368029
+diagnostic_table_000021_q02,What is Thu plus Sun in Catalog?,7142,arithmetic, 100.,7142,incorrect,correct,0.5322799000423402,0.7281170999631286
+diagnostic_pie_000031_q02,What percentage is printed for Routers?,4,extraction, 19%.,4%,incorrect,correct,0.4782050999929197,0.6934282000293024
+diagnostic_bar_000195_q02,"At Week 6, which series has the highest value?",Team Blue,comparison, Week 8.,Team Blue,incorrect,correct,0.46548379998421296,0.7554909000173211

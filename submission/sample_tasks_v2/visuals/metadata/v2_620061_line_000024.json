@@ -1,0 +1,124 @@
+{
+  "sample_id": "v2_620061_line_000024",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July"
+  ],
+  "series": {
+    "Building A": [
+      255,
+      275,
+      270,
+      310,
+      305,
+      320
+    ],
+    "Building B": [
+      245,
+      255,
+      340,
+      290,
+      315,
+      350
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      255,
+      275,
+      270,
+      310,
+      305,
+      320
+    ],
+    "Building B": [
+      245,
+      255,
+      340,
+      290,
+      315,
+      350
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      255,
+      275,
+      270,
+      310,
+      305,
+      320
+    ],
+    "Building B": [
+      245,
+      255,
+      340,
+      290,
+      315,
+      350
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#176994",
+      "#b54b12",
+      "#258269",
+      "#865092"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 13,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans",
+    "presentation_revision": "submission-1"
+  },
+  "seeds": {
+    "domain": 13915660607106906112,
+    "data": 10374769312471220186,
+    "style": 1042852754173829789,
+    "layout": 12488687044822716803,
+    "transform": 9828023755848108576,
+    "difficulty": 15742621708930602558
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kWh"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_620061_line_000024.png",
+  "metadata_path": "metadata/v2_620061_line_000024.json",
+  "content_fingerprint": "f36b3143f5985a86f772dbab4008ed27f018bda0490674a1ac35dd229616b1ab",
+  "image_sha256": "84df3dcf31a3d7fb5b04b1c0c9bd24035dbb5adcfd7eb6ea36f42e858328298a"
+}

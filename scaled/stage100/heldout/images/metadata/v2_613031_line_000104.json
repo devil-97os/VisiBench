@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_613031_line_000104",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "South",
+    "Central",
+    "Airport"
+  ],
+  "series": {
+    "Online": [
+      125,
+      180,
+      60
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      125,
+      180,
+      60
+    ]
+  },
+  "display_values": {
+    "Online": [
+      125,
+      180,
+      60
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11985447823611946960,
+    "data": 5486517358554148833,
+    "style": 16029680723975667837,
+    "layout": 14292911270546013640,
+    "transform": 16331359524055281076,
+    "difficulty": 911718248507718480
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000104.png",
+  "metadata_path": "metadata\\v2_613031_line_000104.json",
+  "content_fingerprint": "8212e176bc7c24255d705a779f27fae0e24688d1d7138346ebb9114f825c1571",
+  "image_sha256": "65d682d759fb699a92b87473a8111af0efc3779a38ef5dee30b1d29ce40a68aa"
+}

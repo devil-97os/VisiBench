@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_406001_table_000022",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Coastal": [
+      44,
+      80,
+      85,
+      60,
+      55
+    ],
+    "Inland": [
+      85,
+      85,
+      36,
+      65,
+      3
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      44,
+      80,
+      85,
+      60,
+      55
+    ],
+    "Inland": [
+      85,
+      85,
+      36,
+      65,
+      3
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      44,
+      80,
+      85,
+      60,
+      55
+    ],
+    "Inland": [
+      85,
+      85,
+      36,
+      65,
+      3
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 323025548303049455,
+    "data": 5238975707184885715,
+    "style": 6017875774619125966,
+    "layout": 96658438790519155,
+    "transform": 13534457629696979491,
+    "difficulty": 11783030394570774187
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_table_000022.png",
+  "metadata_path": "metadata\\v2_406001_table_000022.json",
+  "content_fingerprint": "eec7f01068386af3b78f079cb00f2814d6a94faf38373fa75fe35e9c7a1a16b8",
+  "image_sha256": "97bbdeaa65de0b00a24b390df7870675607280cf8c536c822317306aa5753b21"
+}

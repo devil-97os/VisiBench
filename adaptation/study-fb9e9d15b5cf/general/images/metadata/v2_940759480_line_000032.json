@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_940759480_line_000032",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Riverside",
+    "Hillview",
+    "Lakeside",
+    "Brookfield",
+    "Oakridge",
+    "West End",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      2735,
+      2965,
+      3225,
+      2605,
+      2070,
+      2145,
+      2055
+    ],
+    "Children": [
+      3315,
+      3175,
+      3430,
+      3345,
+      3255,
+      4125,
+      2975
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      2735,
+      2965,
+      3225,
+      2605,
+      2070,
+      2145,
+      2055
+    ],
+    "Children": [
+      3315,
+      3175,
+      3430,
+      3345,
+      3255,
+      4125,
+      2975
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      2735,
+      2965,
+      3225,
+      2605,
+      2070,
+      2145,
+      2055
+    ],
+    "Children": [
+      3315,
+      3175,
+      3430,
+      3345,
+      3255,
+      4125,
+      2975
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 1851852278390066034,
+    "data": 5070299432139130789,
+    "style": 15126351351167366808,
+    "layout": 17761361747148405793,
+    "transform": 5067835073231475449,
+    "difficulty": 10896870587040272022
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759480_line_000032.png",
+  "metadata_path": "metadata\\v2_940759480_line_000032.json",
+  "content_fingerprint": "e4ce00537bef88575023827d6b987099942a1143edfda7ad681695b3e0434223",
+  "image_sha256": "485eabb5b756b6c9e3a9d186c69b48782a52038f9bb6f429e6456906bfcdd8a8"
+}

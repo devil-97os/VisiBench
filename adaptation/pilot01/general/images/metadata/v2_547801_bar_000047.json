@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_547801_bar_000047",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Plastic",
+    "Electronics",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      245,
+      165,
+      36,
+      17,
+      115,
+      255
+    ],
+    "Site B": [
+      165,
+      255,
+      140,
+      125,
+      305,
+      205
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      245,
+      165,
+      36,
+      17,
+      115,
+      255
+    ],
+    "Site B": [
+      165,
+      255,
+      140,
+      125,
+      305,
+      205
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      245,
+      165,
+      36,
+      17,
+      115,
+      255
+    ],
+    "Site B": [
+      165,
+      255,
+      140,
+      125,
+      305,
+      205
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4692627690286503800,
+    "data": 12120309487437193768,
+    "style": 1317614132217076265,
+    "layout": 18360794439329473602,
+    "transform": 3926648986357653593,
+    "difficulty": 1438410321507679806
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_bar_000047.png",
+  "metadata_path": "metadata\\v2_547801_bar_000047.json",
+  "content_fingerprint": "708e4e3e7d6dae5f8031ca453aae41a55652d0914e1239c9ac27f73f1ad7461d",
+  "image_sha256": "c6d3746a5f3cb41ef7fa9ca715a9e1070666fca21ab3839c2eb4f0cf860b0f27"
+}

@@ -1,0 +1,109 @@
+{
+  "sample_id": "v2_612731_bar_000032",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "English",
+    "Art"
+  ],
+  "series": {
+    "Class A": [
+      55,
+      50,
+      40,
+      65
+    ],
+    "Class B": [
+      65,
+      85,
+      95,
+      65
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      55,
+      50,
+      40,
+      65
+    ],
+    "Class B": [
+      65,
+      85,
+      95,
+      65
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      55,
+      50,
+      40,
+      65
+    ],
+    "Class B": [
+      65,
+      85,
+      95,
+      65
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7739376273885366657,
+    "data": 9874986451267075933,
+    "style": 13809292838958719791,
+    "layout": 8295252112927622190,
+    "transform": 12814166291537535,
+    "difficulty": 17084227944927561958
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000032.png",
+  "metadata_path": "metadata\\v2_612731_bar_000032.json",
+  "content_fingerprint": "9453d203f20ee4ba0f8d81d12cb542eaa7a510919936b5e8b80f19aace653899",
+  "image_sha256": "d0d217db4a12ae66768db9b5e982e9fe163176f7a164cae966e4eefe2ab66d6f"
+}

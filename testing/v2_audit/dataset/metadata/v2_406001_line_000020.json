@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_406001_line_000020",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Plastic",
+    "Textiles",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      255,
+      210,
+      255,
+      240,
+      210
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      255,
+      210,
+      255,
+      240,
+      210
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      255,
+      210,
+      255,
+      240,
+      210
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 17945657097466696979,
+    "data": 15710905212337677878,
+    "style": 1011046599398189299,
+    "layout": 17410233322075698706,
+    "transform": 6513877160953526575,
+    "difficulty": 15762436922186923779
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_line_000020.png",
+  "metadata_path": "metadata\\v2_406001_line_000020.json",
+  "content_fingerprint": "57f8cd3778a0344c36f6a3c37fac3d064837a52d4515cc65966934efca11118b",
+  "image_sha256": "e0e97afd1fe4c52fd98b4d0f990bbe7ae486ac1590b84af8734aac974a5553d3"
+}

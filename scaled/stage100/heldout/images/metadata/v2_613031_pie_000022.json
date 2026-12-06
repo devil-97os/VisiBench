@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_613031_pie_000022",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Rice",
+    "Soy",
+    "Barley",
+    "Rye",
+    "Millet",
+    "Peas",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      120,
+      55,
+      135,
+      70,
+      48,
+      30,
+      85
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      120,
+      55,
+      135,
+      70,
+      48,
+      30,
+      85
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      120,
+      55,
+      135,
+      70,
+      48,
+      30,
+      85
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 288,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4227682837316642955,
+    "data": 14817741362240336732,
+    "style": 2485929066292692539,
+    "layout": 15254894207901573276,
+    "transform": 9151020017413644837,
+    "difficulty": 18153970671617394588
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    22.0,
+    10.0,
+    25.0,
+    13.0,
+    9.0,
+    6.0,
+    16.0
+  ],
+  "image_path": "images\\v2_613031_pie_000022.png",
+  "metadata_path": "metadata\\v2_613031_pie_000022.json",
+  "content_fingerprint": "5cca4a6f2fd44fe686d96900cb345904d7b6b0cd29c5ccd8b0dc3e90a4bb0cb6",
+  "image_sha256": "c124fea7804b077473977c7abb14c851cb0f97968a3e4f6caf648d79535ef417"
+}

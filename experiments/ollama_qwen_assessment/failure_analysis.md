@@ -1,0 +1,58 @@
+# Observable failures
+
+Every missed question appears below, grouped by the operation requested. A wrong arithmetic result alone cannot distinguish a misread operand from a calculation error.
+
+| Operation | Image | Question | Full raw response | Verified answer | Status |
+|---|---|---|---|---|---|
+| arithmetic | [line_000038](../../testing/dataset/768x512/images/line_000006.png) | How far apart are the Warehouse East values for Monitors and Speakers, in units? | 59 | 9 | incorrect |
+| arithmetic | [table_000168](../../testing/dataset/1024x1024/images/table_000024.png) | Sum the displayed columns in each row. What is the absolute difference between the totals for Jun and Jul? | To solve this, we need to:<br><br>1. Sum the values in the "Payroll" column for each row. | 134.3 | unparseable |
+| arithmetic | [table_000171](../../testing/dataset/1024x1024/images/table_000027.png) | How far apart are the totals for Feb and Jun after adding each row's numeric cells? | 133 | 30 | incorrect |
+| arithmetic | [line_000004](../../testing/dataset/512x512/images/line_000004.png) | How far apart are the Warehouse East values for Docks and Speakers, in units? | 77 | 82 | incorrect |
+| arithmetic | [table_000159](../../testing/dataset/1024x1024/images/table_000015.png) | How far apart are the totals for Pasta and Stew after adding each row's numeric cells? | 310 | 43 | incorrect |
+| arithmetic | [bar_000148](../../testing/dataset/1024x1024/images/bar_000004.png) | What is Wheat plus Soy in Farm A? | 273 | 272 | incorrect |
+| arithmetic | [table_000071](../../testing/dataset/512x768/images/table_000011.png) | How far apart are the totals for Line C and Line F after adding each row's numeric cells? | 133 | 686 | incorrect |
+| arithmetic | [table_000075](../../testing/dataset/512x768/images/table_000015.png) | Add the displayed values across all categories for Building A. | 1528 | 1608 | incorrect |
+| arithmetic | [bar_000124](../../testing/dataset/1024x768/images/bar_000008.png) | Across the displayed categories, what is the average value in Lunch? Round to two decimal places, with exact halves rounded away from zero. | 172.50 | 174.57 | incorrect |
+| arithmetic | [line_000134](../../testing/dataset/1024x768/images/line_000018.png) | What is the arithmetic mean of the displayed values in Shift 1? Round to two decimal places, with exact halves rounded away from zero. | 735.00 | 697.80 | incorrect |
+| comparison | [bar_000190](../../testing/dataset/1280x720/images/bar_000018.png) | Does Line A have a higher value than Line E in Shift 2? | No | True | incorrect |
+| multi_step | [bar_000018](../../testing/dataset/512x512/images/bar_000018.png) | In Devices, subtract the combined value of Aug and Oct from the combined value of Apr and May. | 107 | -116 | incorrect |
+| multi_step | [table_000170](../../testing/dataset/1024x1024/images/table_000026.png) | After adding the displayed series within each category, which category has the largest total? | Payroll | Feb | incorrect |
+| multi_step | [bar_000151](../../testing/dataset/1024x1024/images/bar_000007.png) | For Online, what percentage of the displayed total is contributed by Airport and Uptown together? Round to two decimal places, with exact halves rounded away from zero. | 27.78 | 28.60 | incorrect |
+| multi_step | [line_000097](../../testing/dataset/768x768/images/line_000009.png) | For Home, what percentage of the displayed total is contributed by Wed and Sat together? Round to two decimal places, with exact halves rounded away from zero. | 38.57 | 37.80 | incorrect |
+| multi_step | [bar_000082](../../testing/dataset/512x768/images/bar_000022.png) | For Class A, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero. | 92.00 | 39.32 | incorrect |
+| multi_step | [table_000051](../../testing/dataset/768x512/images/table_000019.png) | In Building A, subtract the combined value of April and June from the combined value of February and March. | 108.4 | -229.1 | incorrect |
+| multi_step | [bar_000103](../../testing/dataset/768x768/images/bar_000015.png) | For Online, what is (Central + Airport) minus (Harbor + Market)? | 43.7 | 199.1 | incorrect |
+| multi_step | [table_000003](../../testing/dataset/512x512/images/table_000003.png) | Add Mon and Wed in Coastal. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero. | 88.00 | 60.69 | incorrect |
+| multi_step | [table_000125](../../testing/dataset/1024x768/images/table_000009.png) | For Building A, what percentage of the displayed total is contributed by April and May together? Round to two decimal places, with exact halves rounded away from zero. | 58.33 | 51.51 | incorrect |
+| multi_step | [line_000062](../../testing/dataset/512x768/images/line_000002.png) | In Devices, subtract the combined value of Aug and Nov from the combined value of Jun and Jul. | 105 | -77 | incorrect |
+| multi_step | [bar_000117](../../testing/dataset/1024x768/images/bar_000001.png) | For Class B, what is (History + Art) minus (Chemistry + Biology)? | 10.5 | -1 | incorrect |
+| multi_step | [table_000100](../../testing/dataset/768x768/images/table_000012.png) | Add History and Computing in Class A. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero. | 97.00 | 45.00 | incorrect |
+| multi_step | [table_000011](../../testing/dataset/512x512/images/table_000011.png) | In Class B, subtract the combined value of Chemistry and Biology from the combined value of Art and Geography. | 10.7 | 24.7 | incorrect |
+| multi_step | [table_000029](../../testing/dataset/512x512/images/table_000029.png) | For Adults, what percentage of the displayed total is contributed by Brookfield and Fairview together? Round to two decimal places, with exact halves rounded away from zero. | 38.33 | 42.06 | incorrect |
+| multi_step | [line_000084](../../testing/dataset/512x768/images/line_000024.png) | Compare each series' final value minus its initial value. Which has the greatest positive change? | Rail | Bus | incorrect |
+| ratios_percentages | [bar_000185](../../testing/dataset/1280x720/images/bar_000013.png) | For Inland, express Wed as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero. | 50.00 | 26.04 | incorrect |
+| ratios_percentages | [table_000110](../../testing/dataset/768x768/images/table_000022.png) | What percentage of the displayed total for Rail comes from Sat? Round to two decimal places, with exact halves rounded away from zero. | 14.78 | 17.05 | incorrect |
+| ratios_percentages | [table_000102](../../testing/dataset/768x768/images/table_000014.png) | What is the signed percentage change in Payroll from Oct to Nov? Round to two decimal places, with exact halves rounded away from zero. | -8.33 | -7.56 | incorrect |
+| ratios_percentages | [line_000115](../../testing/dataset/768x768/images/line_000027.png) | For Inland, express Tue as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero. | 58.80 | 18.31 | incorrect |
+| ratios_percentages | [bar_000034](../../testing/dataset/768x512/images/bar_000002.png) | What percentage of the displayed total for In-store comes from Midtown? Round to two decimal places, with exact halves rounded away from zero. | 18.33 | 14.29 | incorrect |
+| ratios_percentages | [table_000129](../../testing/dataset/1024x768/images/table_000013.png) | For Inland, express Thu as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero. | 74.00 | 31.76 | incorrect |
+| ratios_percentages | [line_000152](../../testing/dataset/1024x1024/images/line_000008.png) | What percentage of the displayed total for Bus comes from Tue? Round to two decimal places, with exact halves rounded away from zero. | 45.45 | 33.26 | incorrect |
+| ratios_percentages | [table_000101](../../testing/dataset/768x768/images/table_000013.png) | What percentage of the displayed total for Shift 1 comes from Line I? Round to two decimal places, with exact halves rounded away from zero. | 23.33 | 23.88 | incorrect |
+| trend | [line_000044](../../testing/dataset/768x512/images/line_000012.png) | How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns). | mixed (all other patterns) | mixed | unparseable |
+| trend | [line_000041](../../testing/dataset/768x512/images/line_000009.png) | Identify the two ends of the largest downward step in In-store, from left to right. | North, Midtown | ['Market', 'Uptown'] | incorrect |
+| trend | [line_000189](../../testing/dataset/1280x720/images/line_000017.png) | Moving left to right, how many adjacent steps in Dinner go down? | 2 | 4 | incorrect |
+| trend | [line_000180](../../testing/dataset/1280x720/images/line_000008.png) | Identify the two ends of the largest downward step in Class B, from left to right. | 75, 50 | ['Science', 'English'] | incorrect |
+| trend | [line_000074](../../testing/dataset/512x768/images/line_000014.png) | Between which adjacent categories does Building B rise the most? Give the two labels in left-to-right order. | August, September | ['May', 'June'] | incorrect |
+| trend | [line_000055](../../testing/dataset/768x512/images/line_000023.png) | Identify the two ends of the largest downward step in Class A, from left to right. | History, Geography | ['Geography', 'Chemistry'] | incorrect |
+| trend | [line_000012](../../testing/dataset/512x512/images/line_000012.png) | Identify the two ends of the largest downward step in Building A, from left to right. | August, December | ['November', 'December'] | incorrect |
+| trend | [line_000136](../../testing/dataset/1024x768/images/line_000020.png) | Between which adjacent categories does Operations rise the most? Give the two labels in left-to-right order. | Apr, May | ['Feb', 'Mar'] | incorrect |
+| trend | [line_000025](../../testing/dataset/512x512/images/line_000025.png) | Classify the successive steps of Building A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns). | None | mixed | inference_failure |
+
+Server completion reasons: {'stop': 98, 'length': 1}.
+Response statuses: {'correct': 57, 'incorrect': 40, 'inference_failure': 1, 'unparseable': 2}.
+
+The warehouse difference was answered as 59 against 9, and Wheat plus Soy as 273 against 272. Several percentage outputs differed at the requested precision. For a largest downward step, Qwen returned two values (75, 50) when the question requested subject labels (Science, English). In another aggregate comparison it returned Payroll when the requested category was Feb.
+
+One answer started a procedure and hit the output limit without giving the requested number. A second invalid answer repeated the displayed choice verbatim, ‘mixed (all other patterns)’. It conveys the keyed choice ‘mixed’, but the frozen parser rejected the extra wording. The published score retains that outcome. No responses received the ambiguous status. The answers reviewed showed no recurring boilerplate or clear fabricated descriptions of nonexistent objects. Wrong labels alone do not establish that the model invented an image feature.
+
+The CUDA out-of-memory request is an infrastructure failure. Its blank response carries no evidence about the model’s answer. The same frozen scoring policy was used for both models.

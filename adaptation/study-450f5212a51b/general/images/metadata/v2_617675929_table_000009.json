@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_617675929_table_000009",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      1810,
+      420,
+      2520,
+      655,
+      1745,
+      2205
+    ],
+    "Rail": [
+      1285,
+      825,
+      550,
+      1715,
+      525,
+      2565
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1810,
+      420,
+      2520,
+      655,
+      1745,
+      2205
+    ],
+    "Rail": [
+      1285,
+      825,
+      550,
+      1715,
+      525,
+      2565
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1810,
+      420,
+      2520,
+      655,
+      1745,
+      2205
+    ],
+    "Rail": [
+      1285,
+      825,
+      550,
+      1715,
+      525,
+      2565
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 10554670402878209042,
+    "data": 11273525561220552756,
+    "style": 13807780999747519247,
+    "layout": 9119740497015307406,
+    "transform": 13600323754741010757,
+    "difficulty": 361462593984163087
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_table_000009.png",
+  "metadata_path": "metadata/v2_617675929_table_000009.json",
+  "content_fingerprint": "c6a8a4a0c06bfe9e54b909cbbc8f0fbd919f9798b871d258de8637883d3cf996",
+  "image_sha256": "438ed5230752f73237f55a4ff0181313a33f6914f3b6baefdf60684ba1339f12"
+}

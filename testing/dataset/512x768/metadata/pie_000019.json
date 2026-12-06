@@ -1,0 +1,91 @@
+{
+  "sample_id": "pie_000019",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Pediatrics",
+    "Imaging",
+    "Cardiology",
+    "Orthopedics"
+  ],
+  "series": {
+    "Morning": [
+      288,
+      245,
+      243,
+      144
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      288,
+      245,
+      243,
+      144
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      288,
+      245,
+      243,
+      144
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 16,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5295864100747868,
+    "line_width": 2.1178933550093126,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "start_angle": 213,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 12115774740851134884,
+    "data": 12045539254051983290,
+    "style": 15880191271445238582,
+    "layout": 6833625982359447485,
+    "transform": 7331115333768112124,
+    "difficulty": 24766789164302373
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000019.png",
+  "metadata_path": "metadata\\pie_000019.json",
+  "content_fingerprint": "925aa884fae4b4974f128ac426caa111ccea40f562b6778737efce4706ffd22e",
+  "image_sha256": "6f1fec5e3799e78da14b7b445c7cc5bdc9f2c77daec7f7ccf392cd655058870d"
+}

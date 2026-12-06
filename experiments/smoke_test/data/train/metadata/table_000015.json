@@ -1,0 +1,89 @@
+{
+  "sample_id": "table_000015",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Glass",
+    "Metal",
+    "Wood",
+    "Batteries"
+  ],
+  "series": {
+    "Site A": [
+      28,
+      194,
+      122,
+      101
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      28,
+      194,
+      122,
+      101
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      28,
+      194,
+      122,
+      101
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6234190492573205,
+    "line_width": 2.3412740556451945,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 12311584629366105291,
+    "data": 7724919892310344701,
+    "style": 16875505554457714622,
+    "layout": 15661372699962990831,
+    "transform": 3174525905228390934,
+    "difficulty": 7015589189888004294
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000015.png",
+  "metadata_path": "metadata\\table_000015.json",
+  "content_fingerprint": "209534e1dea4da5be913e32c5846721dea8213d4779a8f463be35e8a73fa06f9",
+  "image_sha256": "394cb6aa19fd622803ebfbeb833ba2e619572dce1987adcc77222a44729cf790"
+}

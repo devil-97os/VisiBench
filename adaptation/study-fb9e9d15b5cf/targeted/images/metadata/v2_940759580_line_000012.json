@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_940759580_line_000012",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Bus": [
+      340,
+      950,
+      1025,
+      1285,
+      1560,
+      1615
+    ],
+    "Rail": [
+      2035,
+      1775,
+      2020,
+      1175,
+      1275,
+      1515
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      340,
+      950,
+      1025,
+      1285,
+      1560,
+      1615
+    ],
+    "Rail": [
+      2035,
+      1775,
+      2020,
+      1175,
+      1275,
+      1515
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      340,
+      950,
+      1025,
+      1285,
+      1560,
+      1615
+    ],
+    "Rail": [
+      2035,
+      1775,
+      2020,
+      1175,
+      1275,
+      1515
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7170819910472376281,
+    "data": 9596479952633700223,
+    "style": 17327248557705388408,
+    "layout": 2392248253965388497,
+    "transform": 11410416931064480863,
+    "difficulty": 6937556555694561880
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "passengers"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759580_line_000012.png",
+  "metadata_path": "metadata\\v2_940759580_line_000012.json",
+  "content_fingerprint": "637746e3c854b8b567ba07eb5b01d633814b6a37392a9ae42daf5b5702308cd0",
+  "image_sha256": "61a5ccd0f713fd987a9552ed6b5d9bf0816564c821a779b439bbd2b4b0816f87"
+}

@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_406001_pie_000037",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Apr",
+    "May",
+    "Aug",
+    "Oct",
+    "Nov",
+    "Dec"
+  ],
+  "series": {
+    "Payroll": [
+      280,
+      130,
+      145,
+      260,
+      350,
+      23,
+      350
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      280,
+      130,
+      145,
+      260,
+      350,
+      23,
+      350
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      280,
+      130,
+      145,
+      260,
+      350,
+      23,
+      350
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 93,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10682742877225693396,
+    "data": 6587766613816308306,
+    "style": 7607150491251961424,
+    "layout": 17072607289477583076,
+    "transform": 5934292618183179141,
+    "difficulty": 16392221044981366468
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    18.0,
+    8.0,
+    9.0,
+    17.0,
+    23.0,
+    1.0,
+    23.0
+  ],
+  "image_path": "images\\v2_406001_pie_000037.png",
+  "metadata_path": "metadata\\v2_406001_pie_000037.json",
+  "content_fingerprint": "0d451713da2441fdbf7b3ca7a6c7fcf6f85cb3bc5a73e0598e9412a21a331775",
+  "image_sha256": "981829e144885f67aaf7f352b6a35332e07415a420f264ee34a96d7b5286bf08"
+}

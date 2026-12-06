@@ -1,0 +1,103 @@
+{
+  "sample_id": "pie_000001",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "West",
+    "Central",
+    "Airport",
+    "Market",
+    "Uptown",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      219,
+      25,
+      58,
+      32,
+      88,
+      76,
+      139
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      219,
+      25,
+      58,
+      32,
+      88,
+      76,
+      139
+    ]
+  },
+  "display_values": {
+    "Online": [
+      219,
+      25,
+      58,
+      32,
+      88,
+      76,
+      139
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.563382980884061,
+    "line_width": 1.8479504385479257,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 35,
+    "start_angle": 135,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 13172768568742346796,
+    "data": 1245444312296241553,
+    "style": 8426245904632756603,
+    "layout": 17750659561837022007,
+    "transform": 15376270947401149104,
+    "difficulty": 8447589636186724610
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000001.png",
+  "metadata_path": "metadata\\pie_000001.json",
+  "content_fingerprint": "753a102587fec78f4f106b369e1a046b40f2ebea101cb15eaae8c9371bd3633c",
+  "image_sha256": "2d79676535f9ae14e934144c2e5b71f93445c101df9d61535670a2695a19511d"
+}

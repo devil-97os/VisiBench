@@ -1,0 +1,89 @@
+{
+  "sample_id": "bar_000024",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Nutrition",
+    "Eye care",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      106,
+      209,
+      60,
+      87
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      106,
+      209,
+      60,
+      87
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      106,
+      209,
+      60,
+      87
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5271082062663351,
+    "line_width": 2.071162474586396,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 14715206546086897319,
+    "data": 15783594834536541455,
+    "style": 7597460014220090046,
+    "layout": 1623802240110621634,
+    "transform": 10643442765937412399,
+    "difficulty": 2818552554709930854
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "visits",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000024.png",
+  "metadata_path": "metadata\\bar_000024.json",
+  "content_fingerprint": "01b1c7de49d4a795eadfd873af7304aaf25b82e0e793ff99921f53f5dd4faefb",
+  "image_sha256": "db7c43a32aa76ede3e3de7392c1fa34aecd77aab4d69bf9f979efa1d74dfb9b8"
+}

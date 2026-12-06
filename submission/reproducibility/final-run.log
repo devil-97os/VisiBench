@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "F:\AI\submission_tools\container_check.py", line 47, in <module>
+    p=argparse.ArgumentParser();p.add_argument("destination",type=Path);main(p.parse_args().destination)
+                                                                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\AI\submission_tools\container_check.py", line 33, in main
+    r=json.loads(call(label,run+[tag,"demo",*args]).splitlines()[-1]);runs.append(r)
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\AI\submission_tools\container_check.py", line 23, in call
+    if (p.returncode==0)!=(expected==0):raise RuntimeError(f"{name} unexpected exit {p.returncode}: {p.stderr[-800:]}")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: repro unexpected exit 125: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/submission_tools/demo.py", line 76, in demo
+    result=generate(cfg)
+  File "/app/dataset_factory/pipeline.py", line 113, in generate
+    with manifest_tmp.open("w",encoding="utf-8") as f:
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system: '/app/output/demo-04ddf38e4e63/visuals/manifest.jsonl.tmp'
+time="2026-12-02T19:31:36+05:30" level=error msg="Error waiting for container: write /var/lib/desktop-containerd/daemon/io.containerd.metadata.v1.bolt/meta.db: read-only file system"
+

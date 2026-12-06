@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_612831_table_000108",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "South",
+    "Central",
+    "Market",
+    "Uptown"
+  ],
+  "series": {
+    "Online": [
+      120,
+      105,
+      190,
+      180,
+      225
+    ],
+    "In-store": [
+      50,
+      65,
+      180,
+      230,
+      175
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      120,
+      105,
+      190,
+      180,
+      225
+    ],
+    "In-store": [
+      50,
+      65,
+      180,
+      230,
+      175
+    ]
+  },
+  "display_values": {
+    "Online": [
+      120,
+      105,
+      190,
+      180,
+      225
+    ],
+    "In-store": [
+      50,
+      65,
+      180,
+      230,
+      175
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3893111352768925534,
+    "data": 16320018218224285641,
+    "style": 8787072728929300788,
+    "layout": 7720866175430502590,
+    "transform": 14330690511950283120,
+    "difficulty": 8699199250502224096
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_table_000108.png",
+  "metadata_path": "metadata\\v2_612831_table_000108.json",
+  "content_fingerprint": "cc0a2c2125fc22184cd3ed58ae3d4dfeccc4bd4847be5b0bcf6a1269aefa1577",
+  "image_sha256": "89764b70dbc8546507fbb7fc52c0f16a1000541839bf6c73d07de22eea8f1fcc"
+}

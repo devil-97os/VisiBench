@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_617675929_table_000037",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8"
+  ],
+  "series": {
+    "Web": [
+      580,
+      41,
+      225,
+      135,
+      140,
+      60,
+      55
+    ],
+    "Mobile": [
+      410,
+      595,
+      235,
+      75,
+      365,
+      145,
+      365
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      580,
+      41,
+      225,
+      135,
+      140,
+      60,
+      55
+    ],
+    "Mobile": [
+      410,
+      595,
+      235,
+      75,
+      365,
+      145,
+      365
+    ]
+  },
+  "display_values": {
+    "Web": [
+      580,
+      41,
+      225,
+      135,
+      140,
+      60,
+      55
+    ],
+    "Mobile": [
+      410,
+      595,
+      235,
+      75,
+      365,
+      145,
+      365
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 2408872603255666119,
+    "data": 14155022855361475000,
+    "style": 1724263074633411680,
+    "layout": 6885123746315415604,
+    "transform": 79683502008222588,
+    "difficulty": 12062766660982204760
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_table_000037.png",
+  "metadata_path": "metadata/v2_617675929_table_000037.json",
+  "content_fingerprint": "e8407c4081e30b3a8f03e362aa7a5de0b0a48117ccb95a71dd4f0b5937c840ce",
+  "image_sha256": "058a021507276cc0afea70bee59f8d870a1f95a20fdd13f01a7845516c44bf61"
+}

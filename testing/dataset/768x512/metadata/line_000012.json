@@ -1,0 +1,121 @@
+{
+  "sample_id": "line_000012",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "History",
+    "Art",
+    "Physics",
+    "Chemistry"
+  ],
+  "series": {
+    "Class A": [
+      67.2,
+      82.3,
+      52.4,
+      66.9,
+      85.1,
+      52.6
+    ],
+    "Class B": [
+      79.3,
+      75.7,
+      49.9,
+      77.0,
+      74.8,
+      50.6
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      67.2,
+      82.3,
+      52.4,
+      66.9,
+      85.1,
+      52.6
+    ],
+    "Class B": [
+      79.3,
+      75.7,
+      49.9,
+      77.0,
+      74.8,
+      50.6
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      67.2,
+      82.3,
+      52.4,
+      66.9,
+      85.1,
+      52.6
+    ],
+    "Class B": [
+      79.3,
+      75.7,
+      49.9,
+      77.0,
+      74.8,
+      50.6
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#4285f4",
+      "#34a853",
+      "#fbbc04",
+      "#ea4335"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 17,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5801231799101374,
+    "line_width": 2.385907027587567,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 5562370454632087808,
+    "data": 16863987298343284967,
+    "style": 14534341874518860858,
+    "layout": 4666528603349182748,
+    "transform": 2054088386090387747,
+    "difficulty": 15485304151497641296
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000012.png",
+  "metadata_path": "metadata\\line_000012.json",
+  "content_fingerprint": "d0ed981a973f43e5dd261c236f965c9960a861c643b6307b04476edeafdb11c3",
+  "image_sha256": "d0caeac23598f3602d0cdb270af36d58189a05a428b33599b64442d871243991"
+}

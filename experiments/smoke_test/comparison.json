@@ -1,0 +1,86 @@
+[
+  {
+    "sample_id": "diagnostic_bar_000200_q01",
+    "question": "Does Week 8 have a higher value than Week 1 in Mobile?",
+    "expected_answer": "true",
+    "before": " Yes.",
+    "after": " Yes."
+  },
+  {
+    "sample_id": "diagnostic_bar_000181_q01",
+    "question": "What is the sum of all displayed values in Rail?",
+    "expected_answer": "3190",
+    "before": " 2480.",
+    "after": " 2480."
+  },
+  {
+    "sample_id": "diagnostic_bar_000111_q01",
+    "question": "What percentage of the sum across Lunch is contributed by its highest category? Round to two decimal places, with exact halves rounded away from zero.",
+    "expected_answer": "34.29",
+    "before": " 347.",
+    "after": " 347."
+  },
+  {
+    "sample_id": "diagnostic_line_000177_q01",
+    "question": "For Class A, what is the displayed value at Chemistry?",
+    "expected_answer": "81",
+    "before": " 85.",
+    "after": " 85."
+  },
+  {
+    "sample_id": "diagnostic_line_000113_q01",
+    "question": "For Afternoon, which category ranks last by value?",
+    "expected_answer": "Rehab",
+    "before": " Orthopedics.",
+    "after": " Orthopedics."
+  },
+  {
+    "sample_id": "diagnostic_line_000035_q01",
+    "question": "For Coastal, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",
+    "expected_answer": "36.67",
+    "before": " 60.",
+    "after": " 66."
+  },
+  {
+    "sample_id": "diagnostic_pie_000020_q01",
+    "question": "What percentage is printed for Fri?",
+    "expected_answer": "10",
+    "before": " 10%.",
+    "after": " 10."
+  },
+  {
+    "sample_id": "diagnostic_pie_000027_q01",
+    "question": "What is the absolute gap in percentage points between the labels for January and June?",
+    "expected_answer": "3",
+    "before": " 1%.",
+    "after": " 1%."
+  },
+  {
+    "sample_id": "diagnostic_pie_000070_q01",
+    "question": "Which category has the lowest value in Shift 1?",
+    "expected_answer": "Line I",
+    "before": " Line A.",
+    "after": " Line A."
+  },
+  {
+    "sample_id": "diagnostic_table_000069_q01",
+    "question": "For Devices, what is the displayed value at Aug?",
+    "expected_answer": "352",
+    "before": " 352.",
+    "after": " 352."
+  },
+  {
+    "sample_id": "diagnostic_table_000068_q01",
+    "question": "What is Plastic plus Electronics in Site B?",
+    "expected_answer": "353",
+    "before": " 39.",
+    "after": " 39."
+  },
+  {
+    "sample_id": "diagnostic_table_000121_q01",
+    "question": "Add Mon and Thu in Home. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",
+    "expected_answer": "32.33",
+    "before": " 0.04.",
+    "after": " 0.04."
+  }
+]

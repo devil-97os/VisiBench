@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_548001_pie_000003",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line C",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line I",
+    "Line J"
+  ],
+  "series": {
+    "Shift 1": [
+      950,
+      505,
+      955,
+      335,
+      410,
+      440,
+      445
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      950,
+      505,
+      955,
+      335,
+      410,
+      440,
+      445
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      950,
+      505,
+      955,
+      335,
+      410,
+      440,
+      445
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 161,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 3301857398863921982,
+    "data": 10576908938267399663,
+    "style": 8610475222273999720,
+    "layout": 6873914666284334904,
+    "transform": 14826362739042714401,
+    "difficulty": 8586211452915725516
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    24.0,
+    12.0,
+    24.0,
+    8.0,
+    10.0,
+    11.0,
+    11.0
+  ],
+  "image_path": "images\\v2_548001_pie_000003.png",
+  "metadata_path": "metadata\\v2_548001_pie_000003.json",
+  "content_fingerprint": "abf2b0b2b488d738f05c6900beed2c7a23d72df6c17d0ae199e5efec4cfb3e86",
+  "image_sha256": "b9a8ad828c08b8b94f7208a57f737d5fa8821fd2de62618ff98220d550a3955c"
+}

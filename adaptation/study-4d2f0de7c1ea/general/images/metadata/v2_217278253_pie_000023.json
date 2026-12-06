@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_217278253_pie_000023",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Pediatrics",
+    "Dermatology",
+    "Eye care",
+    "Orthopedics"
+  ],
+  "series": {
+    "Morning": [
+      260,
+      285,
+      23,
+      130
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      260,
+      285,
+      23,
+      130
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      260,
+      285,
+      23,
+      130
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 278,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 18299285733416381261,
+    "data": 16202765494838296183,
+    "style": 3938508008113597158,
+    "layout": 17611490292072800748,
+    "transform": 1463864066092681941,
+    "difficulty": 12796654805608951697
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    37.0,
+    41.0,
+    3.0,
+    19.0
+  ],
+  "image_path": "images\\v2_217278253_pie_000023.png",
+  "metadata_path": "metadata\\v2_217278253_pie_000023.json",
+  "content_fingerprint": "b5042b3979507fb7634dde90b5bb515ed7dbc1e4fce7695719ea8962b6909472",
+  "image_sha256": "d2807d01ec9c513145b3805b81df72d0d459d49eec9ff9d3b780cc51c1b063de"
+}

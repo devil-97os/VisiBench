@@ -1,0 +1,7 @@
+step 1 loss 0.3686976715307537
+step 2 loss 1.6659410846768878
+step 3 loss 1.2686427980661392
+step 4 loss 4.040931165218353
+step 5 loss 2.0611316598951817
+/usr/local/lib/python3.13/site-packages/peft/utils/save_and_load.py:295: UserWarning: Could not find a config file in HuggingFaceTB/SmolVLM-500M-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(

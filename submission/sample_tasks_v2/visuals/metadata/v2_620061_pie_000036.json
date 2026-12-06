@@ -1,0 +1,109 @@
+{
+  "sample_id": "v2_620061_pie_000036",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Feb",
+    "May",
+    "Aug",
+    "Oct",
+    "Dec"
+  ],
+  "series": {
+    "Platform": [
+      330,
+      85,
+      235,
+      60,
+      65,
+      345
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      330,
+      85,
+      235,
+      60,
+      65,
+      345
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      330,
+      85,
+      235,
+      60,
+      65,
+      345
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 13,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 13,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans",
+    "presentation_revision": "submission-1"
+  },
+  "seeds": {
+    "domain": 7039855116188223221,
+    "data": 11088021276033060168,
+    "style": 2225739910673132696,
+    "layout": 13493693048781100567,
+    "transform": 2983739069038984778,
+    "difficulty": 16263504225225996576
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    29.0,
+    8.0,
+    21.0,
+    5.0,
+    6.0,
+    31.0
+  ],
+  "image_path": "images/v2_620061_pie_000036.png",
+  "metadata_path": "metadata/v2_620061_pie_000036.json",
+  "content_fingerprint": "5ae8c390ec36a9556b32744409db87cd8affe09cca16ab2649c26c3cc8bbbafa",
+  "image_sha256": "98b4b43aa2b514352017d9afa3e94db9f14a3577e0dfcb48fc9620a487ccd175"
+}

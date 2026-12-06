@@ -1,0 +1,93 @@
+{
+  "sample_id": "v2_613031_pie_000264",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Mar",
+    "May",
+    "Aug"
+  ],
+  "series": {
+    "Platform": [
+      170,
+      60,
+      320
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      170,
+      60,
+      320
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      170,
+      60,
+      320
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 271,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 13263656666542830109,
+    "data": 16560311091721467981,
+    "style": 1798435106284062877,
+    "layout": 14539845426403210632,
+    "transform": 8327619278194745421,
+    "difficulty": 2245256734252307968
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    31.0,
+    11.0,
+    58.0
+  ],
+  "image_path": "images\\v2_613031_pie_000264.png",
+  "metadata_path": "metadata\\v2_613031_pie_000264.json",
+  "content_fingerprint": "c56ade31c431b7b1709466c37e9fd4c06bfd27988f711b357a6ca189c169c7c7",
+  "image_sha256": "0b9b856a184c566f717c767c3ebfdf9512e82145f0e7d843975b90b94aabad96"
+}

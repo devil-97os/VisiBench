@@ -1,0 +1,19 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+________________________ test_persistent_split_binding _________________________
+
+    def test_persistent_split_binding():
+        from dataset_factory.qa.registry import bind
+        record={"identities":["example-hash"],"split":"train"}
+        bind([record],write=True)
+        bind([record],write=False)
+>       with pytest.raises(Ineligible,match="split conflict"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'dataset_factory.qa.visibility.Ineligible'>
+
+tests/test_questions.py:27: Failed
+----------------- generated xml file: <temporary workspace>/M03.xml -----------------
+=========================== short test summary info ============================
+FAILED tests/test_questions.py::test_persistent_split_binding - Failed: DID N...
+1 failed in 0.64s
+

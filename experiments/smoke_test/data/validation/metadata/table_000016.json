@@ -1,0 +1,85 @@
+{
+  "sample_id": "table_000016",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Pediatrics",
+    "Cardiology",
+    "Nutrition"
+  ],
+  "series": {
+    "Morning": [
+      155,
+      37,
+      258
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      155,
+      37,
+      258
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      155,
+      37,
+      258
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 18,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5642869256067278,
+    "line_width": 1.6075255443945191,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 1716460343061803823,
+    "data": 15649207503195161971,
+    "style": 17566930391199684537,
+    "layout": 11942025259990130261,
+    "transform": 771446643613324478,
+    "difficulty": 13232473623830530478
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000016.png",
+  "metadata_path": "metadata\\table_000016.json",
+  "content_fingerprint": "f1d10fe8c40f3ae4fd186f28d8f2e6c31cc049a65d7df8d2bf2f5a959921b1d6",
+  "image_sha256": "5c96d6c041cfe8a4db4a41c4c3dd6d087669d075af77636c80a2c4d68da1e0eb"
+}

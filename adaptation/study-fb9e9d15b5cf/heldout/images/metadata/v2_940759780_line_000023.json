@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_940759780_line_000023",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8"
+  ],
+  "series": {
+    "Team Red": [
+      24,
+      29,
+      25,
+      34,
+      33,
+      40,
+      39
+    ],
+    "Team Blue": [
+      17,
+      34,
+      31,
+      35,
+      29,
+      45,
+      43
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      24,
+      29,
+      25,
+      34,
+      33,
+      40,
+      39
+    ],
+    "Team Blue": [
+      17,
+      34,
+      31,
+      35,
+      29,
+      45,
+      43
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      24,
+      29,
+      25,
+      34,
+      33,
+      40,
+      39
+    ],
+    "Team Blue": [
+      17,
+      34,
+      31,
+      35,
+      29,
+      45,
+      43
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7006798879461227932,
+    "data": 8550670764558901432,
+    "style": 8162583340283228437,
+    "layout": 9317158678608184641,
+    "transform": 3405885117872696778,
+    "difficulty": 4144064890184899599
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "km"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759780_line_000023.png",
+  "metadata_path": "metadata\\v2_940759780_line_000023.json",
+  "content_fingerprint": "4e6b7a6d749e1077062affdb12529b9900fdc73e27893472be506477e9bddd3a",
+  "image_sha256": "ee92f8faa3921a509e949f5fd65f2c44957b9d1cf90eb7ef818a111babead1c6"
+}

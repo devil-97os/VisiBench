@@ -1,0 +1,103 @@
+{
+  "sample_id": "pie_000025",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 7",
+    "Week 8",
+    "Week 10"
+  ],
+  "series": {
+    "Web": [
+      327,
+      453,
+      624,
+      568,
+      413,
+      550,
+      483
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      327,
+      453,
+      624,
+      568,
+      413,
+      550,
+      483
+    ]
+  },
+  "display_values": {
+    "Web": [
+      327,
+      453,
+      624,
+      568,
+      413,
+      550,
+      483
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6037429554168732,
+    "line_width": 2.1673670176290543,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "start_angle": 315,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 13801964005649305063,
+    "data": 18092145681320586495,
+    "style": 10301433341502140520,
+    "layout": 7106710336871372761,
+    "transform": 3491100287618893600,
+    "difficulty": 16103261842977298970
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000025.png",
+  "metadata_path": "metadata\\pie_000025.json",
+  "content_fingerprint": "aed3c987be810dfa6e6816348bfae43b9ecf15aab265824af55d328b5bd95cbb",
+  "image_sha256": "b0513f890c634b0896788f5e93a463928d5e6a7bbe58deb0771845c41f70c39c"
+}

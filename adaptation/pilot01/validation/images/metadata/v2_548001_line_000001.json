@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_548001_line_000001",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "History",
+    "Art",
+    "Biology"
+  ],
+  "series": {
+    "Class A": [
+      85,
+      85,
+      70,
+      60,
+      70
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      85,
+      85,
+      70,
+      60,
+      70
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      85,
+      85,
+      70,
+      60,
+      70
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12397781848658724107,
+    "data": 705816016802752563,
+    "style": 4805954973448000030,
+    "layout": 6198632335505901382,
+    "transform": 3551199017598258594,
+    "difficulty": 18268966667721370069
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_548001_line_000001.png",
+  "metadata_path": "metadata\\v2_548001_line_000001.json",
+  "content_fingerprint": "82b0c0c91e9e51b010678e1e96da3a26146179f9b549a8a7e326823ccec425ca",
+  "image_sha256": "63f78a2fd256ca497bf60785fade8e5dcf556af446d5cbaf1de4bd32f3375a90"
+}

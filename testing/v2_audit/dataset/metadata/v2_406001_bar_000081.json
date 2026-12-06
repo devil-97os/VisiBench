@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_406001_bar_000081",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Feb",
+    "Apr",
+    "May",
+    "Jun",
+    "Oct",
+    "Dec"
+  ],
+  "series": {
+    "Platform": [
+      330,
+      65,
+      220,
+      335,
+      200,
+      240
+    ],
+    "Devices": [
+      160,
+      170,
+      285,
+      310,
+      315,
+      55
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      330,
+      65,
+      220,
+      335,
+      200,
+      240
+    ],
+    "Devices": [
+      160,
+      170,
+      285,
+      310,
+      315,
+      55
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      330,
+      65,
+      220,
+      335,
+      200,
+      240
+    ],
+    "Devices": [
+      160,
+      170,
+      285,
+      310,
+      315,
+      55
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13048083308134882454,
+    "data": 13037720043799240404,
+    "style": 550576143269272292,
+    "layout": 162497524254935667,
+    "transform": 17462517782677647289,
+    "difficulty": 7048023289766199780
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "tickets",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_bar_000081.png",
+  "metadata_path": "metadata\\v2_406001_bar_000081.json",
+  "content_fingerprint": "aec1fe60eb9500441e3e334f29ff28732be1e03800f659ac229deb72e04ec592",
+  "image_sha256": "34a708a46bb4893fe1e89293a57480954b63a44d1600b30a3aeefb35fe8023a1"
+}

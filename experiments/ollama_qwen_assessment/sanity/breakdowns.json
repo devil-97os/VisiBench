@@ -1,0 +1,742 @@
+{
+  "visual_type": {
+    "bar": {
+      "count": 4,
+      "correct": 2,
+      "incorrect": 2,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 2,
+        "incorrect": 2
+      },
+      "overall_accuracy": 0.5,
+      "parsed_accuracy": 0.5,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 4,
+      "latency_mean": 0.7966355249955086,
+      "latency_median": 0.7857204499887303,
+      "latency_p95": 0.8907081999932416,
+      "inference_seconds": 3.1865420999820344,
+      "low_support": true
+    },
+    "line": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.7643160000443459,
+      "latency_median": 0.7643160000443459,
+      "latency_p95": 0.7643160000443459,
+      "inference_seconds": 0.7643160000443459,
+      "low_support": true
+    },
+    "pie": {
+      "count": 4,
+      "correct": 4,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 4
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 4,
+      "latency_mean": 0.7515511499805143,
+      "latency_median": 0.757033549976768,
+      "latency_p95": 0.7837624999810942,
+      "inference_seconds": 3.0062045999220572,
+      "low_support": true
+    },
+    "table": {
+      "count": 3,
+      "correct": 3,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 3
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 3,
+      "latency_mean": 0.7580491999979131,
+      "latency_median": 0.7503437999985181,
+      "latency_p95": 0.777483299956657,
+      "inference_seconds": 2.2741475999937393,
+      "low_support": true
+    }
+  },
+  "visual_subtype": {
+    "exploded": {
+      "count": 4,
+      "correct": 4,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 4
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 4,
+      "latency_mean": 0.7515511499805143,
+      "latency_median": 0.757033549976768,
+      "latency_p95": 0.7837624999810942,
+      "inference_seconds": 3.0062045999220572,
+      "low_support": true
+    },
+    "financial": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.7463205000385642,
+      "latency_median": 0.7463205000385642,
+      "latency_p95": 0.7463205000385642,
+      "inference_seconds": 0.7463205000385642,
+      "low_support": true
+    },
+    "grouped": {
+      "count": 2,
+      "correct": 1,
+      "incorrect": 1,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1,
+        "incorrect": 1
+      },
+      "overall_accuracy": 0.5,
+      "parsed_accuracy": 0.5,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 2,
+      "latency_mean": 0.807550600002287,
+      "latency_median": 0.807550600002287,
+      "latency_p95": 0.8907081999932416,
+      "inference_seconds": 1.615101200004574,
+      "low_support": true
+    },
+    "horizontal": {
+      "count": 2,
+      "correct": 1,
+      "incorrect": 1,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1,
+        "incorrect": 1
+      },
+      "overall_accuracy": 0.5,
+      "parsed_accuracy": 0.5,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 2,
+      "latency_mean": 0.7857204499887303,
+      "latency_median": 0.7857204499887303,
+      "latency_p95": 0.8293514999677427,
+      "inference_seconds": 1.5714408999774605,
+      "low_support": true
+    },
+    "numerical": {
+      "count": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 2
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 2,
+      "latency_mean": 0.7639135499775875,
+      "latency_median": 0.7639135499775875,
+      "latency_p95": 0.777483299956657,
+      "inference_seconds": 1.527827099955175,
+      "low_support": true
+    },
+    "seasonal": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.7643160000443459,
+      "latency_median": 0.7643160000443459,
+      "latency_p95": 0.7643160000443459,
+      "inference_seconds": 0.7643160000443459,
+      "low_support": true
+    }
+  },
+  "question_category": {
+    "comparison": {
+      "count": 6,
+      "correct": 4,
+      "incorrect": 2,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 4,
+        "incorrect": 2
+      },
+      "overall_accuracy": 0.6666666666666666,
+      "parsed_accuracy": 0.6666666666666666,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 6,
+      "latency_mean": 0.775836699991487,
+      "latency_median": 0.7597088000038639,
+      "latency_p95": 0.8907081999932416,
+      "inference_seconds": 4.655020199948922,
+      "low_support": true
+    },
+    "extraction": {
+      "count": 6,
+      "correct": 6,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 6
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 6,
+      "latency_mean": 0.7626983499988759,
+      "latency_median": 0.757329900021432,
+      "latency_p95": 0.8293514999677427,
+      "inference_seconds": 4.576190099993255,
+      "low_support": true
+    }
+  },
+  "question_difficulty": {
+    "easy": {
+      "count": 12,
+      "correct": 10,
+      "incorrect": 2,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 10,
+        "incorrect": 2
+      },
+      "overall_accuracy": 0.8333333333333334,
+      "parsed_accuracy": 0.8333333333333334,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 12,
+      "latency_mean": 0.7692675249951814,
+      "latency_median": 0.757329900021432,
+      "latency_p95": 0.8907081999932416,
+      "inference_seconds": 9.231210299942177,
+      "low_support": false
+    }
+  },
+  "visual_complexity": {
+    "hard": {
+      "count": 4,
+      "correct": 3,
+      "incorrect": 1,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 3,
+        "incorrect": 1
+      },
+      "overall_accuracy": 0.75,
+      "parsed_accuracy": 0.75,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 4,
+      "latency_mean": 0.7668740250082919,
+      "latency_median": 0.7708221000211779,
+      "latency_p95": 0.7837624999810942,
+      "inference_seconds": 3.0674961000331677,
+      "low_support": true
+    },
+    "medium": {
+      "count": 8,
+      "correct": 7,
+      "incorrect": 1,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 7,
+        "incorrect": 1
+      },
+      "overall_accuracy": 0.875,
+      "parsed_accuracy": 0.875,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 8,
+      "latency_mean": 0.7704642749886261,
+      "latency_median": 0.7483321500185411,
+      "latency_p95": 0.8907081999932416,
+      "inference_seconds": 6.163714199909009,
+      "low_support": true
+    }
+  },
+  "semantic_domain": {
+    "Agriculture": {
+      "count": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 2
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 2,
+      "latency_mean": 0.7650415000098292,
+      "latency_median": 0.7650415000098292,
+      "latency_p95": 0.7837624999810942,
+      "inference_seconds": 1.5300830000196584,
+      "low_support": true
+    },
+    "Business and sales": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.777483299956657,
+      "latency_median": 0.777483299956657,
+      "latency_p95": 0.777483299956657,
+      "inference_seconds": 0.777483299956657,
+      "low_support": true
+    },
+    "E-commerce": {
+      "count": 2,
+      "correct": 1,
+      "incorrect": 1,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1,
+        "incorrect": 1
+      },
+      "overall_accuracy": 0.5,
+      "parsed_accuracy": 0.5,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 2,
+      "latency_mean": 0.8340181999956258,
+      "latency_median": 0.8340181999956258,
+      "latency_p95": 0.8907081999932416,
+      "inference_seconds": 1.6680363999912515,
+      "low_support": true
+    },
+    "Education": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.7643160000443459,
+      "latency_median": 0.7643160000443459,
+      "latency_p95": 0.7643160000443459,
+      "inference_seconds": 0.7643160000443459,
+      "low_support": true
+    },
+    "Energy consumption": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.7083749999874271,
+      "latency_median": 0.7083749999874271,
+      "latency_p95": 0.7083749999874271,
+      "inference_seconds": 0.7083749999874271,
+      "low_support": true
+    },
+    "Finance": {
+      "count": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 2
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 2,
+      "latency_mean": 0.743541349977022,
+      "latency_median": 0.743541349977022,
+      "latency_p95": 0.7503437999985181,
+      "inference_seconds": 1.487082699954044,
+      "low_support": true
+    },
+    "Food and nutrition": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.7243930000113323,
+      "latency_median": 0.7243930000113323,
+      "latency_p95": 0.7243930000113323,
+      "inference_seconds": 0.7243930000113323,
+      "low_support": true
+    },
+    "Sports": {
+      "count": 1,
+      "correct": 0,
+      "incorrect": 1,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "incorrect": 1
+      },
+      "overall_accuracy": 0.0,
+      "parsed_accuracy": 0.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.7420894000097178,
+      "latency_median": 0.7420894000097178,
+      "latency_p95": 0.7420894000097178,
+      "inference_seconds": 0.7420894000097178,
+      "low_support": true
+    },
+    "Transportation": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.8293514999677427,
+      "latency_median": 0.8293514999677427,
+      "latency_p95": 0.8293514999677427,
+      "inference_seconds": 0.8293514999677427,
+      "low_support": true
+    }
+  },
+  "template_id": {
+    "greater_v1": {
+      "count": 3,
+      "correct": 1,
+      "incorrect": 2,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1,
+        "incorrect": 2
+      },
+      "overall_accuracy": 0.3333333333333333,
+      "parsed_accuracy": 0.3333333333333333,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 3,
+      "latency_mean": 0.7857302000047639,
+      "latency_median": 0.7420894000097178,
+      "latency_p95": 0.8907081999932416,
+      "inference_seconds": 2.3571906000142917,
+      "low_support": true
+    },
+    "higher_v1": {
+      "count": 3,
+      "correct": 3,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 3
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 3,
+      "latency_mean": 0.76594319997821,
+      "latency_median": 0.77732819999801,
+      "latency_p95": 0.7837624999810942,
+      "inference_seconds": 2.29782959993463,
+      "low_support": true
+    },
+    "lookup_v1": {
+      "count": 5,
+      "correct": 5,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 5
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 5,
+      "latency_mean": 0.7735630200011656,
+      "latency_median": 0.7643160000443459,
+      "latency_p95": 0.8293514999677427,
+      "inference_seconds": 3.867815100005828,
+      "low_support": true
+    },
+    "percent_v1": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.7083749999874271,
+      "latency_median": 0.7083749999874271,
+      "latency_p95": 0.7083749999874271,
+      "inference_seconds": 0.7083749999874271,
+      "low_support": true
+    }
+  },
+  "visual_type+question_category": {
+    "bar / comparison": {
+      "count": 3,
+      "correct": 1,
+      "incorrect": 2,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1,
+        "incorrect": 2
+      },
+      "overall_accuracy": 0.3333333333333333,
+      "parsed_accuracy": 0.3333333333333333,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 3,
+      "latency_mean": 0.7857302000047639,
+      "latency_median": 0.7420894000097178,
+      "latency_p95": 0.8907081999932416,
+      "inference_seconds": 2.3571906000142917,
+      "low_support": true
+    },
+    "bar / extraction": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.8293514999677427,
+      "latency_median": 0.8293514999677427,
+      "latency_p95": 0.8293514999677427,
+      "inference_seconds": 0.8293514999677427,
+      "low_support": true
+    },
+    "line / extraction": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.7643160000443459,
+      "latency_median": 0.7643160000443459,
+      "latency_p95": 0.7643160000443459,
+      "inference_seconds": 0.7643160000443459,
+      "low_support": true
+    },
+    "pie / comparison": {
+      "count": 3,
+      "correct": 3,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 3
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 3,
+      "latency_mean": 0.76594319997821,
+      "latency_median": 0.77732819999801,
+      "latency_p95": 0.7837624999810942,
+      "inference_seconds": 2.29782959993463,
+      "low_support": true
+    },
+    "pie / extraction": {
+      "count": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 1
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 1,
+      "latency_mean": 0.7083749999874271,
+      "latency_median": 0.7083749999874271,
+      "latency_p95": 0.7083749999874271,
+      "inference_seconds": 0.7083749999874271,
+      "low_support": true
+    },
+    "table / extraction": {
+      "count": 3,
+      "correct": 3,
+      "incorrect": 0,
+      "invalid": 0,
+      "failed_inference": 0,
+      "statuses": {
+        "correct": 3
+      },
+      "overall_accuracy": 1.0,
+      "parsed_accuracy": 1.0,
+      "validity_rate": 1.0,
+      "failure_rate": 0.0,
+      "invalid_response_rate": 0.0,
+      "latency_count": 3,
+      "latency_mean": 0.7580491999979131,
+      "latency_median": 0.7503437999985181,
+      "latency_p95": 0.777483299956657,
+      "inference_seconds": 2.2741475999937393,
+      "low_support": true
+    }
+  }
+}

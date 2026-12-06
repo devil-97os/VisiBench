@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_612831_table_000065",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      90,
+      25,
+      21,
+      7,
+      21,
+      55,
+      7
+    ],
+    "Inland": [
+      17,
+      80,
+      26,
+      18,
+      40,
+      65,
+      11
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      90,
+      25,
+      21,
+      7,
+      21,
+      55,
+      7
+    ],
+    "Inland": [
+      17,
+      80,
+      26,
+      18,
+      40,
+      65,
+      11
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      90,
+      25,
+      21,
+      7,
+      21,
+      55,
+      7
+    ],
+    "Inland": [
+      17,
+      80,
+      26,
+      18,
+      40,
+      65,
+      11
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3444427060283422873,
+    "data": 8085817672192149309,
+    "style": 8988382797895260204,
+    "layout": 11354222717666499955,
+    "transform": 9072250073585510123,
+    "difficulty": 10839611846368282741
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_table_000065.png",
+  "metadata_path": "metadata\\v2_612831_table_000065.json",
+  "content_fingerprint": "4c47ca87c02a1b4cd3362b288b12c263eb05224f508e658ab6f68897ac126503",
+  "image_sha256": "481f2e706f6f438112cbdf4050ae62b342e4673a5c2f53a7ce978340e82e0639"
+}

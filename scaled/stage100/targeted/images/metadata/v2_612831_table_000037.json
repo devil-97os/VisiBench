@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612831_table_000037",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Mar",
+    "May",
+    "Aug",
+    "Oct",
+    "Dec"
+  ],
+  "series": {
+    "Payroll": [
+      34,
+      370,
+      155,
+      185,
+      160,
+      285
+    ],
+    "Operations": [
+      85,
+      65,
+      30,
+      270,
+      160,
+      345
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      34,
+      370,
+      155,
+      185,
+      160,
+      285
+    ],
+    "Operations": [
+      85,
+      65,
+      30,
+      270,
+      160,
+      345
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      34,
+      370,
+      155,
+      185,
+      160,
+      285
+    ],
+    "Operations": [
+      85,
+      65,
+      30,
+      270,
+      160,
+      345
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4015886000762863297,
+    "data": 10202399864457654563,
+    "style": 14754562887035812356,
+    "layout": 18133271806671431617,
+    "transform": 1090837796101082711,
+    "difficulty": 15751168327380385401
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_table_000037.png",
+  "metadata_path": "metadata\\v2_612831_table_000037.json",
+  "content_fingerprint": "38e40a2f63c70cbef901205544686401a0959a2220241a6068c3979050c2afc2",
+  "image_sha256": "77d8cc8654485f632f8dd2c4285c4c315b4683e87357dc1e46d77ca81344162b"
+}

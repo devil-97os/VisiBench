@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_612931_bar_000003",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Art",
+    "Geography"
+  ],
+  "series": {
+    "Class A": [
+      85,
+      75,
+      70
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      85,
+      75,
+      70
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      85,
+      75,
+      70
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7312040961043741822,
+    "data": 14204412502727902901,
+    "style": 9278907850069681677,
+    "layout": 8059839745967069845,
+    "transform": 6008435995112193607,
+    "difficulty": 4055050221196239371
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_bar_000003.png",
+  "metadata_path": "metadata\\v2_612931_bar_000003.json",
+  "content_fingerprint": "b32f66fe2dd93e0aea36bf5d8f4fa8006bedc4e67ac8baa25c94662ae92d511f",
+  "image_sha256": "634fe03c10d751d5214c6d8f11606fb1cd5737ab6db03917a887e1c7033d8a89"
+}

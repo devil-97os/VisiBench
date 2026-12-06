@@ -1,0 +1,145 @@
+{
+  "sample_id": "v2_620061_bar_000026",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Monitors",
+    "Mice",
+    "Headsets",
+    "Webcams",
+    "Docks",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      410,
+      725,
+      430,
+      600,
+      230,
+      625,
+      740,
+      530,
+      370
+    ],
+    "Warehouse West": [
+      730,
+      840,
+      740,
+      780,
+      700,
+      60,
+      215,
+      115,
+      660
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      410,
+      725,
+      430,
+      600,
+      230,
+      625,
+      740,
+      530,
+      370
+    ],
+    "Warehouse West": [
+      730,
+      840,
+      740,
+      780,
+      700,
+      60,
+      215,
+      115,
+      660
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      410,
+      725,
+      430,
+      600,
+      230,
+      625,
+      740,
+      530,
+      370
+    ],
+    "Warehouse West": [
+      730,
+      840,
+      740,
+      780,
+      700,
+      60,
+      215,
+      115,
+      660
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 13,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif",
+    "presentation_revision": "submission-1"
+  },
+  "seeds": {
+    "domain": 9407465148100652974,
+    "data": 11078169980768747337,
+    "style": 17934053344788894117,
+    "layout": 8102639244206709122,
+    "transform": 10537949516639987507,
+    "difficulty": 15236893206659039401
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "units",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_620061_bar_000026.png",
+  "metadata_path": "metadata/v2_620061_bar_000026.json",
+  "content_fingerprint": "0256d2c5d81dbedbc8b7f131721ee1723ab3fa2ff6c55db244fc598c4e78a630",
+  "image_sha256": "fe13b93fc5faada38db2a547fcd30f194395548ed0a91a32709185a08abcbc47"
+}

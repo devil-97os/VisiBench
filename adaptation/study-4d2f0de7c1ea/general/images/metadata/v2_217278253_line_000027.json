@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_217278253_line_000027",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Science",
+    "Art",
+    "Chemistry"
+  ],
+  "series": {
+    "Class A": [
+      70,
+      80,
+      50
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      70,
+      80,
+      50
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      70,
+      80,
+      50
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 13913105138721149692,
+    "data": 7963595497244574614,
+    "style": 15956925574448833288,
+    "layout": 17718144003824535729,
+    "transform": 14399353979195762664,
+    "difficulty": 8313182559715524269
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_line_000027.png",
+  "metadata_path": "metadata\\v2_217278253_line_000027.json",
+  "content_fingerprint": "173c729dd4b4a284fb247e2ef0a2032efd6a8726a0306afa4915b7dfbfb8d4dd",
+  "image_sha256": "8b4f8f14c3e5b52ee93513e1907d8092e86b42cecdc7930900e5af90571c0c91"
+}

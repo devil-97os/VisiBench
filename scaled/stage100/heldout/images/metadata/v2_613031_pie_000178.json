@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_613031_pie_000178",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Mar",
+    "May",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Platform": [
+      26,
+      280,
+      400,
+      280,
+      255
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      26,
+      280,
+      400,
+      280,
+      255
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      26,
+      280,
+      400,
+      280,
+      255
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 305,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4319053387643011392,
+    "data": 5957715737835602649,
+    "style": 8331303543754144541,
+    "layout": 7254593228890277359,
+    "transform": 292385352327397933,
+    "difficulty": 7253641469148946866
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    2.0,
+    23.0,
+    32.0,
+    23.0,
+    21.0
+  ],
+  "image_path": "images\\v2_613031_pie_000178.png",
+  "metadata_path": "metadata\\v2_613031_pie_000178.json",
+  "content_fingerprint": "7b82e8e66871565e8e41ed25af0a449ffb1928c29f7292a0eb6837107e83a1a1",
+  "image_sha256": "bdfe835ac334ac32dcde6fa3a78f2cd3ed462f651038739436c56b4ec34d9a93"
+}

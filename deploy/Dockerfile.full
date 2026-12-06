@@ -1,0 +1,13 @@
+ARG RUNTIME=visibench:gpu-runtime
+FROM ai-api:latest AS app
+FROM ${RUNTIME}
+USER root
+WORKDIR /app
+COPY --from=app /app/ /app/
+COPY --from=app /tmp/app.lock /tmp/app.lock
+RUN pip install --no-cache-dir -r /tmp/app.lock peft==0.18.0 accelerate==1.12.0 psutil num2words==0.5.14 && mkdir -p /run/visibench && chown judge:judge /run/visibench
+USER judge
+ENV HF_HUB_OFFLINE=1 VISIBENCH_ML_PYTHON=/usr/local/bin/python VISIBENCH_RECORDED_PANEL=1 VISIBENCH_QA_REGISTRY=/app/interactive/.qa_registry.json OMP_NUM_THREADS=4
+ENTRYPOINT ["python","-m","uvicorn","api.main:app","--uds","/run/visibench/api.sock","--no-proxy-headers"]
+CMD []
+HEALTHCHECK --interval=5s CMD python -c "import socket; s=socket.socket(socket.AF_UNIX); s.settimeout(3); s.connect('/run/visibench/api.sock'); s.sendall(b'GET /api/health HTTP/1.0\r\nHost: localhost\r\n\r\n'); assert b'200 OK' in s.recv(128)"

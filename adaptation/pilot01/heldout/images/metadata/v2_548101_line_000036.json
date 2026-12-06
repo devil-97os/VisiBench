@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_548101_line_000036",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      1715,
+      2020,
+      1905,
+      1835,
+      2080,
+      1440,
+      2250
+    ],
+    "Rail": [
+      1900,
+      2145,
+      1785,
+      1190,
+      1205,
+      1400,
+      990
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1715,
+      2020,
+      1905,
+      1835,
+      2080,
+      1440,
+      2250
+    ],
+    "Rail": [
+      1900,
+      2145,
+      1785,
+      1190,
+      1205,
+      1400,
+      990
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1715,
+      2020,
+      1905,
+      1835,
+      2080,
+      1440,
+      2250
+    ],
+    "Rail": [
+      1900,
+      2145,
+      1785,
+      1190,
+      1205,
+      1400,
+      990
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 9555571326250200990,
+    "data": 15936623769598301939,
+    "style": 14333064678691872690,
+    "layout": 1014230163068117276,
+    "transform": 272262695863075150,
+    "difficulty": 6228224267668494687
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "passengers"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_548101_line_000036.png",
+  "metadata_path": "metadata\\v2_548101_line_000036.json",
+  "content_fingerprint": "62f32fc05b112346f58e29c02b4717446e83f0b39206948878166b236fbb11e2",
+  "image_sha256": "b3b13727aba6f8d54747ff59f34954aacd576296ca38ef498f47dd83085523bd"
+}

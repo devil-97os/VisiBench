@@ -1,0 +1,22 @@
+{
+  "count": 8,
+  "visual_type": "mixed",
+  "difficulty": "mixed",
+  "seed": 620061,
+  "split": "diagnostic",
+  "output": "visuals",
+  "domain": "mixed",
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "workers": 1,
+  "overwrite": false,
+  "type_weights": {},
+  "styles": "random",
+  "annotations": true,
+  "max_attempts": 10,
+  "generator_version": "2.0",
+  "submission_layout": true
+}

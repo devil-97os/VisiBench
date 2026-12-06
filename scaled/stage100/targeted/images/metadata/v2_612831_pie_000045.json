@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_612831_pie_000045",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Rice",
+    "Soy",
+    "Barley",
+    "Oats"
+  ],
+  "series": {
+    "Farm A": [
+      75,
+      65,
+      60,
+      10
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      75,
+      65,
+      60,
+      10
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      75,
+      65,
+      60,
+      10
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 6,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15828950301699849377,
+    "data": 15677404106407200489,
+    "style": 9621291799576920541,
+    "layout": 5104594452985498524,
+    "transform": 14047475562528114138,
+    "difficulty": 2440286121169600156
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    36.0,
+    31.0,
+    29.0,
+    5.0
+  ],
+  "image_path": "images\\v2_612831_pie_000045.png",
+  "metadata_path": "metadata\\v2_612831_pie_000045.json",
+  "content_fingerprint": "0fac8544baf26d32625ffdedca6db65981de73fb46d4f91912195f440cd0a7f5",
+  "image_sha256": "42868e7721ff23c9b1a42915adc9f39c6c39d95c983a387941aeac8ffb7f785c"
+}

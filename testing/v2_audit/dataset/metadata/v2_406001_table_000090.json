@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_406001_table_000090",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "History",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      75,
+      95,
+      95
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      75,
+      95,
+      95
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      75,
+      95,
+      95
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 2016304876478529330,
+    "data": 16387497707598323991,
+    "style": 11077355153532516260,
+    "layout": 6121069401107479706,
+    "transform": 6730181954681489652,
+    "difficulty": 9797339070200162778
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_table_000090.png",
+  "metadata_path": "metadata\\v2_406001_table_000090.json",
+  "content_fingerprint": "8c29acd4bdc8dae22d2cc4b75dedc8647679f4e3f9a4b566ee56ecc1947cc031",
+  "image_sha256": "6d829463068feb2e1e4edbdf35c4426ef40db3a3c76a84aac389d9726a01719c"
+}

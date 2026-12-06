@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_612831_bar_000122",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "East",
+    "Harbor",
+    "Uptown",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      235,
+      240,
+      100,
+      90
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      235,
+      240,
+      100,
+      90
+    ]
+  },
+  "display_values": {
+    "Online": [
+      235,
+      240,
+      100,
+      90
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14270122473304829089,
+    "data": 4004079800110932058,
+    "style": 2407847942928375557,
+    "layout": 8347071985717301087,
+    "transform": 3735513778833747828,
+    "difficulty": 9275748429381969595
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "USD thousands",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_bar_000122.png",
+  "metadata_path": "metadata\\v2_612831_bar_000122.json",
+  "content_fingerprint": "d0e7311a981206591e8e9f80e14cccfc301c4d77117d53a72cc6003ed74c22e5",
+  "image_sha256": "cfff506d4e295ad5614d0355dfc76c1191877cfdf5b39143fa55246f12eaafbb"
+}

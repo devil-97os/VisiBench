@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_613031_table_000139",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Sat"
+  ],
+  "series": {
+    "Home": [
+      1810,
+      2385,
+      7025,
+      2105
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      1810,
+      2385,
+      7025,
+      2105
+    ]
+  },
+  "display_values": {
+    "Home": [
+      1810,
+      2385,
+      7025,
+      2105
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8825191822338432637,
+    "data": 8340220808594247318,
+    "style": 6911917876724024743,
+    "layout": 955064780863872692,
+    "transform": 12023534771147913627,
+    "difficulty": 15023896749335494033
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000139.png",
+  "metadata_path": "metadata\\v2_613031_table_000139.json",
+  "content_fingerprint": "a9d16821962a246a4da8cfb608d626cf6b20855cbcf9090e9a138d30c7eb8416",
+  "image_sha256": "b5f2e8d1c902374c2c848b317bab64fafd001869f5e3d3a632b5f76b098c1cd5"
+}

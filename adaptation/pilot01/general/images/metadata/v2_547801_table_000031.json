@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_547801_table_000031",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Fri",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      75,
+      50,
+      11,
+      70,
+      55
+    ],
+    "Inland": [
+      24,
+      27,
+      10,
+      4,
+      13
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      75,
+      50,
+      11,
+      70,
+      55
+    ],
+    "Inland": [
+      24,
+      27,
+      10,
+      4,
+      13
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      75,
+      50,
+      11,
+      70,
+      55
+    ],
+    "Inland": [
+      24,
+      27,
+      10,
+      4,
+      13
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15920155044239006060,
+    "data": 11772972044952163806,
+    "style": 13851850713222786917,
+    "layout": 11537176380764957135,
+    "transform": 2989277565083771359,
+    "difficulty": 9292646239793690806
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_table_000031.png",
+  "metadata_path": "metadata\\v2_547801_table_000031.json",
+  "content_fingerprint": "58ce4aea05ca76c0a72455d73d96a63a34e45a2e9bc9f6ea68e66ba3056291db",
+  "image_sha256": "1628233040b1c656da36bc8299468f24dd9f5ac7db14eb91b2c0d00c42df4a35"
+}

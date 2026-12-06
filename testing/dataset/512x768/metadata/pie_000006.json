@@ -1,0 +1,91 @@
+{
+  "sample_id": "pie_000006",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "Airport",
+    "Harbor",
+    "Market"
+  ],
+  "series": {
+    "Online": [
+      41,
+      197,
+      169
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      41,
+      197,
+      169
+    ]
+  },
+  "display_values": {
+    "Online": [
+      41,
+      197,
+      169
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#4285f4",
+      "#34a853",
+      "#fbbc04",
+      "#ea4335"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5256923594684251,
+    "line_width": 2.5684693742852085,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 20,
+    "start_angle": 65,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 12731351746303728435,
+    "data": 6187724623204244032,
+    "style": 14147042457868633421,
+    "layout": 1305955063046236515,
+    "transform": 16144457924374733997,
+    "difficulty": 8821488623339985627
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    10.0,
+    48.0,
+    42.0
+  ],
+  "image_path": "images\\pie_000006.png",
+  "metadata_path": "metadata\\pie_000006.json",
+  "content_fingerprint": "d94b2d6e8e666d7546dd53609e9e02046e858b7148ef150278c0d8f5e6c5b9d1",
+  "image_sha256": "2f836d8fcd193d64efc69dd07b7fb8347c47b1f13f43b1414943c2b05951c37e"
+}

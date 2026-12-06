@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612731_bar_000098",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Pasta",
+    "Soup",
+    "Rice bowl",
+    "Stew",
+    "Omelet",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      175,
+      280,
+      270,
+      140,
+      335,
+      330
+    ],
+    "Dinner": [
+      70,
+      355,
+      205,
+      155,
+      275,
+      170
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      175,
+      280,
+      270,
+      140,
+      335,
+      330
+    ],
+    "Dinner": [
+      70,
+      355,
+      205,
+      155,
+      275,
+      170
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      175,
+      280,
+      270,
+      140,
+      335,
+      330
+    ],
+    "Dinner": [
+      70,
+      355,
+      205,
+      155,
+      275,
+      170
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14876441157396510342,
+    "data": 5372548938691724843,
+    "style": 16354482166090051137,
+    "layout": 10887579458321772130,
+    "transform": 15176815854385591706,
+    "difficulty": 2304404758271799008
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "meals",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000098.png",
+  "metadata_path": "metadata\\v2_612731_bar_000098.json",
+  "content_fingerprint": "d6017098ef6e5648c98e47fd9d353bca9bc8e9a0308bbfbd78870d0e82cd4a60",
+  "image_sha256": "118ec91188b67f4122d7023af098e44485ccdde8fa52f33b254331c31e115706"
+}

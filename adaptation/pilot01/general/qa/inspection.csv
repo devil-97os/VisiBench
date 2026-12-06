@@ -1,0 +1,181 @@
+sample_id,image_path,visual_type,question_category,question_difficulty,question,display_answer,answer_unit
+train_v2_547801_table_000022_q01,../images/images/v2_547801_table_000022.png,table,arithmetic,medium,"How far apart are the Inland values for Wed and Fri, in mm?",32,mm
+train_v2_547801_bar_000023_q01,../images/images/v2_547801_bar_000023.png,bar,comparison,easy,Does Mon have a higher value than Fri in Home?,true,
+train_v2_547801_line_000004_q01,../images/images/v2_547801_line_000004.png,line,ratios_percentages,hard,"Of History and English combined in Class A, what percentage comes from English? Give the nearest whole percent (round halves up).",48,%
+train_v2_547801_pie_000038_q01,../images/images/v2_547801_pie_000038.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Plastic and Batteries?,15,percentage points
+train_v2_547801_table_000044_q01,../images/images/v2_547801_table_000044.png,table,extraction,easy,What value is shown for Mar in Payroll? Give your answer in USD thousands.,160,USD thousands
+train_v2_547801_line_000048_q01,../images/images/v2_547801_line_000048.png,line,trend,medium,"Moving left to right, how many adjacent steps in Building A go down?",1,steps
+train_v2_547801_bar_000011_q01,../images/images/v2_547801_bar_000011.png,bar,multi_step,hard,"For Warehouse West, what is (Headsets + Docks) minus (Routers + Speakers)? Give your answer in units.",5,units
+train_v2_547801_pie_000042_q01,../images/images/v2_547801_pie_000042.png,pie,comparison,easy,Which has the greater value in Bus: Mon or Wed?,Wed,
+train_v2_547801_table_000006_q01,../images/images/v2_547801_table_000006.png,table,arithmetic,medium,"For Shift 1, what is the combined value of Line G and Line J? Give your answer in items.",1720,items
+train_v2_547801_line_000026_q01,../images/images/v2_547801_line_000026.png,line,extraction,easy,What value is shown for Oats in Farm A? Give your answer in tonnes.,41,tonnes
+train_v2_547801_bar_000041_q01,../images/images/v2_547801_bar_000041.png,bar,arithmetic,medium,"For Devices, what is the combined value of Feb and Dec? Give your answer in tickets.",312,tickets
+train_v2_547801_table_000031_q01,../images/images/v2_547801_table_000031.png,table,multi_step,hard,"For Coastal, what is (Mon + Tue) minus (Wed + Fri)? Give your answer in mm.",44,mm
+train_v2_547801_pie_000027_q01,../images/images/v2_547801_pie_000027.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate June and August?",12,percentage points
+train_v2_547801_pie_000009_q01,../images/images/v2_547801_pie_000009.png,pie,comparison,easy,"For Morning, which is larger, Dental or Orthopedics?",Orthopedics,
+train_v2_547801_line_000030_q01,../images/images/v2_547801_line_000030.png,line,arithmetic,medium,"How far apart are the Team Red values for Week 4 and Week 7, in km?",12,km
+train_v2_547801_bar_000034_q01,../images/images/v2_547801_bar_000034.png,bar,extraction,easy,What value is shown for Sandwich in Lunch? Give your answer in meals.,310,meals
+train_v2_547801_table_000029_q01,../images/images/v2_547801_table_000029.png,table,multi_step,hard,"In Shift 2, subtract the combined value of Line E and Line I from the combined value of Line A and Line C. Give your answer in items.",-805,items
+train_v2_547801_pie_000021_q01,../images/images/v2_547801_pie_000021.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Week 1 and Week 6?,2,percentage points
+train_v2_547801_bar_000008_q01,../images/images/v2_547801_bar_000008.png,bar,comparison,easy,Compare the series at Fri. Which one is largest?,Bus,
+train_v2_547801_table_000028_q01,../images/images/v2_547801_table_000028.png,table,ratios_percentages,medium,"For Class A, what is English's value divided by Art's value? Round to two decimal places, with exact halves rounded away from zero.",1.00,ratio
+train_v2_547801_line_000025_q01,../images/images/v2_547801_line_000025.png,line,multi_step,hard,"From the leftmost to the rightmost point, which series has the largest net increase?",Team Red,
+train_v2_547801_pie_000020_q01,../images/images/v2_547801_pie_000020.png,pie,extraction,easy,Read the displayed percentage for West.,38,%
+train_v2_547801_bar_000001_q01,../images/images/v2_547801_bar_000001.png,bar,arithmetic,medium,"For Morning, what is the combined value of Pediatrics and Dermatology? Give your answer in visits.",360,visits
+train_v2_547801_table_000046_q01,../images/images/v2_547801_table_000046.png,table,comparison,medium,How many categories in Morning exceed Imaging's value?,2,categories
+train_v2_547801_line_000005_q01,../images/images/v2_547801_line_000005.png,line,comparison,easy,Compare the series at Soy. Which one is largest?,Farm A,
+train_v2_547801_pie_000024_q01,../images/images/v2_547801_pie_000024.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Mon and Sun?,12,percentage points
+train_v2_547801_bar_000043_q01,../images/images/v2_547801_bar_000043.png,bar,multi_step,hard,"In Morning, subtract the combined value of Cardiology and Eye care from the combined value of Dental and Imaging. Give your answer in visits.",103,visits
+train_v2_547801_table_000007_q01,../images/images/v2_547801_table_000007.png,table,extraction,easy,"For Morning, what is the displayed value at Primary care? Give your answer in visits.",49,visits
+train_v2_547801_table_000040_q01,../images/images/v2_547801_table_000040.png,table,arithmetic,medium,"How far apart are the Adults values for Central and Lakeside, in people?",1790,people
+train_v2_547801_line_000019_q01,../images/images/v2_547801_line_000019.png,line,comparison,easy,Does Mar have a higher value than Aug in Operations?,true,
+train_v2_547801_pie_000014_q01,../images/images/v2_547801_pie_000014.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Line A and Line D?,5,percentage points
+train_v2_547801_table_000035_q01,../images/images/v2_547801_table_000035.png,table,multi_step,hard,"For Morning, what is (Primary care + Cardiology) minus (Orthopedics + Rehab)? Give your answer in visits.",-30,visits
+train_v2_547801_pie_000036_q01,../images/images/v2_547801_pie_000036.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Week 6 and Week 10?",4,percentage points
+train_v2_547801_pie_000045_q01,../images/images/v2_547801_pie_000045.png,pie,extraction,easy,What percentage is printed for Week 3?,33,%
+train_v2_547801_table_000015_q01,../images/images/v2_547801_table_000015.png,table,arithmetic,medium,"In Shift 2, what is the absolute difference between Line F and Line H? Give your answer in items.",755,items
+train_v2_547801_line_000033_q01,../images/images/v2_547801_line_000033.png,line,comparison,easy,"At Uptown, which series has the highest value?",In-store,
+train_v2_547801_pie_000003_q01,../images/images/v2_547801_pie_000003.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Imaging and Nutrition combined in Morning, what percentage comes from Nutrition? Give the nearest whole percent (round halves up).",31,%
+train_v2_547801_table_000016_q01,../images/images/v2_547801_table_000016.png,table,comparison,medium,How many categories in Adults exceed Riverside's value?,2,categories
+train_v2_547801_bar_000013_q01,../images/images/v2_547801_bar_000013.png,bar,comparison,easy,Which category has the highest value in Afternoon?,Imaging,
+train_v2_547801_pie_000017_q01,../images/images/v2_547801_pie_000017.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Line D and Line F?,27,percentage points
+train_v2_547801_line_000018_q01,../images/images/v2_547801_line_000018.png,line,comparison,easy,"For Building B, which is larger, April or June?",April,
+train_v2_547801_line_000004_q02,../images/images/v2_547801_line_000004.png,line,trend,medium,"How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",strictly decreasing,
+train_v2_547801_bar_000008_q02,../images/images/v2_547801_bar_000008.png,bar,multi_step,hard,"For Rail, what is (Mon + Thu) minus (Sat + Sun)? Give your answer in passengers.",-1440,passengers
+train_v2_547801_line_000048_q02,../images/images/v2_547801_line_000048.png,line,trend,medium,"How does Building A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+train_v2_547801_bar_000012_q01,../images/images/v2_547801_bar_000012.png,bar,comparison,easy,Which stacked bar reaches the highest total?,East,
+train_v2_547801_bar_000011_q02,../images/images/v2_547801_bar_000011.png,bar,arithmetic,medium,"In Warehouse East, what is the absolute difference between Headsets and Docks? Give your answer in units.",245,units
+train_v2_547801_line_000030_q02,../images/images/v2_547801_line_000030.png,line,multi_step,hard,"For Team Red, what is (Week 4 + Week 5) minus (Week 6 + Week 9)? Give your answer in km.",-20,km
+train_v2_547801_bar_000047_q01,../images/images/v2_547801_bar_000047.png,bar,comparison,easy,Which category has the tallest complete stack?,Organics,
+train_v2_547801_table_000031_q02,../images/images/v2_547801_table_000031.png,table,arithmetic,medium,"How far apart are the Coastal values for Tue and Wed, in mm?",39,mm
+train_v2_547801_line_000002_q01,../images/images/v2_547801_line_000002.png,line,comparison,easy,Does Chemistry have a higher value than Physics in Class B?,true,
+train_v2_547801_bar_000034_q02,../images/images/v2_547801_bar_000034.png,bar,arithmetic,medium,What is Sandwich plus Stew in Lunch? Give your answer in meals.,535,meals
+train_v2_547801_table_000022_q02,../images/images/v2_547801_table_000022.png,table,multi_step,hard,"In Inland, subtract the combined value of Fri and Sat from the combined value of Tue and Wed. Give your answer in mm.",-16,mm
+train_v2_547801_pie_000042_q02,../images/images/v2_547801_pie_000042.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Wed and Sat?,2,percentage points
+train_v2_547801_line_000010_q01,../images/images/v2_547801_line_000010.png,line,comparison,easy,"For Afternoon, which category ranks last by value?",Cardiology,
+train_v2_547801_bar_000041_q02,../images/images/v2_547801_bar_000041.png,bar,arithmetic,medium,"In Platform, what is the absolute difference between Jan and Dec? Give your answer in tickets.",250,tickets
+train_v2_547801_line_000037_q01,../images/images/v2_547801_line_000037.png,line,comparison,easy,Which has the greater value in Site B: Paper or Metal?,Metal,
+train_v2_547801_bar_000001_q02,../images/images/v2_547801_bar_000001.png,bar,multi_step,hard,"In Morning, subtract the combined value of Nutrition and Dermatology from the combined value of Primary care and Pediatrics. Give your answer in visits.",135,visits
+train_v2_547801_pie_000009_q02,../images/images/v2_547801_pie_000009.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Pediatrics and Rehab?",5,percentage points
+train_v2_547801_bar_000039_q01,../images/images/v2_547801_bar_000039.png,bar,comparison,easy,Which category has the tallest complete stack?,Northgate,
+train_v2_547801_table_000029_q02,../images/images/v2_547801_table_000029.png,table,arithmetic,medium,"For Shift 2, what is the combined value of Line D and Line H? Give your answer in items.",1445,items
+train_v2_547801_bar_000032_q01,../images/images/v2_547801_bar_000032.png,bar,comparison,easy,Which stacked bar reaches the highest total?,Paper,
+train_v2_547801_line_000026_q02,../images/images/v2_547801_line_000026.png,line,multi_step,hard,"From the leftmost to the rightmost point, which series has the largest net increase?",Farm A,
+train_v2_547801_pie_000045_q02,../images/images/v2_547801_pie_000045.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Week 3 and Week 5?,6,percentage points
+train_v2_547801_table_000046_q02,../images/images/v2_547801_table_000046.png,table,arithmetic,medium,What is Imaging plus Cardiology in Morning? Give your answer in visits.,390,visits
+train_v2_547801_pie_000021_q02,../images/images/v2_547801_pie_000021.png,pie,extraction,easy,Read the displayed percentage for Week 2.,34,%
+train_v2_547801_table_000007_q02,../images/images/v2_547801_table_000007.png,table,arithmetic,medium,"In Morning, what is the absolute difference between Primary care and Eye care? Give your answer in visits.",16,visits
+train_v2_547801_table_000028_q02,../images/images/v2_547801_table_000028.png,table,multi_step,hard,"In Class B, subtract the combined value of Chemistry and Computing from the combined value of Art and Physics. Give your answer in points.",30,points
+train_v2_547801_pie_000038_q02,../images/images/v2_547801_pie_000038.png,pie,extraction,easy,What percentage is printed for Plastic?,31,%
+train_v2_547801_pie_000003_q02,../images/images/v2_547801_pie_000003.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Pediatrics and Imaging?",5,percentage points
+train_v2_547801_bar_000023_q02,../images/images/v2_547801_bar_000023.png,bar,extraction,easy,"For Home, what is the displayed value at Sun? Give your answer in views.",1105,views
+train_v2_547801_table_000035_q02,../images/images/v2_547801_table_000035.png,table,arithmetic,medium,"How far apart are the Morning values for Imaging and Dermatology, in visits?",239,visits
+train_v2_547801_table_000006_q02,../images/images/v2_547801_table_000006.png,table,multi_step,hard,"In Shift 1, subtract the combined value of Line H and Line J from the combined value of Line A and Line G. Give your answer in items.",-155,items
+train_v2_547801_pie_000020_q02,../images/images/v2_547801_pie_000020.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Harbor and Uptown?",9,percentage points
+train_v2_547801_bar_000043_q02,../images/images/v2_547801_bar_000043.png,bar,extraction,easy,"For Morning, what is the displayed value at Eye care? Give your answer in visits.",180,visits
+train_v2_547801_table_000015_q02,../images/images/v2_547801_table_000015.png,table,arithmetic,medium,"For Shift 2, what is the combined value of Line C and Line D? Give your answer in items.",1460,items
+train_v2_547801_pie_000024_q02,../images/images/v2_547801_pie_000024.png,pie,extraction,easy,Read the displayed percentage for Mon.,14,%
+train_v2_547801_pie_000027_q02,../images/images/v2_547801_pie_000027.png,pie,ratios_percentages,hard,"Use the printed percentages. Of April and June combined in Building A, what percentage comes from June? Give the nearest whole percent (round halves up).",52,%
+train_v2_547801_table_000040_q02,../images/images/v2_547801_table_000040.png,table,arithmetic,medium,What is Central plus Hillview in Adults? Give your answer in people.,1545,people
+train_v2_547801_pie_000017_q02,../images/images/v2_547801_pie_000017.png,pie,extraction,easy,What percentage is printed for Line E?,4,%
+train_v2_547801_table_000044_q02,../images/images/v2_547801_table_000044.png,table,arithmetic,medium,"For Payroll, what is the combined value of Mar and Jun? Give your answer in USD thousands.",345,USD thousands
+train_v2_547801_pie_000036_q02,../images/images/v2_547801_pie_000036.png,pie,extraction,easy,Read the displayed percentage for Week 10.,18,%
+train_v2_547801_pie_000014_q02,../images/images/v2_547801_pie_000014.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Line A and Line C combined in Shift 1, what percentage comes from Line C? Give the nearest whole percent (round halves up).",34,%
+train_v2_547801_table_000016_q02,../images/images/v2_547801_table_000016.png,table,comparison,medium,How many categories in Adults exceed Hillview's value?,4,categories
+train_v2_547801_line_000004_q03,../images/images/v2_547801_line_000004.png,line,trend,medium,Count the decreases between neighboring points in Class A.,2,steps
+train_v2_547801_line_000019_q02,../images/images/v2_547801_line_000019.png,line,comparison,easy,"At May, which series has the highest value?",Operations,
+train_v2_547801_line_000030_q03,../images/images/v2_547801_line_000030.png,line,ratios_percentages,medium,"For Team Blue, what is Week 8's value divided by Week 5's value? Round to two decimal places, with exact halves rounded away from zero.",0.80,ratio
+train_v2_547801_bar_000041_q03,../images/images/v2_547801_bar_000041.png,bar,multi_step,hard,"For Devices, what is (Jan + Mar) minus (Sep + Oct)? Give your answer in tickets.",-218,tickets
+train_v2_547801_line_000025_q02,../images/images/v2_547801_line_000025.png,line,comparison,easy,Compare the series at Week 5. Which one is largest?,Team Red,
+train_v2_547801_bar_000008_q03,../images/images/v2_547801_bar_000008.png,bar,arithmetic,medium,"For Rail, what is the combined value of Tue and Sun? Give your answer in passengers.",4505,passengers
+train_v2_547801_line_000018_q02,../images/images/v2_547801_line_000018.png,line,comparison,easy,"At October, which series has the highest value?",Building A,
+train_v2_547801_bar_000011_q03,../images/images/v2_547801_bar_000011.png,bar,ratios_percentages,medium,"In Warehouse West, what is the ratio of Keyboards to Speakers, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",8.90,ratio
+train_v2_547801_line_000026_q03,../images/images/v2_547801_line_000026.png,line,multi_step,hard,"For Farm B, what is (Wheat + Soy) minus (Rye + Peas)? Give your answer in tonnes.",-50,tonnes
+train_v2_547801_line_000048_q03,../images/images/v2_547801_line_000048.png,line,arithmetic,medium,"In Building A, what is the absolute difference between May and June? Give your answer in kWh.",70,kWh
+train_v2_547801_bar_000013_q02,../images/images/v2_547801_bar_000013.png,bar,comparison,easy,Compare the series at Pediatrics. Which one is largest?,Morning,
+train_v2_547801_bar_000043_q03,../images/images/v2_547801_bar_000043.png,bar,ratios_percentages,medium,"In Morning, what is the ratio of Imaging to Dental, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",0.30,ratio
+train_v2_547801_line_000005_q02,../images/images/v2_547801_line_000005.png,line,comparison,easy,"In Farm A, is Canola greater than Soy?",false,
+train_v2_547801_bar_000034_q03,../images/images/v2_547801_bar_000034.png,bar,multi_step,hard,"In Dinner, subtract the combined value of Stew and Flatbread from the combined value of Soup and Sandwich. Give your answer in meals.",190,meals
+train_v2_547801_table_000031_q03,../images/images/v2_547801_table_000031.png,table,ratios_percentages,medium,"For Coastal, what is Sun's value divided by Wed's value? Round to two decimal places, with exact halves rounded away from zero.",5.00,ratio
+train_v2_547801_line_000010_q02,../images/images/v2_547801_line_000010.png,line,comparison,easy,"At Pediatrics, which series has the highest value?",Morning,
+train_v2_547801_table_000028_q03,../images/images/v2_547801_table_000028.png,table,arithmetic,medium,"In Class A, what is the absolute difference between Physics and Chemistry? Give your answer in points.",48,points
+train_v2_547801_line_000002_q02,../images/images/v2_547801_line_000002.png,line,comparison,easy,"For Class B, which is larger, Math or Geography?",Math,
+train_v2_547801_bar_000001_q03,../images/images/v2_547801_bar_000001.png,bar,arithmetic,medium,"In Morning, what is the absolute difference between Primary care and Cardiology? Give your answer in visits.",70,visits
+train_v2_547801_table_000015_q03,../images/images/v2_547801_table_000015.png,table,multi_step,hard,"In Shift 2, subtract the combined value of Line F and Line I from the combined value of Line A and Line D. Give your answer in items.",155,items
+train_v2_547801_table_000022_q03,../images/images/v2_547801_table_000022.png,table,ratios_percentages,medium,"In Inland, what is the ratio of Sun to Tue, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.40,ratio
+train_v2_547801_line_000033_q02,../images/images/v2_547801_line_000033.png,line,comparison,easy,"For Online, which is larger, Harbor or Uptown?",Harbor,
+train_v2_547801_table_000046_q03,../images/images/v2_547801_table_000046.png,table,ratios_percentages,medium,"In Morning, what is the ratio of Imaging to Rehab, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.00,ratio
+train_v2_547801_pie_000009_q03,../images/images/v2_547801_pie_000009.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Imaging and Orthopedics combined in Morning, what percentage comes from Orthopedics? Give the nearest whole percent (round halves up).",49,%
+train_v2_547801_line_000037_q02,../images/images/v2_547801_line_000037.png,line,comparison,easy,"In Site B, is Electronics greater than Glass?",true,
+train_v2_547801_table_000029_q03,../images/images/v2_547801_table_000029.png,table,arithmetic,medium,"How far apart are the Shift 1 values for Line E and Line H, in items?",205,items
+train_v2_547801_pie_000042_q03,../images/images/v2_547801_pie_000042.png,pie,extraction,easy,What percentage is printed for Mon?,8,%
+train_v2_547801_table_000007_q03,../images/images/v2_547801_table_000007.png,table,arithmetic,medium,What is Primary care plus Eye care in Morning? Give your answer in visits.,114,visits
+train_v2_547801_pie_000038_q03,../images/images/v2_547801_pie_000038.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Batteries and Organics combined in Site A, what percentage comes from Organics? Give the nearest whole percent (round halves up).",58,%
+train_v2_547801_bar_000023_q03,../images/images/v2_547801_bar_000023.png,bar,comparison,medium,How many categories in Home exceed Mon's value?,0,categories
+train_v2_547801_pie_000014_q03,../images/images/v2_547801_pie_000014.png,pie,extraction,easy,Read the displayed percentage for Line I.,5,%
+train_v2_547801_table_000006_q03,../images/images/v2_547801_table_000006.png,table,arithmetic,medium,"In Shift 1, what is the absolute difference between Line A and Line G? Give your answer in items.",395,items
+train_v2_547801_pie_000003_q03,../images/images/v2_547801_pie_000003.png,pie,extraction,easy,What percentage is printed for Cardiology?,28,%
+train_v2_547801_pie_000021_q03,../images/images/v2_547801_pie_000021.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Week 1 and Week 3 combined in Web, what percentage comes from Week 3? Give the nearest whole percent (round halves up).",64,%
+train_v2_547801_table_000035_q03,../images/images/v2_547801_table_000035.png,table,arithmetic,medium,"For Afternoon, what is the combined value of Imaging and Orthopedics? Give your answer in visits.",385,visits
+train_v2_547801_pie_000027_q03,../images/images/v2_547801_pie_000027.png,pie,extraction,easy,What percentage is printed for August?,13,%
+train_v2_547801_table_000044_q03,../images/images/v2_547801_table_000044.png,table,arithmetic,medium,"In Payroll, what is the absolute difference between Mar and Jul? Give your answer in USD thousands.",125,USD thousands
+train_v2_547801_pie_000036_q03,../images/images/v2_547801_pie_000036.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Week 3 and Week 7?,15,percentage points
+train_v2_547801_table_000016_q03,../images/images/v2_547801_table_000016.png,table,extraction,easy,"For Adults, what is the displayed value at Oakridge? Give your answer in people.",3760,people
+train_v2_547801_pie_000017_q03,../images/images/v2_547801_pie_000017.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Line F and Line J combined in Shift 1, what percentage comes from Line J? Give the nearest whole percent (round halves up).",51,%
+train_v2_547801_pie_000020_q03,../images/images/v2_547801_pie_000020.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for East and Uptown?,23,percentage points
+train_v2_547801_table_000040_q03,../images/images/v2_547801_table_000040.png,table,extraction,easy,"For Adults, what is the displayed value at Hillview? Give your answer in people.",975,people
+train_v2_547801_pie_000045_q03,../images/images/v2_547801_pie_000045.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Week 2 and Week 5?,11,percentage points
+train_v2_547801_pie_000024_q03,../images/images/v2_547801_pie_000024.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Sat and Sun combined in Coastal, what percentage comes from Sun? Give the nearest whole percent (round halves up).",53,%
+train_v2_547801_bar_000013_q03,../images/images/v2_547801_bar_000013.png,bar,comparison,easy,Which category has the lowest value in Afternoon?,Eye care,
+train_v2_547801_line_000030_q04,../images/images/v2_547801_line_000030.png,line,arithmetic,medium,What is Week 5 plus Week 7 in Team Red? Give your answer in km.,107,km
+train_v2_547801_line_000025_q03,../images/images/v2_547801_line_000025.png,line,comparison,easy,Which category has the lowest value in Team Red?,Week 2,
+train_v2_547801_bar_000011_q04,../images/images/v2_547801_bar_000011.png,bar,arithmetic,medium,What is Docks plus Printers in Warehouse East? Give your answer in units.,580,units
+train_v2_547801_line_000048_q04,../images/images/v2_547801_line_000048.png,line,multi_step,hard,"In Building A, subtract the combined value of July and August from the combined value of May and June. Give your answer in kWh.",160,kWh
+train_v2_547801_bar_000034_q04,../images/images/v2_547801_bar_000034.png,bar,arithmetic,medium,"In Lunch, what is the absolute difference between Rice bowl and Sandwich? Give your answer in meals.",150,meals
+train_v2_547801_line_000018_q03,../images/images/v2_547801_line_000018.png,line,comparison,easy,Does October have a higher value than September in Building A?,false,
+train_v2_547801_bar_000008_q04,../images/images/v2_547801_bar_000008.png,bar,arithmetic,medium,"In Rail, what is the absolute difference between Tue and Sun? Give your answer in passengers.",385,passengers
+train_v2_547801_line_000019_q03,../images/images/v2_547801_line_000019.png,line,comparison,easy,Which category has the highest value in Operations?,May,
+train_v2_547801_table_000046_q04,../images/images/v2_547801_table_000046.png,table,multi_step,hard,"For Morning, what is (Pediatrics + Imaging) minus (Cardiology + Rehab)? Give your answer in visits.",-130,visits
+train_v2_547801_bar_000041_q04,../images/images/v2_547801_bar_000041.png,bar,ratios_percentages,medium,"For Platform, what is Jan's value divided by Sep's value? Round to two decimal places, with exact halves rounded away from zero.",1.00,ratio
+train_v2_547801_line_000005_q03,../images/images/v2_547801_line_000005.png,line,comparison,easy,Which has the greater value in Farm A: Soy or Barley?,Soy,
+train_v2_547801_bar_000043_q04,../images/images/v2_547801_bar_000043.png,bar,arithmetic,medium,What is Imaging plus Eye care in Morning? Give your answer in visits.,250,visits
+train_v2_547801_line_000033_q03,../images/images/v2_547801_line_000033.png,line,comparison,easy,Which category has the lowest value in Online?,Uptown,
+train_v2_547801_bar_000001_q04,../images/images/v2_547801_bar_000001.png,bar,ratios_percentages,medium,"For Afternoon, what is Dermatology's value divided by Cardiology's value? Round to two decimal places, with exact halves rounded away from zero.",1.00,ratio
+train_v2_547801_line_000026_q04,../images/images/v2_547801_line_000026.png,line,ratios_percentages,hard,"Of Wheat and Rye combined in Farm A, what percentage comes from Rye? Give the nearest whole percent (round halves up).",71,%
+train_v2_547801_line_000004_q04,../images/images/v2_547801_line_000004.png,line,arithmetic,medium,"How far apart are the Class A values for History and English, in points?",5,points
+train_v2_547801_line_000010_q03,../images/images/v2_547801_line_000010.png,line,comparison,easy,Which has the greater value in Afternoon: Eye care or Rehab?,Eye care,
+train_v2_547801_table_000031_q04,../images/images/v2_547801_table_000031.png,table,arithmetic,medium,What is Mon plus Fri in Coastal? Give your answer in mm.,145,mm
+train_v2_547801_pie_000020_q04,../images/images/v2_547801_pie_000020.png,pie,ratios_percentages,hard,"Use the printed percentages. Of East and West combined in Online, what percentage comes from West? Give the nearest whole percent (round halves up).",55,%
+train_v2_547801_line_000002_q03,../images/images/v2_547801_line_000002.png,line,comparison,easy,Compare the series at Geography. Which one is largest?,Class B,
+train_v2_547801_table_000028_q04,../images/images/v2_547801_table_000028.png,table,arithmetic,medium,What is Math plus Physics in Class B? Give your answer in points.,103,points
+train_v2_547801_line_000037_q03,../images/images/v2_547801_line_000037.png,line,comparison,easy,"For Site B, which category ranks last by value?",Glass,
+train_v2_547801_table_000007_q04,../images/images/v2_547801_table_000007.png,table,ratios_percentages,medium,"For Morning, what is Eye care's value divided by Dermatology's value? Round to two decimal places, with exact halves rounded away from zero.",0.30,ratio
+train_v2_547801_pie_000045_q04,../images/images/v2_547801_pie_000045.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Week 3 and Week 5 combined in Team Red, what percentage comes from Week 5? Give the nearest whole percent (round halves up).",54,%
+train_v2_547801_table_000022_q04,../images/images/v2_547801_table_000022.png,table,arithmetic,medium,"For Coastal, what is the combined value of Wed and Sat? Give your answer in mm.",102,mm
+train_v2_547801_pie_000009_q04,../images/images/v2_547801_pie_000009.png,pie,extraction,easy,What percentage is printed for Dental?,13,%
+train_v2_547801_table_000035_q04,../images/images/v2_547801_table_000035.png,table,ratios_percentages,medium,"For Morning, what is Rehab's value divided by Dermatology's value? Round to two decimal places, with exact halves rounded away from zero.",7.10,ratio
+train_v2_547801_table_000006_q04,../images/images/v2_547801_table_000006.png,table,extraction,easy,"For Shift 1, what is the displayed value at Line G? Give your answer in items.",1015,items
+train_v2_547801_pie_000036_q04,../images/images/v2_547801_pie_000036.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Week 3 and Week 10 combined in Team Red, what percentage comes from Week 10? Give the nearest whole percent (round halves up).",45,%
+train_v2_547801_table_000044_q04,../images/images/v2_547801_table_000044.png,table,comparison,medium,How many categories in Payroll exceed Mar's value?,2,categories
+train_v2_547801_table_000029_q04,../images/images/v2_547801_table_000029.png,table,extraction,easy,"For Shift 1, what is the displayed value at Line G? Give your answer in items.",145,items
+train_v2_547801_table_000015_q04,../images/images/v2_547801_table_000015.png,table,ratios_percentages,medium,"For Shift 2, what is Line D's value divided by Line H's value? Round to two decimal places, with exact halves rounded away from zero.",3.40,ratio
+train_v2_547801_bar_000023_q04,../images/images/v2_547801_bar_000023.png,bar,comparison,easy,"For Home, which category ranks first by value?",Mon,
+train_v2_547801_pie_000021_q04,../images/images/v2_547801_pie_000021.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Week 2 and Week 5?",4,percentage points
+train_v2_547801_pie_000042_q04,../images/images/v2_547801_pie_000042.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Tue and Sat combined in Bus, what percentage comes from Sat? Give the nearest whole percent (round halves up).",36,%
+train_v2_547801_table_000040_q04,../images/images/v2_547801_table_000040.png,table,arithmetic,medium,"In Children, what is the absolute difference between Oakridge and West End? Give your answer in people.",1425,people
+train_v2_547801_bar_000013_q04,../images/images/v2_547801_bar_000013.png,bar,comparison,easy,Does Dental have a higher value than Dermatology in Morning?,false,
+train_v2_547801_pie_000003_q04,../images/images/v2_547801_pie_000003.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Pediatrics and Rehab?",9,percentage points
+train_v2_547801_pie_000027_q04,../images/images/v2_547801_pie_000027.png,pie,ratios_percentages,hard,"Use the printed percentages. Of May and June combined in Building A, what percentage comes from June? Give the nearest whole percent (round halves up).",66,%
+train_v2_547801_line_000025_q04,../images/images/v2_547801_line_000025.png,line,comparison,easy,Does Week 9 have a higher value than Week 2 in Team Red?,true,
+train_v2_547801_pie_000038_q04,../images/images/v2_547801_pie_000038.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Wood and Batteries?",10,percentage points
+train_v2_547801_line_000019_q04,../images/images/v2_547801_line_000019.png,line,comparison,easy,"For Operations, which is larger, Apr or Jul?",Apr,
+train_v2_547801_pie_000017_q04,../images/images/v2_547801_pie_000017.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Line D and Line J?",29,percentage points
+train_v2_547801_pie_000024_q04,../images/images/v2_547801_pie_000024.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Fri and Sun combined in Coastal, what percentage comes from Sun? Give the nearest whole percent (round halves up).",70,%
+train_v2_547801_table_000016_q04,../images/images/v2_547801_table_000016.png,table,comparison,medium,"In Adults, count the categories with values greater than the one for Oakridge.",1,categories
+train_v2_547801_line_000033_q04,../images/images/v2_547801_line_000033.png,line,comparison,easy,"For In-store, which category ranks first by value?",South,
+train_v2_547801_pie_000014_q04,../images/images/v2_547801_pie_000014.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Line C and Line F?,17,percentage points
+train_v2_547801_line_000010_q04,../images/images/v2_547801_line_000010.png,line,comparison,easy,"In Morning, is Pediatrics greater than Orthopedics?",true,
+train_v2_547801_line_000018_q04,../images/images/v2_547801_line_000018.png,line,comparison,easy,Which category has the lowest value in Building A?,November,
+train_v2_547801_line_000002_q04,../images/images/v2_547801_line_000002.png,line,comparison,easy,"For Class A, which category ranks first by value?",Science,
+train_v2_547801_line_000037_q04,../images/images/v2_547801_line_000037.png,line,comparison,easy,Compare the series at Glass. Which one is largest?,Site A,
+train_v2_547801_line_000005_q04,../images/images/v2_547801_line_000005.png,line,comparison,easy,Does Soy have a higher value than Barley in Farm A?,true,

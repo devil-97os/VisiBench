@@ -1,0 +1,93 @@
+{
+  "sample_id": "bar_000019",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "February",
+    "May",
+    "July",
+    "December"
+  ],
+  "series": {
+    "Building A": [
+      372.5,
+      268.0,
+      421.3,
+      365.6,
+      273.3
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      372.5,
+      268.0,
+      421.3,
+      365.6,
+      273.3
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      372.5,
+      268.0,
+      421.3,
+      365.6,
+      273.3
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5039200555874527,
+    "line_width": 2.7973526079873725,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 2249572684189418298,
+    "data": 6841163460634432808,
+    "style": 3288226587550203891,
+    "layout": 1017162307575135664,
+    "transform": 2207677332459333889,
+    "difficulty": 3052290478930557017
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kWh"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000019.png",
+  "metadata_path": "metadata\\bar_000019.json",
+  "content_fingerprint": "60d3d636c180ac58d4afb8f853834186fbbb2a7f518d2830f029c1905cac06d2",
+  "image_sha256": "18bd2e71ee5f26da07ab23efbce9311f49ff8d14c63203ffad3ef3815c9b1387"
+}

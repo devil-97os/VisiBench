@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_548101_line_000014",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Keyboards",
+    "Mice",
+    "Docks"
+  ],
+  "series": {
+    "Warehouse East": [
+      195,
+      385,
+      345,
+      540
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      195,
+      385,
+      345,
+      540
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      195,
+      385,
+      345,
+      540
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 6936215729229494638,
+    "data": 14778805232677774465,
+    "style": 28271123825566654,
+    "layout": 15080923795860579540,
+    "transform": 16877231098707233484,
+    "difficulty": 9618029864640945266
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "units"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_548101_line_000014.png",
+  "metadata_path": "metadata\\v2_548101_line_000014.json",
+  "content_fingerprint": "e601b056ccf340df09fb6581f014ff4543b6b94b88054a73a7da437aadac66bf",
+  "image_sha256": "c26cbcf41f20a9800889877b4195ba225e4bdaf6964257e6d0f53c633b0b6be5"
+}

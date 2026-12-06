@@ -1,0 +1,501 @@
+sample_id,image_path,visual_type,question_category,question_difficulty,question,display_answer,answer_unit
+diagnostic_table_000121_q01,../dataset/1024x768/images/table_000005.png,table,multi_step,hard,"Add Mon and Thu in Home. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",32.33,%
+diagnostic_line_000113_q01,../dataset/768x768/images/line_000025.png,line,comparison,medium,"For Afternoon, which category ranks last by value?",Rehab,
+diagnostic_pie_000027_q01,../dataset/512x512/images/pie_000027.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for January and June?,3,percentage points
+diagnostic_bar_000181_q01,../dataset/1280x720/images/bar_000009.png,bar,arithmetic,medium,What is the sum of all displayed values in Rail?,3190,passengers
+diagnostic_table_000069_q01,../dataset/512x768/images/table_000009.png,table,extraction,easy,"For Devices, what is the displayed value at Aug?",352,tickets
+diagnostic_line_000172_q01,../dataset/1024x1024/images/line_000028.png,line,trend,medium,Between which adjacent categories does Catalog rise the most? Give the two labels in left-to-right order.,Wed → Thu,
+diagnostic_pie_000070_q01,../dataset/512x768/images/pie_000010.png,pie,comparison,medium,Which category has the lowest value in Shift 1?,Line I,
+diagnostic_bar_000111_q01,../dataset/768x768/images/bar_000023.png,bar,multi_step,hard,"What percentage of the sum across Lunch is contributed by its highest category? Round to two decimal places, with exact halves rounded away from zero.",34.29,%
+diagnostic_table_000068_q01,../dataset/512x768/images/table_000008.png,table,arithmetic,medium,What is Plastic plus Electronics in Site B?,353,kg
+diagnostic_bar_000034_q01,../dataset/768x512/images/bar_000002.png,bar,ratios_percentages,hard,"What percentage of the displayed total for In-store comes from Midtown? Round to two decimal places, with exact halves rounded away from zero.",14.29,%
+diagnostic_line_000074_q01,../dataset/512x768/images/line_000014.png,line,trend,medium,"Identify the two ends of the largest downward step in Building B, from left to right.",August → September,
+diagnostic_pie_000020_q01,../dataset/512x512/images/pie_000020.png,pie,extraction,easy,What percentage is printed for Fri?,10,%
+diagnostic_table_000043_q01,../dataset/768x512/images/table_000011.png,table,comparison,medium,How many categories in Morning exceed Pediatrics's value?,1,categories
+diagnostic_bar_000018_q01,../dataset/512x512/images/bar_000018.png,bar,multi_step,hard,"In Devices, subtract the combined value of Aug and Oct from the combined value of Apr and May.",-116,tickets
+diagnostic_line_000177_q01,../dataset/1280x720/images/line_000005.png,line,extraction,easy,"For Class A, what is the displayed value at Chemistry?",81,points
+diagnostic_pie_000193_q01,../dataset/1280x720/images/pie_000021.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Apr and Aug?",7,percentage points
+diagnostic_table_000130_q01,../dataset/1024x768/images/table_000014.png,table,arithmetic,medium,"What is the arithmetic mean of the displayed values in Morning? Round to two decimal places, with exact halves rounded away from zero.",150.75,visits
+diagnostic_line_000189_q01,../dataset/1280x720/images/line_000017.png,line,trend,medium,"Moving left to right, how many adjacent steps in Dinner go down?",4,steps
+diagnostic_bar_000156_q01,../dataset/1024x1024/images/bar_000012.png,bar,comparison,medium,"In Coastal, count the categories with values greater than the one for Wed.",3,categories
+diagnostic_pie_000104_q01,../dataset/768x768/images/pie_000016.png,pie,extraction,easy,What percentage is printed for November?,17,%
+diagnostic_table_000094_q01,../dataset/768x768/images/table_000006.png,table,multi_step,hard,"Add Wheat and Millet in Farm A. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",25.17,%
+diagnostic_line_000115_q01,../dataset/768x768/images/line_000027.png,line,arithmetic,medium,"Across the displayed categories, what is the average value in Coastal? Round to two decimal places, with exact halves rounded away from zero.",46.14,mm
+diagnostic_bar_000185_q01,../dataset/1280x720/images/bar_000013.png,bar,ratios_percentages,hard,"For Inland, express Wed as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",26.04,%
+diagnostic_line_000024_q01,../dataset/512x512/images/line_000024.png,line,trend,medium,Count the decreases between neighboring points in Bus.,2,steps
+diagnostic_pie_000197_q01,../dataset/1280x720/images/pie_000025.png,pie,comparison,easy,Which has the greater value in Web: Week 4 or Week 7?,Week 4,
+diagnostic_table_000075_q01,../dataset/512x768/images/table_000015.png,table,arithmetic,medium,"How far apart are the Building A values for June and October, in kWh?",90,kWh
+diagnostic_bar_000151_q01,../dataset/1024x1024/images/bar_000007.png,bar,multi_step,hard,"For Online, what percentage of the displayed total is contributed by Airport and Uptown together? Round to two decimal places, with exact halves rounded away from zero.",28.60,%
+diagnostic_pie_000122_q01,../dataset/1024x768/images/pie_000006.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Nutrition and Eye care?,33,percentage points
+diagnostic_table_000102_q01,../dataset/768x768/images/table_000014.png,table,extraction,easy,"For Payroll, what is the displayed value at Feb?",377,USD thousands
+diagnostic_line_000161_q01,../dataset/1024x1024/images/line_000017.png,line,trend,medium,"How does Web behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_bar_000200_q01,../dataset/1280x720/images/bar_000028.png,bar,comparison,easy,Does Week 8 have a higher value than Week 1 in Mobile?,true,
+diagnostic_pie_000107_q01,../dataset/768x768/images/pie_000019.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Laptops and Mice?,7,percentage points
+diagnostic_table_000026_q01,../dataset/512x512/images/table_000026.png,table,arithmetic,medium,"For Catalog, what is the combined value of Thu and Fri?",2491,views
+diagnostic_line_000035_q01,../dataset/768x512/images/line_000003.png,line,multi_step,hard,"For Coastal, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",36.67,%
+diagnostic_bar_000131_q01,../dataset/1024x768/images/bar_000015.png,bar,extraction,easy,What value is shown for Computing in Class A?,94,points
+diagnostic_line_000007_q01,../dataset/512x512/images/line_000007.png,line,trend,medium,"Identify the start and end labels of the largest upward step in Online, in that order.",West → Airport,
+diagnostic_pie_000085_q01,../dataset/512x768/images/pie_000025.png,pie,comparison,medium,Which category has the lowest value in Adults?,West End,
+diagnostic_table_000175_q01,../dataset/1280x720/images/table_000003.png,table,ratios_percentages,hard,"For Devices, what is Jun's value divided by Jul's value? Round to two decimal places, with exact halves rounded away from zero.",3.54,ratio
+diagnostic_bar_000117_q01,../dataset/1024x768/images/bar_000001.png,bar,multi_step,hard,"For Class B, what is (History + Art) minus (Chemistry + Biology)?",-1.0,points
+diagnostic_pie_000192_q01,../dataset/1280x720/images/pie_000020.png,pie,extraction,easy,What percentage is printed for Noodles?,12,%
+diagnostic_table_000125_q01,../dataset/1024x768/images/table_000009.png,table,arithmetic,medium,"In Building A, what is the absolute difference between February and April?",131.5,kWh
+diagnostic_line_000199_q01,../dataset/1280x720/images/line_000027.png,line,trend,medium,Between which adjacent categories does Farm B rise the most? Give the two labels in left-to-right order.,Oats → Rye,
+diagnostic_bar_000158_q01,../dataset/1024x1024/images/bar_000014.png,bar,comparison,easy,"In Children, is Northgate greater than Fairview?",true,
+diagnostic_pie_000031_q01,../dataset/512x512/images/pie_000031.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Headsets and Speakers?,7,percentage points
+diagnostic_table_000127_q01,../dataset/1024x768/images/table_000011.png,table,multi_step,hard,"For Inland, what is (Tue + Thu) minus (Fri + Sun)?",-60,mm
+diagnostic_line_000062_q01,../dataset/512x768/images/line_000002.png,line,extraction,easy,What value is shown for Nov in Devices?,327,tickets
+diagnostic_bar_000124_q01,../dataset/1024x768/images/bar_000008.png,bar,arithmetic,medium,"Across the displayed categories, what is the average value in Lunch? Round to two decimal places, with exact halves rounded away from zero.",174.57,meals
+diagnostic_line_000136_q01,../dataset/1024x768/images/line_000020.png,line,trend,medium,"How does Operations behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_pie_000108_q01,../dataset/768x768/images/pie_000020.png,pie,comparison,medium,"For Home, which category ranks first by value?",Thu,
+diagnostic_table_000056_q01,../dataset/768x512/images/table_000024.png,table,multi_step,hard,"In Site A, subtract the combined value of Batteries and Organics from the combined value of Metal and Electronics.",122.8,kg
+diagnostic_bar_000148_q01,../dataset/1024x1024/images/bar_000004.png,bar,ratios_percentages,hard,"In Farm A, what is the ratio of Wheat to Peas, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.95,ratio
+diagnostic_pie_000105_q01,../dataset/768x768/images/pie_000017.png,pie,extraction,easy,What percentage is printed for Sandwich?,18,%
+diagnostic_table_000109_q01,../dataset/768x768/images/table_000021.png,table,arithmetic,medium,Add the displayed values across all categories for Web.,1675,orders
+diagnostic_line_000119_q01,../dataset/1024x768/images/line_000003.png,line,trend,medium,"Identify the start and end labels of the largest upward step in Class A, in that order.",Chemistry → Biology,
+diagnostic_bar_000138_q01,../dataset/1024x768/images/bar_000022.png,bar,comparison,medium,"In Dinner, count the categories with values greater than the one for Noodles.",3,categories
+diagnostic_pie_000186_q01,../dataset/1280x720/images/pie_000014.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Pasta and Soup?,18,percentage points
+diagnostic_table_000049_q01,../dataset/768x512/images/table_000017.png,table,multi_step,hard,"For Bus, what percentage of the displayed total is contributed by Thu and Sat together? Round to two decimal places, with exact halves rounded away from zero.",21.82,%
+diagnostic_line_000061_q01,../dataset/512x768/images/line_000001.png,line,arithmetic,medium,What is the sum of all displayed values in Lunch?,1204,meals
+diagnostic_bar_000194_q01,../dataset/1280x720/images/bar_000022.png,bar,extraction,easy,What value is shown for Aug in Platform?,50,tickets
+diagnostic_line_000198_q01,../dataset/1280x720/images/line_000026.png,line,trend,medium,"How does Catalog behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_pie_000052_q01,../dataset/768x512/images/pie_000020.png,pie,comparison,easy,Which has the greater value in Building A: April or June?,April,
+diagnostic_table_000159_q01,../dataset/1024x1024/images/table_000015.png,table,arithmetic,medium,What is the sum of all displayed values in Dinner?,722,meals
+diagnostic_bar_000114_q01,../dataset/768x768/images/bar_000026.png,bar,ratios_percentages,hard,"What is the signed percentage change in Coastal from Mon to Tue? Round to two decimal places, with exact halves rounded away from zero.",-89.47,%
+diagnostic_pie_000095_q01,../dataset/768x768/images/pie_000007.png,pie,extraction,easy,What percentage is printed for Monitors?,40,%
+diagnostic_table_000129_q01,../dataset/1024x768/images/table_000013.png,table,multi_step,hard,"Add Mon and Thu in Inland. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",35.19,%
+diagnostic_line_000012_q01,../dataset/512x512/images/line_000012.png,line,trend,medium,"Identify the start and end labels of the largest upward step in Building B, in that order.",September → October,
+diagnostic_bar_000058_q01,../dataset/768x512/images/bar_000026.png,bar,comparison,easy,"In Warehouse West, is Speakers greater than Monitors?",false,
+diagnostic_pie_000046_q01,../dataset/768x512/images/pie_000014.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Routers and Speakers?",4,percentage points
+diagnostic_table_000178_q01,../dataset/1280x720/images/table_000006.png,table,extraction,easy,"For Warehouse East, what is the displayed value at Printers?",938,units
+diagnostic_line_000038_q01,../dataset/768x512/images/line_000006.png,line,multi_step,hard,"Add Monitors and Keyboards in Warehouse East. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",62.42,%
+diagnostic_bar_000106_q01,../dataset/768x768/images/bar_000018.png,bar,arithmetic,medium,"For Mobile, what is the combined value of Week 3 and Week 8?",1276,orders
+diagnostic_line_000167_q01,../dataset/1024x1024/images/line_000023.png,line,trend,medium,"How does Adults behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_pie_000050_q01,../dataset/768x512/images/pie_000018.png,pie,comparison,easy,"For Morning, which is larger, Dental or Rehab?",Dental,
+diagnostic_table_000116_q01,../dataset/768x768/images/table_000028.png,table,ratios_percentages,hard,"For Mobile, what is Week 2's value divided by Week 5's value? Round to two decimal places, with exact halves rounded away from zero.",4.43,ratio
+diagnostic_bar_000064_q01,../dataset/512x768/images/bar_000004.png,bar,arithmetic,medium,"What is the arithmetic mean of the displayed values in Home? Round to two decimal places, with exact halves rounded away from zero.",6039.50,views
+diagnostic_pie_000015_q01,../dataset/512x512/images/pie_000015.png,pie,extraction,easy,Read the displayed percentage for Wed.,30,%
+diagnostic_table_000196_q01,../dataset/1280x720/images/table_000024.png,table,multi_step,hard,"For Farm B, what percentage of the displayed total is contributed by Soy and Peas together? Round to two decimal places, with exact halves rounded away from zero.",77.50,%
+diagnostic_line_000183_q01,../dataset/1280x720/images/line_000011.png,line,trend,medium,"Moving left to right, how many adjacent steps in Operations go down?",5,steps
+diagnostic_bar_000132_q01,../dataset/1024x768/images/bar_000016.png,bar,comparison,medium,How many categories in Dinner exceed Rice bowl's value?,1,categories
+diagnostic_pie_000017_q01,../dataset/512x512/images/pie_000017.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Docks and Routers?,20,percentage points
+diagnostic_table_000057_q01,../dataset/768x512/images/table_000025.png,table,multi_step,hard,"Add Apr and Jun in Devices. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",24.40,%
+diagnostic_line_000004_q01,../dataset/512x512/images/line_000004.png,line,arithmetic,medium,"How far apart are the Warehouse East values for Docks and Speakers, in units?",82,units
+diagnostic_bar_000082_q01,../dataset/512x768/images/bar_000022.png,bar,extraction,easy,"For Class A, what is the displayed value at Science?",92,points
+diagnostic_line_000137_q01,../dataset/1024x768/images/line_000021.png,line,trend,medium,Between which adjacent categories does Online drop the most? Give the start and end labels in order.,East → West,
+diagnostic_pie_000092_q01,../dataset/768x768/images/pie_000004.png,pie,comparison,easy,"For Home, which is larger, Fri or Sun?",Sun,
+diagnostic_table_000164_q01,../dataset/1024x1024/images/table_000020.png,table,ratios_percentages,hard,"What percentage of the displayed total for Online comes from Harbor? Round to two decimal places, with exact halves rounded away from zero.",24.85,%
+diagnostic_bar_000103_q01,../dataset/768x768/images/bar_000015.png,bar,multi_step,hard,"For Online, what percentage of the displayed total is contributed by Airport and Harbor together? Round to two decimal places, with exact halves rounded away from zero.",37.31,%
+diagnostic_pie_000091_q01,../dataset/768x768/images/pie_000003.png,pie,extraction,easy,What percentage is printed for Physics?,36,%
+diagnostic_table_000071_q01,../dataset/512x768/images/table_000011.png,table,arithmetic,hard,How far apart are the totals for Line C and Line F after adding each row's numeric cells?,686,items
+diagnostic_line_000005_q01,../dataset/512x512/images/line_000005.png,line,trend,medium,Between which adjacent categories does Class A rise the most? Give the two labels in left-to-right order.,English → Geography,
+diagnostic_bar_000054_q01,../dataset/768x512/images/bar_000022.png,bar,comparison,easy,"In Coastal, is Sun greater than Sat?",false,
+diagnostic_pie_000066_q01,../dataset/512x768/images/pie_000006.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Airport and Harbor?",38,percentage points
+diagnostic_table_000171_q01,../dataset/1024x1024/images/table_000027.png,table,multi_step,hard,"For Platform, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",19.16,%
+diagnostic_line_000134_q01,../dataset/1024x768/images/line_000018.png,line,arithmetic,medium,"What is the arithmetic mean of the displayed values in Shift 1? Round to two decimal places, with exact halves rounded away from zero.",697.80,items
+diagnostic_pie_000165_q01,../dataset/1024x1024/images/pie_000021.png,pie,extraction,easy,What percentage is printed for Sep?,17,%
+diagnostic_line_000098_q01,../dataset/768x768/images/line_000010.png,line,trend,medium,"How does Farm B behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_bar_000010_q01,../dataset/512x512/images/bar_000010.png,bar,comparison,medium,"For Team Blue, which category ranks first by value?",Week 10,
+diagnostic_table_000028_q01,../dataset/512x512/images/table_000028.png,table,arithmetic,medium,What is the sum of all displayed values in Farm A?,317,tonnes
+diagnostic_pie_000072_q01,../dataset/512x768/images/pie_000012.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Soy and Rye?,5,percentage points
+diagnostic_table_000120_q01,../dataset/1024x768/images/table_000004.png,table,extraction,easy,What value is shown for Soy in Farm A?,132,tonnes
+diagnostic_line_000097_q01,../dataset/768x768/images/line_000009.png,line,multi_step,hard,"For Home, what percentage of the displayed total is contributed by Wed and Sat together? Round to two decimal places, with exact halves rounded away from zero.",37.80,%
+diagnostic_bar_000184_q01,../dataset/1280x720/images/bar_000012.png,bar,comparison,easy,"For Warehouse East, which is larger, Docks or Speakers?",Speakers,
+diagnostic_line_000143_q01,../dataset/1024x768/images/line_000027.png,line,trend,medium,"Moving left to right, how many adjacent steps in Class A go down?",3,steps
+diagnostic_pie_000081_q01,../dataset/512x768/images/pie_000021.png,pie,extraction,easy,What percentage is printed for Paper?,16,%
+diagnostic_table_000053_q01,../dataset/768x512/images/table_000021.png,table,arithmetic,medium,What is the sum of all displayed values in In-store?,431,USD thousands
+diagnostic_pie_000145_q01,../dataset/1024x1024/images/pie_000001.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Week 8 and Week 9?",15,percentage points
+diagnostic_bar_000023_q01,../dataset/512x512/images/bar_000023.png,bar,comparison,medium,"For Team Red, which category ranks first by value?",Week 4,
+diagnostic_table_000155_q01,../dataset/1024x1024/images/table_000011.png,table,multi_step,hard,"In Platform, subtract the combined value of Apr and Oct from the combined value of Feb and Mar.",-54,tickets
+diagnostic_line_000036_q01,../dataset/768x512/images/line_000004.png,line,trend,medium,Between which adjacent categories does Class A rise the most? Give the two labels in left-to-right order.,Art → Geography,
+diagnostic_pie_000030_q01,../dataset/512x512/images/pie_000030.png,pie,extraction,easy,What percentage is printed for Jul?,30,%
+diagnostic_bar_000040_q01,../dataset/768x512/images/bar_000008.png,bar,comparison,medium,"For Inland, which category ranks last by value?",Wed,
+diagnostic_line_000096_q01,../dataset/768x768/images/line_000008.png,line,ratios_percentages,hard,"For Lunch, express Tacos as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",13.76,%
+diagnostic_table_000032_q01,../dataset/512x512/images/table_000032.png,table,arithmetic,medium,"In Site A, what is the absolute difference between Plastic and Cardboard?",19.2,kg
+diagnostic_table_000147_q01,../dataset/1024x1024/images/table_000003.png,table,multi_step,hard,"For Warehouse West, what is (Laptops + Docks) minus (Printers + Speakers)?",-528,units
+diagnostic_line_000180_q01,../dataset/1280x720/images/line_000008.png,line,trend,medium,"Classify the successive steps of Class B. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_pie_000126_q01,../dataset/1024x768/images/pie_000010.png,pie,extraction,easy,What percentage is printed for Market?,26,%
+diagnostic_bar_000195_q01,../dataset/1280x720/images/bar_000023.png,bar,comparison,easy,"For Team Red, which is larger, Week 8 or Week 10?",Week 8,
+diagnostic_pie_000163_q01,../dataset/1024x1024/images/pie_000019.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Soup and Stew?",22,percentage points
+diagnostic_table_000110_q01,../dataset/768x768/images/table_000022.png,table,arithmetic,hard,How far apart are the totals for Sat and Sun after adding each row's numeric cells?,1169,passengers
+diagnostic_line_000152_q01,../dataset/1024x1024/images/line_000008.png,line,multi_step,hard,"For Bus, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",33.68,%
+diagnostic_bar_000139_q01,../dataset/1024x768/images/bar_000023.png,bar,comparison,easy,Compare the series at Plastic. Which one is largest?,Site B,
+diagnostic_line_000044_q01,../dataset/768x512/images/line_000012.png,line,trend,medium,"How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_pie_000188_q01,../dataset/1280x720/images/pie_000016.png,pie,extraction,easy,Read the displayed percentage for Tue.,8,%
+diagnostic_table_000101_q01,../dataset/768x768/images/table_000013.png,table,ratios_percentages,hard,"What percentage of the displayed total for Shift 1 comes from Line I? Round to two decimal places, with exact halves rounded away from zero.",23.88,%
+diagnostic_bar_000037_q01,../dataset/768x512/images/bar_000005.png,bar,comparison,easy,"For Class B, which is larger, Math or Geography?",Math,
+diagnostic_table_000019_q01,../dataset/512x512/images/table_000019.png,table,arithmetic,medium,"In Platform, what is the absolute difference between Apr and Oct?",10,tickets
+diagnostic_line_000077_q01,../dataset/512x768/images/line_000017.png,line,trend,medium,"Identify the start and end labels of the largest upward step in Site B, in that order.",Metal → Plastic,
+diagnostic_pie_000150_q01,../dataset/1024x1024/images/pie_000006.png,pie,extraction,easy,What percentage is printed for Week 3?,33,%
+diagnostic_table_000142_q01,../dataset/1024x768/images/table_000026.png,table,multi_step,hard,"For Payroll, what percentage of the displayed total is contributed by Jun and Jul together? Round to two decimal places, with exact halves rounded away from zero.",36.44,%
+diagnostic_bar_000033_q01,../dataset/768x512/images/bar_000001.png,bar,comparison,easy,"In Shift 1, is Line B greater than Line I?",false,
+diagnostic_line_000154_q01,../dataset/1024x1024/images/line_000010.png,line,trend,medium,"Classify the successive steps of Coastal. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_table_000073_q01,../dataset/512x768/images/table_000013.png,table,arithmetic,medium,What is the sum of all displayed values in Morning?,1829,visits
+diagnostic_line_000133_q01,../dataset/1024x768/images/line_000017.png,line,multi_step,hard,Compare each series' final value minus its initial value. Which has the greatest positive change?,Bus,
+diagnostic_table_000176_q01,../dataset/1280x720/images/table_000004.png,table,ratios_percentages,hard,"Relative to September, by what percentage did Building A change at October? Round to two decimal places, with exact halves rounded away from zero.",-20.95,%
+diagnostic_bar_000065_q01,../dataset/512x768/images/bar_000005.png,bar,comparison,medium,How many categories in Home exceed Mon's value?,5,categories
+diagnostic_line_000089_q01,../dataset/768x768/images/line_000001.png,line,trend,medium,"Moving left to right, how many adjacent steps in Inland go down?",3,steps
+diagnostic_table_000029_q01,../dataset/512x512/images/table_000029.png,table,arithmetic,medium,"Across the displayed categories, what is the average value in Adults? Round to two decimal places, with exact halves rounded away from zero.",3351.20,people
+diagnostic_line_000042_q01,../dataset/768x512/images/line_000010.png,line,multi_step,hard,"From the leftmost to the rightmost point, which series has the largest net increase?",Mobile,
+diagnostic_bar_000014_q01,../dataset/512x512/images/bar_000014.png,bar,comparison,easy,"For Platform, which is larger, Apr or Sep?",Sep,
+diagnostic_table_000170_q01,../dataset/1024x1024/images/table_000026.png,table,extraction,easy,What value is shown for May in Payroll?,51,USD thousands
+diagnostic_pie_000141_q01,../dataset/1024x768/images/pie_000025.png,pie,comparison,easy,Which has the greater value in Home: Thu or Sat?,Thu,
+diagnostic_table_000021_q01,../dataset/512x512/images/table_000021.png,table,ratios_percentages,hard,"For Home, what is Sat's value divided by Tue's value? Round to two decimal places, with exact halves rounded away from zero.",3.30,ratio
+diagnostic_line_000013_q01,../dataset/512x512/images/line_000013.png,line,trend,medium,"Classify the successive steps of Adults. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_line_000084_q01,../dataset/512x768/images/line_000024.png,line,multi_step,hard,Compare each series' final value minus its initial value. Which has the greatest positive change?,Bus,
+diagnostic_bar_000078_q01,../dataset/512x768/images/bar_000018.png,bar,comparison,easy,Does Stew have a higher value than Noodles in Lunch?,false,
+diagnostic_table_000187_q01,../dataset/1280x720/images/table_000015.png,table,arithmetic,medium,"How far apart are the Payroll values for Jan and Mar, in USD thousands?",149.4,USD thousands
+diagnostic_pie_000079_q01,../dataset/512x768/images/pie_000019.png,pie,comparison,medium,"For Morning, which category ranks first by value?",Pediatrics,
+diagnostic_table_000191_q01,../dataset/1280x720/images/table_000019.png,table,extraction,easy,What value is shown for Central in Online?,183,USD thousands
+diagnostic_line_000179_q01,../dataset/1280x720/images/line_000007.png,line,trend,medium,"How does Adults behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_table_000063_q01,../dataset/512x768/images/table_000003.png,table,ratios_percentages,hard,"For Rail, express Fri as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",28.13,%
+diagnostic_line_000123_q01,../dataset/1024x768/images/line_000007.png,line,multi_step,hard,"From the leftmost to the rightmost point, which series has the largest net increase?",Rail,
+diagnostic_bar_000087_q01,../dataset/512x768/images/bar_000027.png,bar,comparison,medium,"In Afternoon, count the categories with values greater than the one for Imaging.",9,categories
+diagnostic_pie_000088_q01,../dataset/512x768/images/pie_000028.png,pie,comparison,easy,Which has the greater value in Farm A: Wheat or Canola?,Canola,
+diagnostic_table_000083_q01,../dataset/512x768/images/table_000023.png,table,arithmetic,medium,What is Jun plus Aug in Operations?,187.0,USD thousands
+diagnostic_line_000099_q01,../dataset/768x768/images/line_000011.png,line,trend,medium,"Identify the two ends of the largest downward step in Web, from left to right.",Week 9 → Week 10,
+diagnostic_table_000003_q01,../dataset/512x512/images/table_000003.png,table,extraction,easy,"For Coastal, what is the displayed value at Mon?",59,mm
+diagnostic_table_000045_q01,../dataset/768x512/images/table_000013.png,table,ratios_percentages,hard,"In Home, what is the ratio of Wed to Mon, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",2.77,ratio
+diagnostic_bar_000190_q01,../dataset/1280x720/images/bar_000018.png,bar,comparison,medium,How many categories in Shift 1 exceed Line C's value?,0,categories
+diagnostic_pie_000135_q01,../dataset/1024x768/images/pie_000019.png,pie,comparison,medium,"For Payroll, which category ranks first by value?",Mar,
+diagnostic_line_000162_q01,../dataset/1024x1024/images/line_000018.png,line,trend,medium,"Classify the successive steps of Dinner. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_table_000168_q01,../dataset/1024x1024/images/table_000024.png,table,arithmetic,hard,Sum the displayed columns in each row. What is the absolute difference between the totals for Jun and Jul?,134.3,USD thousands
+diagnostic_table_000051_q01,../dataset/768x512/images/table_000019.png,table,multi_step,hard,"In Building A, subtract the combined value of April and June from the combined value of February and March.",-229.1,kWh
+diagnostic_bar_000060_q01,../dataset/768x512/images/bar_000028.png,bar,comparison,easy,Does December have a higher value than November in Building A?,true,
+diagnostic_line_000041_q01,../dataset/768x512/images/line_000009.png,line,trend,medium,Between which adjacent categories does Online rise the most? Give the two labels in left-to-right order.,Airport → Harbor,
+diagnostic_table_000011_q01,../dataset/512x512/images/table_000011.png,table,extraction,easy,"For Class A, what is the displayed value at Math?",68.2,points
+diagnostic_pie_000173_q01,../dataset/1280x720/images/pie_000001.png,pie,comparison,easy,"For Platform, which is larger, Feb or Nov?",Feb,
+diagnostic_table_000174_q01,../dataset/1280x720/images/table_000002.png,table,ratios_percentages,hard,"In Afternoon, what is the ratio of Nutrition to Eye care, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",0.57,ratio
+diagnostic_line_000146_q01,../dataset/1024x1024/images/line_000002.png,line,trend,medium,"Identify the start and end labels of the largest upward step in Site A, in that order.",Metal → Cardboard,
+diagnostic_bar_000008_q01,../dataset/512x512/images/bar_000008.png,bar,comparison,easy,"For Web, which is larger, Week 5 or Week 6?",Week 5,
+diagnostic_table_000100_q01,../dataset/768x768/images/table_000012.png,table,multi_step,hard,"Add History and Computing in Class A. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",45.00,%
+diagnostic_pie_000022_q01,../dataset/512x512/images/pie_000022.png,pie,comparison,easy,"For Building A, which is larger, July or December?",July,
+diagnostic_line_000009_q01,../dataset/512x512/images/line_000009.png,line,trend,medium,"Classify the successive steps of Platform. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_bar_000076_q01,../dataset/512x768/images/bar_000016.png,bar,comparison,easy,"In Operations, is Apr greater than Dec?",false,
+diagnostic_line_000080_q01,../dataset/512x768/images/line_000020.png,line,trend,medium,Count the decreases between neighboring points in Platform.,1,steps
+diagnostic_pie_000059_q01,../dataset/768x512/images/pie_000027.png,pie,comparison,medium,"For Bus, which category ranks first by value?",Sat,
+diagnostic_bar_000093_q01,../dataset/768x768/images/bar_000005.png,bar,comparison,medium,"For Web, which category ranks last by value?",Week 6,
+diagnostic_line_000067_q01,../dataset/512x768/images/line_000007.png,line,trend,medium,"Moving left to right, how many adjacent steps in Morning go down?",1,steps
+diagnostic_pie_000144_q01,../dataset/1024x768/images/pie_000028.png,pie,comparison,easy,"For Team Red, which is larger, Week 2 or Week 4?",Week 4,
+diagnostic_line_000055_q01,../dataset/768x512/images/line_000023.png,line,trend,medium,Between which adjacent categories does Class A rise the most? Give the two labels in left-to-right order.,Math → History,
+diagnostic_bar_000112_q01,../dataset/768x768/images/bar_000024.png,bar,comparison,easy,Does Rehab have a higher value than Primary care in Morning?,false,
+diagnostic_pie_000157_q01,../dataset/1024x1024/images/pie_000013.png,pie,comparison,easy,"For Home, which is larger, Tue or Wed?",Wed,
+diagnostic_line_000025_q01,../dataset/512x512/images/line_000025.png,line,trend,medium,"Moving left to right, how many adjacent steps in Building A go down?",2,steps
+diagnostic_bar_000016_q01,../dataset/512x512/images/bar_000016.png,bar,comparison,easy,Does Week 2 have a higher value than Week 7 in Team Red?,true,
+diagnostic_pie_000182_q01,../dataset/1280x720/images/pie_000010.png,pie,comparison,easy,Which has the greater value in Home: Mon or Sat?,Sat,
+diagnostic_bar_000140_q01,../dataset/1024x768/images/bar_000024.png,bar,comparison,easy,Does Oakridge have a higher value than Central in Adults?,true,
+diagnostic_pie_000001_q01,../dataset/512x512/images/pie_000001.png,pie,comparison,easy,Which has the greater value in Online: North or West?,North,
+diagnostic_pie_000169_q01,../dataset/1024x1024/images/pie_000025.png,pie,comparison,easy,"For Warehouse East, which is larger, Headsets or Routers?",Headsets,
+diagnostic_bar_000160_q01,../dataset/1024x1024/images/bar_000016.png,bar,comparison,medium,"For Shift 1, which category ranks last by value?",Line A,
+diagnostic_pie_000118_q01,../dataset/1024x768/images/pie_000002.png,pie,comparison,easy,Which has the greater value in Building A: April or October?,April,
+diagnostic_bar_000149_q01,../dataset/1024x1024/images/bar_000005.png,bar,comparison,medium,Which category has the tallest complete stack?,Week 4,
+diagnostic_pie_000048_q01,../dataset/768x512/images/pie_000016.png,pie,comparison,easy,"For Building A, which is larger, May or November?",November,
+diagnostic_bar_000153_q01,../dataset/1024x1024/images/bar_000009.png,bar,comparison,medium,Which category has the tallest complete stack?,Mon,
+diagnostic_pie_000047_q01,../dataset/768x512/images/pie_000015.png,pie,comparison,easy,"For Farm A, which is larger, Rye or Millet?",Rye,
+diagnostic_bar_000002_q01,../dataset/512x512/images/bar_000002.png,bar,comparison,medium,Which category has the tallest complete stack?,Soy,
+diagnostic_pie_000128_q01,../dataset/1024x768/images/pie_000012.png,pie,comparison,easy,"For Warehouse East, which is larger, Laptops or Keyboards?",Keyboards,
+diagnostic_pie_000166_q01,../dataset/1024x1024/images/pie_000022.png,pie,comparison,easy,"For Coastal, which is larger, Mon or Tue?",Tue,
+diagnostic_pie_000039_q01,../dataset/768x512/images/pie_000007.png,pie,comparison,easy,"For Adults, which is larger, Riverside or Hillview?",Hillview,
+diagnostic_bar_000117_q02,../dataset/1024x768/images/bar_000001.png,bar,arithmetic,medium,"In Class A, what is the absolute difference between Art and Biology?",6,points
+diagnostic_bar_000151_q02,../dataset/1024x1024/images/bar_000007.png,bar,ratios_percentages,hard,"For Online, what is Market's value divided by Airport's value? Round to two decimal places, with exact halves rounded away from zero.",0.22,ratio
+diagnostic_bar_000181_q02,../dataset/1280x720/images/bar_000009.png,bar,extraction,easy,"For Bus, what is the displayed value at Fri?",1409,passengers
+diagnostic_table_000043_q02,../dataset/768x512/images/table_000011.png,table,arithmetic,medium,What is Dermatology plus Rehab in Morning?,377,visits
+diagnostic_line_000004_q02,../dataset/512x512/images/line_000004.png,line,ratios_percentages,hard,"In Warehouse West, what is the ratio of Speakers to Laptops, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",0.79,ratio
+diagnostic_bar_000194_q02,../dataset/1280x720/images/bar_000022.png,bar,multi_step,hard,"For Platform, what percentage of the displayed total is contributed by Jul and Oct together? Round to two decimal places, with exact halves rounded away from zero.",89.15,%
+diagnostic_pie_000052_q02,../dataset/768x512/images/pie_000020.png,pie,extraction,easy,What percentage is printed for May?,10,%
+diagnostic_table_000068_q02,../dataset/512x768/images/table_000008.png,table,ratios_percentages,hard,"For Site A, express Plastic as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",22.82,%
+diagnostic_line_000061_q02,../dataset/512x768/images/line_000001.png,line,multi_step,hard,"Add Sandwich and Noodles in Lunch. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",44.02,%
+diagnostic_bar_000148_q02,../dataset/1024x1024/images/bar_000004.png,bar,arithmetic,medium,What is Wheat plus Soy in Farm A?,272,tonnes
+diagnostic_pie_000122_q02,../dataset/1024x768/images/pie_000006.png,pie,extraction,easy,Read the displayed percentage for Rehab.,35,%
+diagnostic_table_000075_q02,../dataset/512x768/images/table_000015.png,table,arithmetic,medium,What is July plus October in Building A?,754,kWh
+diagnostic_line_000198_q02,../dataset/1280x720/images/line_000026.png,line,ratios_percentages,hard,"For Catalog, what is Fri's value divided by Thu's value? Round to two decimal places, with exact halves rounded away from zero.",1.19,ratio
+diagnostic_bar_000034_q02,../dataset/768x512/images/bar_000002.png,bar,extraction,easy,What value is shown for Harbor in Online?,92,USD thousands
+diagnostic_table_000175_q02,../dataset/1280x720/images/table_000003.png,table,multi_step,hard,Which category has the greatest sum across the displayed series?,Nov,
+diagnostic_pie_000020_q02,../dataset/512x512/images/pie_000020.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Mon and Thu?,24,percentage points
+diagnostic_line_000062_q02,../dataset/512x768/images/line_000002.png,line,multi_step,hard,"In Devices, subtract the combined value of Aug and Nov from the combined value of Jun and Jul.",-77,tickets
+diagnostic_bar_000124_q02,../dataset/1024x768/images/bar_000008.png,bar,arithmetic,medium,"In Lunch, what is the absolute difference between Soup and Omelet?",91,meals
+diagnostic_pie_000193_q02,../dataset/1280x720/images/pie_000021.png,pie,extraction,easy,Read the displayed percentage for Mar.,22,%
+diagnostic_table_000102_q02,../dataset/768x768/images/table_000014.png,table,ratios_percentages,hard,"What is the signed percentage change in Payroll from Oct to Nov? Round to two decimal places, with exact halves rounded away from zero.",-7.56,%
+diagnostic_line_000115_q02,../dataset/768x768/images/line_000027.png,line,arithmetic,medium,Add the displayed values across all categories for Coastal.,323,mm
+diagnostic_bar_000018_q02,../dataset/512x512/images/bar_000018.png,bar,multi_step,hard,"After adding the displayed series within each category, which category has the largest total?",Jul,
+diagnostic_pie_000046_q02,../dataset/768x512/images/pie_000014.png,pie,extraction,easy,What percentage is printed for Keyboards?,5,%
+diagnostic_table_000127_q02,../dataset/1024x768/images/table_000011.png,table,arithmetic,medium,"How far apart are the Inland values for Tue and Wed, in mm?",68,mm
+diagnostic_bar_000111_q02,../dataset/768x768/images/bar_000023.png,bar,ratios_percentages,hard,"What percentage of the displayed total for Dinner comes from Sandwich? Round to two decimal places, with exact halves rounded away from zero.",21.17,%
+diagnostic_line_000005_q02,../dataset/512x512/images/line_000005.png,line,multi_step,hard,"In Class A, subtract the combined value of English and Geography from the combined value of Math and History.",11,points
+diagnostic_pie_000027_q02,../dataset/512x512/images/pie_000027.png,pie,extraction,easy,What percentage is printed for October?,20,%
+diagnostic_table_000109_q02,../dataset/768x768/images/table_000021.png,table,ratios_percentages,hard,"What percentage of the displayed total for Web comes from Week 6? Round to two decimal places, with exact halves rounded away from zero.",28.24,%
+diagnostic_line_000096_q02,../dataset/768x768/images/line_000008.png,line,multi_step,hard,"In Lunch, subtract the combined value of Tacos and Flatbread from the combined value of Salad and Pasta.",183,meals
+diagnostic_bar_000082_q02,../dataset/512x768/images/bar_000022.png,bar,arithmetic,medium,"What is the arithmetic mean of the displayed values in Class A? Round to two decimal places, with exact halves rounded away from zero.",58.50,points
+diagnostic_pie_000072_q02,../dataset/512x768/images/pie_000012.png,pie,extraction,easy,What percentage is printed for Soy?,8,%
+diagnostic_line_000024_q02,../dataset/512x512/images/line_000024.png,line,trend,medium,Between which adjacent categories does Bus drop the most? Give the start and end labels in order.,Thu → Fri,
+diagnostic_table_000130_q02,../dataset/1024x768/images/table_000014.png,table,arithmetic,medium,"In Morning, what is the absolute difference between Cardiology and Rehab?",210,visits
+diagnostic_bar_000114_q02,../dataset/768x768/images/bar_000026.png,bar,ratios_percentages,hard,"For Coastal, what is Tue's value divided by Wed's value? Round to two decimal places, with exact halves rounded away from zero.",0.47,ratio
+diagnostic_pie_000107_q02,../dataset/768x768/images/pie_000019.png,pie,extraction,easy,What percentage is printed for Laptops?,18,%
+diagnostic_table_000026_q02,../dataset/512x512/images/table_000026.png,table,multi_step,hard,"For Catalog, what percentage of the displayed total is contributed by Mon and Fri together? Round to two decimal places, with exact halves rounded away from zero.",34.69,%
+diagnostic_line_000134_q02,../dataset/1024x768/images/line_000018.png,line,ratios_percentages,hard,"For Shift 1, express Line J as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",13.59,%
+diagnostic_bar_000103_q02,../dataset/768x768/images/bar_000015.png,bar,arithmetic,medium,"For Online, what is the combined value of Airport and Market?",424.4,USD thousands
+diagnostic_pie_000108_q02,../dataset/768x768/images/pie_000020.png,pie,extraction,easy,Read the displayed percentage for Tue.,13,%
+diagnostic_table_000116_q02,../dataset/768x768/images/table_000028.png,table,multi_step,hard,Which category has the greatest sum across the displayed series?,Week 2,
+diagnostic_line_000074_q02,../dataset/512x768/images/line_000014.png,line,trend,medium,Between which adjacent categories does Building B rise the most? Give the two labels in left-to-right order.,May → June,
+diagnostic_bar_000106_q02,../dataset/768x768/images/bar_000018.png,bar,ratios_percentages,hard,"For Mobile, express Week 1 as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",26.61,%
+diagnostic_pie_000066_q02,../dataset/512x768/images/pie_000006.png,pie,extraction,easy,Read the displayed percentage for Harbor.,48,%
+diagnostic_table_000073_q02,../dataset/512x768/images/table_000013.png,table,arithmetic,medium,"Across the displayed categories, what is the average value in Morning? Round to two decimal places, with exact halves rounded away from zero.",203.22,visits
+diagnostic_line_000189_q02,../dataset/1280x720/images/line_000017.png,line,trend,medium,"Classify the successive steps of Dinner. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_bar_000185_q02,../dataset/1280x720/images/bar_000013.png,bar,multi_step,hard,"For Inland, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",31.25,%
+diagnostic_pie_000095_q02,../dataset/768x768/images/pie_000007.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Webcams and Routers?,3,percentage points
+diagnostic_table_000053_q02,../dataset/768x512/images/table_000021.png,table,arithmetic,medium,"How far apart are the Online values for South and Central, in USD thousands?",150,USD thousands
+diagnostic_line_000180_q02,../dataset/1280x720/images/line_000008.png,line,trend,medium,"Identify the two ends of the largest downward step in Class B, from left to right.",Science → English,
+diagnostic_bar_000064_q02,../dataset/512x768/images/bar_000004.png,bar,extraction,easy,What value is shown for Thu in Catalog?,1637,views
+diagnostic_table_000032_q02,../dataset/512x512/images/table_000032.png,table,multi_step,hard,"For Site B, what is (Paper + Metal) minus (Plastic + Wood)?",-16,kg
+diagnostic_pie_000192_q02,../dataset/1280x720/images/pie_000020.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Rice bowl and Sandwich?,12,percentage points
+diagnostic_line_000097_q02,../dataset/768x768/images/line_000009.png,line,arithmetic,medium,"How far apart are the Home values for Mon and Sat, in views?",894,views
+diagnostic_bar_000131_q02,../dataset/1024x768/images/bar_000015.png,bar,multi_step,hard,"Add Art and Computing in Class A. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",79.27,%
+diagnostic_pie_000145_q02,../dataset/1024x1024/images/pie_000001.png,pie,extraction,easy,Read the displayed percentage for Week 9.,22,%
+diagnostic_line_000119_q02,../dataset/1024x768/images/line_000003.png,line,trend,medium,"How does Class B behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_table_000057_q02,../dataset/768x512/images/table_000025.png,table,ratios_percentages,hard,"For Platform, what is Mar's value divided by Jun's value? Round to two decimal places, with exact halves rounded away from zero.",1.99,ratio
+diagnostic_pie_000186_q02,../dataset/1280x720/images/pie_000014.png,pie,extraction,easy,Read the displayed percentage for Salad.,50,%
+diagnostic_table_000171_q02,../dataset/1024x1024/images/table_000027.png,table,arithmetic,hard,How far apart are the totals for Feb and Jun after adding each row's numeric cells?,30,tickets
+diagnostic_line_000136_q02,../dataset/1024x768/images/line_000020.png,line,trend,medium,Between which adjacent categories does Operations rise the most? Give the two labels in left-to-right order.,Feb → Mar,
+diagnostic_table_000159_q02,../dataset/1024x1024/images/table_000015.png,table,multi_step,hard,"What percentage of the sum across Dinner is contributed by its highest category? Round to two decimal places, with exact halves rounded away from zero.",42.24,%
+diagnostic_pie_000105_q02,../dataset/768x768/images/pie_000017.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Rice bowl and Sandwich?",1,percentage points
+diagnostic_line_000038_q02,../dataset/768x512/images/line_000006.png,line,arithmetic,medium,"How far apart are the Warehouse East values for Monitors and Speakers, in units?",9,units
+diagnostic_pie_000163_q02,../dataset/1024x1024/images/pie_000019.png,pie,extraction,easy,Read the displayed percentage for Tacos.,9,%
+diagnostic_table_000049_q02,../dataset/768x512/images/table_000017.png,table,multi_step,hard,"For Bus, what is (Mon + Wed) minus (Thu + Fri)?",36,passengers
+diagnostic_line_000007_q02,../dataset/512x512/images/line_000007.png,line,trend,medium,"How does Online behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_pie_000081_q02,../dataset/512x768/images/pie_000021.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Plastic and Wood?,4,percentage points
+diagnostic_table_000129_q02,../dataset/1024x768/images/table_000013.png,table,arithmetic,medium,"What is the arithmetic mean of the displayed values in Coastal? Round to two decimal places, with exact halves rounded away from zero.",47.14,mm
+diagnostic_line_000177_q02,../dataset/1280x720/images/line_000005.png,line,multi_step,hard,"In Class A, subtract the combined value of Physics and Biology from the combined value of Science and Geography.",14,points
+diagnostic_pie_000031_q02,../dataset/512x512/images/pie_000031.png,pie,extraction,easy,What percentage is printed for Routers?,4,%
+diagnostic_line_000035_q02,../dataset/768x512/images/line_000003.png,line,trend,medium,Between which adjacent categories does Coastal drop the most? Give the start and end labels in order.,Wed → Thu,
+diagnostic_table_000094_q02,../dataset/768x768/images/table_000006.png,table,arithmetic,medium,"What is the arithmetic mean of the displayed values in Farm B? Round to two decimal places, with exact halves rounded away from zero.",57.23,tonnes
+diagnostic_pie_000165_q02,../dataset/1024x1024/images/pie_000021.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Feb and Apr?,27,percentage points
+diagnostic_table_000155_q02,../dataset/1024x1024/images/table_000011.png,table,multi_step,hard,"Add Feb and Mar in Devices. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",29.61,%
+diagnostic_line_000199_q02,../dataset/1280x720/images/line_000027.png,line,trend,medium,Count the decreases between neighboring points in Farm A.,4,steps
+diagnostic_pie_000017_q02,../dataset/512x512/images/pie_000017.png,pie,extraction,easy,Read the displayed percentage for Laptops.,11,%
+diagnostic_table_000178_q02,../dataset/1280x720/images/table_000006.png,table,arithmetic,medium,"For Warehouse East, what is the combined value of Mice and Printers?",1609,units
+diagnostic_line_000152_q02,../dataset/1024x1024/images/line_000008.png,line,ratios_percentages,hard,"In Bus, what is the ratio of Tue to Wed, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.01,ratio
+diagnostic_table_000176_q02,../dataset/1280x720/images/table_000004.png,table,extraction,easy,"For Building B, what is the displayed value at August?",277.3,kWh
+diagnostic_line_000044_q02,../dataset/768x512/images/line_000012.png,line,trend,medium,"Identify the start and end labels of the largest upward step in Class B, in that order.",History → Art,
+diagnostic_pie_000091_q02,../dataset/768x768/images/pie_000003.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Science and Geography?",15,percentage points
+diagnostic_table_000083_q02,../dataset/512x768/images/table_000023.png,table,multi_step,hard,"Add Jun and Sep in Payroll. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",23.94,%
+diagnostic_line_000167_q02,../dataset/1024x1024/images/line_000023.png,line,arithmetic,medium,What is Northgate plus Fairview in Adults?,5044,people
+diagnostic_pie_000015_q02,../dataset/512x512/images/pie_000015.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Wed and Sun?,18,percentage points
+diagnostic_table_000063_q02,../dataset/512x768/images/table_000003.png,table,extraction,easy,"For Rail, what is the displayed value at Thu?",1329,passengers
+diagnostic_line_000137_q02,../dataset/1024x768/images/line_000021.png,line,trend,medium,Between which adjacent categories does Online rise the most? Give the two labels in left-to-right order.,South → East,
+diagnostic_table_000011_q02,../dataset/512x512/images/table_000011.png,table,multi_step,hard,"In Class B, subtract the combined value of Chemistry and Biology from the combined value of Art and Geography.",24.7,points
+diagnostic_pie_000104_q02,../dataset/768x768/images/pie_000016.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate February and June?",11,percentage points
+diagnostic_line_000172_q02,../dataset/1024x1024/images/line_000028.png,line,trend,medium,"Classify the successive steps of Home. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_table_000120_q02,../dataset/1024x768/images/table_000004.png,table,arithmetic,medium,"What is the arithmetic mean of the displayed values in Farm A? Round to two decimal places, with exact halves rounded away from zero.",106.00,tonnes
+diagnostic_line_000143_q02,../dataset/1024x768/images/line_000027.png,line,multi_step,hard,"From the leftmost to the rightmost point, which series has the largest net increase?",Class B,
+diagnostic_table_000196_q02,../dataset/1280x720/images/table_000024.png,table,extraction,easy,What value is shown for Millet in Farm A?,36.5,tonnes
+diagnostic_pie_000126_q02,../dataset/1024x768/images/pie_000010.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for South and Uptown?,5,percentage points
+diagnostic_line_000113_q02,../dataset/768x768/images/line_000025.png,line,trend,medium,"Moving left to right, how many adjacent steps in Morning go down?",4,steps
+diagnostic_table_000056_q02,../dataset/768x512/images/table_000024.png,table,arithmetic,medium,What is Metal plus Batteries in Site A?,140.2,kg
+diagnostic_line_000013_q02,../dataset/512x512/images/line_000013.png,line,multi_step,hard,"From the leftmost to the rightmost point, which series has the largest net increase?",Adults,
+diagnostic_pie_000150_q02,../dataset/1024x1024/images/pie_000006.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Week 1 and Week 7?,7,percentage points
+diagnostic_bar_000138_q02,../dataset/1024x768/images/bar_000022.png,bar,comparison,easy,"In Dinner, is Noodles greater than Stew?",false,
+diagnostic_table_000164_q02,../dataset/1024x1024/images/table_000020.png,table,extraction,easy,What value is shown for West in Online?,189.6,USD thousands
+diagnostic_line_000077_q02,../dataset/512x768/images/line_000017.png,line,trend,medium,"Classify the successive steps of Site A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_bar_000156_q02,../dataset/1024x1024/images/bar_000012.png,bar,comparison,easy,Does Thu have a higher value than Fri in Coastal?,true,
+diagnostic_pie_000188_q02,../dataset/1280x720/images/pie_000016.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Wed and Sun?",45,percentage points
+diagnostic_table_000021_q02,../dataset/512x512/images/table_000021.png,table,arithmetic,medium,What is Thu plus Sun in Catalog?,7142,views
+diagnostic_table_000147_q02,../dataset/1024x1024/images/table_000003.png,table,multi_step,hard,"For Warehouse East, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",28.73,%
+diagnostic_line_000099_q02,../dataset/768x768/images/line_000011.png,line,trend,medium,"Classify the successive steps of Mobile. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_table_000019_q02,../dataset/512x512/images/table_000019.png,table,extraction,easy,"For Platform, what is the displayed value at Jun?",333,tickets
+diagnostic_bar_000054_q02,../dataset/768x512/images/bar_000022.png,bar,comparison,medium,Which category has the highest value in Coastal?,Fri,
+diagnostic_pie_000030_q02,../dataset/512x512/images/pie_000030.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Apr and Nov?,7,percentage points
+diagnostic_line_000146_q02,../dataset/1024x1024/images/line_000002.png,line,trend,medium,"How does Site A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_bar_000010_q02,../dataset/512x512/images/bar_000010.png,bar,comparison,easy,"At Week 7, which series has the highest value?",Team Red,
+diagnostic_table_000028_q02,../dataset/512x512/images/table_000028.png,table,arithmetic,medium,"For Farm A, what is the combined value of Millet and Peas?",186,tonnes
+diagnostic_table_000069_q02,../dataset/512x768/images/table_000009.png,table,multi_step,hard,"For Platform, what percentage of the displayed total is contributed by Mar and Oct together? Round to two decimal places, with exact halves rounded away from zero.",22.43,%
+diagnostic_table_000142_q02,../dataset/1024x768/images/table_000026.png,table,extraction,easy,What value is shown for Dec in Payroll?,97,USD thousands
+diagnostic_bar_000195_q02,../dataset/1280x720/images/bar_000023.png,bar,comparison,easy,"At Week 6, which series has the highest value?",Team Blue,
+diagnostic_line_000042_q02,../dataset/768x512/images/line_000010.png,line,trend,medium,Count the decreases between neighboring points in Mobile.,3,steps
+diagnostic_table_000174_q02,../dataset/1280x720/images/table_000002.png,table,arithmetic,hard,Sum the displayed columns in each row. What is the absolute difference between the totals for Pediatrics and Orthopedics?,312,visits
+diagnostic_bar_000040_q02,../dataset/768x512/images/bar_000008.png,bar,comparison,easy,Which has the greater value in Inland: Wed or Sun?,Sun,
+diagnostic_line_000080_q02,../dataset/512x768/images/line_000020.png,line,trend,medium,"Classify the successive steps of Platform. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_table_000029_q02,../dataset/512x512/images/table_000029.png,table,multi_step,hard,"For Adults, what percentage of the displayed total is contributed by Brookfield and Fairview together? Round to two decimal places, with exact halves rounded away from zero.",42.06,%
+diagnostic_table_000045_q02,../dataset/768x512/images/table_000013.png,table,extraction,easy,What value is shown for Tue in Home?,4706,views
+diagnostic_bar_000132_q02,../dataset/1024x768/images/bar_000016.png,bar,comparison,medium,"For Dinner, which category ranks last by value?",Omelet,
+diagnostic_line_000162_q02,../dataset/1024x1024/images/line_000018.png,line,trend,medium,Between which adjacent categories does Lunch drop the most? Give the start and end labels in order.,Pasta → Soup,
+diagnostic_table_000170_q02,../dataset/1024x1024/images/table_000026.png,table,arithmetic,medium,"In Payroll, what is the absolute difference between Jan and Dec?",0,USD thousands
+diagnostic_bar_000033_q02,../dataset/768x512/images/bar_000001.png,bar,comparison,medium,"For Shift 1, which category ranks last by value?",Line B,
+diagnostic_table_000071_q02,../dataset/512x768/images/table_000011.png,table,multi_step,hard,"For Shift 2, what percentage of the displayed total is contributed by Line E and Line F together? Round to two decimal places, with exact halves rounded away from zero.",26.95,%
+diagnostic_line_000041_q02,../dataset/768x512/images/line_000009.png,line,trend,medium,"Identify the two ends of the largest downward step in In-store, from left to right.",Market → Uptown,
+diagnostic_table_000187_q02,../dataset/1280x720/images/table_000015.png,table,extraction,easy,What value is shown for Mar in Payroll?,359.7,USD thousands
+diagnostic_bar_000158_q02,../dataset/1024x1024/images/bar_000014.png,bar,comparison,medium,"In Adults, count the categories with values greater than the one for Brookfield.",1,categories
+diagnostic_line_000098_q02,../dataset/768x768/images/line_000010.png,line,trend,medium,"Identify the two ends of the largest downward step in Farm A, from left to right.",Rye → Millet,
+diagnostic_table_000110_q02,../dataset/768x768/images/table_000022.png,table,ratios_percentages,hard,"What is the signed percentage change in Rail from Tue to Wed? Round to two decimal places, with exact halves rounded away from zero.",130.13,%
+diagnostic_table_000121_q02,../dataset/1024x768/images/table_000005.png,table,multi_step,hard,"In Home, subtract the combined value of Wed and Thu from the combined value of Mon and Tue.",-1164,views
+diagnostic_bar_000058_q02,../dataset/768x512/images/bar_000026.png,bar,comparison,medium,How many categories in Warehouse East exceed Webcams's value?,2,categories
+diagnostic_table_000101_q02,../dataset/768x768/images/table_000013.png,table,arithmetic,medium,"How far apart are the Shift 1 values for Line F and Line I, in items?",269,items
+diagnostic_line_000067_q02,../dataset/512x768/images/line_000007.png,line,trend,medium,Between which adjacent categories does Morning drop the most? Give the start and end labels in order.,Primary care → Cardiology,
+diagnostic_table_000168_q02,../dataset/1024x1024/images/table_000024.png,table,extraction,easy,"For Payroll, what is the displayed value at Nov?",303,USD thousands
+diagnostic_bar_000087_q02,../dataset/512x768/images/bar_000027.png,bar,comparison,easy,Which has the greater value in Afternoon: Primary care or Dental?,Primary care,
+diagnostic_line_000183_q02,../dataset/1280x720/images/line_000011.png,line,trend,medium,Between which adjacent categories does Payroll drop the most? Give the start and end labels in order.,Aug → Sep,
+diagnostic_table_000003_q02,../dataset/512x512/images/table_000003.png,table,multi_step,hard,"Add Mon and Wed in Coastal. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",60.69,%
+diagnostic_table_000100_q02,../dataset/768x768/images/table_000012.png,table,arithmetic,medium,"How far apart are the Class A values for Math and Chemistry, in points?",3.7,points
+diagnostic_bar_000139_q02,../dataset/1024x768/images/bar_000023.png,bar,comparison,medium,"In Site A, count the categories with values greater than the one for Batteries.",1,categories
+diagnostic_table_000051_q02,../dataset/768x512/images/table_000019.png,table,extraction,easy,What value is shown for February in Building A?,192.3,kWh
+diagnostic_line_000179_q02,../dataset/1280x720/images/line_000007.png,line,trend,medium,Count the decreases between neighboring points in Adults.,1,steps
+diagnostic_table_000191_q02,../dataset/1280x720/images/table_000019.png,table,ratios_percentages,hard,"For Online, express West as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",36.61,%
+diagnostic_bar_000184_q02,../dataset/1280x720/images/bar_000012.png,bar,comparison,easy,"In Warehouse East, is Printers greater than Speakers?",false,
+diagnostic_line_000089_q02,../dataset/768x768/images/line_000001.png,line,trend,medium,Between which adjacent categories does Coastal drop the most? Give the start and end labels in order.,Sat → Sun,
+diagnostic_table_000125_q02,../dataset/1024x768/images/table_000009.png,table,multi_step,hard,"For Building A, what percentage of the displayed total is contributed by April and May together? Round to two decimal places, with exact halves rounded away from zero.",51.51,%
+diagnostic_bar_000190_q02,../dataset/1280x720/images/bar_000018.png,bar,comparison,easy,Does Line A have a higher value than Line E in Shift 2?,true,
+diagnostic_line_000123_q02,../dataset/1024x768/images/line_000007.png,line,trend,medium,Between which adjacent categories does Bus drop the most? Give the start and end labels in order.,Thu → Fri,
+diagnostic_pie_000085_q02,../dataset/512x768/images/pie_000025.png,pie,comparison,medium,Which category has the highest value in Adults?,Parkside,
+diagnostic_bar_000065_q02,../dataset/512x768/images/bar_000005.png,bar,comparison,easy,"In Home, is Sat greater than Thu?",false,
+diagnostic_line_000154_q02,../dataset/1024x1024/images/line_000010.png,line,trend,medium,Between which adjacent categories does Inland rise the most? Give the two labels in left-to-right order.,Wed → Thu,
+diagnostic_bar_000008_q02,../dataset/512x512/images/bar_000008.png,bar,comparison,easy,Does Week 5 have a higher value than Week 1 in Mobile?,false,
+diagnostic_line_000012_q02,../dataset/512x512/images/line_000012.png,line,trend,medium,"Identify the two ends of the largest downward step in Building A, from left to right.",November → December,
+diagnostic_pie_000182_q02,../dataset/1280x720/images/pie_000010.png,pie,comparison,medium,"For Home, which category ranks first by value?",Fri,
+diagnostic_line_000055_q02,../dataset/768x512/images/line_000023.png,line,trend,medium,"Identify the two ends of the largest downward step in Class A, from left to right.",Geography → Chemistry,
+diagnostic_bar_000200_q02,../dataset/1280x720/images/bar_000028.png,bar,comparison,medium,Which category has the lowest value in Web?,Week 5,
+diagnostic_pie_000135_q02,../dataset/1024x768/images/pie_000019.png,pie,comparison,easy,"For Payroll, which is larger, Jan or Jun?",Jun,
+diagnostic_line_000025_q02,../dataset/512x512/images/line_000025.png,line,trend,medium,"Classify the successive steps of Building A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_bar_000037_q02,../dataset/768x512/images/bar_000005.png,bar,comparison,medium,Which category has the lowest value in Class B?,Geography,
+diagnostic_pie_000157_q02,../dataset/1024x1024/images/pie_000013.png,pie,comparison,medium,Which category has the lowest value in Home?,Fri,
+diagnostic_line_000009_q02,../dataset/512x512/images/line_000009.png,line,trend,medium,Between which adjacent categories does Platform drop the most? Give the start and end labels in order.,Aug → Sep,
+diagnostic_bar_000112_q02,../dataset/768x768/images/bar_000024.png,bar,comparison,easy,"For Morning, which is larger, Nutrition or Rehab?",Nutrition,
+diagnostic_line_000161_q02,../dataset/1024x1024/images/line_000017.png,line,trend,medium,"Identify the two ends of the largest downward step in Web, from left to right.",Week 5 → Week 6,
+diagnostic_pie_000079_q02,../dataset/512x768/images/pie_000019.png,pie,comparison,medium,Which category has the lowest value in Morning?,Orthopedics,
+diagnostic_line_000133_q02,../dataset/1024x768/images/line_000017.png,line,trend,medium,"Identify the start and end labels of the largest upward step in Bus, in that order.",Tue → Wed,
+diagnostic_bar_000093_q02,../dataset/768x768/images/bar_000005.png,bar,comparison,medium,"In Web, count the categories with values greater than the one for Week 7.",1,categories
+diagnostic_pie_000059_q02,../dataset/768x512/images/pie_000027.png,pie,comparison,easy,Which has the greater value in Bus: Tue or Sat?,Sat,
+diagnostic_line_000084_q02,../dataset/512x768/images/line_000024.png,line,trend,medium,"Identify the two ends of the largest downward step in Rail, from left to right.",Wed → Thu,
+diagnostic_bar_000014_q02,../dataset/512x512/images/bar_000014.png,bar,comparison,medium,"For Platform, which category ranks last by value?",Jul,
+diagnostic_line_000036_q02,../dataset/768x512/images/line_000004.png,line,trend,medium,Between which adjacent categories does Class A drop the most? Give the start and end labels in order.,Physics → Chemistry,
+diagnostic_pie_000141_q02,../dataset/1024x768/images/pie_000025.png,pie,comparison,medium,Which category has the highest value in Home?,Mon,
+diagnostic_bar_000076_q02,../dataset/512x768/images/bar_000016.png,bar,comparison,easy,"At Dec, which series has the highest value?",Payroll,
+diagnostic_pie_000128_q02,../dataset/1024x768/images/pie_000012.png,pie,comparison,medium,Which category has the highest value in Warehouse East?,Headsets,
+diagnostic_bar_000023_q02,../dataset/512x512/images/bar_000023.png,bar,comparison,medium,How many categories in Team Blue exceed Week 6's value?,3,categories
+diagnostic_pie_000169_q02,../dataset/1024x1024/images/pie_000025.png,pie,comparison,medium,"For Warehouse East, which category ranks last by value?",Routers,
+diagnostic_bar_000060_q02,../dataset/768x512/images/bar_000028.png,bar,comparison,medium,How many categories in Building B exceed January's value?,1,categories
+diagnostic_pie_000070_q02,../dataset/512x768/images/pie_000010.png,pie,comparison,easy,Which has the greater value in Shift 1: Line A or Line I?,Line A,
+diagnostic_bar_000078_q02,../dataset/512x768/images/bar_000018.png,bar,comparison,medium,"For Lunch, which category ranks first by value?",Noodles,
+diagnostic_pie_000088_q02,../dataset/512x768/images/pie_000028.png,pie,comparison,medium,Which category has the highest value in Farm A?,Canola,
+diagnostic_bar_000140_q02,../dataset/1024x768/images/bar_000024.png,bar,comparison,medium,How many categories in Adults exceed Oakridge's value?,0,categories
+diagnostic_pie_000001_q02,../dataset/512x512/images/pie_000001.png,pie,comparison,medium,"For Online, which category ranks first by value?",North,
+diagnostic_bar_000160_q02,../dataset/1024x1024/images/bar_000016.png,bar,comparison,medium,"For Shift 1, which category ranks first by value?",Line F,
+diagnostic_pie_000118_q02,../dataset/1024x768/images/pie_000002.png,pie,comparison,medium,"For Building A, which category ranks last by value?",September,
+diagnostic_bar_000016_q02,../dataset/512x512/images/bar_000016.png,bar,comparison,medium,How many categories in Team Blue exceed Week 3's value?,1,categories
+diagnostic_pie_000144_q02,../dataset/1024x768/images/pie_000028.png,pie,comparison,medium,"For Team Red, which category ranks first by value?",Week 4,
+diagnostic_pie_000050_q02,../dataset/768x512/images/pie_000018.png,pie,comparison,medium,Which category has the highest value in Morning?,Dental,
+diagnostic_pie_000197_q02,../dataset/1280x720/images/pie_000025.png,pie,comparison,easy,"For Web, which is larger, Week 2 or Week 10?",Week 10,
+diagnostic_pie_000092_q02,../dataset/768x768/images/pie_000004.png,pie,comparison,easy,Which has the greater value in Home: Thu or Fri?,Thu,
+diagnostic_pie_000022_q02,../dataset/512x512/images/pie_000022.png,pie,comparison,easy,"For Building A, which is larger, February or July?",July,
+diagnostic_pie_000047_q02,../dataset/768x512/images/pie_000015.png,pie,comparison,easy,Which has the greater value in Farm A: Rice or Rye?,Rye,
+diagnostic_pie_000048_q02,../dataset/768x512/images/pie_000016.png,pie,comparison,easy,Which has the greater value in Building A: May or July?,July,
+diagnostic_pie_000173_q02,../dataset/1280x720/images/pie_000001.png,pie,comparison,easy,"For Platform, which is larger, Feb or Mar?",Feb,
+diagnostic_pie_000166_q02,../dataset/1024x1024/images/pie_000022.png,pie,comparison,easy,Which has the greater value in Coastal: Sat or Sun?,Sun,
+diagnostic_pie_000039_q02,../dataset/768x512/images/pie_000007.png,pie,comparison,easy,Which has the greater value in Adults: Riverside or Fairview?,Fairview,
+diagnostic_bar_000148_q03,../dataset/1024x1024/images/bar_000004.png,bar,arithmetic,medium,"In Farm B, what is the absolute difference between Rice and Rye?",19,tonnes
+diagnostic_bar_000181_q03,../dataset/1280x720/images/bar_000009.png,bar,ratios_percentages,hard,"In Bus, what is the ratio of Wed to Fri, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.15,ratio
+diagnostic_bar_000151_q03,../dataset/1024x1024/images/bar_000007.png,bar,extraction,easy,What value is shown for East in Online?,238.9,USD thousands
+diagnostic_bar_000117_q03,../dataset/1024x768/images/bar_000001.png,bar,multi_step,hard,Which category has the greatest sum across the displayed series?,History,
+diagnostic_bar_000034_q03,../dataset/768x512/images/bar_000002.png,bar,arithmetic,medium,"In In-store, what is the absolute difference between East and Midtown?",22,USD thousands
+diagnostic_bar_000111_q03,../dataset/768x768/images/bar_000023.png,bar,ratios_percentages,hard,"In Lunch, what is the ratio of Salad to Soup, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.17,ratio
+diagnostic_bar_000114_q03,../dataset/768x768/images/bar_000026.png,bar,extraction,easy,"For Coastal, what is the displayed value at Tue?",4.8,mm
+diagnostic_bar_000194_q03,../dataset/1280x720/images/bar_000022.png,bar,arithmetic,medium,"What is the arithmetic mean of the displayed values in Platform? Round to two decimal places, with exact halves rounded away from zero.",153.67,tickets
+diagnostic_bar_000018_q03,../dataset/512x512/images/bar_000018.png,bar,ratios_percentages,hard,"For Platform, what is Aug's value divided by Mar's value? Round to two decimal places, with exact halves rounded away from zero.",3.39,ratio
+diagnostic_table_000109_q03,../dataset/768x768/images/table_000021.png,table,extraction,easy,What value is shown for Week 8 in Web?,397,orders
+diagnostic_line_000198_q03,../dataset/1280x720/images/line_000026.png,line,multi_step,hard,"For Home, what is (Tue + Thu) minus (Fri + Sat)?",1386,views
+diagnostic_bar_000082_q03,../dataset/512x768/images/bar_000022.png,bar,multi_step,hard,"For Class A, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",39.32,%
+diagnostic_pie_000108_q03,../dataset/768x768/images/pie_000020.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Fri and Sat?,23,percentage points
+diagnostic_table_000116_q03,../dataset/768x768/images/table_000028.png,table,arithmetic,medium,"What is the arithmetic mean of the displayed values in Mobile? Round to two decimal places, with exact halves rounded away from zero.",375.50,orders
+diagnostic_line_000097_q03,../dataset/768x768/images/line_000009.png,line,extraction,easy,What value is shown for Wed in Catalog?,6935,views
+diagnostic_bar_000106_q03,../dataset/768x768/images/bar_000018.png,bar,multi_step,hard,"After adding the displayed series within each category, which category has the largest total?",Week 1,
+diagnostic_pie_000052_q03,../dataset/768x512/images/pie_000020.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for April and July?,14,percentage points
+diagnostic_table_000073_q03,../dataset/512x768/images/table_000013.png,table,arithmetic,medium,"For Afternoon, what is the combined value of Imaging and Orthopedics?",197,visits
+diagnostic_line_000038_q03,../dataset/768x512/images/line_000006.png,line,extraction,easy,What value is shown for Monitors in Warehouse East?,505,units
+diagnostic_bar_000064_q03,../dataset/512x768/images/bar_000004.png,bar,arithmetic,medium,"In Catalog, what is the absolute difference between Thu and Fri?",60,views
+diagnostic_table_000043_q03,../dataset/768x512/images/table_000011.png,table,ratios_percentages,hard,"For Morning, what is Pediatrics's value divided by Imaging's value? Round to two decimal places, with exact halves rounded away from zero.",1.86,ratio
+diagnostic_line_000004_q03,../dataset/512x512/images/line_000004.png,line,multi_step,hard,"For Warehouse East, what percentage of the displayed total is contributed by Printers and Routers together? Round to two decimal places, with exact halves rounded away from zero.",33.61,%
+diagnostic_bar_000124_q03,../dataset/1024x768/images/bar_000008.png,bar,extraction,easy,"For Dinner, what is the displayed value at Pasta?",90,meals
+diagnostic_table_000159_q03,../dataset/1024x1024/images/table_000015.png,table,arithmetic,hard,How far apart are the totals for Pasta and Stew after adding each row's numeric cells?,43,meals
+diagnostic_line_000061_q03,../dataset/512x768/images/line_000001.png,line,ratios_percentages,hard,"For Lunch, express Stew as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",14.62,%
+diagnostic_bar_000103_q03,../dataset/768x768/images/bar_000015.png,bar,multi_step,hard,"For Online, what is (Central + Airport) minus (Harbor + Market)?",199.1,USD thousands
+diagnostic_table_000130_q03,../dataset/1024x768/images/table_000014.png,table,extraction,easy,What value is shown for Orthopedics in Afternoon?,62,visits
+diagnostic_line_000005_q03,../dataset/512x512/images/line_000005.png,line,ratios_percentages,hard,"What percentage of the displayed total for Class A comes from Geography? Round to two decimal places, with exact halves rounded away from zero.",20.27,%
+diagnostic_bar_000131_q03,../dataset/1024x768/images/bar_000015.png,bar,arithmetic,medium,Add the displayed values across all categories for Class A.,193,points
+diagnostic_table_000026_q03,../dataset/512x512/images/table_000026.png,table,multi_step,hard,"In Catalog, subtract the combined value of Thu and Fri from the combined value of Tue and Wed.",7695,views
+diagnostic_line_000167_q03,../dataset/1024x1024/images/line_000023.png,line,extraction,easy,"For Adults, what is the displayed value at Northgate?",2329,people
+diagnostic_bar_000185_q03,../dataset/1280x720/images/bar_000013.png,bar,ratios_percentages,hard,"Relative to Fri, by what percentage did Inland change at Sat? Round to two decimal places, with exact halves rounded away from zero.",45.45,%
+diagnostic_table_000102_q03,../dataset/768x768/images/table_000014.png,table,arithmetic,medium,What is Oct plus Nov in Payroll?,229,USD thousands
+diagnostic_line_000062_q03,../dataset/512x768/images/line_000002.png,line,multi_step,hard,"For Platform, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",17.47,%
+diagnostic_table_000127_q03,../dataset/1024x768/images/table_000011.png,table,extraction,easy,"For Coastal, what is the displayed value at Mon?",82,mm
+diagnostic_line_000115_q03,../dataset/768x768/images/line_000027.png,line,ratios_percentages,hard,"For Inland, express Tue as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",18.31,%
+diagnostic_table_000011_q03,../dataset/512x512/images/table_000011.png,table,arithmetic,medium,"Across the displayed categories, what is the average value in Class B? Round to two decimal places, with exact halves rounded away from zero.",67.21,points
+diagnostic_line_000134_q03,../dataset/1024x768/images/line_000018.png,line,multi_step,hard,"Add Line E and Line J in Shift 1. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",37.20,%
+diagnostic_table_000053_q03,../dataset/768x512/images/table_000021.png,table,extraction,easy,What value is shown for Market in In-store?,120,USD thousands
+diagnostic_line_000177_q03,../dataset/1280x720/images/line_000005.png,line,ratios_percentages,hard,"In Class B, what is the ratio of Geography to Physics, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",0.82,ratio
+diagnostic_table_000083_q03,../dataset/512x768/images/table_000023.png,table,arithmetic,medium,What is the sum of all displayed values in Operations?,772.5,USD thousands
+diagnostic_line_000035_q03,../dataset/768x512/images/line_000003.png,line,multi_step,hard,"Add Wed and Fri in Coastal. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",62.78,%
+diagnostic_table_000057_q03,../dataset/768x512/images/table_000025.png,table,extraction,easy,"For Platform, what is the displayed value at Apr?",258,tickets
+diagnostic_line_000152_q03,../dataset/1024x1024/images/line_000008.png,line,ratios_percentages,hard,"What percentage of the displayed total for Bus comes from Tue? Round to two decimal places, with exact halves rounded away from zero.",33.26,%
+diagnostic_table_000176_q03,../dataset/1280x720/images/table_000004.png,table,arithmetic,medium,"What is the arithmetic mean of the displayed values in Building A? Round to two decimal places, with exact halves rounded away from zero.",365.68,kWh
+diagnostic_line_000096_q03,../dataset/768x768/images/line_000008.png,line,multi_step,hard,"For Lunch, what percentage of the displayed total is contributed by Pasta and Flatbread together? Round to two decimal places, with exact halves rounded away from zero.",59.37,%
+diagnostic_table_000174_q03,../dataset/1280x720/images/table_000002.png,table,extraction,easy,What value is shown for Eye care in Morning?,109,visits
+diagnostic_line_000136_q03,../dataset/1024x768/images/line_000020.png,line,multi_step,hard,Compare each series' final value minus its initial value. Which has the greatest positive change?,Payroll,
+diagnostic_table_000019_q03,../dataset/512x512/images/table_000019.png,table,ratios_percentages,hard,"In Platform, what is the ratio of Jun to Oct, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.19,ratio
+diagnostic_table_000075_q03,../dataset/512x768/images/table_000015.png,table,arithmetic,medium,Add the displayed values across all categories for Building A.,1608,kWh
+diagnostic_table_000147_q03,../dataset/1024x1024/images/table_000003.png,table,extraction,easy,"For Warehouse West, what is the displayed value at Speakers?",327,units
+diagnostic_line_000077_q03,../dataset/512x768/images/line_000017.png,line,multi_step,hard,"From the leftmost to the rightmost point, which series has the largest net increase?",Site B,
+diagnostic_table_000129_q03,../dataset/1024x768/images/table_000013.png,table,ratios_percentages,hard,"For Inland, express Thu as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",31.76,%
+diagnostic_table_000068_q03,../dataset/512x768/images/table_000008.png,table,arithmetic,hard,How far apart are the totals for Plastic and Electronics after adding each row's numeric cells?,132,kg
+diagnostic_table_000155_q03,../dataset/1024x1024/images/table_000011.png,table,extraction,easy,"For Devices, what is the displayed value at Mar?",243,tickets
+diagnostic_line_000189_q03,../dataset/1280x720/images/line_000017.png,line,trend,medium,Between which adjacent categories does Dinner rise the most? Give the two labels in left-to-right order.,Soup → Rice bowl,
+diagnostic_table_000094_q03,../dataset/768x768/images/table_000006.png,table,ratios_percentages,hard,"For Farm B, express Oats as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",7.34,%
+diagnostic_table_000069_q03,../dataset/512x768/images/table_000009.png,table,arithmetic,hard,Sum the displayed columns in each row. What is the absolute difference between the totals for Jun and Jul?,424,tickets
+diagnostic_table_000175_q03,../dataset/1280x720/images/table_000003.png,table,multi_step,hard,"For Devices, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero.",15.17,%
+diagnostic_line_000180_q03,../dataset/1280x720/images/line_000008.png,line,trend,medium,Between which adjacent categories does Class A rise the most? Give the two labels in left-to-right order.,Geography → Physics,
+diagnostic_table_000056_q03,../dataset/768x512/images/table_000024.png,table,extraction,easy,"For Site A, what is the displayed value at Metal?",119.4,kg
+diagnostic_line_000074_q03,../dataset/512x768/images/line_000014.png,line,trend,medium,Count the decreases between neighboring points in Building A.,4,steps
+diagnostic_table_000049_q03,../dataset/768x512/images/table_000017.png,table,ratios_percentages,hard,"For Bus, express Thu as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero.",5.94,%
+diagnostic_table_000120_q03,../dataset/1024x768/images/table_000004.png,table,multi_step,hard,"For Farm A, what is (Wheat + Rice) minus (Soy + Peas)?",-69,tonnes
+diagnostic_table_000032_q03,../dataset/512x512/images/table_000032.png,table,arithmetic,medium,Add the displayed values across all categories for Site B.,1006,kg
+diagnostic_line_000199_q03,../dataset/1280x720/images/line_000027.png,line,trend,medium,"How does Farm A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_table_000171_q03,../dataset/1024x1024/images/table_000027.png,table,extraction,easy,"For Devices, what is the displayed value at Feb?",103,tickets
+diagnostic_line_000172_q03,../dataset/1024x1024/images/line_000028.png,line,trend,medium,Count the decreases between neighboring points in Home.,2,steps
+diagnostic_table_000164_q03,../dataset/1024x1024/images/table_000020.png,table,ratios_percentages,hard,"For Online, what is Harbor's value divided by Midtown's value? Round to two decimal places, with exact halves rounded away from zero.",0.86,ratio
+diagnostic_table_000196_q03,../dataset/1280x720/images/table_000024.png,table,arithmetic,medium,"How far apart are the Farm A values for Barley and Millet, in tonnes?",77.7,tonnes
+diagnostic_table_000170_q03,../dataset/1024x1024/images/table_000026.png,table,multi_step,hard,"After adding the displayed series within each category, which category has the largest total?",Feb,
+diagnostic_line_000146_q03,../dataset/1024x1024/images/line_000002.png,line,trend,medium,"Moving left to right, how many adjacent steps in Site A go down?",1,steps
+diagnostic_table_000121_q03,../dataset/1024x768/images/table_000005.png,table,extraction,easy,"For Home, what is the displayed value at Tue?",5792,views
+diagnostic_line_000013_q03,../dataset/512x512/images/line_000013.png,line,trend,medium,Between which adjacent categories does Adults drop the most? Give the start and end labels in order.,Northgate → Fairview,
+diagnostic_table_000071_q03,../dataset/512x768/images/table_000011.png,table,ratios_percentages,hard,"What percentage of the displayed total for Shift 2 comes from Line F? Round to two decimal places, with exact halves rounded away from zero.",18.69,%
+diagnostic_table_000063_q03,../dataset/512x768/images/table_000003.png,table,arithmetic,medium,What is Fri plus Sat in Bus?,2503,passengers
+diagnostic_table_000045_q03,../dataset/768x512/images/table_000013.png,table,multi_step,hard,"Add Tue and Thu in Home. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",47.98,%
+diagnostic_line_000113_q03,../dataset/768x768/images/line_000025.png,line,trend,medium,Between which adjacent categories does Morning drop the most? Give the start and end labels in order.,Dermatology → Orthopedics,
+diagnostic_table_000021_q03,../dataset/512x512/images/table_000021.png,table,extraction,easy,What value is shown for Mon in Home?,4115,views
+diagnostic_line_000143_q03,../dataset/1024x768/images/line_000027.png,line,trend,medium,"How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_table_000187_q03,../dataset/1280x720/images/table_000015.png,table,ratios_percentages,hard,"Relative to May, by what percentage did Payroll change at Jul? Round to two decimal places, with exact halves rounded away from zero.",-38.01,%
+diagnostic_table_000003_q03,../dataset/512x512/images/table_000003.png,table,arithmetic,medium,"For Coastal, what is the combined value of Mon and Sat?",99,mm
+diagnostic_table_000100_q03,../dataset/768x768/images/table_000012.png,table,multi_step,hard,"For Class A, what is (Math + History) minus (English + Computing)?",10.3,points
+diagnostic_line_000099_q03,../dataset/768x768/images/line_000011.png,line,trend,medium,"Moving left to right, how many adjacent steps in Web go down?",4,steps
+diagnostic_table_000125_q03,../dataset/1024x768/images/table_000009.png,table,extraction,easy,What value is shown for February in Building A?,338.8,kWh
+diagnostic_line_000067_q03,../dataset/512x768/images/line_000007.png,line,trend,medium,"How does Morning behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+diagnostic_table_000168_q03,../dataset/1024x1024/images/table_000024.png,table,ratios_percentages,hard,"For Operations, what is Nov's value divided by Jun's value? Round to two decimal places, with exact halves rounded away from zero.",0.18,ratio
+diagnostic_table_000029_q03,../dataset/512x512/images/table_000029.png,table,arithmetic,medium,"How far apart are the Adults values for Central and Brookfield, in people?",1200,people
+diagnostic_table_000191_q03,../dataset/1280x720/images/table_000019.png,table,multi_step,hard,"Add East and Central in Online. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero.",63.39,%
+diagnostic_line_000179_q03,../dataset/1280x720/images/line_000007.png,line,trend,medium,"Identify the two ends of the largest downward step in Adults, from left to right.",Lakeside → Parkside,
+diagnostic_table_000028_q03,../dataset/512x512/images/table_000028.png,table,extraction,easy,"For Farm A, what is the displayed value at Rice?",131,tonnes
+diagnostic_line_000183_q03,../dataset/1280x720/images/line_000011.png,line,trend,medium,"Identify the start and end labels of the largest upward step in Operations, in that order.",May → Jun,
+diagnostic_table_000110_q03,../dataset/768x768/images/table_000022.png,table,ratios_percentages,hard,"What percentage of the displayed total for Rail comes from Sat? Round to two decimal places, with exact halves rounded away from zero.",17.05,%
+diagnostic_table_000051_q03,../dataset/768x512/images/table_000019.png,table,arithmetic,medium,"Across the displayed categories, what is the average value in Building A? Round to two decimal places, with exact halves rounded away from zero.",347.74,kWh
+diagnostic_pie_000104_q03,../dataset/768x768/images/pie_000016.png,pie,comparison,easy,Which has the greater value in Building A: June or December?,December,
+diagnostic_table_000101_q03,../dataset/768x768/images/table_000013.png,table,multi_step,hard,"For Shift 1, what percentage of the displayed total is contributed by Line F and Line I together? Round to two decimal places, with exact halves rounded away from zero.",61.41,%
+diagnostic_line_000162_q03,../dataset/1024x1024/images/line_000018.png,line,trend,medium,Count the decreases between neighboring points in Dinner.,5,steps
+diagnostic_pie_000122_q03,../dataset/1024x768/images/pie_000006.png,pie,comparison,easy,Which has the greater value in Morning: Nutrition or Eye care?,Eye care,
+diagnostic_table_000142_q03,../dataset/1024x768/images/table_000026.png,table,ratios_percentages,hard,"In Payroll, what is the ratio of Nov to Aug, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",0.55,ratio
+diagnostic_line_000098_q03,../dataset/768x768/images/line_000010.png,line,trend,medium,Count the decreases between neighboring points in Farm B.,6,steps
+diagnostic_table_000178_q03,../dataset/1280x720/images/table_000006.png,table,arithmetic,medium,"How far apart are the Warehouse East values for Headsets and Printers, in units?",41,units
+diagnostic_pie_000031_q03,../dataset/512x512/images/pie_000031.png,pie,comparison,easy,"For Warehouse East, which is larger, Routers or Speakers?",Speakers,
+diagnostic_line_000042_q03,../dataset/768x512/images/line_000010.png,line,trend,medium,"Identify the two ends of the largest downward step in Mobile, from left to right.",Week 2 → Week 3,
+diagnostic_pie_000046_q03,../dataset/768x512/images/pie_000014.png,pie,comparison,easy,Which has the greater value in Warehouse East: Laptops or Speakers?,Laptops,
+diagnostic_line_000055_q03,../dataset/768x512/images/line_000023.png,line,trend,medium,Count the decreases between neighboring points in Class A.,3,steps
+diagnostic_pie_000015_q03,../dataset/512x512/images/pie_000015.png,pie,comparison,medium,"For Home, which category ranks last by value?",Fri,
+diagnostic_line_000154_q03,../dataset/1024x1024/images/line_000010.png,line,trend,medium,Count the decreases between neighboring points in Coastal.,2,steps
+diagnostic_bar_000010_q03,../dataset/512x512/images/bar_000010.png,bar,comparison,medium,Which category has the lowest value in Team Blue?,Week 7,
+diagnostic_pie_000020_q03,../dataset/512x512/images/pie_000020.png,pie,comparison,medium,Which category has the highest value in Home?,Tue,

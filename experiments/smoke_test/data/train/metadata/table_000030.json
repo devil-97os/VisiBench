@@ -1,0 +1,89 @@
+{
+  "sample_id": "table_000030",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Pediatrics",
+    "Cardiology",
+    "Dermatology",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      234,
+      282,
+      164,
+      198
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      234,
+      282,
+      164,
+      198
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      234,
+      282,
+      164,
+      198
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#4285f4",
+      "#34a853",
+      "#fbbc04",
+      "#ea4335"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 13,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6832065135417497,
+    "line_width": 2.709493682724368,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 2286880672550866127,
+    "data": 16162354369677463221,
+    "style": 10007235656294721124,
+    "layout": 1711253060037571890,
+    "transform": 12023533448907737756,
+    "difficulty": 15540530109978949505
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000030.png",
+  "metadata_path": "metadata\\table_000030.json",
+  "content_fingerprint": "318c9bca18dd8fce3a8ba643d624c2766ea14a3bbcddd8e862432eda48fd61d3",
+  "image_sha256": "22a49db8795505f2e0b5ccdfb48a82d56bd10112b0ad218adae9068da4f78fad"
+}

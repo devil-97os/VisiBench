@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_217278553_pie_000038",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "February",
+    "March",
+    "August",
+    "December"
+  ],
+  "series": {
+    "Building A": [
+      215,
+      215,
+      410,
+      495
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      215,
+      215,
+      410,
+      495
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      215,
+      215,
+      410,
+      495
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 275,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7148087967153065705,
+    "data": 13010009048361267637,
+    "style": 12868258462265204450,
+    "layout": 3905577919141093286,
+    "transform": 17886355992819179764,
+    "difficulty": 10608513107279732971
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    16.0,
+    16.0,
+    31.0,
+    37.0
+  ],
+  "image_path": "images\\v2_217278553_pie_000038.png",
+  "metadata_path": "metadata\\v2_217278553_pie_000038.json",
+  "content_fingerprint": "b34b0751c4ab7c971b3d7e4fef18532add0890dd41a1b4487613c5d4073bf3d6",
+  "image_sha256": "cf136dfe8ff54836c445acad3470affe7cda4dd6411b1b9f0a9e987c758c94b5"
+}

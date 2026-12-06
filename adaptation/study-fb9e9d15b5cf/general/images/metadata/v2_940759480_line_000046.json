@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_940759480_line_000046",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "series": {
+    "Payroll": [
+      335,
+      250,
+      280
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      335,
+      250,
+      280
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      335,
+      250,
+      280
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 2540960298313196596,
+    "data": 7747319871544489634,
+    "style": 10844038676330781734,
+    "layout": 13391674956024663106,
+    "transform": 6111092971517292895,
+    "difficulty": 3742693581089574022
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759480_line_000046.png",
+  "metadata_path": "metadata\\v2_940759480_line_000046.json",
+  "content_fingerprint": "285af7f6aa55c228e2ceebb192cc991a2a1a5f08813fca17053ed02e7ae03d24",
+  "image_sha256": "ece6e3b33ce118179353ef8eeadf7487de2bfe59b63a6f4efc90ed431bba5e2d"
+}

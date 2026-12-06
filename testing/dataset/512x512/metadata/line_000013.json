@@ -1,0 +1,135 @@
+{
+  "sample_id": "line_000013",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Riverside",
+    "Hillview",
+    "Lakeside",
+    "Brookfield",
+    "Oakridge",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      1495,
+      2222,
+      2102,
+      2322,
+      2077,
+      1825,
+      2929,
+      2415
+    ],
+    "Children": [
+      1852,
+      1842,
+      1811,
+      1496,
+      2235,
+      2289,
+      2008,
+      2182
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      1495,
+      2222,
+      2102,
+      2322,
+      2077,
+      1825,
+      2929,
+      2415
+    ],
+    "Children": [
+      1852,
+      1842,
+      1811,
+      1496,
+      2235,
+      2289,
+      2008,
+      2182
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      1495,
+      2222,
+      2102,
+      2322,
+      2077,
+      1825,
+      2929,
+      2415
+    ],
+    "Children": [
+      1852,
+      1842,
+      1811,
+      1496,
+      2235,
+      2289,
+      2008,
+      2182
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 16,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7092270361288457,
+    "line_width": 2.1898827800881446,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 11787050884810607025,
+    "data": 7330309906786954059,
+    "style": 11924512464895161048,
+    "layout": 3124966379533137224,
+    "transform": 1241070146438878945,
+    "difficulty": 1108284200622244348
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000013.png",
+  "metadata_path": "metadata\\line_000013.json",
+  "content_fingerprint": "7d5e5ab8e6d67c4a2c6c208cb4e7ef2bb0e8e009fa99390597f8da6481998944",
+  "image_sha256": "d8b5994052387908252e5a84d12d36a4d7ba84c70181f85f8660ad609b27c710"
+}

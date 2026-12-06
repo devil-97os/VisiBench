@@ -1,0 +1,121 @@
+{
+  "sample_id": "table_000003",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Monitors",
+    "Keyboards",
+    "Docks",
+    "Printers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      377,
+      629,
+      58,
+      70,
+      729,
+      674
+    ],
+    "Warehouse West": [
+      307,
+      630,
+      664,
+      376,
+      884,
+      327
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      377,
+      629,
+      58,
+      70,
+      729,
+      674
+    ],
+    "Warehouse West": [
+      307,
+      630,
+      664,
+      376,
+      884,
+      327
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      377,
+      629,
+      58,
+      70,
+      729,
+      674
+    ],
+    "Warehouse West": [
+      307,
+      630,
+      664,
+      376,
+      884,
+      327
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 18,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6675565241535264,
+    "line_width": 1.7299106133625854,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 11306024993118127755,
+    "data": 16097689716279857171,
+    "style": 4560440359689103024,
+    "layout": 12843409717771461857,
+    "transform": 8811641850347505470,
+    "difficulty": 9258615762405370855
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000003.png",
+  "metadata_path": "metadata\\table_000003.json",
+  "content_fingerprint": "99af795d3ee4e31428198632bc7b4b091b4a516fef2a5dc49d232e860e28314c",
+  "image_sha256": "6e2ad2ccacd8b496bd4d652c6c403c207a5f046e6df2b0f7637fac963489444a"
+}

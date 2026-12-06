@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_617676129_pie_000007",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Keyboards",
+    "Headsets",
+    "Webcams",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      750,
+      21,
+      940,
+      490,
+      920,
+      210
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      750,
+      21,
+      940,
+      490,
+      920,
+      210
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      750,
+      21,
+      940,
+      490,
+      920,
+      210
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 12,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11010577456746415542,
+    "data": 10559908503961510076,
+    "style": 4240081262193643406,
+    "layout": 1682694602514514804,
+    "transform": 7926740634243530092,
+    "difficulty": 4284344374261761229
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    23.0,
+    1.0,
+    28.0,
+    15.0,
+    28.0,
+    6.0
+  ],
+  "image_path": "images/v2_617676129_pie_000007.png",
+  "metadata_path": "metadata/v2_617676129_pie_000007.json",
+  "content_fingerprint": "46aca1beb2a61c91957cd7143766ed1cc8fa12187d016d47179e83f57d86cc9b",
+  "image_sha256": "466fe48e5c8fc72e4fc40e11b51143a6d9a1e431c71d479302d35f67ce1b15ba"
+}

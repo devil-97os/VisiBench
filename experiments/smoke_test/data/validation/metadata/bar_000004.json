@@ -1,0 +1,85 @@
+{
+  "sample_id": "bar_000004",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jun",
+    "Jul",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      366.0,
+      323.0,
+      62.6
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      366.0,
+      323.0,
+      62.6
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      366.0,
+      323.0,
+      62.6
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 16,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6846829026685247,
+    "line_width": 1.8878216924262772,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 6334626340927963560,
+    "data": 7523354433849562328,
+    "style": 6609834324552221762,
+    "layout": 5567842209848079377,
+    "transform": 13960672899566418945,
+    "difficulty": 5548480364579728272
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000004.png",
+  "metadata_path": "metadata\\bar_000004.json",
+  "content_fingerprint": "afc30e01cec0f90e387d2162e34f65211b90b0e02ef56ec7697ed8faa2a42bcc",
+  "image_sha256": "7a37c835df0b78a097f06fd7886d6f404d19476bdef9f2d1af7276641c3c5aa3"
+}

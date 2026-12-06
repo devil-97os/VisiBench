@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_617675929_table_000003",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Rice",
+    "Oats",
+    "Rye",
+    "Millet",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      27,
+      46,
+      110,
+      90,
+      27,
+      145
+    ],
+    "Farm B": [
+      12,
+      105,
+      65,
+      115,
+      40,
+      22
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      27,
+      46,
+      110,
+      90,
+      27,
+      145
+    ],
+    "Farm B": [
+      12,
+      105,
+      65,
+      115,
+      40,
+      22
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      27,
+      46,
+      110,
+      90,
+      27,
+      145
+    ],
+    "Farm B": [
+      12,
+      105,
+      65,
+      115,
+      40,
+      22
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 971297765315973929,
+    "data": 12005426080972500854,
+    "style": 9741092333654382098,
+    "layout": 15332606765572138033,
+    "transform": 13869472444067809493,
+    "difficulty": 1059731728001635077
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_table_000003.png",
+  "metadata_path": "metadata/v2_617675929_table_000003.json",
+  "content_fingerprint": "fb30f1007b1c9362b430fba0ea2c00691d3a43a56d609996bd0d8ef941cd90f8",
+  "image_sha256": "f917c5559331f0d3c78ced03fef8a9530d85b8d3bab22edad86f14d7d3ac4830"
+}

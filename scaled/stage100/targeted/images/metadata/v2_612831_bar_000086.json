@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_612831_bar_000086",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Stew",
+    "Omelet"
+  ],
+  "series": {
+    "Lunch": [
+      360,
+      220,
+      195,
+      180,
+      270,
+      90,
+      48
+    ],
+    "Dinner": [
+      355,
+      265,
+      200,
+      295,
+      65,
+      325,
+      340
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      360,
+      220,
+      195,
+      180,
+      270,
+      90,
+      48
+    ],
+    "Dinner": [
+      355,
+      265,
+      200,
+      295,
+      65,
+      325,
+      340
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      360,
+      220,
+      195,
+      180,
+      270,
+      90,
+      48
+    ],
+    "Dinner": [
+      355,
+      265,
+      200,
+      295,
+      65,
+      325,
+      340
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 700905321948642045,
+    "data": 3919880944711257198,
+    "style": 348447123574323786,
+    "layout": 2993476553498231163,
+    "transform": 12189809892016568079,
+    "difficulty": 9773063467576804842
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_bar_000086.png",
+  "metadata_path": "metadata\\v2_612831_bar_000086.json",
+  "content_fingerprint": "673374b9f262c58fabe4dafa6de8de5d230f769a4f439fd1c7f0e346ddc8ad1a",
+  "image_sha256": "a79f10aff913ee68d698fb4073fdac86dfb3969d8ba9e987278b8b94c5dc879c"
+}

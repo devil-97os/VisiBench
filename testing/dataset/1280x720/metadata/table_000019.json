@@ -1,0 +1,85 @@
+{
+  "sample_id": "table_000019",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "East",
+    "West",
+    "Central"
+  ],
+  "series": {
+    "Online": [
+      165,
+      201,
+      183
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      165,
+      201,
+      183
+    ]
+  },
+  "display_values": {
+    "Online": [
+      165,
+      201,
+      183
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 15,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6711498241824339,
+    "line_width": 1.6285443144027525,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 3781804404921199908,
+    "data": 4687300380223183344,
+    "style": 15684730872704963950,
+    "layout": 11096448346062205030,
+    "transform": 3719248405680997834,
+    "difficulty": 2383078404457316852
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000019.png",
+  "metadata_path": "metadata\\table_000019.json",
+  "content_fingerprint": "fe31da625113165208c5ea093957f9689ee683c7c7d790a3d8c8e1039bc76ef4",
+  "image_sha256": "55e2643fc9d3f75bfba0adb4ea33745f38276c6d34856e4bcef0048f3a5ec291"
+}

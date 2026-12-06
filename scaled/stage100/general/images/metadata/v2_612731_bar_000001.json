@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_612731_bar_000001",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Science",
+    "History",
+    "English",
+    "Art",
+    "Geography"
+  ],
+  "series": {
+    "Class A": [
+      85,
+      75,
+      60,
+      80,
+      47
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      85,
+      75,
+      60,
+      80,
+      47
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      85,
+      75,
+      60,
+      80,
+      47
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 9478404829152827890,
+    "data": 9706733768688459348,
+    "style": 10192253024928083646,
+    "layout": 7046786753521722819,
+    "transform": 17995299465127038759,
+    "difficulty": 15531277874945739448
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "points",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000001.png",
+  "metadata_path": "metadata\\v2_612731_bar_000001.json",
+  "content_fingerprint": "39c034ece522bdaece9fc317dcd3a2f01b0d95b32ef0db72d30fcd924527a061",
+  "image_sha256": "4f992c57b71b89481b4ccbc525a6e28789c1e4d1a0836cf387da1da778e2575c"
+}

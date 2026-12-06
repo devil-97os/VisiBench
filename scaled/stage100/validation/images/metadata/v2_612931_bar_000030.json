@@ -1,0 +1,109 @@
+{
+  "sample_id": "v2_612931_bar_000030",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Monitors",
+    "Headsets",
+    "Webcams"
+  ],
+  "series": {
+    "Warehouse East": [
+      745,
+      295,
+      185,
+      115
+    ],
+    "Warehouse West": [
+      230,
+      240,
+      755,
+      485
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      745,
+      295,
+      185,
+      115
+    ],
+    "Warehouse West": [
+      230,
+      240,
+      755,
+      485
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      745,
+      295,
+      185,
+      115
+    ],
+    "Warehouse West": [
+      230,
+      240,
+      755,
+      485
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 6168798474608940513,
+    "data": 17799654362783618469,
+    "style": 5905190081939591020,
+    "layout": 7155263191121588444,
+    "transform": 12482379865818178030,
+    "difficulty": 14959583112249931195
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "units"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_bar_000030.png",
+  "metadata_path": "metadata\\v2_612931_bar_000030.json",
+  "content_fingerprint": "ce63227109d1982ee8cf67bc2185937778586fc709f9571b47f12b28c895978d",
+  "image_sha256": "8bebd8a139cd83149496678df544272f4ea62c5c552f505e5bc81084ce0bb115"
+}

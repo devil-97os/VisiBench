@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_613031_table_000102",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "July",
+    "August"
+  ],
+  "series": {
+    "Building A": [
+      205,
+      330,
+      375
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      205,
+      330,
+      375
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      205,
+      330,
+      375
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3549809714435060630,
+    "data": 3143269036520135442,
+    "style": 13047141265513557114,
+    "layout": 12474391285602915002,
+    "transform": 848709017607591739,
+    "difficulty": 1448263140543736711
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000102.png",
+  "metadata_path": "metadata\\v2_613031_table_000102.json",
+  "content_fingerprint": "4618cf28e74ea26305dbe973324642290a8242259dcf3019c17d5b7a6f2ea836",
+  "image_sha256": "fedcf302d6116cb1f3f85d61df0590e6bac9e1211cbbc361d4639c4a1a28782b"
+}

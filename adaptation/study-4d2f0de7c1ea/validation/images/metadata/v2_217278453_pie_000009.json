@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_217278453_pie_000009",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line C",
+    "Line D",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line H",
+    "Line I"
+  ],
+  "series": {
+    "Shift 1": [
+      775,
+      350,
+      485,
+      165,
+      860,
+      330,
+      610
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      775,
+      350,
+      485,
+      165,
+      860,
+      330,
+      610
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      775,
+      350,
+      485,
+      165,
+      860,
+      330,
+      610
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 102,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5939577365979078517,
+    "data": 17714000625312092559,
+    "style": 11791173648292847266,
+    "layout": 5598428071566608610,
+    "transform": 2375711197480966573,
+    "difficulty": 4563230009061491023
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    22.0,
+    10.0,
+    14.0,
+    5.0,
+    24.0,
+    9.0,
+    17.0
+  ],
+  "image_path": "images\\v2_217278453_pie_000009.png",
+  "metadata_path": "metadata\\v2_217278453_pie_000009.json",
+  "content_fingerprint": "6410c8a25050a6fa512cfb2a0a39123b34cfefcbcd7dd4c6894ca905b65ba9a8",
+  "image_sha256": "b4ca8d30b673ff38852c3ae7a96651aec50840f50b9df1a4758f65e7fef16ca3"
+}

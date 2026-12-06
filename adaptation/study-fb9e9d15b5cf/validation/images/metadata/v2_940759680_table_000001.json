@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_940759680_table_000001",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Soy",
+    "Barley",
+    "Oats",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      155,
+      55,
+      70,
+      140,
+      105
+    ],
+    "Farm B": [
+      39,
+      29,
+      105,
+      95,
+      30
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      155,
+      55,
+      70,
+      140,
+      105
+    ],
+    "Farm B": [
+      39,
+      29,
+      105,
+      95,
+      30
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      155,
+      55,
+      70,
+      140,
+      105
+    ],
+    "Farm B": [
+      39,
+      29,
+      105,
+      95,
+      30
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 5883369103930762907,
+    "data": 7386241537772252516,
+    "style": 4321607411258935750,
+    "layout": 1571809504198699063,
+    "transform": 3052123753524579311,
+    "difficulty": 15345409086480726728
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759680_table_000001.png",
+  "metadata_path": "metadata\\v2_940759680_table_000001.json",
+  "content_fingerprint": "843c7dec7a29c5077c6a5d576b522439e8d1e4d3a2e48601cf7971294cf19c6f",
+  "image_sha256": "f5cc83fa173462b60409845d362d0ca70e8ae46b81efff35c1b7882db1928e50"
+}

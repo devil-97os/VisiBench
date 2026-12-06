@@ -1,0 +1,111 @@
+{
+  "sample_id": "pie_000021",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Metal",
+    "Plastic",
+    "Cardboard",
+    "Textiles",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      199.7,
+      122.0,
+      210.9,
+      65.3,
+      301.4,
+      152.0,
+      227.6
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      199.7,
+      122.0,
+      210.9,
+      65.3,
+      301.4,
+      152.0,
+      227.6
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      199.7,
+      122.0,
+      210.9,
+      65.3,
+      301.4,
+      152.0,
+      227.6
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.48922168292690277,
+    "line_width": 2.596135010319112,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 54,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 12799417734850188567,
+    "data": 8361812775274528982,
+    "style": 620933743082302896,
+    "layout": 4605214784159952822,
+    "transform": 322602779516235669,
+    "difficulty": 12514364279196731390
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    16.0,
+    10.0,
+    16.0,
+    5.0,
+    24.0,
+    12.0,
+    18.0
+  ],
+  "image_path": "images\\pie_000021.png",
+  "metadata_path": "metadata\\pie_000021.json",
+  "content_fingerprint": "7992a3d25707076d5b63105388a773884f585a67ddda519c596532281a7a0db1",
+  "image_sha256": "1be6e6220e8586ca31baa39047976b6c7a5ddd4bd1a99b8a634e29de20a725a8"
+}

@@ -1,0 +1,103 @@
+{
+  "sample_id": "pie_000028",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 4",
+    "Week 5",
+    "Week 7",
+    "Week 8",
+    "Week 10"
+  ],
+  "series": {
+    "Team Red": [
+      44,
+      18,
+      58,
+      10,
+      13,
+      24,
+      26
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      44,
+      18,
+      58,
+      10,
+      13,
+      24,
+      26
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      44,
+      18,
+      58,
+      10,
+      13,
+      24,
+      26
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5697703708720615,
+    "line_width": 2.5622752799264834,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "start_angle": 25,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 14337465239939517270,
+    "data": 9385978321826775583,
+    "style": 15676633494883509238,
+    "layout": 5319362849572746536,
+    "transform": 14960304120373775228,
+    "difficulty": 13096714474952648619
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000028.png",
+  "metadata_path": "metadata\\pie_000028.json",
+  "content_fingerprint": "26e0d239bff3fb114e54755e745295b96e01e7118d1a987a3d86952183babe67",
+  "image_sha256": "c0b8b9e5e66e7ca40daa519d78e609a36a327fa0207cbdabab354e4388b48729"
+}

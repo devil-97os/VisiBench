@@ -1,0 +1,135 @@
+{
+  "sample_id": "line_000010",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8",
+    "Week 9"
+  ],
+  "series": {
+    "Web": [
+      535,
+      457,
+      441,
+      370,
+      339,
+      415,
+      299,
+      371
+    ],
+    "Mobile": [
+      203,
+      108,
+      203,
+      260,
+      313,
+      276,
+      403,
+      365
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      535,
+      457,
+      441,
+      370,
+      339,
+      415,
+      299,
+      371
+    ],
+    "Mobile": [
+      203,
+      108,
+      203,
+      260,
+      313,
+      276,
+      403,
+      365
+    ]
+  },
+  "display_values": {
+    "Web": [
+      535,
+      457,
+      441,
+      370,
+      339,
+      415,
+      299,
+      371
+    ],
+    "Mobile": [
+      203,
+      108,
+      203,
+      260,
+      313,
+      276,
+      403,
+      365
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7130758080997488,
+    "line_width": 2.6988616054114125,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 5701739928861745037,
+    "data": 7413014537082623082,
+    "style": 5237827826426429119,
+    "layout": 1513289007789178034,
+    "transform": 17219977377735104104,
+    "difficulty": 6871735162380411752
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "orders"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000010.png",
+  "metadata_path": "metadata\\line_000010.json",
+  "content_fingerprint": "88aebe2e8c4c8029bdc6c150d9c550675f40cfcb594065a97e8cc4140c7851fa",
+  "image_sha256": "58a3072b98d0d21aa9b1af46d9dbef69eebe4df7dc8473172362470b7c8cec41"
+}

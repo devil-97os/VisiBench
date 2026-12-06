@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_613031_table_000241",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Science",
+    "History",
+    "Art",
+    "Physics",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      90,
+      80,
+      75,
+      60,
+      85,
+      40
+    ],
+    "Class B": [
+      65,
+      43,
+      55,
+      70,
+      80,
+      60
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      90,
+      80,
+      75,
+      60,
+      85,
+      40
+    ],
+    "Class B": [
+      65,
+      43,
+      55,
+      70,
+      80,
+      60
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      90,
+      80,
+      75,
+      60,
+      85,
+      40
+    ],
+    "Class B": [
+      65,
+      43,
+      55,
+      70,
+      80,
+      60
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 9739813019655465469,
+    "data": 8404530673220029038,
+    "style": 9049630543926592442,
+    "layout": 4551330364595032946,
+    "transform": 5261298525216160212,
+    "difficulty": 11427941431533786247
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000241.png",
+  "metadata_path": "metadata\\v2_613031_table_000241.json",
+  "content_fingerprint": "7026f9c8764a58e0ec238f904170891c1ba874f675b9db643bf5cca47f5cb952",
+  "image_sha256": "2cfd72f17226c80d0cc5aa315d4b3ef14c415239dd5d40d1b71e878472ee545f"
+}

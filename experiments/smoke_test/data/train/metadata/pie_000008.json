@@ -1,0 +1,96 @@
+{
+  "sample_id": "pie_000008",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Textiles",
+    "Electronics",
+    "Batteries",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      276,
+      231,
+      24,
+      214
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      276,
+      231,
+      24,
+      214
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      276,
+      231,
+      24,
+      214
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 18,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6265393376460742,
+    "line_width": 2.3593036723726675,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 35,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 11885757329957990458,
+    "data": 9342626680426386170,
+    "style": 12703023204906122231,
+    "layout": 8196026925326372360,
+    "transform": 8167024482953178366,
+    "difficulty": 16609591921361812968
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    37.0,
+    31.0,
+    3.0,
+    29.0
+  ],
+  "image_path": "images\\pie_000008.png",
+  "metadata_path": "metadata\\pie_000008.json",
+  "content_fingerprint": "cb1c045ed0e726d73d302be37319bb3fe28595909caa41c384e93ce4e938b02d",
+  "image_sha256": "425fcf897edf5a7ec3720552804a1c642f066c693baebdde427eeaebf9f0eb87"
+}

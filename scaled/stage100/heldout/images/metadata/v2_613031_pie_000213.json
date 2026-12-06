@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_613031_pie_000213",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      90,
+      41,
+      26,
+      65,
+      85,
+      22,
+      45
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      90,
+      41,
+      26,
+      65,
+      85,
+      22,
+      45
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      90,
+      41,
+      26,
+      65,
+      85,
+      22,
+      45
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 232,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3769832162366112516,
+    "data": 13110534134267951680,
+    "style": 8370370360928704874,
+    "layout": 9140711072353455456,
+    "transform": 8057330166229306021,
+    "difficulty": 4381967128035003351
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    24.0,
+    11.0,
+    7.0,
+    17.0,
+    23.0,
+    6.0,
+    12.0
+  ],
+  "image_path": "images\\v2_613031_pie_000213.png",
+  "metadata_path": "metadata\\v2_613031_pie_000213.json",
+  "content_fingerprint": "bc18490dfe8539c21633808a2447d6798cf1c1c5bea536f5a2ee8251ba4207e2",
+  "image_sha256": "d3c4897d000de415cd94c6973f5913eb0fee8ab5656d7b1c764088c0efb56848"
+}

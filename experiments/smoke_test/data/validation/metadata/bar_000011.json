@@ -1,0 +1,85 @@
+{
+  "sample_id": "bar_000011",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Oats",
+    "Rye"
+  ],
+  "series": {
+    "Farm A": [
+      82,
+      75,
+      124
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      82,
+      75,
+      124
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      82,
+      75,
+      124
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 17,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5931187373066704,
+    "line_width": 2.2040724073062377,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 9725694597927100627,
+    "data": 495518991100939752,
+    "style": 12194352856211064707,
+    "layout": 6501326168790591814,
+    "transform": 17375770751045789487,
+    "difficulty": 10219076471971379485
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000011.png",
+  "metadata_path": "metadata\\bar_000011.json",
+  "content_fingerprint": "902b75ab247789c450273ebe990db217e87a81d13c7ac801028593897816288b",
+  "image_sha256": "1ecd1038bd8b66e0767ee40699f4918143e804bf4ff5e81a5e87cb7a4e4fbff1"
+}

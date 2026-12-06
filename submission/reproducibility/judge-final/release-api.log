@@ -1,0 +1,103 @@
+ Image ai-api Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 455B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.api
+#2 transferring dockerfile: 1.04kB 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/visibench:judge
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/visibench:judge@sha256:d221fd490d41cc36d0889237b5d8ecd1dea3ef2ee2d6f88cedac76160976c4b1
+#5 resolve docker.io/library/visibench:judge@sha256:d221fd490d41cc36d0889237b5d8ecd1dea3ef2ee2d6f88cedac76160976c4b1 0.1s done
+#5 DONE 0.2s
+
+#4 [internal] load build context
+#4 transferring context: 14.30kB 0.0s done
+#4 DONE 0.0s
+
+#6 [2/6] COPY deploy/requirements-app.lock /tmp/app.lock
+#6 DONE 0.1s
+
+#7 [3/6] RUN pip install --no-cache-dir -r /tmp/app.lock && mkdir -p interactive adaptation datasets /run/visibench && chown judge:judge interactive adaptation datasets /run/visibench
+#7 2.991 Collecting annotated-doc==0.0.7 (from -r /tmp/app.lock (line 1))
+#7 3.112   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#7 3.136 Collecting annotated-types==0.8.0 (from -r /tmp/app.lock (line 2))
+#7 3.150   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#7 3.211 Collecting anyio==4.16.0 (from -r /tmp/app.lock (line 3))
+#7 3.226   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#7 3.263 Collecting click==8.5.1 (from -r /tmp/app.lock (line 4))
+#7 3.310   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#7 3.398 Collecting fastapi==0.165.0 (from -r /tmp/app.lock (line 5))
+#7 3.421   Downloading fastapi-0.165.0-py3-none-any.whl.metadata (27 kB)
+#7 3.664 Collecting h11==0.16.0 (from -r /tmp/app.lock (line 6))
+#7 3.678   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#7 3.702 Collecting idna==3.20 (from -r /tmp/app.lock (line 7))
+#7 3.719   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#7 3.899 Collecting pydantic==2.14.4 (from -r /tmp/app.lock (line 8))
+#7 3.919   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#7 4.937 Collecting pydantic_core==2.50.5 (from -r /tmp/app.lock (line 9))
+#7 4.958   Downloading pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#7 4.986 Collecting starlette==1.10.0 (from -r /tmp/app.lock (line 10))
+#7 5.000   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#7 5.019 Collecting typing-inspection==0.4.5 (from -r /tmp/app.lock (line 11))
+#7 5.036   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#7 5.066 Collecting typing_extensions==4.16.0 (from -r /tmp/app.lock (line 12))
+#7 5.081   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#7 5.113 Collecting uvicorn==0.55.0 (from -r /tmp/app.lock (line 13))
+#7 5.126   Downloading uvicorn-0.55.0-py3-none-any.whl.metadata (6.8 kB)
+#7 5.163 Collecting opentelemetry-api>=1.44.0 (from fastapi==0.165.0->-r /tmp/app.lock (line 5))
+#7 5.177   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+#7 5.200 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#7 5.220 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#7 5.240 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#7 5.266 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#7 5.287 Downloading fastapi-0.165.0-py3-none-any.whl (159 kB)
+#7 5.311 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#7 5.326 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#7 5.339 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#7 5.385 Downloading pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#7 5.555    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 13.2 MB/s  0:00:00
+#7 5.573 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#7 5.595 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#7 5.605 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#7 5.621 Downloading uvicorn-0.55.0-py3-none-any.whl (87 kB)
+#7 5.643 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#7 5.836 Installing collected packages: typing_extensions, idna, h11, click, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic_core, opentelemetry-api, anyio, starlette, pydantic, fastapi
+#7 7.238 
+#7 7.243 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.165.0 h11-0.16.0 idna-3.20 opentelemetry-api-1.46.1 pydantic-2.14.4 pydantic_core-2.50.5 starlette-1.10.0 typing-inspection-0.4.5 typing_extensions-4.16.0 uvicorn-0.55.0
+#7 7.244 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#7 7.246 
+#7 7.246 [notice] A new release of pip is available: 26.2.2 -> 26.3
+#7 7.246 [notice] To update, run: pip install --upgrade pip
+#7 DONE 7.5s
+
+#8 [4/6] COPY api api
+#8 DONE 0.1s
+
+#9 [5/6] COPY deploy/prepare_history.py deploy/prepare_history.py
+#9 DONE 0.0s
+
+#10 [6/6] RUN python -m deploy.prepare_history && chmod -R a+rX testing experiments
+#10 DONE 0.9s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.9s done
+#11 exporting manifest sha256:14ba31d9ee06bcf173787c2c2930e3ef3ff4587dc26f784c7ead8dbed9dc4950 0.0s done
+#11 exporting config sha256:6c6c2b321c0988379156f832e3bfa47382f9d6cf5f1c6e5056717ae1a9ec1f31 0.0s done
+#11 exporting attestation manifest sha256:e44d58bef946c8aed27a12bf6cb6916d5c939fc65e9b462e220142b1131dd1cb 0.0s done
+#11 exporting manifest list sha256:c925dc54bc9cc378b999ab644787dd59b233026c9982c3b062f6aed629ce01cc 0.0s done
+#11 naming to docker.io/library/ai-api:latest done
+#11 unpacking to docker.io/library/ai-api:latest
+#11 unpacking to docker.io/library/ai-api:latest 0.6s done
+#11 DONE 1.6s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image ai-api Built 

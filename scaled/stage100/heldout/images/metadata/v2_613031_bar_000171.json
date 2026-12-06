@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_613031_bar_000171",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Glass",
+    "Plastic",
+    "Cardboard",
+    "Electronics",
+    "Wood",
+    "Batteries"
+  ],
+  "series": {
+    "Site A": [
+      55,
+      245,
+      135,
+      215,
+      235,
+      250
+    ],
+    "Site B": [
+      295,
+      80,
+      225,
+      200,
+      55,
+      120
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      55,
+      245,
+      135,
+      215,
+      235,
+      250
+    ],
+    "Site B": [
+      295,
+      80,
+      225,
+      200,
+      55,
+      120
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      55,
+      245,
+      135,
+      215,
+      235,
+      250
+    ],
+    "Site B": [
+      295,
+      80,
+      225,
+      200,
+      55,
+      120
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13384496452089594437,
+    "data": 15552659495543152299,
+    "style": 1284696213512865527,
+    "layout": 15282489609451128218,
+    "transform": 11218662051678571603,
+    "difficulty": 12261158747058381010
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "kg",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000171.png",
+  "metadata_path": "metadata\\v2_613031_bar_000171.json",
+  "content_fingerprint": "085c03c53a62f64053f1e3905e4a6ef3cda3e5e5da8a2646e922870220cf00d0",
+  "image_sha256": "7bb7bd55bd09bf5b1059dc57c9462d5c034c59feb368389c6e0116275262c299"
+}

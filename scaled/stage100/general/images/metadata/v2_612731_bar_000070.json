@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_612731_bar_000070",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Pediatrics",
+    "Cardiology",
+    "Nutrition",
+    "Dermatology",
+    "Eye care",
+    "Orthopedics"
+  ],
+  "series": {
+    "Morning": [
+      100,
+      115,
+      290,
+      34,
+      35,
+      265,
+      50
+    ],
+    "Afternoon": [
+      190,
+      220,
+      250,
+      205,
+      115,
+      22,
+      235
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      100,
+      115,
+      290,
+      34,
+      35,
+      265,
+      50
+    ],
+    "Afternoon": [
+      190,
+      220,
+      250,
+      205,
+      115,
+      22,
+      235
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      100,
+      115,
+      290,
+      34,
+      35,
+      265,
+      50
+    ],
+    "Afternoon": [
+      190,
+      220,
+      250,
+      205,
+      115,
+      22,
+      235
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 2956083453516692073,
+    "data": 1544075740350349058,
+    "style": 5776085523302978055,
+    "layout": 9682395209887287891,
+    "transform": 9222448244301520658,
+    "difficulty": 15569807005054771158
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000070.png",
+  "metadata_path": "metadata\\v2_612731_bar_000070.json",
+  "content_fingerprint": "3c94413856c1b340a5c0320aee37b76af94b24d9b954ce26ad7d2613d0a24bc8",
+  "image_sha256": "4e091dc39113b449fc78274845747dfeab09fd1c798cbbae2094ac355c7d7136"
+}

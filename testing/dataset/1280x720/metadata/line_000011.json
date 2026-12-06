@@ -1,0 +1,142 @@
+{
+  "sample_id": "line_000011",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      267.3,
+      246.6,
+      238.5,
+      309.5,
+      310.3,
+      348.5,
+      243.9,
+      231.1,
+      253.7
+    ],
+    "Operations": [
+      280.6,
+      274.4,
+      249.7,
+      342.3,
+      301.4,
+      239.3,
+      243.4,
+      313.6,
+      270.8
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      267.3,
+      246.6,
+      238.5,
+      309.5,
+      310.3,
+      348.5,
+      243.9,
+      231.1,
+      253.7
+    ],
+    "Operations": [
+      280.6,
+      274.4,
+      249.7,
+      342.3,
+      301.4,
+      239.3,
+      243.4,
+      313.6,
+      270.8
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      267.3,
+      246.6,
+      238.5,
+      309.5,
+      310.3,
+      348.5,
+      243.9,
+      231.1,
+      253.7
+    ],
+    "Operations": [
+      280.6,
+      274.4,
+      249.7,
+      342.3,
+      301.4,
+      239.3,
+      243.4,
+      313.6,
+      270.8
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 13,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7585572886632156,
+    "line_width": 1.6756822300664622,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 11232928877815648362,
+    "data": 562375770115561272,
+    "style": 3275164395475265008,
+    "layout": 2133389355466481849,
+    "transform": 9439776169359987490,
+    "difficulty": 3567458400197730696
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000011.png",
+  "metadata_path": "metadata\\line_000011.json",
+  "content_fingerprint": "b2d45778b7952f11ff9467f10fe039b3bfafafc31485914bfd3d9d564d4cce11",
+  "image_sha256": "67e0f4e1189b684f20b6d06d5d75ad1438d7272658acda5c1f429ffb12610524"
+}

@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_612731_table_000037",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Apr",
+    "Jun",
+    "Sep",
+    "Oct",
+    "Dec"
+  ],
+  "series": {
+    "Platform": [
+      385,
+      175,
+      225,
+      285,
+      390
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      385,
+      175,
+      225,
+      285,
+      390
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      385,
+      175,
+      225,
+      285,
+      390
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 2729863245741837498,
+    "data": 12901393820770365736,
+    "style": 5804421862251279315,
+    "layout": 7920449080360015334,
+    "transform": 15998718494876567686,
+    "difficulty": 12537200861545487654
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_table_000037.png",
+  "metadata_path": "metadata\\v2_612731_table_000037.json",
+  "content_fingerprint": "030e824f91a328f66ff66e3bae0de51e0d11a376e6bfcbe265176bd0ea970ca0",
+  "image_sha256": "63bda6edb2243dfc26c354f62b1136443821f190c4aae3dbb65d73bf33dd641a"
+}

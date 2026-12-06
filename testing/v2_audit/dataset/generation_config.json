@@ -1,0 +1,21 @@
+{
+  "count": 100,
+  "visual_type": "mixed",
+  "difficulty": "mixed",
+  "seed": 406001,
+  "split": "diagnostic",
+  "output": "testing/v2_audit/dataset",
+  "domain": "mixed",
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "workers": 1,
+  "overwrite": false,
+  "type_weights": {},
+  "styles": "random",
+  "annotations": null,
+  "max_attempts": 10,
+  "generator_version": "2.0"
+}

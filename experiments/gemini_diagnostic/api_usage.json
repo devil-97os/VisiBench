@@ -1,0 +1,10 @@
+{
+  "generation_attempts": 102,
+  "statuses": {
+    "ok": 102
+  },
+  "input_tokens_reported": 113280,
+  "output_tokens_reported": 2436,
+  "cost_inr": 0,
+  "cost_basis": "operator-confirmed free-only account; standard inference without tools"
+}

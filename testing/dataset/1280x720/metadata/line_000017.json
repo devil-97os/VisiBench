@@ -1,0 +1,121 @@
+{
+  "sample_id": "line_000017",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Soup",
+    "Rice bowl",
+    "Sandwich",
+    "Stew"
+  ],
+  "series": {
+    "Lunch": [
+      184,
+      280,
+      100,
+      176,
+      292,
+      101
+    ],
+    "Dinner": [
+      250,
+      219,
+      105,
+      246,
+      238,
+      82
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      184,
+      280,
+      100,
+      176,
+      292,
+      101
+    ],
+    "Dinner": [
+      250,
+      219,
+      105,
+      246,
+      238,
+      82
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      184,
+      280,
+      100,
+      176,
+      292,
+      101
+    ],
+    "Dinner": [
+      250,
+      219,
+      105,
+      246,
+      238,
+      82
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6673965218878732,
+    "line_width": 2.5481400491016357,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 10912891186462744568,
+    "data": 14362722521062490553,
+    "style": 12723459801275100696,
+    "layout": 320554845891486936,
+    "transform": 5841212895151071405,
+    "difficulty": 6119991389723431352
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000017.png",
+  "metadata_path": "metadata\\line_000017.json",
+  "content_fingerprint": "a4221140d883cfbd60ac555d8d761c755179ca35aa634a952a6cfa2dd763aa46",
+  "image_sha256": "14e09e57e259e01a62502066a5b03f819646b5ccd5b2938a3f939709eb04cf94"
+}

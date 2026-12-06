@@ -1,0 +1,121 @@
+{
+  "sample_id": "line_000010",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Coastal": [
+      43.5,
+      64.0,
+      21.3,
+      46.5,
+      64.7,
+      23.2
+    ],
+    "Inland": [
+      59,
+      55,
+      18,
+      64,
+      56,
+      20
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      43.5,
+      64.0,
+      21.3,
+      46.5,
+      64.7,
+      23.2
+    ],
+    "Inland": [
+      59,
+      55,
+      18,
+      64,
+      56,
+      20
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      43.5,
+      64.0,
+      21.3,
+      46.5,
+      64.7,
+      23.2
+    ],
+    "Inland": [
+      59,
+      55,
+      18,
+      64,
+      56,
+      20
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5369717707155157,
+    "line_width": 1.6348342783357508,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 5376937902876756409,
+    "data": 14660232023265544576,
+    "style": 6572149151610254102,
+    "layout": 14838419661761553550,
+    "transform": 16157576323285973059,
+    "difficulty": 14049081783293268136
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "mm"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000010.png",
+  "metadata_path": "metadata\\line_000010.json",
+  "content_fingerprint": "151d9268455d179f2321d8a31e202db352a0a1b64c96139795e15db89417f04d",
+  "image_sha256": "eeb796a6853a30654170280206cf2ccd170eda9787779062dc1ba4a54229d988"
+}

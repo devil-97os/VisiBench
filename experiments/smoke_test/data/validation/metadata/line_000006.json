@@ -1,0 +1,85 @@
+{
+  "sample_id": "line_000006",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed"
+  ],
+  "series": {
+    "Bus": [
+      1453,
+      1970,
+      744
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1453,
+      1970,
+      744
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1453,
+      1970,
+      744
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 16,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5957384753448518,
+    "line_width": 2.211195882043971,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 4822774754081699588,
+    "data": 9571399101273297213,
+    "style": 3387635631569374025,
+    "layout": 9561846626782818421,
+    "transform": 3392344095670975840,
+    "difficulty": 11632457252382217757
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "passengers"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000006.png",
+  "metadata_path": "metadata\\line_000006.json",
+  "content_fingerprint": "c9ad08f5914e1109432237fa24dc6538c41482aa487457355962adfdc40cbbdd",
+  "image_sha256": "5b9c3f111279923c184b647dd692b690801996e17dfab46f322aa1e146c35a3e"
+}

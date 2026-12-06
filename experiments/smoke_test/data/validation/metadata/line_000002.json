@@ -1,0 +1,85 @@
+{
+  "sample_id": "line_000002",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 2",
+    "Week 3",
+    "Week 4"
+  ],
+  "series": {
+    "Team Red": [
+      22,
+      23,
+      16
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      22,
+      23,
+      16
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      22,
+      23,
+      16
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 13,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6547852809712604,
+    "line_width": 2.176315077212662,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 3674982950977113910,
+    "data": 12538192273756912877,
+    "style": 5502161997370254630,
+    "layout": 5591083904586393430,
+    "transform": 13569712883553910236,
+    "difficulty": 11213130706860712566
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "km"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000002.png",
+  "metadata_path": "metadata\\line_000002.json",
+  "content_fingerprint": "e5ae2cdced40d250ca8a05aaefdca9bca3e2a688aedbca20b01e46ff77ed224f",
+  "image_sha256": "459f15520560c97caa90ba117a4b9830b6097517d005edb86d2ece6eff71185b"
+}

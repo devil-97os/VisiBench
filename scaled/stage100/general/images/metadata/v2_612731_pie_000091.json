@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_612731_pie_000091",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Corn",
+    "Rice",
+    "Soy",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      65,
+      80,
+      16,
+      43
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      65,
+      80,
+      16,
+      43
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      65,
+      80,
+      16,
+      43
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 32,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 907835401148500744,
+    "data": 15444110574965252539,
+    "style": 4711974600800717729,
+    "layout": 13774506789890726410,
+    "transform": 15178416907133750563,
+    "difficulty": 16955364412080724990
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    32.0,
+    39.0,
+    8.0,
+    21.0
+  ],
+  "image_path": "images\\v2_612731_pie_000091.png",
+  "metadata_path": "metadata\\v2_612731_pie_000091.json",
+  "content_fingerprint": "3e951aa8f70cee10b57e2ba40043051a7e145fc5480f04976e1849d92a50e289",
+  "image_sha256": "e0c07a49ddae5afa2d83d83d170cb2d34750a78034cacfe626dc6444ae02d906"
+}

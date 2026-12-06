@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_547801_bar_000012",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "South",
+    "East",
+    "West",
+    "Airport",
+    "Harbor",
+    "Market"
+  ],
+  "series": {
+    "Online": [
+      80,
+      135,
+      225,
+      110,
+      120,
+      60,
+      140
+    ],
+    "In-store": [
+      80,
+      30,
+      220,
+      19,
+      75,
+      90,
+      130
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      80,
+      135,
+      225,
+      110,
+      120,
+      60,
+      140
+    ],
+    "In-store": [
+      80,
+      30,
+      220,
+      19,
+      75,
+      90,
+      130
+    ]
+  },
+  "display_values": {
+    "Online": [
+      80,
+      135,
+      225,
+      110,
+      120,
+      60,
+      140
+    ],
+    "In-store": [
+      80,
+      30,
+      220,
+      19,
+      75,
+      90,
+      130
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 17102527008289824993,
+    "data": 17235686303895524384,
+    "style": 10792183190598832631,
+    "layout": 10796479677390698147,
+    "transform": 15541923435801676878,
+    "difficulty": 15528712020702278641
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_bar_000012.png",
+  "metadata_path": "metadata\\v2_547801_bar_000012.json",
+  "content_fingerprint": "0319905e18aa88b60e10e6ea139af66d4681d66c4682a6ee265a9ac335f18d55",
+  "image_sha256": "5c8ace6bb25cca6957824ea64fd66f30ea86354de4f53ec46a7653d857dc6dbb"
+}

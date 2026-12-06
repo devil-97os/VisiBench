@@ -1,0 +1,128 @@
+{
+  "sample_id": "line_000008",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "English",
+    "Geography",
+    "Physics",
+    "Chemistry",
+    "Biology"
+  ],
+  "series": {
+    "Class A": [
+      68.5,
+      85.3,
+      59.6,
+      53.8,
+      83.2,
+      74.7,
+      50.5
+    ],
+    "Class B": [
+      74.6,
+      77.1,
+      52.1,
+      60.5,
+      83.5,
+      61.7,
+      50.2
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      68.5,
+      85.3,
+      59.6,
+      53.8,
+      83.2,
+      74.7,
+      50.5
+    ],
+    "Class B": [
+      74.6,
+      77.1,
+      52.1,
+      60.5,
+      83.5,
+      61.7,
+      50.2
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      68.5,
+      85.3,
+      59.6,
+      53.8,
+      83.2,
+      74.7,
+      50.5
+    ],
+    "Class B": [
+      74.6,
+      77.1,
+      52.1,
+      60.5,
+      83.5,
+      61.7,
+      50.2
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 17,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.517809636697898,
+    "line_width": 1.9238958327441027,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 15268841961765539132,
+    "data": 7948386044494321102,
+    "style": 12101168528619875041,
+    "layout": 4444035604614359265,
+    "transform": 6713846126148278129,
+    "difficulty": 461711975861347107
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000008.png",
+  "metadata_path": "metadata\\line_000008.json",
+  "content_fingerprint": "b271bbe7116cd6a1aa94cfe1b5b19f4e22c2efa3d3a6c42f948a69909813d25d",
+  "image_sha256": "0bee86708bea4f1a5d611dd8f3d1c1f6623f14273b779314d6521cc97b5dc82b"
+}

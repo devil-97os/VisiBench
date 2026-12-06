@@ -1,0 +1,312 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.02kB 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
+#2 ...
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
+#2 DONE 2.4s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 448B 0.0s done
+#4 DONE 0.0s
+
+#5 [ 1/11] FROM docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
+#5 resolve docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 4.66MB 0.6s done
+#6 DONE 0.6s
+
+#7 [ 2/11] WORKDIR /app
+#7 CACHED
+
+#8 [ 4/11] RUN pip install --no-cache-dir --only-binary=:all: -r requirements-core.lock && useradd -m -u 10001 judge && mkdir /app/output && chown judge:judge /app/output
+#8 CACHED
+
+#9 [ 5/11] RUN pip install --no-cache-dir pytest==8.4.2 iniconfig==2.3.1 pluggy==1.7.0 Pygments==2.21.0
+#9 CACHED
+
+#10 [ 6/11] COPY tests tests
+#10 CACHED
+
+#11 [ 9/11] COPY dataset_factory dataset_factory
+#11 CACHED
+
+#12 [ 3/11] COPY requirements-core.lock .
+#12 CACHED
+
+#13 [ 7/11] COPY visibench visibench
+#13 CACHED
+
+#14 [10/11] COPY submission_tools/demo.py submission_tools/demo.py
+#14 CACHED
+
+#15 [ 8/11] COPY submission_tools/mutations.py submission_tools/replay.py submission_tools/recorded_checksums.json submission_tools/
+#15 CACHED
+
+#16 [11/11] COPY submission/model_evaluation submission/model_evaluation
+#16 CACHED
+
+#17 exporting to image
+#17 exporting layers done
+#17 exporting manifest sha256:8d855b35046320f0639e9fd8287383adb8717d6cf14431d161c7adc9aa099948 done
+#17 exporting config sha256:1a7c60ace5503f3a2ed7d197d111c98cd8349de160ecb3e586d3dd95a53b3930 done
+#17 exporting attestation manifest sha256:a34be335141d503711a6d343fa08b4902e1611fb07ac2f563c8487568c9e4674
+#17 exporting attestation manifest sha256:a34be335141d503711a6d343fa08b4902e1611fb07ac2f563c8487568c9e4674 0.0s done
+#17 exporting manifest list sha256:00569b987041299a6d586605eec2eda60a1ebdd3382ffb63aea1d2f34937c181 0.0s done
+#17 naming to docker.io/library/visibench:judge done
+#17 unpacking to docker.io/library/visibench:judge done
+#17 DONE 0.1s
+GPU 0: NVIDIA GeForce RTX 5060 Laptop GPU (UUID: GPU-04344391-44f5-6373-aae9-fdb1f6e9cb9d)
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.api
+#1 transferring dockerfile: 1.04kB 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/visibench:judge
+#2 DONE 0.0s
+
+#3 [1/6] FROM docker.io/library/visibench:judge@sha256:00569b987041299a6d586605eec2eda60a1ebdd3382ffb63aea1d2f34937c181
+#3 resolve docker.io/library/visibench:judge@sha256:00569b987041299a6d586605eec2eda60a1ebdd3382ffb63aea1d2f34937c181 0.0s done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 163.08kB 0.1s done
+#4 DONE 0.1s
+
+#5 [4/6] COPY api api
+#5 CACHED
+
+#6 [5/6] COPY deploy/prepare_history.py deploy/prepare_history.py
+#6 CACHED
+
+#7 [2/6] COPY deploy/requirements-app.lock /tmp/app.lock
+#7 CACHED
+
+#8 [3/6] RUN pip install --no-cache-dir -r /tmp/app.lock && mkdir -p interactive adaptation datasets /run/visibench && chown judge:judge interactive adaptation datasets /run/visibench
+#8 CACHED
+
+#9 [6/6] RUN python -m deploy.prepare_history && chmod -R a+rX testing experiments
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:c4f5979e6ad2598266d33d0a2e38d338e6a8f321288626a2961b8923d879e45c done
+#10 exporting config sha256:1653b273823812446da19da44d626ba87528cf8eabdd4069e1b51f82f59794b0 done
+#10 exporting attestation manifest sha256:75020c5a386b81fbc0e0d80eff38eb12c9e32ec47f81b7d13c065c4d0e26f8ce 0.0s done
+#10 exporting manifest list sha256:a9e77374cc52e594e7dde1e8ee5c9c4f8319d5042565b94f58ed2c68e0cab151 0.0s done
+#10 naming to docker.io/library/ai-api:latest done
+#10 unpacking to docker.io/library/ai-api:latest done
+#10 DONE 0.1s
+ Image ai-web Building 
+ Image visibench:full-gpu Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 904B done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from Dockerfile.full
+#2 transferring dockerfile: 979B 0.0s done
+#2 DONE 0.0s
+
+#3 [web internal] load build definition from Dockerfile.web
+#3 transferring dockerfile: 704B 0.0s done
+#3 DONE 0.0s
+
+#4 [api internal] load metadata for docker.io/library/visibench:gpu-runtime
+#4 DONE 0.0s
+
+#5 [api internal] load metadata for docker.io/library/ai-api:latest
+#5 DONE 0.0s
+
+#6 [api app 1/1] FROM docker.io/library/ai-api:latest@sha256:a9e77374cc52e594e7dde1e8ee5c9c4f8319d5042565b94f58ed2c68e0cab151
+#6 resolve docker.io/library/ai-api:latest@sha256:a9e77374cc52e594e7dde1e8ee5c9c4f8319d5042565b94f58ed2c68e0cab151 0.0s done
+#6 CACHED
+
+#7 [api stage-1 1/5] FROM docker.io/library/visibench:gpu-runtime@sha256:9cdd61b00352cebd34870ff0d43479a77fd74954162a0b86de34b0ea6c8b70de
+#7 resolve docker.io/library/visibench:gpu-runtime@sha256:9cdd61b00352cebd34870ff0d43479a77fd74954162a0b86de34b0ea6c8b70de 0.0s done
+#7 DONE 0.1s
+
+#8 [web internal] load metadata for docker.io/nginxinc/nginx-unprivileged:1.28-alpine@sha256:7377697a821c131a924a7105fafbe7414db4e9fcc77a6f08f776f33f141ec3f8
+#8 ...
+
+#9 [api stage-1 2/5] WORKDIR /app
+#9 DONE 0.0s
+
+#10 [api stage-1 3/5] COPY --from=app /app/ /app/
+#10 DONE 0.2s
+
+#11 [web internal] load metadata for docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
+#11 ...
+
+#12 [api stage-1 4/5] COPY --from=app /tmp/app.lock /tmp/app.lock
+#12 DONE 0.0s
+
+#13 [api stage-1 5/5] RUN pip install --no-cache-dir -r /tmp/app.lock peft==0.18.0 accelerate==1.12.0 psutil num2words==0.5.14 && mkdir -p /run/visibench && chown judge:judge /run/visibench
+#13 ...
+
+#14 [auth] library/node:pull token for registry-1.docker.io
+#14 DONE 0.0s
+
+#15 [auth] nginxinc/nginx-unprivileged:pull token for registry-1.docker.io
+#15 DONE 0.0s
+
+#11 [web internal] load metadata for docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
+#11 DONE 1.9s
+
+#13 [api stage-1 5/5] RUN pip install --no-cache-dir -r /tmp/app.lock peft==0.18.0 accelerate==1.12.0 psutil num2words==0.5.14 && mkdir -p /run/visibench && chown judge:judge /run/visibench
+#13 ...
+
+#8 [web internal] load metadata for docker.io/nginxinc/nginx-unprivileged:1.28-alpine@sha256:7377697a821c131a924a7105fafbe7414db4e9fcc77a6f08f776f33f141ec3f8
+#8 DONE 1.9s
+
+#16 [web build 1/6] FROM docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
+#16 resolve docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f 0.0s done
+#16 DONE 0.0s
+
+#17 [web stage-1 1/3] FROM docker.io/nginxinc/nginx-unprivileged:1.28-alpine@sha256:7377697a821c131a924a7105fafbe7414db4e9fcc77a6f08f776f33f141ec3f8
+#17 resolve docker.io/nginxinc/nginx-unprivileged:1.28-alpine@sha256:7377697a821c131a924a7105fafbe7414db4e9fcc77a6f08f776f33f141ec3f8 0.0s done
+#17 DONE 0.0s
+
+#18 [web internal] load build context
+#18 transferring context: 26B
+#18 transferring context: 253.99kB 0.6s done
+#18 DONE 0.6s
+
+#19 [web stage-1 2/3] COPY deploy/site.conf /etc/nginx/conf.d/default.conf
+#19 CACHED
+
+#20 [web build 5/6] COPY frontend/ ./
+#20 CACHED
+
+#21 [web build 6/6] RUN npm run build
+#21 CACHED
+
+#22 [web build 2/6] WORKDIR /ui
+#22 CACHED
+
+#23 [web build 3/6] COPY frontend/package*.json ./
+#23 CACHED
+
+#24 [web build 4/6] RUN npm ci
+#24 CACHED
+
+#25 [web stage-1 3/3] COPY --from=build /ui/dist /usr/share/nginx/html
+#25 CACHED
+
+#13 [api stage-1 5/5] RUN pip install --no-cache-dir -r /tmp/app.lock peft==0.18.0 accelerate==1.12.0 psutil num2words==0.5.14 && mkdir -p /run/visibench && chown judge:judge /run/visibench
+#13 2.088 Requirement already satisfied: peft==0.18.0 in /usr/local/lib/python3.13/site-packages (0.18.0)
+#13 2.089 Requirement already satisfied: accelerate==1.12.0 in /usr/local/lib/python3.13/site-packages (1.12.0)
+#13 2.089 Requirement already satisfied: psutil in /usr/local/lib/python3.13/site-packages (7.2.2)
+#13 2.090 Requirement already satisfied: num2words==0.5.14 in /usr/local/lib/python3.13/site-packages (0.5.14)
+#13 2.091 Requirement already satisfied: annotated-doc==0.0.7 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 1)) (0.0.7)
+#13 2.091 Requirement already satisfied: annotated-types==0.8.0 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 2)) (0.8.0)
+#13 2.092 Requirement already satisfied: anyio==4.16.0 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 3)) (4.16.0)
+#13 2.092 Requirement already satisfied: click==8.5.1 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 4)) (8.5.1)
+#13 2.093 Requirement already satisfied: fastapi==0.165.0 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 5)) (0.165.0)
+#13 2.093 Requirement already satisfied: h11==0.16.0 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 6)) (0.16.0)
+#13 2.094 Requirement already satisfied: idna==3.20 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 7)) (3.20)
+#13 2.094 Requirement already satisfied: pydantic==2.14.4 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 8)) (2.14.4)
+#13 2.095 Requirement already satisfied: pydantic_core==2.50.5 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 9)) (2.50.5)
+#13 2.095 Requirement already satisfied: starlette==1.10.0 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 10)) (1.10.0)
+#13 2.096 Requirement already satisfied: typing-inspection==0.4.5 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 11)) (0.4.5)
+#13 2.096 Requirement already satisfied: typing_extensions==4.16.0 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 12)) (4.16.0)
+#13 2.097 Requirement already satisfied: uvicorn==0.55.0 in /usr/local/lib/python3.13/site-packages (from -r /tmp/app.lock (line 13)) (0.55.0)
+#13 2.101 Requirement already satisfied: numpy>=1.17 in /usr/local/lib/python3.13/site-packages (from peft==0.18.0) (2.5.5)
+#13 2.102 Requirement already satisfied: packaging>=20.0 in /usr/local/lib/python3.13/site-packages (from peft==0.18.0) (26.4)
+#13 2.102 Requirement already satisfied: pyyaml in /usr/local/lib/python3.13/site-packages (from peft==0.18.0) (6.0.4)
+#13 2.103 Requirement already satisfied: torch>=1.13.0 in /usr/local/lib/python3.13/site-packages (from peft==0.18.0) (2.9.1+cu128)
+#13 2.103 Requirement already satisfied: transformers in /usr/local/lib/python3.13/site-packages (from peft==0.18.0) (4.57.6)
+#13 2.104 Requirement already satisfied: tqdm in /usr/local/lib/python3.13/site-packages (from peft==0.18.0) (4.70.1)
+#13 2.105 Requirement already satisfied: safetensors in /usr/local/lib/python3.13/site-packages (from peft==0.18.0) (0.8.0)
+#13 2.105 Requirement already satisfied: huggingface_hub>=0.25.0 in /usr/local/lib/python3.13/site-packages (from peft==0.18.0) (0.36.2)
+#13 2.114 Requirement already satisfied: docopt>=0.6.2 in /usr/local/lib/python3.13/site-packages (from num2words==0.5.14) (0.6.2)
+#13 2.122 Requirement already satisfied: opentelemetry-api>=1.44.0 in /usr/local/lib/python3.13/site-packages (from fastapi==0.165.0->-r /tmp/app.lock (line 5)) (1.46.1)
+#13 2.144 Requirement already satisfied: filelock in /usr/local/lib/python3.13/site-packages (from huggingface_hub>=0.25.0->peft==0.18.0) (4.2.4)
+#13 2.145 Requirement already satisfied: fsspec>=2023.5.0 in /usr/local/lib/python3.13/site-packages (from huggingface_hub>=0.25.0->peft==0.18.0) (2026.9.0)
+#13 2.145 Requirement already satisfied: hf-xet<2.0.0,>=1.1.3 in /usr/local/lib/python3.13/site-packages (from huggingface_hub>=0.25.0->peft==0.18.0) (1.8.0)
+#13 2.146 Requirement already satisfied: requests in /usr/local/lib/python3.13/site-packages (from huggingface_hub>=0.25.0->peft==0.18.0) (2.34.2)
+#13 2.171 Requirement already satisfied: setuptools in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (78.1.0)
+#13 2.171 Requirement already satisfied: sympy>=1.13.3 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (1.14.0)
+#13 2.172 Requirement already satisfied: networkx>=2.5.1 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (3.7)
+#13 2.173 Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (3.1.6)
+#13 2.174 Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (12.8.93)
+#13 2.175 Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (12.8.90)
+#13 2.176 Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (12.8.90)
+#13 2.177 Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (9.10.2.21)
+#13 2.178 Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (12.8.4.1)
+#13 2.179 Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (11.3.3.83)
+#13 2.180 Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (10.3.9.90)
+#13 2.180 Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (11.7.3.90)
+#13 2.181 Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (12.5.8.93)
+#13 2.182 Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (0.7.1)
+#13 2.182 Requirement already satisfied: nvidia-nccl-cu12==2.27.5 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (2.27.5)
+#13 2.183 Requirement already satisfied: nvidia-nvshmem-cu12==3.3.20 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (3.3.20)
+#13 2.183 Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (12.8.90)
+#13 2.184 Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (12.8.93)
+#13 2.185 Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (1.13.1.3)
+#13 2.185 Requirement already satisfied: triton==3.5.1 in /usr/local/lib/python3.13/site-packages (from torch>=1.13.0->peft==0.18.0) (3.5.1)
+#13 2.216 Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.13/site-packages (from sympy>=1.13.3->torch>=1.13.0->peft==0.18.0) (1.3.0)
+#13 2.227 Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.13/site-packages (from jinja2->torch>=1.13.0->peft==0.18.0) (3.0.3)
+#13 ...
+
+#26 [web] exporting to image
+#26 exporting layers done
+#26 exporting manifest sha256:d39f4d167605c640bcef5dd598cacccef46d39aec1838b78c5718c34999b38e4 done
+#26 exporting config sha256:ea3a29a228e994bc05ce8801ec3dbbd3a8876aaca462a5689b299968b0f3f9af done
+#26 exporting attestation manifest sha256:2b19e46da1bb478e77930a6a2907fcc442f3b3e7ccea5a2ed3fe5f4b3d7931b3 0.0s done
+#26 exporting manifest list sha256:b77a6eb34bc1225f91c3d6dafc01102d867b4fd5e0125ac053e7996a1f8cb0e3 0.0s done
+#26 naming to docker.io/library/ai-web:latest done
+#26 unpacking to docker.io/library/ai-web:latest done
+#26 DONE 0.1s
+
+#27 [web] resolving provenance for metadata file
+#27 DONE 0.0s
+
+#13 [api stage-1 5/5] RUN pip install --no-cache-dir -r /tmp/app.lock peft==0.18.0 accelerate==1.12.0 psutil num2words==0.5.14 && mkdir -p /run/visibench && chown judge:judge /run/visibench
+#13 2.233 Requirement already satisfied: charset_normalizer<4,>=2 in /usr/local/lib/python3.13/site-packages (from requests->huggingface_hub>=0.25.0->peft==0.18.0) (3.5.3)
+#13 2.234 Requirement already satisfied: urllib3<3,>=1.26 in /usr/local/lib/python3.13/site-packages (from requests->huggingface_hub>=0.25.0->peft==0.18.0) (2.8.0)
+#13 2.235 Requirement already satisfied: certifi>=2023.5.7 in /usr/local/lib/python3.13/site-packages (from requests->huggingface_hub>=0.25.0->peft==0.18.0) (2026.11.20)
+#13 2.254 Requirement already satisfied: regex!=2019.12.17 in /usr/local/lib/python3.13/site-packages (from transformers->peft==0.18.0) (2026.12.2)
+#13 2.255 Requirement already satisfied: tokenizers<=0.23.0,>=0.22.0 in /usr/local/lib/python3.13/site-packages (from transformers->peft==0.18.0) (0.22.2)
+#13 2.435 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#13 2.436 
+#13 2.436 [notice] A new release of pip is available: 26.2.2 -> 26.3
+#13 2.436 [notice] To update, run: pip install --upgrade pip
+#13 DONE 2.5s
+
+#28 [api] exporting to image
+#28 exporting layers 0.1s done
+#28 exporting manifest sha256:03de7dbc711ebb29dd6e53a5d83a47e01de228f36b33a181f7ac4cfc7135eb02 0.0s done
+#28 exporting config sha256:2a75531931320e108002f0c5c323616dab646c8306618c0ccb8a1b5d8697f242 0.0s done
+#28 exporting attestation manifest sha256:9c8605761dcdf9101dc201aa9e7d8f59b02640d3de7acf74efb6cc219b55261f 0.0s done
+#28 exporting manifest list sha256:debf86637a044f310e3a09c7fa1f791b6a04198865e8db6b99242baf0653a341 0.0s done
+#28 naming to docker.io/library/visibench:full-gpu done
+#28 unpacking to docker.io/library/visibench:full-gpu
+#28 unpacking to docker.io/library/visibench:full-gpu 89.3s done
+#28 DONE 89.6s
+
+#29 [api] resolving provenance for metadata file
+#29 DONE 0.0s
+ Image ai-web Built 
+ Image visibench:full-gpu Built 
+ Container ai-api-1 Recreate 
+ Container ai-api-1 Recreated 
+ Container ai-api-1 Starting 
+ Container ai-api-1 Started 
+ Container ai-api-1 Waiting 
+ Container ai-api-1 Healthy 
+ Container ai-web-1 Starting 
+ Container ai-web-1 Started 
+ Container ai-web-1 Waiting 
+ Container ai-api-1 Waiting 
+ Container ai-api-1 Healthy 
+ Container ai-web-1 Healthy 

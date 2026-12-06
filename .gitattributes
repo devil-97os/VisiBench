@@ -1,0 +1,10 @@
+submission/model_evaluation/*.json text eol=lf
+submission/model_evaluation/*.jsonl text eol=lf
+# Preserve bytes used in dataset and adapter provenance checks across platforms.
+*.json -text
+*.jsonl -text
+*.csv -text
+*.png binary
+*.zip binary
+*.webm binary
+*.sh text eol=lf

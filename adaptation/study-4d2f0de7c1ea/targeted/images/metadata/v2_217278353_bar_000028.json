@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_217278353_bar_000028",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Riverside",
+    "Lakeside",
+    "Parkside",
+    "Oakridge",
+    "West End",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      2995,
+      3955,
+      3170,
+      3870,
+      3755,
+      1410,
+      1220
+    ],
+    "Children": [
+      1885,
+      2175,
+      2560,
+      2150,
+      685,
+      1245,
+      1590
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      2995,
+      3955,
+      3170,
+      3870,
+      3755,
+      1410,
+      1220
+    ],
+    "Children": [
+      1885,
+      2175,
+      2560,
+      2150,
+      685,
+      1245,
+      1590
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      2995,
+      3955,
+      3170,
+      3870,
+      3755,
+      1410,
+      1220
+    ],
+    "Children": [
+      1885,
+      2175,
+      2560,
+      2150,
+      685,
+      1245,
+      1590
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 11627882192991357676,
+    "data": 4778838415400079634,
+    "style": 11081798774808714413,
+    "layout": 9449592977064789587,
+    "transform": 6200300134903657295,
+    "difficulty": 5896831001412336254
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "people",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278353_bar_000028.png",
+  "metadata_path": "metadata\\v2_217278353_bar_000028.json",
+  "content_fingerprint": "9be7de0acde65af60a061d599019990c53750c38ae58bb122cbc8f5deab92044",
+  "image_sha256": "e67fe0e779f004ca93e8192cc5bb7b7e129883404e91350c8eae0840328b33a8"
+}

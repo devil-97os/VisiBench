@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_613031_bar_000198",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Rice",
+    "Soy",
+    "Barley",
+    "Oats",
+    "Millet",
+    "Peas",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      115,
+      43,
+      125,
+      46,
+      55,
+      125,
+      120,
+      105
+    ],
+    "Farm B": [
+      32,
+      115,
+      85,
+      80,
+      9,
+      135,
+      85,
+      90
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      115,
+      43,
+      125,
+      46,
+      55,
+      125,
+      120,
+      105
+    ],
+    "Farm B": [
+      32,
+      115,
+      85,
+      80,
+      9,
+      135,
+      85,
+      90
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      115,
+      43,
+      125,
+      46,
+      55,
+      125,
+      120,
+      105
+    ],
+    "Farm B": [
+      32,
+      115,
+      85,
+      80,
+      9,
+      135,
+      85,
+      90
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 2246066855259894576,
+    "data": 9908476981260371891,
+    "style": 4484500920407442834,
+    "layout": 16383109656221461813,
+    "transform": 9115237313135279745,
+    "difficulty": 12577056598496212484
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000198.png",
+  "metadata_path": "metadata\\v2_613031_bar_000198.json",
+  "content_fingerprint": "2c27fcd4b4930d20c2054d4669968edccabf1c3406e33b1320cd70739a1ace71",
+  "image_sha256": "e1bea3c047486cd7e3405f93ed713917a2e0090d85e0c9bad1df079ea5850be1"
+}

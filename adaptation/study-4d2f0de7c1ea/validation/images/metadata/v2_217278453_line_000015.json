@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_217278453_line_000015",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+  ],
+  "series": {
+    "Payroll": [
+      90,
+      135,
+      140,
+      125,
+      285,
+      140,
+      260
+    ],
+    "Operations": [
+      350,
+      225,
+      255,
+      210,
+      145,
+      250,
+      200
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      90,
+      135,
+      140,
+      125,
+      285,
+      140,
+      260
+    ],
+    "Operations": [
+      350,
+      225,
+      255,
+      210,
+      145,
+      250,
+      200
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      90,
+      135,
+      140,
+      125,
+      285,
+      140,
+      260
+    ],
+    "Operations": [
+      350,
+      225,
+      255,
+      210,
+      145,
+      250,
+      200
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 17505050860790072960,
+    "data": 8550080264604688555,
+    "style": 2699615637204060419,
+    "layout": 2556645368338377876,
+    "transform": 11266199879482340577,
+    "difficulty": 3880304360194198671
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278453_line_000015.png",
+  "metadata_path": "metadata\\v2_217278453_line_000015.json",
+  "content_fingerprint": "cd8ab07ea2c50d0d0c0eba38cdfaf3deae648fdd28fbd88020ff2762feeac811",
+  "image_sha256": "0beb7508ef502b7966c53efc94da950fcee9bcfc9978d48f7cde793c972e50c3"
+}

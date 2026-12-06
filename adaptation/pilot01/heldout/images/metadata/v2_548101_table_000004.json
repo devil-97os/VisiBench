@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_548101_table_000004",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Lakeside",
+    "Brookfield",
+    "West End",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      3460,
+      1860,
+      970,
+      2095,
+      1330,
+      455
+    ],
+    "Children": [
+      3485,
+      2505,
+      970,
+      2560,
+      3655,
+      490
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3460,
+      1860,
+      970,
+      2095,
+      1330,
+      455
+    ],
+    "Children": [
+      3485,
+      2505,
+      970,
+      2560,
+      3655,
+      490
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3460,
+      1860,
+      970,
+      2095,
+      1330,
+      455
+    ],
+    "Children": [
+      3485,
+      2505,
+      970,
+      2560,
+      3655,
+      490
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12356123200560733323,
+    "data": 595846957938397739,
+    "style": 7138300091372708764,
+    "layout": 18264477096845251293,
+    "transform": 3918906404977240103,
+    "difficulty": 11670215125268279868
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_548101_table_000004.png",
+  "metadata_path": "metadata\\v2_548101_table_000004.json",
+  "content_fingerprint": "1abac314b8805224857b635c82c330b61ea875cd921e51007dc746619c141e04",
+  "image_sha256": "48e15d75dca0d383fab22a55b9ed4fc25a4d3ac2a9f9cedb7d4d2a9a057aa552"
+}

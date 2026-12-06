@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_613031_pie_000087",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Pasta",
+    "Soup",
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Stew"
+  ],
+  "series": {
+    "Lunch": [
+      140,
+      140,
+      225,
+      130,
+      170,
+      205
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      140,
+      140,
+      225,
+      130,
+      170,
+      205
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      140,
+      140,
+      225,
+      130,
+      170,
+      205
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 324,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7465523315521353825,
+    "data": 5969209719407614082,
+    "style": 17597854958178150257,
+    "layout": 11146013094804418913,
+    "transform": 4462976693891846511,
+    "difficulty": 10307116165691249307
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    14.0,
+    14.0,
+    22.0,
+    13.0,
+    17.0,
+    20.0
+  ],
+  "image_path": "images\\v2_613031_pie_000087.png",
+  "metadata_path": "metadata\\v2_613031_pie_000087.json",
+  "content_fingerprint": "afa64223b0eab5c5f468551697851ca15f1a10a1eec0eea226ff74bb13a04114",
+  "image_sha256": "65de9161e9d6bea577e2ca79e12eff00aa876ed87b06f2400f73117d7ff99af1"
+}

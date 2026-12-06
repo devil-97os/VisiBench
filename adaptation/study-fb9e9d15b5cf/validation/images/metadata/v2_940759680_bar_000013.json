@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_940759680_bar_000013",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Home": [
+      3560,
+      5580,
+      8165,
+      545,
+      3490,
+      2505
+    ],
+    "Catalog": [
+      6635,
+      5815,
+      920,
+      5260,
+      4165,
+      535
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      3560,
+      5580,
+      8165,
+      545,
+      3490,
+      2505
+    ],
+    "Catalog": [
+      6635,
+      5815,
+      920,
+      5260,
+      4165,
+      535
+    ]
+  },
+  "display_values": {
+    "Home": [
+      3560,
+      5580,
+      8165,
+      545,
+      3490,
+      2505
+    ],
+    "Catalog": [
+      6635,
+      5815,
+      920,
+      5260,
+      4165,
+      535
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 12599980379721443245,
+    "data": 12655648389423100694,
+    "style": 2320568374997064397,
+    "layout": 5440612912353145552,
+    "transform": 4905683360733481662,
+    "difficulty": 8766869007881710519
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "views"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759680_bar_000013.png",
+  "metadata_path": "metadata\\v2_940759680_bar_000013.json",
+  "content_fingerprint": "79a59616fccc33002a41b4989994ab4c65cb9f4590b0e4efd3484164ceb7f718",
+  "image_sha256": "b5679bdfd28024f2b5cbd7ce1dc4461c5d6f63f8d64502c1560254659f2ab2a2"
+}

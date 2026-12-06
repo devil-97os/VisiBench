@@ -1,0 +1,85 @@
+{
+  "sample_id": "line_000002",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Metal",
+    "Cardboard",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      64.5,
+      119.5,
+      85.0
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      64.5,
+      119.5,
+      85.0
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      64.5,
+      119.5,
+      85.0
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5976640297439418,
+    "line_width": 1.9135136788480744,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 8035253440686416126,
+    "data": 1167410516951171973,
+    "style": 17228538770679691436,
+    "layout": 15895266630586405094,
+    "transform": 391285549405892076,
+    "difficulty": 14057198011824415846
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000002.png",
+  "metadata_path": "metadata\\line_000002.json",
+  "content_fingerprint": "dd876bd30d305c69784ed97f41c2472b8201e1ac0eb41eb5f909169d8a47a2f8",
+  "image_sha256": "31146db772964f9e51947a0b640e2d6e537ade929135212f0322adf3f1eeb441"
+}

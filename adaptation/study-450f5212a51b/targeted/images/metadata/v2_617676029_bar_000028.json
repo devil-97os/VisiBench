@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_617676029_bar_000028",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Rice",
+    "Soy",
+    "Barley",
+    "Rye",
+    "Peas",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      16,
+      100,
+      5,
+      100,
+      140,
+      160
+    ],
+    "Farm B": [
+      9,
+      60,
+      130,
+      125,
+      125,
+      120
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      16,
+      100,
+      5,
+      100,
+      140,
+      160
+    ],
+    "Farm B": [
+      9,
+      60,
+      130,
+      125,
+      125,
+      120
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      16,
+      100,
+      5,
+      100,
+      140,
+      160
+    ],
+    "Farm B": [
+      9,
+      60,
+      130,
+      125,
+      125,
+      120
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 9666454762467498050,
+    "data": 3696845911982345469,
+    "style": 15735496322605889431,
+    "layout": 9435307935240552560,
+    "transform": 14342685628612413686,
+    "difficulty": 14440284047232167794
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676029_bar_000028.png",
+  "metadata_path": "metadata/v2_617676029_bar_000028.json",
+  "content_fingerprint": "25e7482aa433ef2dd08bb4a2f54789ccb99567a5b571ab661d9384d24380bd64",
+  "image_sha256": "1029762cae85e8571cf2dd306822839b7bd889a2324be345088c4b24b32d6f8a"
+}

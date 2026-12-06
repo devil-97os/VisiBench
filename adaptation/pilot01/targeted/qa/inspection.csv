@@ -1,0 +1,190 @@
+sample_id,image_path,visual_type,question_category,question_difficulty,question,display_answer,answer_unit
+train_v2_547901_line_000047_q01,../images/images/v2_547901_line_000047.png,line,arithmetic,medium,"For Morning, what is the combined value of Pediatrics and Rehab? Give your answer in visits.",210,visits
+train_v2_547901_table_000027_q01,../images/images/v2_547901_table_000027.png,table,comparison,easy,"For Adults, which category ranks first by value?",Parkside,
+train_v2_547901_pie_000028_q01,../images/images/v2_547901_pie_000028.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Salad and Stew combined in Lunch, what percentage comes from Stew? Give the nearest whole percent (round halves up).",61,%
+train_v2_547901_bar_000042_q01,../images/images/v2_547901_bar_000042.png,bar,arithmetic,medium,"How far apart are the Site B values for Glass and Electronics, in kg?",50,kg
+train_v2_547901_bar_000046_q01,../images/images/v2_547901_bar_000046.png,bar,extraction,easy,"For Team Red, what is the displayed value at Week 1? Give your answer in km.",50,km
+train_v2_547901_line_000008_q01,../images/images/v2_547901_line_000008.png,line,trend,medium,"How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",strictly decreasing,
+train_v2_547901_table_000001_q01,../images/images/v2_547901_table_000001.png,table,multi_step,hard,"For Platform, what is (Feb + Mar) minus (Oct + Dec)? Give your answer in tickets.",86,tickets
+train_v2_547901_pie_000020_q01,../images/images/v2_547901_pie_000020.png,pie,comparison,easy,"For Coastal, which category ranks last by value?",Sun,
+train_v2_547901_line_000010_q01,../images/images/v2_547901_line_000010.png,line,ratios_percentages,medium,"In Class B, what is the ratio of Chemistry to Computing, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero.",1.50,ratio
+train_v2_547901_bar_000044_q01,../images/images/v2_547901_bar_000044.png,bar,extraction,easy,"For Adults, what is the displayed value at Brookfield? Give your answer in people.",1620,people
+train_v2_547901_line_000025_q01,../images/images/v2_547901_line_000025.png,line,trend,medium,"How does Home behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+train_v2_547901_table_000011_q01,../images/images/v2_547901_table_000011.png,table,multi_step,hard,"For Devices, what is (Feb + Apr) minus (May + Jun)? Give your answer in tickets.",-335,tickets
+train_v2_547901_pie_000005_q01,../images/images/v2_547901_pie_000005.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Mar and Jul?,16,percentage points
+train_v2_547901_table_000040_q01,../images/images/v2_547901_table_000040.png,table,comparison,easy,Which category has the highest value in Home?,Wed,
+train_v2_547901_bar_000023_q01,../images/images/v2_547901_bar_000023.png,bar,arithmetic,medium,"How far apart are the Team Blue values for Week 4 and Week 9, in km?",6,km
+train_v2_547901_pie_000017_q01,../images/images/v2_547901_pie_000017.png,pie,extraction,easy,Read the displayed percentage for Cardboard.,18,%
+train_v2_547901_bar_000022_q01,../images/images/v2_547901_bar_000022.png,bar,multi_step,hard,"In Rail, subtract the combined value of Fri and Sat from the combined value of Tue and Wed. Give your answer in passengers.",1665,passengers
+train_v2_547901_line_000009_q01,../images/images/v2_547901_line_000009.png,line,trend,medium,"How does Building A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+train_v2_547901_table_000004_q01,../images/images/v2_547901_table_000004.png,table,comparison,easy,"For Site B, which is larger, Cardboard or Textiles?",Cardboard,
+train_v2_547901_pie_000024_q01,../images/images/v2_547901_pie_000024.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Week 6 and Week 9?",19,percentage points
+train_v2_547901_table_000013_q01,../images/images/v2_547901_table_000013.png,table,arithmetic,medium,"For Farm A, what is the combined value of Corn and Peas? Give your answer in tonnes.",155,tonnes
+train_v2_547901_bar_000029_q01,../images/images/v2_547901_bar_000029.png,bar,extraction,easy,What value is shown for Week 8 in Team Red? Give your answer in km.,12,km
+train_v2_547901_line_000038_q01,../images/images/v2_547901_line_000038.png,line,multi_step,hard,Compare each series' final value minus its initial value. Which has the greatest positive change?,Operations,
+train_v2_547901_line_000030_q01,../images/images/v2_547901_line_000030.png,line,trend,medium,Count the decreases between neighboring points in Class A.,1,steps
+train_v2_547901_pie_000043_q01,../images/images/v2_547901_pie_000043.png,pie,comparison,easy,"For Web, which is larger, Week 1 or Week 9?",Week 1,
+train_v2_547901_bar_000039_q01,../images/images/v2_547901_bar_000039.png,bar,ratios_percentages,medium,"For Afternoon, what is Dermatology's value divided by Nutrition's value? Round to two decimal places, with exact halves rounded away from zero.",0.90,ratio
+train_v2_547901_table_000003_q01,../images/images/v2_547901_table_000003.png,table,arithmetic,hard,Sum the displayed columns in each row. What is the absolute difference between the totals for Apr and Jun? Give your answer in USD thousands.,305,USD thousands
+train_v2_547901_pie_000021_q01,../images/images/v2_547901_pie_000021.png,pie,extraction,easy,Read the displayed percentage for Line B.,40,%
+train_v2_547901_line_000031_q01,../images/images/v2_547901_line_000031.png,line,trend,medium,"Moving left to right, how many adjacent steps in Warehouse East go down?",3,steps
+train_v2_547901_bar_000007_q01,../images/images/v2_547901_bar_000007.png,bar,comparison,easy,Does Line F have a higher value than Line A in Shift 2?,true,
+train_v2_547901_table_000016_q01,../images/images/v2_547901_table_000016.png,table,arithmetic,medium,What is Line C plus Line G in Shift 1? Give your answer in items.,1800,items
+train_v2_547901_line_000041_q01,../images/images/v2_547901_line_000041.png,line,multi_step,hard,"In Payroll, subtract the combined value of Aug and Oct from the combined value of Apr and Jul. Give your answer in USD thousands.",-80,USD thousands
+train_v2_547901_pie_000045_q01,../images/images/v2_547901_pie_000045.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Tue and Fri?",5,percentage points
+train_v2_547901_table_000037_q01,../images/images/v2_547901_table_000037.png,table,extraction,easy,What value is shown for Week 1 in Team Red? Give your answer in km.,36,km
+train_v2_547901_bar_000033_q01,../images/images/v2_547901_bar_000033.png,bar,comparison,medium,How many categories in Adults exceed Lakeside's value?,0,categories
+train_v2_547901_pie_000032_q01,../images/images/v2_547901_pie_000032.png,pie,extraction,easy,What percentage is printed for Sep?,15,%
+train_v2_547901_table_000048_q01,../images/images/v2_547901_table_000048.png,table,multi_step,hard,"In Shift 1, subtract the combined value of Line E and Line J from the combined value of Line B and Line D. Give your answer in items.",-200,items
+train_v2_547901_bar_000026_q01,../images/images/v2_547901_bar_000026.png,bar,arithmetic,medium,"For Site A, what is the combined value of Plastic and Electronics? Give your answer in kg.",325,kg
+train_v2_547901_line_000035_q01,../images/images/v2_547901_line_000035.png,line,comparison,easy,"For Building A, which is larger, July or October?",July,
+train_v2_547901_pie_000014_q01,../images/images/v2_547901_pie_000014.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Science and History?",34,percentage points
+train_v2_547901_line_000034_q01,../images/images/v2_547901_line_000034.png,line,multi_step,hard,Compare each series' final value minus its initial value. Which has the greatest positive change?,Class B,
+train_v2_547901_table_000036_q01,../images/images/v2_547901_table_000036.png,table,ratios_percentages,medium,"For Online, what is West's value divided by East's value? Round to two decimal places, with exact halves rounded away from zero.",2.60,ratio
+train_v2_547901_pie_000018_q01,../images/images/v2_547901_pie_000018.png,pie,extraction,easy,What percentage is printed for Dermatology?,2,%
+train_v2_547901_table_000006_q01,../images/images/v2_547901_table_000006.png,table,arithmetic,medium,What is Thu plus Sun in Bus? Give your answer in passengers.,2865,passengers
+train_v2_547901_bar_000012_q01,../images/images/v2_547901_bar_000012.png,bar,comparison,easy,Which category has the highest value in Marketplace?,Week 7,
+train_v2_547901_pie_000002_q01,../images/images/v2_547901_pie_000002.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Hillview and Lakeside?",13,percentage points
+train_v2_547901_line_000015_q01,../images/images/v2_547901_line_000015.png,line,multi_step,hard,Compare each series' final value minus its initial value. Which has the greatest positive change?,Payroll,
+train_v2_547901_bar_000019_q01,../images/images/v2_547901_bar_000019.png,bar,comparison,easy,Which stacked bar reaches the highest total?,Jul,
+train_v2_547901_line_000047_q02,../images/images/v2_547901_line_000047.png,line,trend,medium,Count the decreases between neighboring points in Morning.,0,steps
+train_v2_547901_table_000016_q02,../images/images/v2_547901_table_000016.png,table,extraction,easy,"For Shift 2, what is the displayed value at Line G? Give your answer in items.",195,items
+train_v2_547901_line_000008_q02,../images/images/v2_547901_line_000008.png,line,trend,medium,Count the decreases between neighboring points in Class A.,2,steps
+train_v2_547901_bar_000046_q02,../images/images/v2_547901_bar_000046.png,bar,multi_step,hard,"In Team Blue, subtract the combined value of Week 9 and Week 10 from the combined value of Week 6 and Week 8. Give your answer in km.",21,km
+train_v2_547901_line_000031_q02,../images/images/v2_547901_line_000031.png,line,trend,medium,"Classify the successive steps of Warehouse East. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+train_v2_547901_pie_000020_q02,../images/images/v2_547901_pie_000020.png,pie,extraction,easy,What percentage is printed for Fri?,13,%
+train_v2_547901_table_000013_q02,../images/images/v2_547901_table_000013.png,table,arithmetic,medium,"In Farm A, what is the absolute difference between Corn and Rice? Give your answer in tonnes.",35,tonnes
+train_v2_547901_bar_000044_q02,../images/images/v2_547901_bar_000044.png,bar,comparison,easy,Which has the greater value in Adults: Hillview or Brookfield?,Hillview,
+train_v2_547901_pie_000005_q02,../images/images/v2_547901_pie_000005.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Jan and Nov combined in Payroll, what percentage comes from Nov? Give the nearest whole percent (round halves up).",45,%
+train_v2_547901_line_000025_q02,../images/images/v2_547901_line_000025.png,line,trend,medium,"Moving left to right, how many adjacent steps in Home go down?",2,steps
+train_v2_547901_bar_000022_q02,../images/images/v2_547901_bar_000022.png,bar,extraction,easy,What value is shown for Wed in Rail? Give your answer in passengers.,2280,passengers
+train_v2_547901_table_000001_q02,../images/images/v2_547901_table_000001.png,table,arithmetic,medium,"For Devices, what is the combined value of Mar and Dec? Give your answer in tickets.",125,tickets
+train_v2_547901_pie_000017_q02,../images/images/v2_547901_pie_000017.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Paper and Electronics?,2,percentage points
+train_v2_547901_table_000004_q02,../images/images/v2_547901_table_000004.png,table,multi_step,hard,"For Site B, what is (Glass + Metal) minus (Cardboard + Textiles)? Give your answer in kg.",210,kg
+train_v2_547901_bar_000029_q02,../images/images/v2_547901_bar_000029.png,bar,comparison,easy,Compare the series at Week 3. Which one is largest?,Team Blue,
+train_v2_547901_line_000030_q02,../images/images/v2_547901_line_000030.png,line,trend,medium,"Classify the successive steps of Class A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+train_v2_547901_pie_000043_q02,../images/images/v2_547901_pie_000043.png,pie,extraction,easy,Read the displayed percentage for Week 1.,21,%
+train_v2_547901_bar_000039_q02,../images/images/v2_547901_bar_000039.png,bar,arithmetic,medium,What is Nutrition plus Eye care in Morning? Give your answer in visits.,294,visits
+train_v2_547901_table_000003_q02,../images/images/v2_547901_table_000003.png,table,multi_step,hard,"For Operations, what is (Feb + Mar) minus (Jun + Aug)? Give your answer in USD thousands.",0,USD thousands
+train_v2_547901_pie_000002_q02,../images/images/v2_547901_pie_000002.png,pie,comparison,easy,"For Adults, which is larger, Hillview or Northgate?",Hillview,
+train_v2_547901_line_000009_q02,../images/images/v2_547901_line_000009.png,line,trend,medium,"Moving left to right, how many adjacent steps in Building A go down?",2,steps
+train_v2_547901_bar_000033_q02,../images/images/v2_547901_bar_000033.png,bar,extraction,easy,"For Adults, what is the displayed value at Lakeside? Give your answer in people.",3420,people
+train_v2_547901_table_000011_q02,../images/images/v2_547901_table_000011.png,table,arithmetic,medium,"For Platform, what is the combined value of Feb and May? Give your answer in tickets.",780,tickets
+train_v2_547901_pie_000045_q02,../images/images/v2_547901_pie_000045.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Tue and Sun combined in Home, what percentage comes from Sun? Give the nearest whole percent (round halves up).",83,%
+train_v2_547901_bar_000042_q02,../images/images/v2_547901_bar_000042.png,bar,ratios_percentages,medium,"For Site B, what is Wood's value divided by Plastic's value? Round to two decimal places, with exact halves rounded away from zero.",1.10,ratio
+train_v2_547901_line_000010_q02,../images/images/v2_547901_line_000010.png,line,comparison,easy,"For Class B, which is larger, History or Computing?",History,
+train_v2_547901_table_000048_q02,../images/images/v2_547901_table_000048.png,table,arithmetic,medium,"In Shift 1, what is the absolute difference between Line H and Line J? Give your answer in items.",40,items
+train_v2_547901_pie_000024_q02,../images/images/v2_547901_pie_000024.png,pie,extraction,easy,Read the displayed percentage for Week 6.,25,%
+train_v2_547901_line_000038_q02,../images/images/v2_547901_line_000038.png,line,multi_step,hard,"In Operations, subtract the combined value of Oct and Dec from the combined value of Jul and Aug. Give your answer in USD thousands.",-160,USD thousands
+train_v2_547901_bar_000023_q02,../images/images/v2_547901_bar_000023.png,bar,ratios_percentages,medium,"For Team Blue, what is Week 4's value divided by Week 1's value? Round to two decimal places, with exact halves rounded away from zero.",2.30,ratio
+train_v2_547901_pie_000032_q02,../images/images/v2_547901_pie_000032.png,pie,comparison,easy,"For Payroll, which category ranks first by value?",Nov,
+train_v2_547901_table_000037_q02,../images/images/v2_547901_table_000037.png,table,arithmetic,medium,What is Week 6 plus Week 9 in Team Red? Give your answer in km.,61,km
+train_v2_547901_table_000036_q02,../images/images/v2_547901_table_000036.png,table,multi_step,hard,"For In-store, what is (East + Airport) minus (Harbor + Market)? Give your answer in USD thousands.",293,USD thousands
+train_v2_547901_line_000041_q02,../images/images/v2_547901_line_000041.png,line,ratios_percentages,medium,"For Operations, what is Oct's value divided by Apr's value? Round to two decimal places, with exact halves rounded away from zero.",1.30,ratio
+train_v2_547901_bar_000026_q02,../images/images/v2_547901_bar_000026.png,bar,extraction,easy,"For Site A, what is the displayed value at Electronics? Give your answer in kg.",290,kg
+train_v2_547901_table_000027_q02,../images/images/v2_547901_table_000027.png,table,arithmetic,medium,"For Adults, what is the combined value of Riverside and Lakeside? Give your answer in people.",1460,people
+train_v2_547901_pie_000014_q02,../images/images/v2_547901_pie_000014.png,pie,comparison,easy,"For Class A, which is larger, Science or History?",History,
+train_v2_547901_pie_000021_q02,../images/images/v2_547901_pie_000021.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Line B and Line H?,34,percentage points
+train_v2_547901_table_000006_q02,../images/images/v2_547901_table_000006.png,table,ratios_percentages,hard,"Of Thu and Sun combined in Bus, what percentage comes from Sun? Give the nearest whole percent (round halves up).",45,%
+train_v2_547901_pie_000028_q02,../images/images/v2_547901_pie_000028.png,pie,extraction,easy,What percentage is printed for Tacos?,23,%
+train_v2_547901_table_000040_q02,../images/images/v2_547901_table_000040.png,table,comparison,medium,"In Home, count the categories with values greater than the one for Fri.",3,categories
+train_v2_547901_line_000035_q02,../images/images/v2_547901_line_000035.png,line,comparison,easy,Compare the series at September. Which one is largest?,Building B,
+train_v2_547901_pie_000018_q02,../images/images/v2_547901_pie_000018.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Cardiology and Rehab?",13,percentage points
+train_v2_547901_bar_000026_q03,../images/images/v2_547901_bar_000026.png,bar,multi_step,hard,"In Site B, subtract the combined value of Wood and Organics from the combined value of Paper and Glass. Give your answer in kg.",410,kg
+train_v2_547901_line_000047_q03,../images/images/v2_547901_line_000047.png,line,trend,medium,"How does Morning behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns).",mixed,
+train_v2_547901_bar_000007_q02,../images/images/v2_547901_bar_000007.png,bar,comparison,easy,Which has the greater value in Shift 1: Line D or Line J?,Line J,
+train_v2_547901_bar_000046_q03,../images/images/v2_547901_bar_000046.png,bar,arithmetic,medium,"How far apart are the Team Red values for Week 2 and Week 7, in km?",20,km
+train_v2_547901_line_000034_q02,../images/images/v2_547901_line_000034.png,line,comparison,easy,Compare the series at English. Which one is largest?,Class B,
+train_v2_547901_table_000016_q03,../images/images/v2_547901_table_000016.png,table,multi_step,hard,"In Shift 1, subtract the combined value of Line C and Line J from the combined value of Line A and Line B. Give your answer in items.",-400,items
+train_v2_547901_line_000008_q03,../images/images/v2_547901_line_000008.png,line,arithmetic,medium,"How far apart are the Class A values for Physics and Chemistry, in points?",5,points
+train_v2_547901_bar_000012_q02,../images/images/v2_547901_bar_000012.png,bar,comparison,easy,"For Web, which is larger, Week 7 or Week 10?",Week 10,
+train_v2_547901_bar_000022_q03,../images/images/v2_547901_bar_000022.png,bar,arithmetic,medium,"In Bus, what is the absolute difference between Tue and Sat? Give your answer in passengers.",705,passengers
+train_v2_547901_line_000015_q02,../images/images/v2_547901_line_000015.png,line,comparison,easy,"In Payroll, is May greater than Sep?",false,
+train_v2_547901_pie_000020_q03,../images/images/v2_547901_pie_000020.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Sat and Sun?,27,percentage points
+train_v2_547901_table_000013_q03,../images/images/v2_547901_table_000013.png,table,multi_step,hard,"For Farm A, what is (Wheat + Corn) minus (Rice + Peas)? Give your answer in tonnes.",25,tonnes
+train_v2_547901_line_000030_q03,../images/images/v2_547901_line_000030.png,line,arithmetic,medium,"For Class A, what is the combined value of History and Biology? Give your answer in points.",155,points
+train_v2_547901_pie_000045_q03,../images/images/v2_547901_pie_000045.png,pie,extraction,easy,Read the displayed percentage for Fri.,7,%
+train_v2_547901_bar_000029_q03,../images/images/v2_547901_bar_000029.png,bar,ratios_percentages,medium,"For Team Blue, what is Week 3's value divided by Week 10's value? Round to two decimal places, with exact halves rounded away from zero.",4.70,ratio
+train_v2_547901_line_000010_q03,../images/images/v2_547901_line_000010.png,line,multi_step,hard,"For Class B, what is (Math + English) minus (Geography + Computing)? Give your answer in points.",0,points
+train_v2_547901_table_000001_q03,../images/images/v2_547901_table_000001.png,table,extraction,easy,What value is shown for Mar in Platform? Give your answer in tickets.,41,tickets
+train_v2_547901_table_000011_q03,../images/images/v2_547901_table_000011.png,table,arithmetic,medium,"In Platform, what is the absolute difference between Apr and Jun? Give your answer in tickets.",75,tickets
+train_v2_547901_pie_000014_q03,../images/images/v2_547901_pie_000014.png,pie,extraction,easy,Read the displayed percentage for History.,56,%
+train_v2_547901_bar_000044_q03,../images/images/v2_547901_bar_000044.png,bar,ratios_percentages,medium,"For Adults, what is Parkside's value divided by Brookfield's value? Round to two decimal places, with exact halves rounded away from zero.",1.40,ratio
+train_v2_547901_line_000031_q03,../images/images/v2_547901_line_000031.png,line,multi_step,hard,"For Warehouse East, what is (Keyboards + Webcams) minus (Docks + Routers)? Give your answer in units.",-365,units
+train_v2_547901_bar_000042_q03,../images/images/v2_547901_bar_000042.png,bar,arithmetic,medium,"For Site A, what is the combined value of Metal and Electronics? Give your answer in kg.",355,kg
+train_v2_547901_pie_000002_q03,../images/images/v2_547901_pie_000002.png,pie,extraction,easy,Read the displayed percentage for Parkside.,30,%
+train_v2_547901_table_000004_q03,../images/images/v2_547901_table_000004.png,table,arithmetic,medium,"In Site B, what is the absolute difference between Glass and Wood? Give your answer in kg.",130,kg
+train_v2_547901_pie_000005_q03,../images/images/v2_547901_pie_000005.png,pie,extraction,easy,Read the displayed percentage for Nov.,21,%
+train_v2_547901_bar_000023_q03,../images/images/v2_547901_bar_000023.png,bar,multi_step,hard,"In Team Blue, subtract the combined value of Week 3 and Week 9 from the combined value of Week 1 and Week 2. Give your answer in km.",-28,km
+train_v2_547901_line_000038_q03,../images/images/v2_547901_line_000038.png,line,ratios_percentages,medium,"For Payroll, what is Aug's value divided by Sep's value? Round to two decimal places, with exact halves rounded away from zero.",1.00,ratio
+train_v2_547901_table_000027_q03,../images/images/v2_547901_table_000027.png,table,extraction,easy,"For Adults, what is the displayed value at Brookfield? Give your answer in people.",2550,people
+train_v2_547901_pie_000043_q03,../images/images/v2_547901_pie_000043.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Week 5 and Week 9?",22,percentage points
+train_v2_547901_table_000003_q03,../images/images/v2_547901_table_000003.png,table,comparison,medium,How many categories in Operations exceed Apr's value?,4,categories
+train_v2_547901_bar_000039_q03,../images/images/v2_547901_bar_000039.png,bar,multi_step,hard,"In Afternoon, subtract the combined value of Nutrition and Dermatology from the combined value of Pediatrics and Imaging. Give your answer in visits.",-320,visits
+train_v2_547901_line_000025_q03,../images/images/v2_547901_line_000025.png,line,extraction,easy,What value is shown for Mon in Home? Give your answer in views.,5495,views
+train_v2_547901_line_000009_q03,../images/images/v2_547901_line_000009.png,line,arithmetic,medium,"In Building A, what is the absolute difference between September and November? Give your answer in kWh.",15,kWh
+train_v2_547901_pie_000024_q03,../images/images/v2_547901_pie_000024.png,pie,comparison,easy,"For Team Red, which category ranks first by value?",Week 10,
+train_v2_547901_table_000048_q03,../images/images/v2_547901_table_000048.png,table,arithmetic,medium,What is Line G plus Line H in Shift 2? Give your answer in items.,1645,items
+train_v2_547901_line_000041_q03,../images/images/v2_547901_line_000041.png,line,multi_step,hard,"From the leftmost to the rightmost point, which series has the largest net increase?",Operations,
+train_v2_547901_table_000036_q03,../images/images/v2_547901_table_000036.png,table,extraction,easy,"For Online, what is the displayed value at Harbor? Give your answer in USD thousands.",32,USD thousands
+train_v2_547901_pie_000032_q03,../images/images/v2_547901_pie_000032.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Jun and Aug?,19,percentage points
+train_v2_547901_bar_000033_q03,../images/images/v2_547901_bar_000033.png,bar,comparison,easy,Does Lakeside have a higher value than Northgate in Adults?,true,
+train_v2_547901_pie_000028_q03,../images/images/v2_547901_pie_000028.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Noodles and Flatbread?,2,percentage points
+train_v2_547901_pie_000021_q03,../images/images/v2_547901_pie_000021.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Line B and Line J combined in Shift 1, what percentage comes from Line J? Give the nearest whole percent (round halves up).",25,%
+train_v2_547901_table_000006_q03,../images/images/v2_547901_table_000006.png,table,arithmetic,medium,"In Bus, what is the absolute difference between Thu and Sun? Give your answer in passengers.",315,passengers
+train_v2_547901_bar_000012_q03,../images/images/v2_547901_bar_000012.png,bar,comparison,easy,Compare the series at Week 8. Which one is largest?,Mobile,
+train_v2_547901_table_000037_q03,../images/images/v2_547901_table_000037.png,table,arithmetic,medium,"In Team Red, what is the absolute difference between Week 6 and Week 9? Give your answer in km.",19,km
+train_v2_547901_table_000040_q03,../images/images/v2_547901_table_000040.png,table,extraction,easy,What value is shown for Tue in Home? Give your answer in views.,4115,views
+train_v2_547901_pie_000018_q03,../images/images/v2_547901_pie_000018.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Dental and Pediatrics combined in Morning, what percentage comes from Pediatrics? Give the nearest whole percent (round halves up).",22,%
+train_v2_547901_pie_000017_q03,../images/images/v2_547901_pie_000017.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Cardboard and Electronics?",2,percentage points
+train_v2_547901_line_000035_q03,../images/images/v2_547901_line_000035.png,line,comparison,easy,Which category has the highest value in Building B?,October,
+train_v2_547901_bar_000046_q04,../images/images/v2_547901_bar_000046.png,bar,arithmetic,medium,What is Week 7 plus Week 10 in Team Red? Give your answer in km.,107,km
+train_v2_547901_line_000034_q03,../images/images/v2_547901_line_000034.png,line,comparison,easy,"For Class B, which is larger, Math or History?",History,
+train_v2_547901_bar_000029_q04,../images/images/v2_547901_bar_000029.png,bar,arithmetic,medium,"How far apart are the Team Blue values for Week 2 and Week 10, in km?",6,km
+train_v2_547901_bar_000042_q04,../images/images/v2_547901_bar_000042.png,bar,multi_step,hard,"For Site A, what is (Plastic + Electronics) minus (Wood + Organics)? Give your answer in kg.",17,kg
+train_v2_547901_line_000030_q04,../images/images/v2_547901_line_000030.png,line,ratios_percentages,medium,"For Class A, what is History's value divided by Physics's value? Round to two decimal places, with exact halves rounded away from zero.",1.00,ratio
+train_v2_547901_line_000015_q03,../images/images/v2_547901_line_000015.png,line,comparison,easy,"At Apr, which series has the highest value?",Operations,
+train_v2_547901_table_000016_q04,../images/images/v2_547901_table_000016.png,table,arithmetic,medium,"In Shift 1, what is the absolute difference between Line B and Line J? Give your answer in items.",10,items
+train_v2_547901_line_000009_q04,../images/images/v2_547901_line_000009.png,line,multi_step,hard,"For Building A, what is (August + September) minus (November + December)? Give your answer in kWh.",-35,kWh
+train_v2_547901_bar_000007_q03,../images/images/v2_547901_bar_000007.png,bar,comparison,easy,"At Line I, which series has the highest value?",Shift 2,
+train_v2_547901_table_000001_q04,../images/images/v2_547901_table_000001.png,table,arithmetic,medium,"How far apart are the Platform values for Jan and Mar, in tickets?",274,tickets
+train_v2_547901_bar_000023_q04,../images/images/v2_547901_bar_000023.png,bar,extraction,easy,"For Team Red, what is the displayed value at Week 9? Give your answer in km.",17,km
+train_v2_547901_table_000011_q04,../images/images/v2_547901_table_000011.png,table,ratios_percentages,medium,"For Platform, what is May's value divided by Jun's value? Round to two decimal places, with exact halves rounded away from zero.",0.90,ratio
+train_v2_547901_pie_000024_q04,../images/images/v2_547901_pie_000024.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Week 6 and Week 10 combined in Team Red, what percentage comes from Week 10? Give the nearest whole percent (round halves up).",55,%
+train_v2_547901_line_000031_q04,../images/images/v2_547901_line_000031.png,line,comparison,medium,"In Warehouse East, count the categories with values greater than the one for Routers.",3,categories
+train_v2_547901_bar_000039_q04,../images/images/v2_547901_bar_000039.png,bar,extraction,easy,What value is shown for Eye care in Afternoon? Give your answer in visits.,255,visits
+train_v2_547901_line_000010_q04,../images/images/v2_547901_line_000010.png,line,arithmetic,medium,What is History plus English in Class A? Give your answer in points.,130,points
+train_v2_547901_table_000013_q04,../images/images/v2_547901_table_000013.png,table,extraction,easy,"For Farm A, what is the displayed value at Wheat? Give your answer in tonnes.",125,tonnes
+train_v2_547901_pie_000032_q04,../images/images/v2_547901_pie_000032.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Jan and Nov combined in Payroll, what percentage comes from Nov? Give the nearest whole percent (round halves up).",56,%
+train_v2_547901_bar_000044_q04,../images/images/v2_547901_bar_000044.png,bar,comparison,medium,How many categories in Adults exceed Northgate's value?,1,categories
+train_v2_547901_line_000038_q04,../images/images/v2_547901_line_000038.png,line,extraction,easy,"For Payroll, what is the displayed value at Aug? Give your answer in USD thousands.",250,USD thousands
+train_v2_547901_table_000003_q04,../images/images/v2_547901_table_000003.png,table,arithmetic,medium,What is Apr plus Aug in Payroll? Give your answer in USD thousands.,169,USD thousands
+train_v2_547901_line_000041_q04,../images/images/v2_547901_line_000041.png,line,extraction,easy,What value is shown for Oct in Payroll? Give your answer in USD thousands.,295,USD thousands
+train_v2_547901_bar_000022_q04,../images/images/v2_547901_bar_000022.png,bar,ratios_percentages,medium,"For Bus, what is Wed's value divided by Sat's value? Round to two decimal places, with exact halves rounded away from zero.",0.90,ratio
+train_v2_547901_pie_000043_q04,../images/images/v2_547901_pie_000043.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Week 1 and Week 9 combined in Web, what percentage comes from Week 9? Give the nearest whole percent (round halves up).",13,%
+train_v2_547901_table_000037_q04,../images/images/v2_547901_table_000037.png,table,comparison,medium,How many categories in Team Red exceed Week 9's value?,2,categories
+train_v2_547901_table_000048_q04,../images/images/v2_547901_table_000048.png,table,extraction,easy,"For Shift 1, what is the displayed value at Line D? Give your answer in items.",840,items
+train_v2_547901_bar_000026_q04,../images/images/v2_547901_bar_000026.png,bar,arithmetic,medium,"How far apart are the Site A values for Metal and Wood, in kg?",278,kg
+train_v2_547901_pie_000002_q04,../images/images/v2_547901_pie_000002.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Hillview and West End combined in Adults, what percentage comes from West End? Give the nearest whole percent (round halves up).",23,%
+train_v2_547901_line_000008_q04,../images/images/v2_547901_line_000008.png,line,extraction,easy,What value is shown for Chemistry in Class A? Give your answer in points.,70,points
+train_v2_547901_line_000047_q04,../images/images/v2_547901_line_000047.png,line,arithmetic,medium,"In Morning, what is the absolute difference between Nutrition and Rehab? Give your answer in visits.",0,visits
+train_v2_547901_pie_000020_q04,../images/images/v2_547901_pie_000020.png,pie,comparison,easy,Which has the greater value in Coastal: Fri or Sat?,Sat,
+train_v2_547901_table_000006_q04,../images/images/v2_547901_table_000006.png,table,comparison,medium,How many categories in Bus exceed Mon's value?,2,categories
+train_v2_547901_pie_000017_q04,../images/images/v2_547901_pie_000017.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Paper and Cardboard combined in Site A, what percentage comes from Cardboard? Give the nearest whole percent (round halves up).",50,%
+train_v2_547901_table_000036_q04,../images/images/v2_547901_table_000036.png,table,arithmetic,medium,"For In-store, what is the combined value of Airport and Market? Give your answer in USD thousands.",350,USD thousands
+train_v2_547901_table_000004_q04,../images/images/v2_547901_table_000004.png,table,extraction,easy,"For Site B, what is the displayed value at Glass? Give your answer in kg.",125,kg
+train_v2_547901_line_000025_q04,../images/images/v2_547901_line_000025.png,line,comparison,medium,How many categories in Home exceed Tue's value?,0,categories
+train_v2_547901_pie_000014_q04,../images/images/v2_547901_pie_000014.png,pie,comparison,easy,"For Class A, which category ranks first by value?",History,
+train_v2_547901_table_000027_q04,../images/images/v2_547901_table_000027.png,table,ratios_percentages,hard,"Of Riverside and Lakeside combined in Adults, what percentage comes from Lakeside? Give the nearest whole percent (round halves up).",63,%
+train_v2_547901_bar_000033_q04,../images/images/v2_547901_bar_000033.png,bar,comparison,medium,"In Adults, count the categories with values greater than the one for Northgate.",2,categories
+train_v2_547901_pie_000021_q04,../images/images/v2_547901_pie_000021.png,pie,comparison,easy,Which has the greater value in Shift 1: Line I or Line J?,Line I,
+train_v2_547901_pie_000045_q04,../images/images/v2_547901_pie_000045.png,pie,ratios_percentages,medium,"Using the printed percentages, how many percentage points separate Tue and Wed?",5,percentage points
+train_v2_547901_pie_000005_q04,../images/images/v2_547901_pie_000005.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Jan and Mar?,6,percentage points
+train_v2_547901_bar_000007_q04,../images/images/v2_547901_bar_000007.png,bar,comparison,easy,Which category has the lowest value in Shift 2?,Line C,
+train_v2_547901_pie_000028_q04,../images/images/v2_547901_pie_000028.png,pie,ratios_percentages,hard,"Use the printed percentages. Of Salad and Sandwich combined in Lunch, what percentage comes from Sandwich? Give the nearest whole percent (round halves up).",52,%
+train_v2_547901_pie_000018_q04,../images/images/v2_547901_pie_000018.png,pie,ratios_percentages,medium,What is the absolute gap in percentage points between the labels for Pediatrics and Orthopedics?,2,percentage points
+train_v2_547901_bar_000012_q04,../images/images/v2_547901_bar_000012.png,bar,comparison,easy,Which category has the lowest value in Web?,Week 8,
+train_v2_547901_table_000040_q04,../images/images/v2_547901_table_000040.png,table,comparison,medium,How many categories in Home exceed Mon's value?,1,categories
+train_v2_547901_line_000034_q04,../images/images/v2_547901_line_000034.png,line,comparison,easy,Does Biology have a higher value than Computing in Class B?,true,
+train_v2_547901_line_000035_q04,../images/images/v2_547901_line_000035.png,line,comparison,easy,"In Building B, is August greater than October?",false,
+train_v2_547901_line_000015_q04,../images/images/v2_547901_line_000015.png,line,comparison,easy,Which has the greater value in Operations: Jul or Aug?,Aug,

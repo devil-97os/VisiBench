@@ -1,0 +1,100 @@
+{
+  "requested": 96,
+  "accepted": 90,
+  "source_images": 24,
+  "images_with_questions": 24,
+  "distributions": {
+    "visual_type": {
+      "table": 24,
+      "bar": 18,
+      "line": 24,
+      "pie": 24
+    },
+    "visual_subtype": {
+      "mixed": 8,
+      "horizontal": 4,
+      "trend": 4,
+      "standard": 8,
+      "exploded": 16,
+      "inventory": 4,
+      "vertical": 8,
+      "categorical": 12,
+      "grouped": 4,
+      "financial": 8,
+      "seasonal": 8,
+      "numerical": 4,
+      "stacked": 2
+    },
+    "question_difficulty": {
+      "medium": 39,
+      "easy": 33,
+      "hard": 18
+    },
+    "question_category": {
+      "ratios_percentages": 22,
+      "comparison": 23,
+      "multi_step": 11,
+      "extraction": 11,
+      "arithmetic": 19,
+      "trend": 4
+    },
+    "semantic_domain": {
+      "Environmental statistics": 4,
+      "Finance": 12,
+      "Technology": 4,
+      "Product inventories": 12,
+      "Weather": 13,
+      "Healthcare": 8,
+      "Education": 9,
+      "Food and nutrition": 4,
+      "Sports": 8,
+      "Population statistics": 12,
+      "Agriculture": 4
+    }
+  },
+  "rejections": {
+    "multiple series required": 24,
+    "unnecessary hundredths": 210,
+    "chronological axis required": 84,
+    "limit cross-series work to two series": 14,
+    "tied or visually close pair": 13,
+    "too many adjacent comparisons": 146,
+    "exact values hidden": 866,
+    "tied or visually close extrema": 11,
+    "tied or visually close series": 2,
+    "no clear net increase": 3,
+    "large arithmetic operand": 68,
+    "invalid or excessive percentage operands": 4
+  },
+  "rejected_candidates": 1445,
+  "target_weights": {
+    "question_difficulty": {
+      "easy": 35,
+      "medium": 45,
+      "hard": 20
+    }
+  },
+  "eligible_capacity_by_target": {
+    "question_difficulty": {
+      "easy": 90,
+      "medium": 67,
+      "hard": 67
+    }
+  },
+  "shortfall": 6,
+  "shortfall_reason": "bounded eligible instances exhausted",
+  "target_deviations": {
+    "question_difficulty": {
+      "easy": -0.6,
+      "medium": -4.2,
+      "hard": -1.2
+    }
+  },
+  "quota_notes": [
+    "question_difficulty=easy: competing targets, uniqueness and per-image limits",
+    "question_difficulty=medium: competing targets, uniqueness and per-image limits",
+    "question_difficulty=hard: competing targets, uniqueness and per-image limits"
+  ],
+  "seconds": 9.590684605999968,
+  "questions_per_second": 9.384105900395856
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "2.0",
+  "source": "../visuals",
+  "seed": 620062,
+  "per_image": 3,
+  "chat": true,
+  "count": null,
+  "filters": {},
+  "targets": {
+    "question_difficulty": {
+      "easy": 35,
+      "medium": 45,
+      "hard": 20
+    }
+  },
+  "preset": "balanced"
+}

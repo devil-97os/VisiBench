@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_612831_bar_000042",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Pasta",
+    "Soup",
+    "Sandwich",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      195,
+      320,
+      145,
+      155
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      195,
+      320,
+      145,
+      155
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      195,
+      320,
+      145,
+      155
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 552302937115423706,
+    "data": 8934976284440383668,
+    "style": 1074584938269410473,
+    "layout": 2611859961887498191,
+    "transform": 16794296236456032937,
+    "difficulty": 13158312813751868266
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_bar_000042.png",
+  "metadata_path": "metadata\\v2_612831_bar_000042.json",
+  "content_fingerprint": "2c13f8235d773f5309ec5be60bc6463f4139f125cc2368b011bd3426e1de9008",
+  "image_sha256": "e3df932f127f36a44839b035f7a574aee3c635a08f8aa5972a36dca0d3ceb089"
+}

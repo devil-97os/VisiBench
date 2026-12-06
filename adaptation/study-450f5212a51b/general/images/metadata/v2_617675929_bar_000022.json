@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_617675929_bar_000022",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Dental",
+    "Cardiology",
+    "Nutrition",
+    "Dermatology"
+  ],
+  "series": {
+    "Morning": [
+      220,
+      36,
+      34,
+      200,
+      145
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      220,
+      36,
+      34,
+      200,
+      145
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      220,
+      36,
+      34,
+      200,
+      145
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7551480270935626717,
+    "data": 844216008403711915,
+    "style": 11245105106692968051,
+    "layout": 2452923632374565828,
+    "transform": 10312046850363820321,
+    "difficulty": 18264167031066923893
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_bar_000022.png",
+  "metadata_path": "metadata/v2_617675929_bar_000022.json",
+  "content_fingerprint": "88ce99117fdc675bd0c56aa4c6fa962284c439c25874cdaec0a6532b04282d91",
+  "image_sha256": "601653bfc4e3896e5855d55d57ab3eb26af87f7f9a9f6d7ed7e6665ad8f690fa"
+}

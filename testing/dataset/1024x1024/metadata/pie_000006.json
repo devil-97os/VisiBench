@@ -1,0 +1,101 @@
+{
+  "sample_id": "pie_000006",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 3",
+    "Week 5",
+    "Week 7",
+    "Week 10"
+  ],
+  "series": {
+    "Web": [
+      204,
+      636,
+      136,
+      348,
+      588
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      204,
+      636,
+      136,
+      348,
+      588
+    ]
+  },
+  "display_values": {
+    "Web": [
+      204,
+      636,
+      136,
+      348,
+      588
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6143823488050932,
+    "line_width": 1.972378459783219,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 20,
+    "start_angle": 323,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 5477089624925395803,
+    "data": 9489390357439314828,
+    "style": 7371803369781681104,
+    "layout": 12474266616436896952,
+    "transform": 9266714290296461287,
+    "difficulty": 5484109151460794152
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    11.0,
+    33.0,
+    7.0,
+    18.0,
+    31.0
+  ],
+  "image_path": "images\\pie_000006.png",
+  "metadata_path": "metadata\\pie_000006.json",
+  "content_fingerprint": "b9e9921e121dd3297c5562033d03753ad00a92fcd19de498ff29a889ff796783",
+  "image_sha256": "25e8000057331f584b5a2feae034c7d9dfc7976cdf3ad7b27f6aa52012a54cf6"
+}

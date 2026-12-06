@@ -1,0 +1,101 @@
+{
+  "sample_id": "pie_000015",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Wed",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      6878,
+      6591,
+      1728,
+      4068,
+      2636
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      6878,
+      6591,
+      1728,
+      4068,
+      2636
+    ]
+  },
+  "display_values": {
+    "Home": [
+      6878,
+      6591,
+      1728,
+      4068,
+      2636
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 17,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5405713805659638,
+    "line_width": 1.934548822748093,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 35,
+    "start_angle": 249,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 6068876923090989674,
+    "data": 12179911119586035147,
+    "style": 2318173945670991369,
+    "layout": 4969494539944070718,
+    "transform": 1513382967529150262,
+    "difficulty": 824991998902264160
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    31.0,
+    30.0,
+    8.0,
+    19.0,
+    12.0
+  ],
+  "image_path": "images\\pie_000015.png",
+  "metadata_path": "metadata\\pie_000015.json",
+  "content_fingerprint": "c524f26c16bb2eb5c6c51bffa94a9bf32dd33167b7e3deecadfdcd65d3ab4880",
+  "image_sha256": "b89b881ca72cae79a6e001c36ca12d5c33c2921e88268cce141d693fa1991169"
+}

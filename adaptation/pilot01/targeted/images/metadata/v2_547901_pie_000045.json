@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_547901_pie_000045",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      5615,
+      490,
+      1330,
+      5275,
+      1475,
+      4050,
+      1990
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      5615,
+      490,
+      1330,
+      5275,
+      1475,
+      4050,
+      1990
+    ]
+  },
+  "display_values": {
+    "Home": [
+      5615,
+      490,
+      1330,
+      5275,
+      1475,
+      4050,
+      1990
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 7,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 12227673146251632006,
+    "data": 16444115643222424879,
+    "style": 14227626337941592194,
+    "layout": 11182507495370556337,
+    "transform": 10410106057898473760,
+    "difficulty": 15972933062771979099
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    28.0,
+    2.0,
+    7.0,
+    26.0,
+    7.0,
+    20.0,
+    10.0
+  ],
+  "image_path": "images\\v2_547901_pie_000045.png",
+  "metadata_path": "metadata\\v2_547901_pie_000045.json",
+  "content_fingerprint": "5c938b96385f1f6b9a34d403955e4a1eddc0742caa53d45679e97fbddfab0735",
+  "image_sha256": "a1673831fa5ee148d1636dba31101d45e2571a0e0f3c2c4a706bd9b8c934a5c2"
+}

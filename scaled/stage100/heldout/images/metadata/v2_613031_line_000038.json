@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_613031_line_000038",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Corn",
+    "Rice",
+    "Barley",
+    "Oats",
+    "Rye",
+    "Peas",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      85,
+      125,
+      90,
+      44,
+      85,
+      125,
+      85,
+      41
+    ],
+    "Farm B": [
+      120,
+      110,
+      65,
+      55,
+      110,
+      105,
+      60,
+      49
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      85,
+      125,
+      90,
+      44,
+      85,
+      125,
+      85,
+      41
+    ],
+    "Farm B": [
+      120,
+      110,
+      65,
+      55,
+      110,
+      105,
+      60,
+      49
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      85,
+      125,
+      90,
+      44,
+      85,
+      125,
+      85,
+      41
+    ],
+    "Farm B": [
+      120,
+      110,
+      65,
+      55,
+      110,
+      105,
+      60,
+      49
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10654218161484035228,
+    "data": 12923414252012397468,
+    "style": 8569953000937578388,
+    "layout": 17069169782062634724,
+    "transform": 13016319012687752205,
+    "difficulty": 8164035241982476935
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000038.png",
+  "metadata_path": "metadata\\v2_613031_line_000038.json",
+  "content_fingerprint": "38e9a8060d92d2a7d362d56db247602a2e9718eb795a8e45a47b59195b778297",
+  "image_sha256": "1f8a1bc1e477397a1d28a3989006030cfc2005e8f90fd76c86dd2992b06c4d4e"
+}

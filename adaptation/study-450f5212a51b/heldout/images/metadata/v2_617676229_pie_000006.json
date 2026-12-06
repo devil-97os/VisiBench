@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_617676229_pie_000006",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Mar",
+    "May",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Dec"
+  ],
+  "series": {
+    "Platform": [
+      310,
+      280,
+      240,
+      410,
+      285,
+      80,
+      355
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      310,
+      280,
+      240,
+      410,
+      285,
+      80,
+      355
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      310,
+      280,
+      240,
+      410,
+      285,
+      80,
+      355
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 169,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11040393145816386888,
+    "data": 244183930585079011,
+    "style": 9220977177730004153,
+    "layout": 2285275946264160489,
+    "transform": 3539811870148598486,
+    "difficulty": 12644789469810248662
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    16.0,
+    14.0,
+    12.0,
+    21.0,
+    15.0,
+    4.0,
+    18.0
+  ],
+  "image_path": "images/v2_617676229_pie_000006.png",
+  "metadata_path": "metadata/v2_617676229_pie_000006.json",
+  "content_fingerprint": "1deb7ff148b62b01e5fd86f16e8230b25720f65f09ca7c6bf4a2b29471e456d6",
+  "image_sha256": "2810eeb0c6f14a7adf6d20841a0cd4e433d83621a4cc109de07005ee64941111"
+}

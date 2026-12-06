@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_548101_table_000008",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "East",
+    "West",
+    "Airport",
+    "Market",
+    "Uptown"
+  ],
+  "series": {
+    "Online": [
+      39,
+      27,
+      27,
+      205,
+      215,
+      205
+    ],
+    "In-store": [
+      235,
+      145,
+      39,
+      60,
+      55,
+      100
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      39,
+      27,
+      27,
+      205,
+      215,
+      205
+    ],
+    "In-store": [
+      235,
+      145,
+      39,
+      60,
+      55,
+      100
+    ]
+  },
+  "display_values": {
+    "Online": [
+      39,
+      27,
+      27,
+      205,
+      215,
+      205
+    ],
+    "In-store": [
+      235,
+      145,
+      39,
+      60,
+      55,
+      100
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 14217631186562708200,
+    "data": 10570256180988969018,
+    "style": 15592391161593697263,
+    "layout": 9649414043646868813,
+    "transform": 2239069602292587317,
+    "difficulty": 14969312611183755015
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_548101_table_000008.png",
+  "metadata_path": "metadata\\v2_548101_table_000008.json",
+  "content_fingerprint": "2aa5161a9c0f7a11e3884a15e28bdcf09da22e6c9cf81fa0caf86e1c9f67081f",
+  "image_sha256": "d1ba367254709104c79db95bc1a537873df5b69be9916600aeb48c5bd7ab74a5"
+}

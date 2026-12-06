@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_612731_line_000082",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Mice",
+    "Headsets",
+    "Webcams",
+    "Routers"
+  ],
+  "series": {
+    "Warehouse East": [
+      280,
+      415,
+      425,
+      315
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      280,
+      415,
+      425,
+      315
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      280,
+      415,
+      425,
+      315
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10906694216919141181,
+    "data": 17879448733204313311,
+    "style": 8360006079307256767,
+    "layout": 1239151264413887074,
+    "transform": 2416551493818065086,
+    "difficulty": 15110527824168106119
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "units"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_line_000082.png",
+  "metadata_path": "metadata\\v2_612731_line_000082.json",
+  "content_fingerprint": "e8cf14dc587310a998f4d01d016413df3760eabf360d4d262252d686fd884503",
+  "image_sha256": "750766d2522c646442e8e9cc443dd9695a122f1dd6001b7d72eacb5d0a73df21"
+}

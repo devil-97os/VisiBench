@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_406001_table_000030",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line F",
+    "Line G",
+    "Line I",
+    "Line J"
+  ],
+  "series": {
+    "Shift 1": [
+      360,
+      190,
+      480,
+      90,
+      800
+    ],
+    "Shift 2": [
+      945,
+      250,
+      1040,
+      185,
+      415
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      360,
+      190,
+      480,
+      90,
+      800
+    ],
+    "Shift 2": [
+      945,
+      250,
+      1040,
+      185,
+      415
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      360,
+      190,
+      480,
+      90,
+      800
+    ],
+    "Shift 2": [
+      945,
+      250,
+      1040,
+      185,
+      415
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 9534515507132241424,
+    "data": 9177316925446931956,
+    "style": 229511820438515805,
+    "layout": 3599021978897549346,
+    "transform": 6956412715570154219,
+    "difficulty": 6877095395112215358
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_table_000030.png",
+  "metadata_path": "metadata\\v2_406001_table_000030.json",
+  "content_fingerprint": "f20d3d063e9c684a4a689cca78822c057b50344a5c84be61c3d2fc0b5f0c8eb4",
+  "image_sha256": "8eb4006650998ab989bed92388e68d475c91c8153cd669167cc63e7072b3a040"
+}

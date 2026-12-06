@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_612731_bar_000058",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      7645,
+      5885,
+      5760,
+      7170,
+      3840
+    ],
+    "Catalog": [
+      1345,
+      2300,
+      3630,
+      6475,
+      7815
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      7645,
+      5885,
+      5760,
+      7170,
+      3840
+    ],
+    "Catalog": [
+      1345,
+      2300,
+      3630,
+      6475,
+      7815
+    ]
+  },
+  "display_values": {
+    "Home": [
+      7645,
+      5885,
+      5760,
+      7170,
+      3840
+    ],
+    "Catalog": [
+      1345,
+      2300,
+      3630,
+      6475,
+      7815
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 9581906460804110099,
+    "data": 15904765383953040908,
+    "style": 3625367831227434143,
+    "layout": 99510321783137541,
+    "transform": 9624032611196689026,
+    "difficulty": 10891170954503918550
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "views"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000058.png",
+  "metadata_path": "metadata\\v2_612731_bar_000058.json",
+  "content_fingerprint": "fdb04affc3daf16414436ef3308681786f3a090b0914e5fc5077bdbd6b820406",
+  "image_sha256": "30987ecf0ddd9db4596657debc5da7095ed8e7baf25fdd88a01582581738610e"
+}

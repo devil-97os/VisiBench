@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_217278453_pie_000022",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line C",
+    "Line F",
+    "Line I"
+  ],
+  "series": {
+    "Shift 1": [
+      910,
+      790,
+      120,
+      605
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      910,
+      790,
+      120,
+      605
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      910,
+      790,
+      120,
+      605
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 228,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12788697250646383431,
+    "data": 11009422267920714940,
+    "style": 1463535548019682991,
+    "layout": 8512961579291355678,
+    "transform": 15825268071780472324,
+    "difficulty": 9446323206869691858
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    38.0,
+    33.0,
+    5.0,
+    25.0
+  ],
+  "image_path": "images\\v2_217278453_pie_000022.png",
+  "metadata_path": "metadata\\v2_217278453_pie_000022.json",
+  "content_fingerprint": "8ccbc424281aed1906cb6c2e2db983e9f6cf36ad2cd8a889c073cf8557bf4417",
+  "image_sha256": "b9b2af3c9e0690ac5fecc340ddc7eae3bdb492048ad95d64dd774db3e1c78f67"
+}

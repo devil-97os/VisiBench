@@ -1,0 +1,21 @@
+{
+  "count": 274,
+  "visual_type": "mixed",
+  "difficulty": "mixed",
+  "seed": 613031,
+  "split": "benchmark",
+  "output": "F:\\AI\\scaled\\stage100\\heldout\\images",
+  "domain": "mixed",
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "workers": 2,
+  "overwrite": false,
+  "type_weights": {},
+  "styles": "random",
+  "annotations": true,
+  "max_attempts": 10,
+  "generator_version": "2.0"
+}

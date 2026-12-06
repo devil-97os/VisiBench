@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_612931_pie_000015",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Tue",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      7090,
+      7450,
+      2480,
+      4800
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      7090,
+      7450,
+      2480,
+      4800
+    ]
+  },
+  "display_values": {
+    "Home": [
+      7090,
+      7450,
+      2480,
+      4800
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 346,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 17199834860520068456,
+    "data": 2447357927561295225,
+    "style": 17877499537397057795,
+    "layout": 6204856682497819532,
+    "transform": 18191706117291531989,
+    "difficulty": 13360206114504388811
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    32.0,
+    34.0,
+    11.0,
+    22.0
+  ],
+  "image_path": "images\\v2_612931_pie_000015.png",
+  "metadata_path": "metadata\\v2_612931_pie_000015.json",
+  "content_fingerprint": "a70bb291f718371f2f57200695e68242de109ef453237f90b9ff098031f17a84",
+  "image_sha256": "cdc3b31b7cc4b064893980d9895a434cc5fe989f432b4230ef38c7b548f9d991"
+}

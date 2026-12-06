@@ -1,0 +1,19 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________________ test_reference_rejects_wrong_answer ______________________
+
+    def test_reference_rejects_wrong_answer():
+        v=fixture()
+        p={"series":"North","categories":["Jan"]}
+        a=compute(REGISTRY["lookup"],v,p)
+        a["answer"]="3"
+>       with pytest.raises(Ineligible): verify_reference(REGISTRY["lookup"],v,p,a)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'dataset_factory.qa.visibility.Ineligible'>
+
+tests/test_questions.py:99: Failed
+----------------- generated xml file: <temporary workspace>/M01.xml -----------------
+=========================== short test summary info ============================
+FAILED tests/test_questions.py::test_reference_rejects_wrong_answer - Failed:...
+1 failed in 0.72s
+

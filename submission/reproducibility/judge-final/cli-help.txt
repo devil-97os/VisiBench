@@ -1,0 +1,17 @@
+usage: demo.py demo [-h] [--output OUTPUT] [--preset {smoke,standard,repro}]
+                    [--questions-per-image QUESTIONS_PER_IMAGE]
+                    [--visual-type {mixed,bar,line,pie,table}]
+                    [--difficulty-preset {beginner,balanced,advanced}]
+                    [--generator-version {0.1.2,2.0}] [--count COUNT]
+                    [--seed SEED]
+
+options:
+  -h, --help            show this help message and exit
+  --output OUTPUT
+  --preset {smoke,standard,repro}
+  --questions-per-image QUESTIONS_PER_IMAGE
+  --visual-type {mixed,bar,line,pie,table}
+  --difficulty-preset {beginner,balanced,advanced}
+  --generator-version {0.1.2,2.0}
+  --count COUNT
+  --seed SEED

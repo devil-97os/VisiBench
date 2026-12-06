@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612731_bar_000056",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Metal",
+    "Textiles",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      100,
+      155,
+      285,
+      32,
+      125,
+      125
+    ],
+    "Site B": [
+      115,
+      90,
+      105,
+      19,
+      235,
+      230
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      100,
+      155,
+      285,
+      32,
+      125,
+      125
+    ],
+    "Site B": [
+      115,
+      90,
+      105,
+      19,
+      235,
+      230
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      100,
+      155,
+      285,
+      32,
+      125,
+      125
+    ],
+    "Site B": [
+      115,
+      90,
+      105,
+      19,
+      235,
+      230
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 9292391310254590371,
+    "data": 3798684105894774847,
+    "style": 5511142334904326925,
+    "layout": 11460032451347949385,
+    "transform": 11605634182070982746,
+    "difficulty": 8107748804597282895
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000056.png",
+  "metadata_path": "metadata\\v2_612731_bar_000056.json",
+  "content_fingerprint": "14ba044a98838f7d6c9c8a8c8c1b3a50523768d782184b3fc6e2737ec0c31830",
+  "image_sha256": "fa50e1f442f0dee6cc4bc0c13dc2f4784d3c74e0e239fa51ad28bf79c7ec3e04"
+}

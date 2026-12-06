@@ -1,0 +1,121 @@
+{
+  "sample_id": "line_000004",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Headsets",
+    "Docks",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      764,
+      444,
+      657,
+      648,
+      587,
+      575
+    ],
+    "Warehouse West": [
+      678,
+      696,
+      612,
+      685,
+      613,
+      536
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      764,
+      444,
+      657,
+      648,
+      587,
+      575
+    ],
+    "Warehouse West": [
+      678,
+      696,
+      612,
+      685,
+      613,
+      536
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      764,
+      444,
+      657,
+      648,
+      587,
+      575
+    ],
+    "Warehouse West": [
+      678,
+      696,
+      612,
+      685,
+      613,
+      536
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 17,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6231049525652853,
+    "line_width": 2.048103693479875,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 8304138826469676597,
+    "data": 8695297672768239156,
+    "style": 7573690266091664657,
+    "layout": 5911185947873131575,
+    "transform": 14435026675615277288,
+    "difficulty": 3710437036162886616
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "units"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000004.png",
+  "metadata_path": "metadata\\line_000004.json",
+  "content_fingerprint": "c67b7739077e3545885adcb90800aca8fbf1695c13cf62b84e9c313575a3dcb9",
+  "image_sha256": "a0dfb168fa1563b9bf9cc6bd85ae2f61caa5fb1e476c37b5298d9f256da170f0"
+}

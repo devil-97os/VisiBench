@@ -1,0 +1,114 @@
+{
+  "sample_id": "table_000003",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      1116,
+      1422,
+      381,
+      2122,
+      737
+    ],
+    "Rail": [
+      2316,
+      1329,
+      1737,
+      363,
+      430
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1116,
+      1422,
+      381,
+      2122,
+      737
+    ],
+    "Rail": [
+      2316,
+      1329,
+      1737,
+      363,
+      430
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1116,
+      1422,
+      381,
+      2122,
+      737
+    ],
+    "Rail": [
+      2316,
+      1329,
+      1737,
+      363,
+      430
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5410300875186234,
+    "line_width": 1.8830602896709543,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 2778377208319231141,
+    "data": 403548065600887160,
+    "style": 9809211395300825055,
+    "layout": 1580029989649745993,
+    "transform": 8405947055574122322,
+    "difficulty": 15341197519939895311
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000003.png",
+  "metadata_path": "metadata\\table_000003.json",
+  "content_fingerprint": "d9db783eaf12984eb97e97f2f2529536c5892db11c4906970b9f0e1bd24931c6",
+  "image_sha256": "a53b1bbbdd14347ea514e979ae43f7ac40335817257aecd240ee26a00681b9dd"
+}

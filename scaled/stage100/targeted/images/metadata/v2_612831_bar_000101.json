@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_612831_bar_000101",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Soup",
+    "Noodles"
+  ],
+  "series": {
+    "Lunch": [
+      95,
+      125,
+      60
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      95,
+      125,
+      60
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      95,
+      125,
+      60
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 16077318697056725398,
+    "data": 14481122431917790248,
+    "style": 14760277381639399118,
+    "layout": 12214146987006806300,
+    "transform": 12240561711982129003,
+    "difficulty": 2680914171405795086
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_bar_000101.png",
+  "metadata_path": "metadata\\v2_612831_bar_000101.json",
+  "content_fingerprint": "9d34b005e4908247a204a4726185d225fb4898046af470c0bf1d50f0e1692ded",
+  "image_sha256": "34e2342c6e858fef12db6b99cb66cec99e7a1112a328dcd4e2078d822e244e8d"
+}

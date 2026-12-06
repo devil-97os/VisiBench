@@ -1,0 +1,22 @@
+{
+  "count": 12,
+  "correct": 3,
+  "incorrect": 9,
+  "invalid": 0,
+  "failed_inference": 0,
+  "statuses": {
+    "correct": 3,
+    "incorrect": 9
+  },
+  "overall_accuracy": 0.25,
+  "parsed_accuracy": 0.25,
+  "validity_rate": 1.0,
+  "failure_rate": 0.0,
+  "invalid_response_rate": 0.0,
+  "latency_count": 12,
+  "latency_mean": 2.041591500000019,
+  "latency_median": 0.5434054499928607,
+  "latency_p95": 18.366738099983195,
+  "inference_seconds": 24.49909800000023,
+  "low_support": false
+}

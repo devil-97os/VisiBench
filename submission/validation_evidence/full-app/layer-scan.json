@@ -1,0 +1,30 @@
+[
+  {
+    "tag": "visibench:judge",
+    "layers": 14,
+    "files": 10282,
+    "configured_key_values_checked": 2,
+    "findings": []
+  },
+  {
+    "tag": "ai-web:latest",
+    "layers": 11,
+    "files": 1024,
+    "configured_key_values_checked": 2,
+    "findings": []
+  },
+  {
+    "tag": "visibench:full-cpu",
+    "layers": 20,
+    "files": 36994,
+    "configured_key_values_checked": 2,
+    "findings": []
+  },
+  {
+    "tag": "visibench:full-gpu",
+    "layers": 22,
+    "files": 37821,
+    "configured_key_values_checked": 2,
+    "findings": []
+  }
+]

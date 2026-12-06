@@ -1,0 +1,25 @@
+{
+  "models": [
+    {
+      "name": "qwen3-vl:4b-instruct-q4_K_M",
+      "model": "qwen3-vl:4b-instruct-q4_K_M",
+      "size": 3571890257,
+      "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3vl",
+        "families": [
+          "qwen3vl",
+          "clip"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-30T17:50:08.6287673+05:30",
+      "size_vram": 3571890257,
+      "context_length": 4096,
+      "runner": "llamacpp"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612731_line_000130",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Pasta",
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Omelet",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      185,
+      260,
+      105,
+      180,
+      270,
+      110
+    ],
+    "Dinner": [
+      250,
+      215,
+      95,
+      265,
+      230,
+      100
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      185,
+      260,
+      105,
+      180,
+      270,
+      110
+    ],
+    "Dinner": [
+      250,
+      215,
+      95,
+      265,
+      230,
+      100
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      185,
+      260,
+      105,
+      180,
+      270,
+      110
+    ],
+    "Dinner": [
+      250,
+      215,
+      95,
+      265,
+      230,
+      100
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8438304821144006255,
+    "data": 17613141470672476801,
+    "style": 13952029819496945929,
+    "layout": 16925428825034635529,
+    "transform": 13219527466169278431,
+    "difficulty": 2808768605561407576
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_line_000130.png",
+  "metadata_path": "metadata\\v2_612731_line_000130.json",
+  "content_fingerprint": "8b8f27c7405c83ada0f59b92609f61e208f0f60c33af87958c414fc1ef72dd35",
+  "image_sha256": "527b3baedbd14c03c75ba103a7676fb0ab59d22020d942c21ff9af6d7c21a768"
+}

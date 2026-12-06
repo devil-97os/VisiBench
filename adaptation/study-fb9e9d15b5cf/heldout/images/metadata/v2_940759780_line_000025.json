@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_940759780_line_000025",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Home": [
+      6810,
+      6250,
+      5340,
+      7290,
+      7070,
+      6085
+    ],
+    "Catalog": [
+      6850,
+      6470,
+      5525,
+      6210,
+      6045,
+      5010
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      6810,
+      6250,
+      5340,
+      7290,
+      7070,
+      6085
+    ],
+    "Catalog": [
+      6850,
+      6470,
+      5525,
+      6210,
+      6045,
+      5010
+    ]
+  },
+  "display_values": {
+    "Home": [
+      6810,
+      6250,
+      5340,
+      7290,
+      7070,
+      6085
+    ],
+    "Catalog": [
+      6850,
+      6470,
+      5525,
+      6210,
+      6045,
+      5010
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3117204903906925503,
+    "data": 5750218980749670329,
+    "style": 7086665842630866418,
+    "layout": 4778616147022954140,
+    "transform": 11876909165111557354,
+    "difficulty": 1754235641767442575
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "views"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759780_line_000025.png",
+  "metadata_path": "metadata\\v2_940759780_line_000025.json",
+  "content_fingerprint": "f373920caa7c39c9e4204aff07b913aa5a74df510699e3da6bba1fb2681ddf2e",
+  "image_sha256": "b0b51184a84bf2e188ee3e8ac1814364ae62f8fd2978abfdc8b323fee34ed4fe"
+}

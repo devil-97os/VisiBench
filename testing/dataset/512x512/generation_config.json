@@ -1,0 +1,20 @@
+{
+  "count": 32,
+  "visual_type": "mixed",
+  "difficulty": "mixed",
+  "seed": 362610,
+  "split": "diagnostic",
+  "output": "testing\\dataset\\512x512",
+  "domain": "mixed",
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "workers": 1,
+  "overwrite": false,
+  "type_weights": {},
+  "styles": "random",
+  "annotations": null,
+  "max_attempts": 3
+}

@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_940759480_pie_000019",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Coastal": [
+      45,
+      50,
+      37,
+      5
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      45,
+      50,
+      37,
+      5
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      45,
+      50,
+      37,
+      5
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 300,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 16770450420517154254,
+    "data": 9856387428360188396,
+    "style": 10797991578756669543,
+    "layout": 11375064953399826354,
+    "transform": 7433296448374209876,
+    "difficulty": 9735499814622044768
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    33.0,
+    36.0,
+    27.0,
+    4.0
+  ],
+  "image_path": "images\\v2_940759480_pie_000019.png",
+  "metadata_path": "metadata\\v2_940759480_pie_000019.json",
+  "content_fingerprint": "191dd3237b45c73ccc6176e19f04af9ee440e9bd04ae5beedc150b8ee6a386a7",
+  "image_sha256": "59be3627f1380bc6aca59a83dc1a345eb934787618211068ce7db309cc43cea5"
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 4,
+    "torch": "2.9.1+cpu",
+    "platform": "Linux",
+    "checkpoint_directory_name": "weights",
+    "image_sha256": "bdbcb32a2739808de2c9947c2396ea8f5ec9b89b7633eed873e78efc974ac851",
+    "question": "For Building A, which is larger, May or November?",
+    "raw_response": " May.",
+    "load_seconds": 11.627148964999947,
+    "inference_seconds": 11.124831106000101,
+    "parameter_bytes": 2029929216,
+    "sequence_length": 360,
+    "expected": "November",
+    "sample_id": "diagnostic_pie_000048_q01",
+    "score": {
+      "parsed_answer": {
+        "status": "parsed",
+        "value": "may",
+        "unit": "",
+        "form": "",
+        "reason": ""
+      },
+      "status": "incorrect",
+      "correct": false,
+      "reason": "answer differs",
+      "applied_tolerance": null,
+      "tolerance_policy": null,
+      "rounding_precision": null
+    },
+    "peak_cgroup_bytes": 3330523136
+  },
+  {
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 4,
+    "torch": "2.9.1+cpu",
+    "platform": "Linux",
+    "checkpoint_directory_name": "weights",
+    "image_sha256": "a53b1bbbdd14347ea514e979ae43f7ac40335817257aecd240ee26a00681b9dd",
+    "question": "What is Fri plus Sat in Bus?",
+    "raw_response": " 103.",
+    "load_seconds": 12.309561433999988,
+    "inference_seconds": 18.048149577000004,
+    "parameter_bytes": 2029929216,
+    "sequence_length": 356,
+    "expected": 2503,
+    "sample_id": "diagnostic_table_000063_q03",
+    "score": {
+      "parsed_answer": {
+        "status": "parsed",
+        "value": "103",
+        "unit": "",
+        "form": "decimal",
+        "reason": ""
+      },
+      "status": "incorrect",
+      "correct": false,
+      "reason": "outside declared tolerance",
+      "applied_tolerance": 0,
+      "tolerance_policy": "absolute",
+      "rounding_precision": null
+    },
+    "peak_cgroup_bytes": 3373641728
+  }
+]

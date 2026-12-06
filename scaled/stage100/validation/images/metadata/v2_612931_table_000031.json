@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_612931_table_000031",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Riverside",
+    "Lakeside",
+    "Brookfield",
+    "Oakridge",
+    "West End",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      3400,
+      1130,
+      2205,
+      735,
+      1515,
+      950,
+      1875
+    ],
+    "Children": [
+      1230,
+      4010,
+      565,
+      895,
+      840,
+      1825,
+      885
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3400,
+      1130,
+      2205,
+      735,
+      1515,
+      950,
+      1875
+    ],
+    "Children": [
+      1230,
+      4010,
+      565,
+      895,
+      840,
+      1825,
+      885
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3400,
+      1130,
+      2205,
+      735,
+      1515,
+      950,
+      1875
+    ],
+    "Children": [
+      1230,
+      4010,
+      565,
+      895,
+      840,
+      1825,
+      885
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 931121564135905755,
+    "data": 4090123754933026763,
+    "style": 4779458695210931190,
+    "layout": 17923435040253367492,
+    "transform": 2327606624442163589,
+    "difficulty": 14884058679869773867
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_table_000031.png",
+  "metadata_path": "metadata\\v2_612931_table_000031.json",
+  "content_fingerprint": "c9c80ddffe400d525cf38376ba2836ebee9ad9f9581c45c940c7dd67b44498f0",
+  "image_sha256": "36362332f1eb277a38e79c5c107d5398a37a534ad51e46c8e1cee41ff113fbaa"
+}

@@ -1,0 +1,109 @@
+{
+  "sample_id": "v2_612731_bar_000035",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Pasta",
+    "Rice bowl",
+    "Sandwich",
+    "Tacos"
+  ],
+  "series": {
+    "Lunch": [
+      140,
+      190,
+      85,
+      135
+    ],
+    "Dinner": [
+      165,
+      48,
+      110,
+      320
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      140,
+      190,
+      85,
+      135
+    ],
+    "Dinner": [
+      165,
+      48,
+      110,
+      320
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      140,
+      190,
+      85,
+      135
+    ],
+    "Dinner": [
+      165,
+      48,
+      110,
+      320
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 16711217849361951476,
+    "data": 728309081868201732,
+    "style": 15049446851392504546,
+    "layout": 10372885338688786607,
+    "transform": 3322995572257241985,
+    "difficulty": 13429258311915122452
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "meals",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_bar_000035.png",
+  "metadata_path": "metadata\\v2_612731_bar_000035.json",
+  "content_fingerprint": "6c36bcabf9259f40973044ce911b45602ebbd24b9d2a55f6e73a01352082473d",
+  "image_sha256": "aa619da2db4ca8cf96476ec5743d0fa23c381cdcbb38cd74ec637862e2daf4e1"
+}

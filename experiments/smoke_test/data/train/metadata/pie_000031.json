@@ -1,0 +1,96 @@
+{
+  "sample_id": "pie_000031",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Home": [
+      2422,
+      6318,
+      562,
+      7242
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      2422,
+      6318,
+      562,
+      7242
+    ]
+  },
+  "display_values": {
+    "Home": [
+      2422,
+      6318,
+      562,
+      7242
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 16,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6460054635164182,
+    "line_width": 2.4401519680361607,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 20,
+    "start_angle": 16,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 11309522432969163941,
+    "data": 17131722623714119916,
+    "style": 14835550041467403366,
+    "layout": 2371548586539279700,
+    "transform": 5121671891631890193,
+    "difficulty": 11332462563912894735
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    15.0,
+    38.0,
+    3.0,
+    44.0
+  ],
+  "image_path": "images\\pie_000031.png",
+  "metadata_path": "metadata\\pie_000031.json",
+  "content_fingerprint": "9cd1602a0903786a46ee75cf04074ff1e5c138b133a53a762e67c75058eda05b",
+  "image_sha256": "8917d3a8e102a1f84969d3c30db3d37b7d5f9f5a1571a09243bf84a51a0376b5"
+}

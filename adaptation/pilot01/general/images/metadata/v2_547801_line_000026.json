@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_547801_line_000026",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Soy",
+    "Barley",
+    "Oats",
+    "Rye",
+    "Millet",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      31,
+      44,
+      65,
+      41,
+      75,
+      100,
+      115
+    ],
+    "Farm B": [
+      105,
+      105,
+      110,
+      120,
+      125,
+      110,
+      135
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      31,
+      44,
+      65,
+      41,
+      75,
+      100,
+      115
+    ],
+    "Farm B": [
+      105,
+      105,
+      110,
+      120,
+      125,
+      110,
+      135
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      31,
+      44,
+      65,
+      41,
+      75,
+      100,
+      115
+    ],
+    "Farm B": [
+      105,
+      105,
+      110,
+      120,
+      125,
+      110,
+      135
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 18398983017565720780,
+    "data": 16165662332220053329,
+    "style": 18391682938215131449,
+    "layout": 16963009539431023595,
+    "transform": 15556724507645206138,
+    "difficulty": 4074080776552246376
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_line_000026.png",
+  "metadata_path": "metadata\\v2_547801_line_000026.json",
+  "content_fingerprint": "d4ad5f529d0562dea524fbfcce7cbdd39278953c49091d6a5e1124cd5be54610",
+  "image_sha256": "34f118b389fbc024c43851d0ec51910f8c8d31de8859e84310085c86f8742546"
+}

@@ -1,0 +1,89 @@
+{
+  "sample_id": "line_000014",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Glass",
+    "Cardboard",
+    "Electronics",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      217,
+      244,
+      252,
+      178
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      217,
+      244,
+      252,
+      178
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      217,
+      244,
+      252,
+      178
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#4285f4",
+      "#34a853",
+      "#fbbc04",
+      "#ea4335"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7746668055322103,
+    "line_width": 1.8755089464850208,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 4260942127963949416,
+    "data": 17163788956903321483,
+    "style": 10559248442999428777,
+    "layout": 13565917791030512241,
+    "transform": 10417698178101545928,
+    "difficulty": 463353813362766704
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000014.png",
+  "metadata_path": "metadata\\line_000014.json",
+  "content_fingerprint": "9121959530cfb6c662888315e29af97eeeda69c5660ef8b6542aad6ee1ca3d96",
+  "image_sha256": "55deddd64bc3a4b1b11be77b1f7da3040e8eb1d390021ba6fc5d00fbdf0952d9"
+}

@@ -1,0 +1,93 @@
+{
+  "sample_id": "line_000001",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Pasta",
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Stew"
+  ],
+  "series": {
+    "Lunch": [
+      308,
+      237,
+      293,
+      190,
+      176
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      308,
+      237,
+      293,
+      190,
+      176
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      308,
+      237,
+      293,
+      190,
+      176
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.524506521727014,
+    "line_width": 2.1843616328569713,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 3887419283339817568,
+    "data": 5359456816829956110,
+    "style": 17312983655946010383,
+    "layout": 1163327180189916845,
+    "transform": 9907983556245368414,
+    "difficulty": 13449724230162853064
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000001.png",
+  "metadata_path": "metadata\\line_000001.json",
+  "content_fingerprint": "2274afd4df12b3e20d22d2077acf21a59950ded37df6ea0416bba8055e6a0bc7",
+  "image_sha256": "354ca3ba3d165d39ba61abf120821f6fb0741354e3d0878520069fb390dec932"
+}

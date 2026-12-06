@@ -1,0 +1,21 @@
+{
+  "count": 48,
+  "visual_type": "mixed",
+  "difficulty": "mixed",
+  "seed": 217278353,
+  "split": "train",
+  "output": "F:\\AI\\adaptation\\study-4d2f0de7c1ea\\targeted\\images",
+  "domain": "mixed",
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "workers": 1,
+  "overwrite": false,
+  "type_weights": {},
+  "styles": "random",
+  "annotations": true,
+  "max_attempts": 10,
+  "generator_version": "2.0"
+}

@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_613031_pie_000266",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Oct"
+  ],
+  "series": {
+    "Platform": [
+      80,
+      385,
+      180,
+      160,
+      40,
+      55,
+      185
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      80,
+      385,
+      180,
+      160,
+      40,
+      55,
+      185
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      80,
+      385,
+      180,
+      160,
+      40,
+      55,
+      185
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 263,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7463005253756304610,
+    "data": 7688665411847323350,
+    "style": 4619679037807719919,
+    "layout": 8241291547410777220,
+    "transform": 4720335299556726355,
+    "difficulty": 6949810345840077686
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    7.0,
+    35.0,
+    17.0,
+    15.0,
+    4.0,
+    5.0,
+    17.0
+  ],
+  "image_path": "images\\v2_613031_pie_000266.png",
+  "metadata_path": "metadata\\v2_613031_pie_000266.json",
+  "content_fingerprint": "96f19ea42dfb1ee43056ff37b8f6f9cf5c000ec2cf5d596693f4d1d3a990fa4c",
+  "image_sha256": "fd010c325b975b6aad31da018c11d5b67e368e8752d7c753528ed11928bf89ce"
+}

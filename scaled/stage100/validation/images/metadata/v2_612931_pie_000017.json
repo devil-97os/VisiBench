@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_612931_pie_000017",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Monitors",
+    "Keyboards",
+    "Headsets",
+    "Webcams",
+    "Printers",
+    "Routers"
+  ],
+  "series": {
+    "Warehouse East": [
+      335,
+      910,
+      860,
+      265,
+      815,
+      710
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      335,
+      910,
+      860,
+      265,
+      815,
+      710
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      335,
+      910,
+      860,
+      265,
+      815,
+      710
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 101,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8046579973259225024,
+    "data": 7051965940045097605,
+    "style": 12009944409563256590,
+    "layout": 7485684714151535487,
+    "transform": 11869607825056856281,
+    "difficulty": 15301520279600233860
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    9.0,
+    23.0,
+    22.0,
+    7.0,
+    21.0,
+    18.0
+  ],
+  "image_path": "images\\v2_612931_pie_000017.png",
+  "metadata_path": "metadata\\v2_612931_pie_000017.json",
+  "content_fingerprint": "10beacf497ff1da0353d4238c3b58ff003aec200ca711e8faeaa980876d05b5d",
+  "image_sha256": "326f7b46bb48c2777391e2df53c4311a4a35a12d61ad330b22dcdfd28574a49a"
+}

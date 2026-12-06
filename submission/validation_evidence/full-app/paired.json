@@ -1,0 +1,396 @@
+{
+  "models": {
+    "base": {
+      "overall": {
+        "n": 16,
+        "correct": 3,
+        "accuracy": 0.1875,
+        "lower": 0.06591478773586763,
+        "upper": 0.4300935986845823,
+        "median_seconds": 0.39725477350000915
+      },
+      "groups": {
+        "visual_type": {
+          "bar": {
+            "n": 4,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.48990002040399916,
+            "median_seconds": 0.42551560399999744
+          },
+          "line": {
+            "n": 4,
+            "correct": 1,
+            "accuracy": 0.25,
+            "lower": 0.045586062644636216,
+            "upper": 0.6993639475573634,
+            "median_seconds": 0.3893428874999927
+          },
+          "pie": {
+            "n": 4,
+            "correct": 1,
+            "accuracy": 0.25,
+            "lower": 0.045586062644636216,
+            "upper": 0.6993639475573634,
+            "median_seconds": 0.3889535660000263
+          },
+          "table": {
+            "n": 4,
+            "correct": 1,
+            "accuracy": 0.25,
+            "lower": 0.045586062644636216,
+            "upper": 0.6993639475573634,
+            "median_seconds": 0.3924773054999946
+          }
+        },
+        "question_category": {
+          "arithmetic": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.6576280471103807,
+            "median_seconds": 0.42551560399999744
+          },
+          "comparison": {
+            "n": 4,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.48990002040399916,
+            "median_seconds": 0.40434525599999915
+          },
+          "extraction": {
+            "n": 2,
+            "correct": 2,
+            "accuracy": 1.0,
+            "lower": 0.3423719528896193,
+            "upper": 1.0,
+            "median_seconds": 9.242728832500006
+          },
+          "multi_step": {
+            "n": 3,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.5615060804490177,
+            "median_seconds": 0.36719070200001624
+          },
+          "ratios_percentages": {
+            "n": 3,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.5615060804490177,
+            "median_seconds": 0.3752400140000418
+          },
+          "trend": {
+            "n": 2,
+            "correct": 1,
+            "accuracy": 0.5,
+            "lower": 0.09452865480086611,
+            "upper": 0.905471345199134,
+            "median_seconds": 0.4498540590000175
+          }
+        },
+        "question_difficulty": {
+          "easy": {
+            "n": 6,
+            "correct": 2,
+            "accuracy": 0.3333333333333333,
+            "lower": 0.09676933255921684,
+            "upper": 0.7000116786584712,
+            "median_seconds": 0.41413660550000486
+          },
+          "hard": {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": -3.139202815737979e-17,
+            "upper": 0.43449149475208104,
+            "median_seconds": 0.36719070200001624
+          },
+          "medium": {
+            "n": 5,
+            "correct": 1,
+            "accuracy": 0.2,
+            "lower": 0.036223160969787456,
+            "upper": 0.6244717358814612,
+            "median_seconds": 0.41776390899997295
+          }
+        }
+      }
+    },
+    "general": {
+      "overall": {
+        "n": 16,
+        "correct": 3,
+        "accuracy": 0.1875,
+        "lower": 0.06591478773586763,
+        "upper": 0.4300935986845823,
+        "median_seconds": 0.4557838860000061
+      },
+      "groups": {
+        "visual_type": {
+          "bar": {
+            "n": 4,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.48990002040399916,
+            "median_seconds": 0.4537175004999767
+          },
+          "line": {
+            "n": 4,
+            "correct": 1,
+            "accuracy": 0.25,
+            "lower": 0.045586062644636216,
+            "upper": 0.6993639475573634,
+            "median_seconds": 0.4546104949999972
+          },
+          "pie": {
+            "n": 4,
+            "correct": 1,
+            "accuracy": 0.25,
+            "lower": 0.045586062644636216,
+            "upper": 0.6993639475573634,
+            "median_seconds": 0.39131162149999454
+          },
+          "table": {
+            "n": 4,
+            "correct": 1,
+            "accuracy": 0.25,
+            "lower": 0.045586062644636216,
+            "upper": 0.6993639475573634,
+            "median_seconds": 0.5605685545000085
+          }
+        },
+        "question_category": {
+          "arithmetic": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.6576280471103807,
+            "median_seconds": 0.5521894649999695
+          },
+          "comparison": {
+            "n": 4,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.48990002040399916,
+            "median_seconds": 0.3664700325000183
+          },
+          "extraction": {
+            "n": 2,
+            "correct": 2,
+            "accuracy": 1.0,
+            "lower": 0.3423719528896193,
+            "upper": 1.0,
+            "median_seconds": 0.6419740395000133
+          },
+          "multi_step": {
+            "n": 3,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.5615060804490177,
+            "median_seconds": 0.46972510199998396
+          },
+          "ratios_percentages": {
+            "n": 3,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.5615060804490177,
+            "median_seconds": 0.5824884140000108
+          },
+          "trend": {
+            "n": 2,
+            "correct": 1,
+            "accuracy": 0.5,
+            "lower": 0.09452865480086611,
+            "upper": 0.905471345199134,
+            "median_seconds": 0.4925093125000046
+          }
+        },
+        "question_difficulty": {
+          "easy": {
+            "n": 6,
+            "correct": 2,
+            "accuracy": 0.3333333333333333,
+            "lower": 0.09676933255921684,
+            "upper": 0.7000116786584712,
+            "median_seconds": 0.38926928399999383
+          },
+          "hard": {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": -3.139202815737979e-17,
+            "upper": 0.43449149475208104,
+            "median_seconds": 0.46972510199998396
+          },
+          "medium": {
+            "n": 5,
+            "correct": 1,
+            "accuracy": 0.2,
+            "lower": 0.036223160969787456,
+            "upper": 0.6244717358814612,
+            "median_seconds": 0.5455227369999989
+          }
+        }
+      }
+    },
+    "targeted": {
+      "overall": {
+        "n": 16,
+        "correct": 3,
+        "accuracy": 0.1875,
+        "lower": 0.06591478773586763,
+        "upper": 0.4300935986845823,
+        "median_seconds": 0.48955455300000494
+      },
+      "groups": {
+        "visual_type": {
+          "bar": {
+            "n": 4,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.48990002040399916,
+            "median_seconds": 0.4609782634999817
+          },
+          "line": {
+            "n": 4,
+            "correct": 1,
+            "accuracy": 0.25,
+            "lower": 0.045586062644636216,
+            "upper": 0.6993639475573634,
+            "median_seconds": 0.3953550064999831
+          },
+          "pie": {
+            "n": 4,
+            "correct": 1,
+            "accuracy": 0.25,
+            "lower": 0.045586062644636216,
+            "upper": 0.6993639475573634,
+            "median_seconds": 0.5112081510000337
+          },
+          "table": {
+            "n": 4,
+            "correct": 1,
+            "accuracy": 0.25,
+            "lower": 0.045586062644636216,
+            "upper": 0.6993639475573634,
+            "median_seconds": 0.49314824900000076
+          }
+        },
+        "question_category": {
+          "arithmetic": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.6576280471103807,
+            "median_seconds": 0.4609782634999817
+          },
+          "comparison": {
+            "n": 4,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.48990002040399916,
+            "median_seconds": 0.3304523215000188
+          },
+          "extraction": {
+            "n": 2,
+            "correct": 2,
+            "accuracy": 1.0,
+            "lower": 0.3423719528896193,
+            "upper": 1.0,
+            "median_seconds": 0.6635872479999989
+          },
+          "multi_step": {
+            "n": 3,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.5615060804490177,
+            "median_seconds": 0.4951141089999851
+          },
+          "ratios_percentages": {
+            "n": 3,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "upper": 0.5615060804490177,
+            "median_seconds": 0.5007195510000315
+          },
+          "trend": {
+            "n": 2,
+            "correct": 1,
+            "accuracy": 0.5,
+            "lower": 0.09452865480086611,
+            "upper": 0.905471345199134,
+            "median_seconds": 0.3953550064999831
+          }
+        },
+        "question_difficulty": {
+          "easy": {
+            "n": 6,
+            "correct": 2,
+            "accuracy": 0.3333333333333333,
+            "lower": 0.09676933255921684,
+            "upper": 0.7000116786584712,
+            "median_seconds": 0.44691086750000864
+          },
+          "hard": {
+            "n": 5,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lower": -3.139202815737979e-17,
+            "upper": 0.43449149475208104,
+            "median_seconds": 0.5007195510000315
+          },
+          "medium": {
+            "n": 5,
+            "correct": 1,
+            "accuracy": 0.2,
+            "lower": 0.036223160969787456,
+            "upper": 0.6244717358814612,
+            "median_seconds": 0.45688961199999767
+          }
+        }
+      }
+    }
+  },
+  "pairs": {
+    "base to general": {
+      "n": 16,
+      "gained": 0,
+      "lost": 0,
+      "change_pp": 0.0,
+      "relative_percent": 0.0,
+      "exact_mcnemar_p": 1.0
+    },
+    "base to targeted": {
+      "n": 16,
+      "gained": 0,
+      "lost": 0,
+      "change_pp": 0.0,
+      "relative_percent": 0.0,
+      "exact_mcnemar_p": 1.0
+    },
+    "general to targeted": {
+      "n": 16,
+      "gained": 0,
+      "lost": 0,
+      "change_pp": 0.0,
+      "relative_percent": 0.0,
+      "exact_mcnemar_p": 1.0
+    }
+  }
+}

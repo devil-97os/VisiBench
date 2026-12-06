@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_613031_line_000194",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Dental",
+    "Eye care",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      160,
+      220,
+      95,
+      150
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      160,
+      220,
+      95,
+      150
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      160,
+      220,
+      95,
+      150
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 817867001082803567,
+    "data": 8063380169034457316,
+    "style": 13158703742402838567,
+    "layout": 4049467455487220000,
+    "transform": 4068393501021093956,
+    "difficulty": 15419315043127741154
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000194.png",
+  "metadata_path": "metadata\\v2_613031_line_000194.json",
+  "content_fingerprint": "c002201abe93c8b77ad45721812e5b2adf800d43d8c08998a954a25d056b8ef2",
+  "image_sha256": "b17c0a72afa45a6f8d3e5b20f976f0874b0bc94e8cdbbb6d39991b83705d79c2"
+}

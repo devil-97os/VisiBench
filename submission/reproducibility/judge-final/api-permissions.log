@@ -1,0 +1,49 @@
+ Image ai-api Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 455B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.api
+#2 transferring dockerfile: 888B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/visibench:judge
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/visibench:judge@sha256:aa56322013f39c31b33afb4200d8693bcadecea315f2aec7c470da85c908805b
+#4 resolve docker.io/library/visibench:judge@sha256:aa56322013f39c31b33afb4200d8693bcadecea315f2aec7c470da85c908805b 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 151.20kB 0.0s done
+#5 DONE 0.0s
+
+#6 [2/6] COPY deploy/requirements-app.lock /tmp/app.lock
+#6 CACHED
+
+#7 [3/6] RUN pip install --no-cache-dir -r /tmp/app.lock && mkdir -p interactive adaptation datasets && chown judge:judge interactive adaptation datasets
+#7 CACHED
+
+#8 [4/6] COPY api api
+#8 CACHED
+
+#9 [5/6] COPY deploy/prepare_history.py deploy/prepare_history.py
+#9 CACHED
+
+#10 [6/6] RUN python -m deploy.prepare_history && chmod -R a+rX testing experiments
+#10 DONE 1.1s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.2s done
+#11 exporting manifest sha256:f2d9fd5d25e40525891b709e91d0a7fec5298bfcb7ab1a092256293b8d946c78 0.0s done
+#11 exporting config sha256:58113e827a3fdeffe795cd1775f6b838afd2bb019bbc34892e4402256ed8d90e 0.0s done
+#11 exporting attestation manifest sha256:c06e9cf7a56291d49444ae8d6ffb474004466ec59642188c1de9a99e8a8932ce 0.0s done
+#11 exporting manifest list sha256:6ed8cf609fc7cdf7b73e860237817c64639ed4b72d8b861f375b13713a521821 0.0s done
+#11 naming to docker.io/library/ai-api:latest done
+#11 unpacking to docker.io/library/ai-api:latest 0.1s done
+#11 DONE 0.5s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image ai-api Built 

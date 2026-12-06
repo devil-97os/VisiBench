@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_613031_pie_000269",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Mar",
+    "Nov",
+    "Dec"
+  ],
+  "series": {
+    "Payroll": [
+      195,
+      80,
+      250,
+      80
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      195,
+      80,
+      250,
+      80
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      195,
+      80,
+      250,
+      80
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 103,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14291621132303999130,
+    "data": 17179245862851550463,
+    "style": 1576292953230046795,
+    "layout": 14229879332514784126,
+    "transform": 15041737668923086648,
+    "difficulty": 16640882987452547909
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    32.0,
+    13.0,
+    41.0,
+    13.0
+  ],
+  "image_path": "images\\v2_613031_pie_000269.png",
+  "metadata_path": "metadata\\v2_613031_pie_000269.json",
+  "content_fingerprint": "9e5fdb1d047165e2c031e63f003219cca6bab5dc913e6a1d45ae296f0537faa7",
+  "image_sha256": "181a997ee6635b15531892d7d2d08cc689db183d98d7d8b84ccbe7d2d3f392cf"
+}

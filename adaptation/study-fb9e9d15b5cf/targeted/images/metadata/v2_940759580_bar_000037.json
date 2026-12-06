@@ -1,0 +1,144 @@
+{
+  "sample_id": "v2_940759580_bar_000037",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "February",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "October",
+    "November",
+    "December"
+  ],
+  "series": {
+    "Building A": [
+      490,
+      330,
+      480,
+      320,
+      290,
+      295,
+      190,
+      255,
+      275
+    ],
+    "Building B": [
+      200,
+      195,
+      380,
+      190,
+      465,
+      200,
+      380,
+      340,
+      285
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      490,
+      330,
+      480,
+      320,
+      290,
+      295,
+      190,
+      255,
+      275
+    ],
+    "Building B": [
+      200,
+      195,
+      380,
+      190,
+      465,
+      200,
+      380,
+      340,
+      285
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      490,
+      330,
+      480,
+      320,
+      290,
+      295,
+      190,
+      255,
+      275
+    ],
+    "Building B": [
+      200,
+      195,
+      380,
+      190,
+      465,
+      200,
+      380,
+      340,
+      285
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 18018759847240099594,
+    "data": 13015742051451080748,
+    "style": 5686685628359272654,
+    "layout": 12204950479031574460,
+    "transform": 15339266694318531324,
+    "difficulty": 18372044809199232564
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kWh"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759580_bar_000037.png",
+  "metadata_path": "metadata\\v2_940759580_bar_000037.json",
+  "content_fingerprint": "82be79e351de48461fe0dfb5bc36b27990967eea725289469f37391faba6d8df",
+  "image_sha256": "673d642bcf83999776f22476d35f377a9a01044e9f0e298b88592b4277f43635"
+}

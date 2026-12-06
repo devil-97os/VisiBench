@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_217278253_table_000046",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Dental",
+    "Imaging",
+    "Dermatology"
+  ],
+  "series": {
+    "Morning": [
+      285,
+      175,
+      80
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      285,
+      175,
+      80
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      285,
+      175,
+      80
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 4620384678657853623,
+    "data": 10557025098670077876,
+    "style": 1898396423741427304,
+    "layout": 12900839269908810234,
+    "transform": 11717203454538113315,
+    "difficulty": 6317608045905050217
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_table_000046.png",
+  "metadata_path": "metadata\\v2_217278253_table_000046.json",
+  "content_fingerprint": "99b53aac867cb7a7c7046f19b12c925c4b4b238ddd5c8391b06d98f94ab5f97d",
+  "image_sha256": "b3955a328551a49ff2e215e17d98b47928a3fefb314f9529632c095f3372cc53"
+}

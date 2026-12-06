@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_548101_pie_000019",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Bus": [
+      1825,
+      2190,
+      1140,
+      1575,
+      255
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1825,
+      2190,
+      1140,
+      1575,
+      255
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1825,
+      2190,
+      1140,
+      1575,
+      255
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 209,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4194326073115685254,
+    "data": 4562240425173654544,
+    "style": 11956888606585709017,
+    "layout": 6400603195899008759,
+    "transform": 4094238551469145853,
+    "difficulty": 3804827612600659845
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    26.0,
+    31.0,
+    16.0,
+    23.0,
+    4.0
+  ],
+  "image_path": "images\\v2_548101_pie_000019.png",
+  "metadata_path": "metadata\\v2_548101_pie_000019.json",
+  "content_fingerprint": "db5aef0982b03219d64520a306d7cc4c396aafc7ac6109c1b05b1a414a35e973",
+  "image_sha256": "91d39fe4085f8f48def0607d02d10353052b9a3ec8496bed0af6a3fd6dc4d288"
+}

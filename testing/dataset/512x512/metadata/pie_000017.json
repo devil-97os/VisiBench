@@ -1,0 +1,96 @@
+{
+  "sample_id": "pie_000017",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Keyboards",
+    "Docks",
+    "Routers"
+  ],
+  "series": {
+    "Warehouse East": [
+      133,
+      522,
+      161,
+      411
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      133,
+      522,
+      161,
+      411
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      133,
+      522,
+      161,
+      411
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 15,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5528553594127814,
+    "line_width": 1.691012632725435,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 175,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 12612930933559748474,
+    "data": 14437851274854571228,
+    "style": 4104238315988945125,
+    "layout": 549097525274187892,
+    "transform": 3781147192645679987,
+    "difficulty": 7200812939741428840
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    11.0,
+    43.0,
+    13.0,
+    33.0
+  ],
+  "image_path": "images\\pie_000017.png",
+  "metadata_path": "metadata\\pie_000017.json",
+  "content_fingerprint": "af7cae1af5de5fd5688fd339de512fd0b6f5a2af6eeaac4029c7bc87a345eaf0",
+  "image_sha256": "c3b2f1f1137bafa4f6a06642f936fe4da4369cbd4a41f1492b23dc1d888db062"
+}

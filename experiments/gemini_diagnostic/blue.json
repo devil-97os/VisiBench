@@ -1,0 +1,45 @@
+{
+  "raw_response": "Blue",
+  "provider_response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Blue",
+              "thoughtSignature": "EpYBCpMBAVjVB3v+60FIx1LgazqdvqfNFejl7C76ubWsy5Svw7jpqgzJ9eGj2HS0Up3whw2H9d08jx0ld2qnp32bC+OZ4P8Ed2WD59Lur7KPGeO7O3I/G3Ur9nyDAzs5NtYkXa+yFWwsRubUFXzcFJjo6t2wGNRResmbgit5tRHI3yRbEKXuihf0j/faa+DYzOY61WmXyT0E"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1103,
+      "candidatesTokenCount": 1,
+      "totalTokenCount": 1104,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 14
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1089
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.5-flash-lite",
+    "responseId": "TpMNa6jsGMKyg8UP0biB2QQ"
+  },
+  "returned_version": "gemini-3.5-flash-lite",
+  "input_tokens": 1103,
+  "output_tokens": 1,
+  "finish_reason": "STOP",
+  "latency_seconds": 1.7268091999999342,
+  "cache_hit": false,
+  "cache_seconds": 0
+}

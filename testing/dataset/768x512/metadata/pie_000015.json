@@ -1,0 +1,103 @@
+{
+  "sample_id": "pie_000015",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Corn",
+    "Rice",
+    "Oats",
+    "Rye",
+    "Millet",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      38,
+      112,
+      109,
+      155,
+      141,
+      10,
+      80
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      38,
+      112,
+      109,
+      155,
+      141,
+      10,
+      80
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      38,
+      112,
+      109,
+      155,
+      141,
+      10,
+      80
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 15,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.4979756366607746,
+    "line_width": 2.488645238791657,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 20,
+    "start_angle": 312,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 15729228594785389839,
+    "data": 709576163410284718,
+    "style": 11008540067444555407,
+    "layout": 13371914045774525981,
+    "transform": 774861245426752479,
+    "difficulty": 4337155779197780697
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000015.png",
+  "metadata_path": "metadata\\pie_000015.json",
+  "content_fingerprint": "6a4ec12204416d63deaa8936a59a66cfbaf21422745ebc4b057a8a22836821b4",
+  "image_sha256": "f6ea2d54e570c4d4e36d1f4d6ae9a819df564b8f23991e7bca0efc261ff3a661"
+}

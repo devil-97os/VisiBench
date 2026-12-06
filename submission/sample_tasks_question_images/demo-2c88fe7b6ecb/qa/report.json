@@ -1,0 +1,83 @@
+{
+  "requested": 24,
+  "accepted": 24,
+  "source_images": 8,
+  "images_with_questions": 8,
+  "distributions": {
+    "question_category": {
+      "ratios_percentages": 5,
+      "extraction": 3,
+      "multi_step": 3,
+      "arithmetic": 5,
+      "comparison": 8
+    },
+    "question_difficulty": {
+      "medium": 10,
+      "easy": 9,
+      "hard": 5
+    },
+    "visual_type": {
+      "table": 6,
+      "pie": 6,
+      "line": 6,
+      "bar": 6
+    },
+    "visual_subtype": {
+      "inventory": 3,
+      "standard": 6,
+      "categorical": 6,
+      "vertical": 6,
+      "numerical": 3
+    },
+    "semantic_domain": {
+      "E-commerce": 6,
+      "Website analytics": 6,
+      "Technology": 3,
+      "Education": 3,
+      "Weather": 3,
+      "Environmental statistics": 3
+    }
+  },
+  "rejections": {
+    "multiple series required": 17,
+    "unnecessary hundredths": 52,
+    "limit cross-series work to two series": 13,
+    "large arithmetic operand": 27,
+    "invalid or excessive percentage operands": 10,
+    "tied or visually close extrema": 4,
+    "tied or visually close pair": 3,
+    "chronological axis required": 12,
+    "exact values hidden": 350,
+    "too many adjacent comparisons": 34,
+    "no clear net increase": 1
+  },
+  "rejected_candidates": 523,
+  "target_weights": {
+    "question_difficulty": {
+      "easy": 35,
+      "medium": 45,
+      "hard": 20
+    }
+  },
+  "eligible_capacity_by_target": {
+    "question_difficulty": {
+      "easy": 24,
+      "medium": 18,
+      "hard": 16
+    }
+  },
+  "shortfall": 0,
+  "shortfall_reason": null,
+  "target_deviations": {
+    "question_difficulty": {
+      "easy": 0.6,
+      "medium": -0.8,
+      "hard": 0.2
+    }
+  },
+  "quota_notes": [
+    "question_difficulty=medium: competing targets, uniqueness and per-image limits"
+  ],
+  "seconds": 2.791817693000006,
+  "questions_per_second": 8.596549860750507
+}

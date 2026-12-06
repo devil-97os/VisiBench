@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_548101_pie_000002",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Headsets",
+    "Webcams",
+    "Docks",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      50,
+      870,
+      630,
+      925,
+      855,
+      205,
+      425
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      50,
+      870,
+      630,
+      925,
+      855,
+      205,
+      425
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      50,
+      870,
+      630,
+      925,
+      855,
+      205,
+      425
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 127,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 16650984176332541798,
+    "data": 12234847741407816960,
+    "style": 15582357292087493806,
+    "layout": 2321808169072602883,
+    "transform": 8545520387953139983,
+    "difficulty": 7980446562063428821
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    1.0,
+    22.0,
+    16.0,
+    23.0,
+    22.0,
+    5.0,
+    11.0
+  ],
+  "image_path": "images\\v2_548101_pie_000002.png",
+  "metadata_path": "metadata\\v2_548101_pie_000002.json",
+  "content_fingerprint": "0f6d95ea47cace9ac05bda05300bea114d747f149916ce9db00e47a16a31989f",
+  "image_sha256": "673e87a28c10a2eee9b17f3befd49585cb5af42a1acf3651cb3fd999895260b8"
+}

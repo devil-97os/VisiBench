@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_940759580_pie_000031",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      5995,
+      5985,
+      2700,
+      1730,
+      3710,
+      5365
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      5995,
+      5985,
+      2700,
+      1730,
+      3710,
+      5365
+    ]
+  },
+  "display_values": {
+    "Home": [
+      5995,
+      5985,
+      2700,
+      1730,
+      3710,
+      5365
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 3,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 941606065742489116,
+    "data": 2410170191753886711,
+    "style": 7250384613770361094,
+    "layout": 9843788962682185914,
+    "transform": 10604937422877358579,
+    "difficulty": 16781356703963469594
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    24.0,
+    23.0,
+    11.0,
+    7.0,
+    15.0,
+    21.0
+  ],
+  "image_path": "images\\v2_940759580_pie_000031.png",
+  "metadata_path": "metadata\\v2_940759580_pie_000031.json",
+  "content_fingerprint": "c3bb7523bbdf3784e31b7104d531235214f6ce1b8273cb0b157a176c5027da60",
+  "image_sha256": "b4ab880b8a8c9551b07bc731efbf421df704fe1f088562ef9a35f7626b68d591"
+}

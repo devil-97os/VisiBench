@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_406001_line_000015",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Keyboards",
+    "Mice",
+    "Headsets"
+  ],
+  "series": {
+    "Warehouse East": [
+      520,
+      710,
+      260
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      520,
+      710,
+      260
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      520,
+      710,
+      260
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13440358664954935109,
+    "data": 8352351731836322504,
+    "style": 7463991656463658759,
+    "layout": 9038569514347330311,
+    "transform": 11972622610066250763,
+    "difficulty": 9668034181035698075
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "units"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_line_000015.png",
+  "metadata_path": "metadata\\v2_406001_line_000015.json",
+  "content_fingerprint": "ea7fc422b008d8a98f029ad2b32a9d83db30a74de2092201eac159a4058cbd01",
+  "image_sha256": "fce22f999ccb14c3ed523372055a65bdd4589c322b621c4fc8278d2f17a01576"
+}

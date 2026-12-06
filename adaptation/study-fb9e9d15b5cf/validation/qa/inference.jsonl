@@ -1,0 +1,93 @@
+{"image": "../images/images/v2_940759680_bar_000022.png", "question": "For Site A, what is Plastic's value divided by Wood's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_940759680_line_000018.png", "question": "For Class A, which is larger, English or Physics?"}
+{"image": "../images/images/v2_940759680_table_000012.png", "question": "In Shift 1, subtract the combined value of Line G and Line I from the combined value of Line C and Line D. Give your answer in items."}
+{"image": "../images/images/v2_940759680_pie_000017.png", "question": "Using the printed percentages, how many percentage points separate Lakeside and Parkside?"}
+{"image": "../images/images/v2_940759680_table_000007.png", "question": "For Morning, what is the displayed value at Imaging? Give your answer in visits."}
+{"image": "../images/images/v2_940759680_line_000019.png", "question": "Moving left to right, how many adjacent steps in Home go down?"}
+{"image": "../images/images/v2_940759680_table_000023.png", "question": "Sum the displayed columns in each row. What is the absolute difference between the totals for Science and Chemistry? Give your answer in points."}
+{"image": "../images/images/v2_940759680_bar_000020.png", "question": "Does Dental have a higher value than Pediatrics in Afternoon?"}
+{"image": "../images/images/v2_940759680_pie_000006.png", "question": "What is the absolute gap in percentage points between the labels for Feb and Oct?"}
+{"image": "../images/images/v2_940759680_pie_000014.png", "question": "Read the displayed percentage for Wheat."}
+{"image": "../images/images/v2_940759680_line_000009.png", "question": "In Warehouse East, what is the absolute difference between Monitors and Mice? Give your answer in units."}
+{"image": "../images/images/v2_940759680_bar_000011.png", "question": "For Web, what is (Week 1 + Week 7) minus (Week 9 + Week 10)? Give your answer in orders."}
+{"image": "../images/images/v2_940759680_table_000008.png", "question": "In Children, what is the absolute difference between Riverside and Oakridge? Give your answer in people."}
+{"image": "../images/images/v2_940759680_line_000004.png", "question": "For Bus, which is larger, Wed or Fri?"}
+{"image": "../images/images/v2_940759680_bar_000016.png", "question": "For Building A, what is the combined value of January and October? Give your answer in kWh."}
+{"image": "../images/images/v2_940759680_pie_000003.png", "question": "What percentage is printed for Sun?"}
+{"image": "../images/images/v2_940759680_bar_000010.png", "question": "In Morning, subtract the combined value of Eye care and Orthopedics from the combined value of Cardiology and Nutrition. Give your answer in visits."}
+{"image": "../images/images/v2_940759680_table_000001.png", "question": "How many categories in Farm B exceed Oats's value?"}
+{"image": "../images/images/v2_940759680_pie_000005.png", "question": "Read the displayed percentage for Laptops."}
+{"image": "../images/images/v2_940759680_pie_000021.png", "question": "What is the absolute gap in percentage points between the labels for Riverside and Northgate?"}
+{"image": "../images/images/v2_940759680_line_000002.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_940759680_table_000024.png", "question": "For Payroll, what is the combined value of Feb and Oct? Give your answer in USD thousands."}
+{"image": "../images/images/v2_940759680_line_000015.png", "question": "Which has the greater value in Payroll: Jan or Mar?"}
+{"image": "../images/images/v2_940759680_line_000018.png", "question": "How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_940759680_bar_000013.png", "question": "Which category has the tallest complete stack?"}
+{"image": "../images/images/v2_940759680_line_000019.png", "question": "Classify the successive steps of Home. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_940759680_bar_000010.png", "question": "Of Cardiology and Nutrition combined in Afternoon, what percentage comes from Nutrition? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_940759680_table_000008.png", "question": "What value is shown for Riverside in Children? Give your answer in people."}
+{"image": "../images/images/v2_940759680_line_000009.png", "question": "Moving left to right, how many adjacent steps in Warehouse East go down?"}
+{"image": "../images/images/v2_940759680_pie_000006.png", "question": "Read the displayed percentage for Feb."}
+{"image": "../images/images/v2_940759680_table_000007.png", "question": "What is Imaging plus Nutrition in Afternoon? Give your answer in visits."}
+{"image": "../images/images/v2_940759680_bar_000016.png", "question": "In Building A, subtract the combined value of October and December from the combined value of January and May. Give your answer in kWh."}
+{"image": "../images/images/v2_940759680_pie_000014.png", "question": "Using the printed percentages, how many percentage points separate Oats and Peas?"}
+{"image": "../images/images/v2_940759680_table_000012.png", "question": "Does Line A have a higher value than Line H in Shift 1?"}
+{"image": "../images/images/v2_940759680_bar_000022.png", "question": "What is Glass plus Batteries in Site A? Give your answer in kg."}
+{"image": "../images/images/v2_940759680_pie_000017.png", "question": "Read the displayed percentage for Lakeside."}
+{"image": "../images/images/v2_940759680_table_000001.png", "question": "For Farm A, what is (Soy + Barley) minus (Oats + Peas)? Give your answer in tonnes."}
+{"image": "../images/images/v2_940759680_pie_000005.png", "question": "What is the absolute gap in percentage points between the labels for Mice and Printers?"}
+{"image": "../images/images/v2_940759680_line_000004.png", "question": "At Thu, which series has the highest value?"}
+{"image": "../images/images/v2_940759680_bar_000011.png", "question": "How far apart are the Web values for Week 7 and Week 8, in orders?"}
+{"image": "../images/images/v2_940759680_table_000023.png", "question": "For Class B, what is (English + Art) minus (Physics + Chemistry)? Give your answer in points."}
+{"image": "../images/images/v2_940759680_pie_000003.png", "question": "What is the absolute gap in percentage points between the labels for Wed and Sat?"}
+{"image": "../images/images/v2_940759680_table_000024.png", "question": "What value is shown for May in Payroll? Give your answer in USD thousands."}
+{"image": "../images/images/v2_940759680_pie_000021.png", "question": "Using the printed percentages, how many percentage points separate Parkside and Fairview?"}
+{"image": "../images/images/v2_940759680_bar_000020.png", "question": "For Morning, which is larger, Imaging or Cardiology?"}
+{"image": "../images/images/v2_940759680_line_000018.png", "question": "Moving left to right, how many adjacent steps in Class A go down?"}
+{"image": "../images/images/v2_940759680_bar_000022.png", "question": "For Site A, what is (Plastic + Wood) minus (Batteries + Organics)? Give your answer in kg."}
+{"image": "../images/images/v2_940759680_line_000002.png", "question": "At Pediatrics, which series has the highest value?"}
+{"image": "../images/images/v2_940759680_line_000009.png", "question": "Classify the successive steps of Warehouse East. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../images/images/v2_940759680_line_000015.png", "question": "At Jan, which series has the highest value?"}
+{"image": "../images/images/v2_940759680_table_000008.png", "question": "What is Lakeside plus Brookfield in Adults? Give your answer in people."}
+{"image": "../images/images/v2_940759680_table_000007.png", "question": "In Morning, subtract the combined value of Nutrition and Dermatology from the combined value of Primary care and Imaging. Give your answer in visits."}
+{"image": "../images/images/v2_940759680_bar_000010.png", "question": "For Afternoon, what is Pediatrics's value divided by Dental's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_940759680_pie_000021.png", "question": "What percentage is printed for Fairview?"}
+{"image": "../images/images/v2_940759680_bar_000011.png", "question": "For Web, what is the combined value of Week 2 and Week 9? Give your answer in orders."}
+{"image": "../images/images/v2_940759680_table_000012.png", "question": "What value is shown for Line H in Shift 1? Give your answer in items."}
+{"image": "../images/images/v2_940759680_line_000004.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../images/images/v2_940759680_bar_000016.png", "question": "In Building A, what is the ratio of October to May, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_940759680_pie_000014.png", "question": "Which has the greater value in Farm A: Barley or Oats?"}
+{"image": "../images/images/v2_940759680_table_000001.png", "question": "In Farm B, what is the absolute difference between Barley and Peas? Give your answer in tonnes."}
+{"image": "../images/images/v2_940759680_table_000023.png", "question": "In Class B, what is the ratio of Geography to Chemistry, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_940759680_line_000019.png", "question": "For Home, what is the displayed value at Fri? Give your answer in views."}
+{"image": "../images/images/v2_940759680_pie_000005.png", "question": "Use the printed percentages. Of Headsets and Docks combined in Warehouse East, what percentage comes from Docks? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_940759680_table_000024.png", "question": "How far apart are the Payroll values for Feb and Oct, in USD thousands?"}
+{"image": "../images/images/v2_940759680_pie_000003.png", "question": "Which category has the highest value in Bus?"}
+{"image": "../images/images/v2_940759680_pie_000017.png", "question": "Using the printed percentages, how many percentage points separate Central and Lakeside?"}
+{"image": "../images/images/v2_940759680_pie_000006.png", "question": "Use the printed percentages. Of Feb and Sep combined in Platform, what percentage comes from Sep? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_940759680_bar_000020.png", "question": "At Primary care, which series has the highest value?"}
+{"image": "../images/images/v2_940759680_line_000018.png", "question": "How far apart are the Class A values for Math and Physics, in points?"}
+{"image": "../images/images/v2_940759680_line_000002.png", "question": "Which has the greater value in Morning: Dental or Eye care?"}
+{"image": "../images/images/v2_940759680_bar_000022.png", "question": "How far apart are the Site A values for Glass and Wood, in kg?"}
+{"image": "../images/images/v2_940759680_table_000008.png", "question": "In Adults, subtract the combined value of Brookfield and Oakridge from the combined value of Riverside and Lakeside. Give your answer in people."}
+{"image": "../images/images/v2_940759680_bar_000010.png", "question": "What is Primary care plus Cardiology in Afternoon? Give your answer in visits."}
+{"image": "../images/images/v2_940759680_line_000015.png", "question": "For Payroll, which category ranks last by value?"}
+{"image": "../images/images/v2_940759680_bar_000016.png", "question": "In Building A, what is the absolute difference between October and December? Give your answer in kWh."}
+{"image": "../images/images/v2_940759680_table_000001.png", "question": "For Farm A, what is the displayed value at Oats? Give your answer in tonnes."}
+{"image": "../images/images/v2_940759680_pie_000014.png", "question": "Use the printed percentages. Of Soy and Peas combined in Farm A, what percentage comes from Peas? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_940759680_line_000009.png", "question": "In Warehouse East, count the categories with values greater than the one for Mice."}
+{"image": "../images/images/v2_940759680_bar_000011.png", "question": "For Web, what is the displayed value at Week 10? Give your answer in orders."}
+{"image": "../images/images/v2_940759680_table_000023.png", "question": "For Class B, what is the combined value of History and Art? Give your answer in points."}
+{"image": "../images/images/v2_940759680_pie_000005.png", "question": "Which has the greater value in Warehouse East: Laptops or Docks?"}
+{"image": "../images/images/v2_940759680_table_000007.png", "question": "In Morning, what is the ratio of Dermatology to Nutrition, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_940759680_pie_000021.png", "question": "Use the printed percentages. Of Brookfield and Northgate combined in Adults, what percentage comes from Northgate? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_940759680_line_000019.png", "question": "In Home, count the categories with values greater than the one for Thu."}
+{"image": "../images/images/v2_940759680_bar_000020.png", "question": "Which category has the lowest value in Morning?"}
+{"image": "../images/images/v2_940759680_table_000012.png", "question": "In Shift 2, what is the absolute difference between Line C and Line D? Give your answer in items."}
+{"image": "../images/images/v2_940759680_pie_000003.png", "question": "Use the printed percentages. Of Mon and Tue combined in Bus, what percentage comes from Tue? Give the nearest whole percent (round halves up)."}
+{"image": "../images/images/v2_940759680_line_000004.png", "question": "In Bus, is Sat greater than Wed?"}
+{"image": "../images/images/v2_940759680_table_000024.png", "question": "For Payroll, what is Oct's value divided by May's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../images/images/v2_940759680_pie_000006.png", "question": "For Platform, which category ranks last by value?"}
+{"image": "../images/images/v2_940759680_pie_000017.png", "question": "Using the printed percentages, how many percentage points separate Hillview and Northgate?"}
+{"image": "../images/images/v2_940759680_line_000002.png", "question": "For Afternoon, which category ranks first by value?"}
+{"image": "../images/images/v2_940759680_line_000015.png", "question": "In Operations, is Apr greater than Jul?"}

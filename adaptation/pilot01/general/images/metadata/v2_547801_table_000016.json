@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_547801_table_000016",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Riverside",
+    "Hillview",
+    "Lakeside",
+    "Oakridge"
+  ],
+  "series": {
+    "Adults": [
+      3970,
+      3605,
+      2475,
+      2575,
+      3760
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3970,
+      3605,
+      2475,
+      2575,
+      3760
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3970,
+      3605,
+      2475,
+      2575,
+      3760
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12960724088537073802,
+    "data": 12440965344334849359,
+    "style": 12058440396610147543,
+    "layout": 4815665899903006564,
+    "transform": 11016212926457134154,
+    "difficulty": 8344920724281940610
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_table_000016.png",
+  "metadata_path": "metadata\\v2_547801_table_000016.json",
+  "content_fingerprint": "f48d0326bc23735bcf3de893f83902693a1bfa112497e76d26b388f6f9b9248e",
+  "image_sha256": "7d7da59c19f8347d5e6f274335e1fe504e4c4ab6a949481ca90ac3e62ea740bd"
+}

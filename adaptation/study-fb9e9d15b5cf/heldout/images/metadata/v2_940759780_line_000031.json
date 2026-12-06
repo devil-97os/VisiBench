@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_940759780_line_000031",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Soup",
+    "Rice bowl",
+    "Sandwich",
+    "Stew"
+  ],
+  "series": {
+    "Lunch": [
+      175,
+      265,
+      110,
+      190,
+      255,
+      110
+    ],
+    "Dinner": [
+      240,
+      215,
+      90,
+      240,
+      215,
+      100
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      175,
+      265,
+      110,
+      190,
+      255,
+      110
+    ],
+    "Dinner": [
+      240,
+      215,
+      90,
+      240,
+      215,
+      100
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      175,
+      265,
+      110,
+      190,
+      255,
+      110
+    ],
+    "Dinner": [
+      240,
+      215,
+      90,
+      240,
+      215,
+      100
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11918368464137212524,
+    "data": 13800306016998244297,
+    "style": 10180114776161063625,
+    "layout": 17241892499726047057,
+    "transform": 6950147613429684844,
+    "difficulty": 4163205957498983600
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759780_line_000031.png",
+  "metadata_path": "metadata\\v2_940759780_line_000031.json",
+  "content_fingerprint": "fa2ba59471137ea30efe38c1c2c8a72b8fb7d597f9784c4ff66ffb53b95cc951",
+  "image_sha256": "11da4733b579de769b730f1f9b7e99a34e3e292c0a2bbd1429fb775ed913f8da"
+}

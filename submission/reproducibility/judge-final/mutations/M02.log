@@ -1,0 +1,19 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test_wrong_denominator ____________________________
+
+    def test_wrong_denominator():
+        vals=(Decimal(20),Decimal(80))
+        v=View(("A","B"),("Sales",),"units",{"Sales":vals},{},12,"bar","vertical")
+        t=TEMPLATES["pair_share"]
+        p=dict(series="Sales",categories=["A","B"])
+        answer=binding(t,v,p)
+>       assert answer["answer"]==80
+E       assert 400 == 80
+
+tests/test_submission.py:29: AssertionError
+----------------- generated xml file: <temporary workspace>/M02.xml -----------------
+=========================== short test summary info ============================
+FAILED tests/test_submission.py::test_wrong_denominator - assert 400 == 80
+1 failed in 0.70s
+

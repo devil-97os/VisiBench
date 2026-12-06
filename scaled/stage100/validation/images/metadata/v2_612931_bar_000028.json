@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_612931_bar_000028",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Metal",
+    "Textiles",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      65,
+      185,
+      90,
+      85,
+      195
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      65,
+      185,
+      90,
+      85,
+      195
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      65,
+      185,
+      90,
+      85,
+      195
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7985105286153957560,
+    "data": 6471275924097069026,
+    "style": 9953840316931495610,
+    "layout": 9418523189664215701,
+    "transform": 14276409459272481708,
+    "difficulty": 12645516103671695945
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_bar_000028.png",
+  "metadata_path": "metadata\\v2_612931_bar_000028.json",
+  "content_fingerprint": "9c8103a76f0431d18f5f8ee3d8be3df4671aa0c8b245145da405b36f10192385",
+  "image_sha256": "b6dc323c36b521f819d4fd365e53dee1b08afde49575e2b2d9db9b4949e6b70b"
+}

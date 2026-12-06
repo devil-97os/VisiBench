@@ -1,0 +1,12 @@
+{
+  "plan": "7f1c01d708655de58a434a37dfbb8ef30d92f590a9f1b05d98893ab0e9ef3ec3",
+  "rates": [
+    0.0001,
+    8e-05
+  ],
+  "validation_losses": [
+    2.552558427596523,
+    2.5523201852520288
+  ],
+  "selected_lr": 8e-05
+}

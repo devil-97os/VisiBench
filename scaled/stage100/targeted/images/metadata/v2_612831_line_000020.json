@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612831_line_000020",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Glass",
+    "Metal",
+    "Cardboard",
+    "Textiles",
+    "Electronics",
+    "Batteries"
+  ],
+  "series": {
+    "Site A": [
+      160,
+      225,
+      95,
+      175,
+      220,
+      95
+    ],
+    "Site B": [
+      205,
+      190,
+      90,
+      215,
+      195,
+      80
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      160,
+      225,
+      95,
+      175,
+      220,
+      95
+    ],
+    "Site B": [
+      205,
+      190,
+      90,
+      215,
+      195,
+      80
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      160,
+      225,
+      95,
+      175,
+      220,
+      95
+    ],
+    "Site B": [
+      205,
+      190,
+      90,
+      215,
+      195,
+      80
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 1695004870050428159,
+    "data": 14361983879294014744,
+    "style": 8799966545604730370,
+    "layout": 12112530568429810930,
+    "transform": 9587818724897169202,
+    "difficulty": 3380472022269498901
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_line_000020.png",
+  "metadata_path": "metadata\\v2_612831_line_000020.json",
+  "content_fingerprint": "a07cac96c667d65d522233e52a42ae5129c6eaa5f36956d706c67ab51b56239e",
+  "image_sha256": "8903589564fa74a7a465fd011c1d71db2344fd3b0edccb7b43eb07810f3f0073"
+}

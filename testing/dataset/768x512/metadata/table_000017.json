@@ -1,0 +1,128 @@
+{
+  "sample_id": "table_000017",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      400,
+      1362,
+      1664,
+      509,
+      1519,
+      1362,
+      1758
+    ],
+    "Rail": [
+      1068,
+      1533,
+      772,
+      2046,
+      1148,
+      2119,
+      943
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      400,
+      1362,
+      1664,
+      509,
+      1519,
+      1362,
+      1758
+    ],
+    "Rail": [
+      1068,
+      1533,
+      772,
+      2046,
+      1148,
+      2119,
+      943
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      400,
+      1362,
+      1664,
+      509,
+      1519,
+      1362,
+      1758
+    ],
+    "Rail": [
+      1068,
+      1533,
+      772,
+      2046,
+      1148,
+      2119,
+      943
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 18,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7626650048980678,
+    "line_width": 2.059584337054367,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 16190665591798075604,
+    "data": 10098152431395227075,
+    "style": 7523654921303008241,
+    "layout": 16993062562237326113,
+    "transform": 3858861390680261372,
+    "difficulty": 2716874100140557214
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000017.png",
+  "metadata_path": "metadata\\table_000017.json",
+  "content_fingerprint": "3335f77137aaf1004cdb31127ea09b97eecc9ca6eee54601097f01873aa117bd",
+  "image_sha256": "890271ab556fb99e0dcd76ebdf569674902c0991dd27b0553cb5aad2ef3ef723"
+}

@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_612831_table_000111",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "March",
+    "August"
+  ],
+  "series": {
+    "Building A": [
+      355,
+      260,
+      460
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      355,
+      260,
+      460
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      355,
+      260,
+      460
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12857364341078050864,
+    "data": 16083403505866945866,
+    "style": 6562914038842013154,
+    "layout": 16681723341174354394,
+    "transform": 18143684413478689395,
+    "difficulty": 6658844369293867684
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_table_000111.png",
+  "metadata_path": "metadata\\v2_612831_table_000111.json",
+  "content_fingerprint": "2858365bc99723b0c680a3d555ac027813ebf91da13217db4d82517cda33c7f6",
+  "image_sha256": "b54090b457bcb928fdad3c200b70863b6fc0bb120c3d96328940666267a4e615"
+}

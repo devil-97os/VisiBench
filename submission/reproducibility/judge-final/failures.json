@@ -1,0 +1,72 @@
+[
+  {
+    "case": "--count",
+    "exit": 1,
+    "reason": [
+      "ValueError: Image count must be between 4 and 200"
+    ]
+  },
+  {
+    "case": "--questions-per-image",
+    "exit": 1,
+    "reason": [
+      "ValueError: Questions per image must be between 1 and 6"
+    ]
+  },
+  {
+    "case": "--visual-type",
+    "exit": 2,
+    "reason": [
+      "demo.py demo: error: argument --visual-type: invalid choice: 'scatter' (choose from 'mixed', 'bar', 'line', 'pie', 'table')"
+    ]
+  },
+  {
+    "case": "--generator-version",
+    "exit": 2,
+    "reason": [
+      "demo.py demo: error: argument --generator-version: invalid choice: '3' (choose from '0.1.2', '2.0')"
+    ]
+  },
+  {
+    "case": "--difficulty-preset",
+    "exit": 2,
+    "reason": [
+      "demo.py demo: error: argument --difficulty-preset: invalid choice: 'unknown' (choose from 'beginner', 'balanced', 'advanced')"
+    ]
+  },
+  {
+    "case": "--output",
+    "exit": 1,
+    "reason": [
+      "PermissionError: [Errno 13] Permission denied: '/root/protected/demo-510aea42ff4d'"
+    ]
+  },
+  {
+    "case": "missing image",
+    "exit": 1,
+    "reason": [
+      "ValueError: [\"line 40: [Errno 2] No such file or directory: '/tmp/tmpx3socqen/package/visuals/images/v2_620061_pie_000040.png'\"]"
+    ]
+  },
+  {
+    "case": "changed image hash",
+    "exit": 1,
+    "reason": [
+      "ValueError: ['line 1: manifest and metadata differ', 'line 1: image SHA-256 mismatch']"
+    ]
+  },
+  {
+    "case": "missing metadata",
+    "exit": 1,
+    "reason": [
+      "ValueError: ['line 38: manifest and metadata differ']"
+    ]
+  },
+  {
+    "case": "invalid reference",
+    "exit": 1,
+    "reason": [
+      "dataset_factory.qa.visibility.Ineligible: question record differs from verified instance"
+    ]
+  }
+]

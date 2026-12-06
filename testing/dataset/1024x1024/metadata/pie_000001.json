@@ -1,0 +1,111 @@
+{
+  "sample_id": "pie_000001",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 1",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8",
+    "Week 9"
+  ],
+  "series": {
+    "Team Red": [
+      20,
+      44,
+      15,
+      62,
+      46,
+      19,
+      57
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      20,
+      44,
+      15,
+      62,
+      46,
+      19,
+      57
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      20,
+      44,
+      15,
+      62,
+      46,
+      19,
+      57
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7647755821345125,
+    "line_width": 2.1227955569580046,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 35,
+    "start_angle": 11,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 3007510196847412201,
+    "data": 3209829131231884991,
+    "style": 13428986529818781434,
+    "layout": 15525392564141320335,
+    "transform": 10940807559039738836,
+    "difficulty": 4147017608672101021
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    8.0,
+    17.0,
+    6.0,
+    24.0,
+    17.0,
+    7.0,
+    22.0
+  ],
+  "image_path": "images\\pie_000001.png",
+  "metadata_path": "metadata\\pie_000001.json",
+  "content_fingerprint": "7d6ae7cfdf251b5cbb4608a7ea175f6029d3cac8f729c855caa3c4e1058bc862",
+  "image_sha256": "22ed66892be5e83a2f7a8f34bdce1b8b47e973e65376dea44a2b2dca7766f00e"
+}

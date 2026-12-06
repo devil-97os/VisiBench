@@ -1,0 +1,9 @@
+generator_version: "2.0"
+count: 100
+visual_type: mixed
+difficulty: mixed
+seed: 406001
+split: diagnostic
+resolution: 1024x768
+output: testing/v2_audit/dataset
+max_attempts: 10

@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_613031_pie_000042",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Soup",
+    "Tacos",
+    "Stew",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      23,
+      155,
+      205,
+      255,
+      325
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      23,
+      155,
+      205,
+      255,
+      325
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      23,
+      155,
+      205,
+      255,
+      325
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 334,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 13379751257528214711,
+    "data": 1310472231840325297,
+    "style": 14796361290105029619,
+    "layout": 15140161934904730901,
+    "transform": 17770769833766561546,
+    "difficulty": 1185753698838725266
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    2.0,
+    16.0,
+    21.0,
+    26.0,
+    34.0
+  ],
+  "image_path": "images\\v2_613031_pie_000042.png",
+  "metadata_path": "metadata\\v2_613031_pie_000042.json",
+  "content_fingerprint": "978303ad03affb3053dfed41b0dfd61e22d41bf9e886524c283b14a43287d4de",
+  "image_sha256": "015442e55cacf9b1bb06a30c4beb34e98f39473f255627755dcd228bee0d95b2"
+}

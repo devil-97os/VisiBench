@@ -1,0 +1,6 @@
+category,count,base_correct,adapted_correct,base_accuracy,adapted_accuracy,change_pp,relative_change,incorrect_to_correct,correct_to_incorrect,both_correct,both_incorrect,transitions,invalid_transitions,latency_pair_count,mean_latency_change,low_support
+arithmetic,2,0,0,0.0,0.0,0.0,,0,0,0,2,"{""incorrect -> incorrect"": 2}",{},2,0.05367750000732485,True
+comparison,3,1,1,0.3333333333333333,0.3333333333333333,0.0,0.0,0,0,1,2,"{""correct -> correct"": 1, ""incorrect -> incorrect"": 2}",{},3,-0.12103639999986626,True
+extraction,3,2,2,0.6666666666666666,0.6666666666666666,0.0,0.0,0,0,2,1,"{""incorrect -> incorrect"": 1, ""correct -> correct"": 2}",{},3,0.04540463332280827,True
+multi_step,3,0,0,0.0,0.0,0.0,,0,0,0,3,"{""incorrect -> incorrect"": 3}",{},3,0.07745240000076592,True
+ratios_percentages,1,0,0,0.0,0.0,0.0,,0,0,0,1,"{""incorrect -> incorrect"": 1}",{},1,0.0015060999721754342,True

@@ -1,0 +1,162 @@
+[
+  {
+    "target_visual_type": "bar",
+    "target_reasoning_category": "arithmetic",
+    "failures": 3,
+    "support": 3,
+    "priority": "exploratory",
+    "validity_rate": 1.0,
+    "example": "diagnostic_bar_000106_q01",
+    "explanation": "3 missed of 3. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "bar",
+    "target_reasoning_category": "comparison",
+    "failures": 2,
+    "support": 11,
+    "priority": "exploratory",
+    "validity_rate": 1.0,
+    "example": "diagnostic_bar_000010_q02",
+    "explanation": "2 missed of 11. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "bar",
+    "target_reasoning_category": "extraction",
+    "failures": 1,
+    "support": 3,
+    "priority": "exploratory",
+    "validity_rate": 1.0,
+    "example": "diagnostic_bar_000064_q02",
+    "explanation": "1 missed of 3. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "bar",
+    "target_reasoning_category": "multi_step",
+    "failures": 5,
+    "support": 5,
+    "priority": "high",
+    "validity_rate": 1.0,
+    "example": "diagnostic_bar_000018_q01",
+    "explanation": "5 missed of 5. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "bar",
+    "target_reasoning_category": "ratios_percentages",
+    "failures": 3,
+    "support": 3,
+    "priority": "exploratory",
+    "validity_rate": 1.0,
+    "example": "diagnostic_bar_000185_q01",
+    "explanation": "3 missed of 3. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "line",
+    "target_reasoning_category": "arithmetic",
+    "failures": 3,
+    "support": 3,
+    "priority": "exploratory",
+    "validity_rate": 1.0,
+    "example": "diagnostic_line_000038_q02",
+    "explanation": "3 missed of 3. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "line",
+    "target_reasoning_category": "extraction",
+    "failures": 1,
+    "support": 1,
+    "priority": "exploratory",
+    "validity_rate": 1.0,
+    "example": "diagnostic_line_000167_q03",
+    "explanation": "1 missed of 1. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "line",
+    "target_reasoning_category": "multi_step",
+    "failures": 4,
+    "support": 4,
+    "priority": "exploratory",
+    "validity_rate": 1.0,
+    "example": "diagnostic_line_000097_q01",
+    "explanation": "4 missed of 4. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "line",
+    "target_reasoning_category": "ratios_percentages",
+    "failures": 2,
+    "support": 2,
+    "priority": "exploratory",
+    "validity_rate": 1.0,
+    "example": "diagnostic_line_000115_q03",
+    "explanation": "2 missed of 2. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "line",
+    "target_reasoning_category": "trend",
+    "failures": 11,
+    "support": 15,
+    "priority": "high",
+    "validity_rate": 0.8,
+    "example": "diagnostic_line_000007_q01",
+    "explanation": "11 missed of 15. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "pie",
+    "target_reasoning_category": "comparison",
+    "failures": 4,
+    "support": 9,
+    "priority": "exploratory",
+    "validity_rate": 1.0,
+    "example": "diagnostic_pie_000048_q01",
+    "explanation": "4 missed of 9. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "pie",
+    "target_reasoning_category": "extraction",
+    "failures": 2,
+    "support": 9,
+    "priority": "exploratory",
+    "validity_rate": 1.0,
+    "example": "diagnostic_pie_000188_q01",
+    "explanation": "2 missed of 9. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "pie",
+    "target_reasoning_category": "ratios_percentages",
+    "failures": 7,
+    "support": 7,
+    "priority": "high",
+    "validity_rate": 1.0,
+    "example": "diagnostic_pie_000122_q01",
+    "explanation": "7 missed of 7. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "table",
+    "target_reasoning_category": "arithmetic",
+    "failures": 10,
+    "support": 10,
+    "priority": "high",
+    "validity_rate": 1.0,
+    "example": "diagnostic_table_000063_q03",
+    "explanation": "10 missed of 10. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "table",
+    "target_reasoning_category": "multi_step",
+    "failures": 7,
+    "support": 7,
+    "priority": "high",
+    "validity_rate": 1.0,
+    "example": "diagnostic_table_000170_q03",
+    "explanation": "7 missed of 7. Use fresh synthetic supervision."
+  },
+  {
+    "target_visual_type": "table",
+    "target_reasoning_category": "ratios_percentages",
+    "failures": 4,
+    "support": 4,
+    "priority": "exploratory",
+    "validity_rate": 0.75,
+    "example": "diagnostic_table_000110_q03",
+    "explanation": "4 missed of 4. Use fresh synthetic supervision."
+  }
+]

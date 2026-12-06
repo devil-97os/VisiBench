@@ -1,0 +1,96 @@
+{
+  "sample_id": "v2_620061_table_000003",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Week 8",
+    "Week 9"
+  ],
+  "series": {
+    "Web": [
+      390,
+      630,
+      205,
+      655,
+      450
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      390,
+      630,
+      205,
+      655,
+      450
+    ]
+  },
+  "display_values": {
+    "Web": [
+      390,
+      630,
+      205,
+      655,
+      450
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 13,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif",
+    "presentation_revision": "submission-1"
+  },
+  "seeds": {
+    "domain": 2052979510073517969,
+    "data": 1773373908063277886,
+    "style": 3385925436452861600,
+    "layout": 2197944202900161495,
+    "transform": 13752990797262439514,
+    "difficulty": 12216879151661267120
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_620061_table_000003.png",
+  "metadata_path": "metadata/v2_620061_table_000003.json",
+  "content_fingerprint": "e2c3a6acaf5ebad89b3132f9893989ef8944dcd090efa87f0237b247394b4f23",
+  "image_sha256": "c464347ef05028c45c402b1dba88a21629aa2d93ddfac6cd9c4fb2f3d61cf1d8"
+}

@@ -1,0 +1,33 @@
+sample_id,image_path,visual_type,question_category,question_difficulty,question,display_answer,answer_unit
+train_table_000026_q01,../train/images/table_000026.png,table,extraction,easy,"For Class A, what is the displayed value at Geography?",89.9,points
+train_line_000013_q01,../train/images/line_000013.png,line,comparison,easy,"In Payroll, is Sep greater than Nov?",true,
+train_pie_000009_q01,../train/images/pie_000009.png,pie,extraction,easy,Read the displayed percentage for Rehab.,51,%
+train_bar_000034_q01,../train/images/bar_000034.png,bar,comparison,easy,"In Online, is Uptown greater than Airport?",false,
+train_table_000035_q01,../train/images/table_000035.png,table,extraction,easy,What value is shown for Corn in Farm A?,119,tonnes
+train_pie_000032_q01,../train/images/pie_000032.png,pie,comparison,easy,"For Farm A, which is larger, Soy or Millet?",Soy,
+train_bar_000020_q01,../train/images/bar_000020.png,bar,extraction,easy,"For Payroll, what is the displayed value at Jul?",308,USD thousands
+train_line_000016_q01,../train/images/line_000016.png,line,comparison,easy,Which has the greater value in Online: Central or Midtown?,Midtown,
+train_table_000015_q01,../train/images/table_000015.png,table,comparison,easy,Which has the greater value in Site A: Metal or Batteries?,Metal,
+train_bar_000038_q01,../train/images/bar_000038.png,bar,extraction,easy,What value is shown for Sun in Home?,1566,views
+train_line_000022_q01,../train/images/line_000022.png,line,extraction,easy,What value is shown for Batteries in Site A?,241.9,kg
+train_pie_000028_q01,../train/images/pie_000028.png,pie,comparison,easy,Which has the greater value in Web: Week 3 or Week 9?,Week 9,
+train_table_000018_q01,../train/images/table_000018.png,table,comparison,easy,Which has the greater value in Coastal: Mon or Thu?,Thu,
+train_line_000036_q01,../train/images/line_000036.png,line,extraction,easy,"For Farm A, what is the displayed value at Millet?",92.9,tonnes
+train_bar_000019_q01,../train/images/bar_000019.png,bar,comparison,easy,Which has the greater value in Building A: May or December?,May,
+train_pie_000002_q01,../train/images/pie_000002.png,pie,extraction,easy,What percentage is printed for Tue?,16,%
+train_table_000030_q01,../train/images/table_000030.png,table,extraction,easy,What value is shown for Dermatology in Morning?,164,visits
+train_bar_000005_q01,../train/images/bar_000005.png,bar,comparison,easy,Which has the greater value in Online: East or Harbor?,Harbor,
+train_pie_000001_q01,../train/images/pie_000001.png,pie,comparison,easy,"For Payroll, which is larger, Jan or Mar?",Mar,
+train_line_000010_q01,../train/images/line_000010.png,line,extraction,easy,"For Online, what is the displayed value at Uptown?",90,USD thousands
+train_table_000014_q01,../train/images/table_000014.png,table,extraction,easy,What value is shown for Thu in Bus?,1443,passengers
+train_bar_000040_q01,../train/images/bar_000040.png,bar,comparison,easy,Does Fri have a higher value than Thu in Bus?,false,
+train_line_000029_q01,../train/images/line_000029.png,line,comparison,easy,Does Mar have a higher value than May in Platform?,false,
+train_pie_000012_q01,../train/images/pie_000012.png,pie,extraction,easy,Read the displayed percentage for Sep.,48,%
+train_bar_000017_q01,../train/images/bar_000017.png,bar,extraction,easy,What value is shown for East in Online?,64,USD thousands
+train_table_000027_q01,../train/images/table_000027.png,table,comparison,easy,Which has the greater value in Bus: Wed or Sun?,Sun,
+train_pie_000007_q01,../train/images/pie_000007.png,pie,comparison,easy,Which has the greater value in Shift 1: Line E or Line H?,Line E,
+train_line_000006_q01,../train/images/line_000006.png,line,extraction,easy,"For Shift 1, what is the displayed value at Line A?",1043,items
+train_bar_000004_q01,../train/images/bar_000004.png,bar,comparison,easy,"For Farm A, which is larger, Corn or Barley?",Barley,
+train_table_000011_q01,../train/images/table_000011.png,table,extraction,easy,What value is shown for Central in Adults?,1567,people
+train_line_000039_q01,../train/images/line_000039.png,line,comparison,easy,Which has the greater value in Site A: Paper or Plastic?,Paper,
+train_pie_000037_q01,../train/images/pie_000037.png,pie,extraction,easy,What percentage is printed for Line C?,45,%

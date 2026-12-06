@@ -1,0 +1,85 @@
+{
+  "sample_id": "bar_000024",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Oakridge",
+    "West End"
+  ],
+  "series": {
+    "Adults": [
+      2238,
+      2758,
+      2438
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      2238,
+      2758,
+      2438
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      2238,
+      2758,
+      2438
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6597663881232879,
+    "line_width": 1.7442859542686442,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 12878497668043790105,
+    "data": 11917093559419877143,
+    "style": 2005331878819278742,
+    "layout": 10019547514111737955,
+    "transform": 5061278403998510740,
+    "difficulty": 9854669112209918910
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "people",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000024.png",
+  "metadata_path": "metadata\\bar_000024.json",
+  "content_fingerprint": "c5f8854c6cb13f95ccb6bb04994c62ebeb153882a84427b152ee80ad070bdc68",
+  "image_sha256": "4d32da4a451f6a326342bd628bfd253046307bf76172d85d7781ec31abcdadd8"
+}

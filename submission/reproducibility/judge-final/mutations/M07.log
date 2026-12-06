@@ -1,0 +1,22 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________ test_validation_detects_tampered_image ____________________
+
+tmp_path = PosixPath('/tmp/pytest-of-judge/pytest-5/test_validation_detects_tamper0')
+
+    def test_validation_detects_tampered_image(tmp_path):
+        root = build(tmp_path, "tamper", seed=49)
+        assert validate_dataset(root) == []
+        path = root / records(root)[0]["image_path"]
+        with path.open("ab") as handle:
+            handle.write(b"tampered")
+>       assert any("image SHA-256 mismatch" in error for error in validate_dataset(root))
+E       assert False
+E        +  where False = any(<generator object test_validation_detects_tampered_image.<locals>.<genexpr> at 0x7efd5096fd30>)
+
+tests/test_audit_regressions.py:88: AssertionError
+----------------- generated xml file: <temporary workspace>/M07.xml -----------------
+=========================== short test summary info ============================
+FAILED tests/test_audit_regressions.py::test_validation_detects_tampered_image
+1 failed in 1.24s
+

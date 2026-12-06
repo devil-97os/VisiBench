@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_613031_table_000230",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Keyboards",
+    "Docks",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      120,
+      205,
+      180,
+      200,
+      295,
+      505
+    ],
+    "Warehouse West": [
+      625,
+      380,
+      735,
+      265,
+      280,
+      745
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      120,
+      205,
+      180,
+      200,
+      295,
+      505
+    ],
+    "Warehouse West": [
+      625,
+      380,
+      735,
+      265,
+      280,
+      745
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      120,
+      205,
+      180,
+      200,
+      295,
+      505
+    ],
+    "Warehouse West": [
+      625,
+      380,
+      735,
+      265,
+      280,
+      745
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 2569441308722404006,
+    "data": 7465163960471890177,
+    "style": 3534234168305210375,
+    "layout": 3763263280980099328,
+    "transform": 11797366045769505716,
+    "difficulty": 11480437302760245693
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000230.png",
+  "metadata_path": "metadata\\v2_613031_table_000230.json",
+  "content_fingerprint": "dfc8bc07789545be9763ff5c3ee070716986f963eb8296267d052672b2dc25b3",
+  "image_sha256": "ac43bc6f9527552b31b1d3a09ea0211fffc2101ee5a9d4b6e409893a6f8f1373"
+}

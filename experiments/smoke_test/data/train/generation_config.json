@@ -1,0 +1,20 @@
+{
+  "count": 40,
+  "visual_type": "mixed",
+  "difficulty": "easy",
+  "seed": 781102,
+  "split": "train",
+  "output": "F:\\AI\\experiments\\smoke_test\\data\\train",
+  "domain": "mixed",
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "workers": 1,
+  "overwrite": false,
+  "type_weights": {},
+  "styles": "random",
+  "annotations": true,
+  "max_attempts": 3
+}

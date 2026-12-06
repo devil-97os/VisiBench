@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_406001_bar_000065",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "March",
+    "April",
+    "August",
+    "November",
+    "December"
+  ],
+  "series": {
+    "Building A": [
+      295,
+      385,
+      480,
+      395,
+      265
+    ],
+    "Building B": [
+      270,
+      240,
+      280,
+      340,
+      250
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      295,
+      385,
+      480,
+      395,
+      265
+    ],
+    "Building B": [
+      270,
+      240,
+      280,
+      340,
+      250
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      295,
+      385,
+      480,
+      395,
+      265
+    ],
+    "Building B": [
+      270,
+      240,
+      280,
+      340,
+      250
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 7877966768197976562,
+    "data": 15409961213670189949,
+    "style": 221440576098617651,
+    "layout": 9600596901055555196,
+    "transform": 17681607013074596140,
+    "difficulty": 17809244630842026448
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "kWh",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_406001_bar_000065.png",
+  "metadata_path": "metadata\\v2_406001_bar_000065.json",
+  "content_fingerprint": "02915e5a46457e2de9572333b32436c2878773cd7961cdddfa4bed2e42b87f7d",
+  "image_sha256": "0e7b2afd330f453aa72a3e0f8eba6ac4516645e947ef4a006c408782d05d7baf"
+}

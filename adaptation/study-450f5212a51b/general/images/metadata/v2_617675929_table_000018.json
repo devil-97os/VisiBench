@@ -1,0 +1,109 @@
+{
+  "sample_id": "v2_617675929_table_000018",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Dental",
+    "Pediatrics",
+    "Cardiology",
+    "Dermatology"
+  ],
+  "series": {
+    "Morning": [
+      90,
+      295,
+      50,
+      240
+    ],
+    "Afternoon": [
+      250,
+      180,
+      270,
+      130
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      90,
+      295,
+      50,
+      240
+    ],
+    "Afternoon": [
+      250,
+      180,
+      270,
+      130
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      90,
+      295,
+      50,
+      240
+    ],
+    "Afternoon": [
+      250,
+      180,
+      270,
+      130
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 16933104519045631902,
+    "data": 6121838203973621215,
+    "style": 14217295500754723099,
+    "layout": 510263061258328051,
+    "transform": 4828782320726350796,
+    "difficulty": 11788877618639682941
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_table_000018.png",
+  "metadata_path": "metadata/v2_617675929_table_000018.json",
+  "content_fingerprint": "8489fa616a7dc6f99c3ef25f538c91170726614913c5d4950016fc0e7726ce7c",
+  "image_sha256": "71ab9b1760f0e4ac4fa98dfa55bfe98e6a756eb04bc92b670f50850a44c81023"
+}

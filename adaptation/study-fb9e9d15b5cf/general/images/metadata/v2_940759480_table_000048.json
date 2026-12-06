@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_940759480_table_000048",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Mar",
+    "May",
+    "Jun",
+    "Aug",
+    "Sep",
+    "Dec"
+  ],
+  "series": {
+    "Platform": [
+      235,
+      165,
+      235,
+      320,
+      55,
+      350
+    ],
+    "Devices": [
+      70,
+      200,
+      160,
+      140,
+      130,
+      100
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      235,
+      165,
+      235,
+      320,
+      55,
+      350
+    ],
+    "Devices": [
+      70,
+      200,
+      160,
+      140,
+      130,
+      100
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      235,
+      165,
+      235,
+      320,
+      55,
+      350
+    ],
+    "Devices": [
+      70,
+      200,
+      160,
+      140,
+      130,
+      100
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4586183640302714446,
+    "data": 6649204851476371667,
+    "style": 2703315440255734699,
+    "layout": 7294262027896652753,
+    "transform": 5384571034660972415,
+    "difficulty": 14897466195672540304
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759480_table_000048.png",
+  "metadata_path": "metadata\\v2_940759480_table_000048.json",
+  "content_fingerprint": "8601efa1c7a732b5f606d52422b0d376f6c6d7d5e2771f349f545a990076a15f",
+  "image_sha256": "a3923c375515f78a6dd53b6b6eb625f168223ec4aef07880d8b09ea1915e3c07"
+}

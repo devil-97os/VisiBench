@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_217278353_table_000027",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line C",
+    "Line D",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line I"
+  ],
+  "series": {
+    "Shift 1": [
+      1005,
+      550,
+      465,
+      385,
+      1055,
+      620
+    ],
+    "Shift 2": [
+      480,
+      970,
+      655,
+      880,
+      575,
+      350
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      1005,
+      550,
+      465,
+      385,
+      1055,
+      620
+    ],
+    "Shift 2": [
+      480,
+      970,
+      655,
+      880,
+      575,
+      350
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      1005,
+      550,
+      465,
+      385,
+      1055,
+      620
+    ],
+    "Shift 2": [
+      480,
+      970,
+      655,
+      880,
+      575,
+      350
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11777465133391281556,
+    "data": 2435649556893501095,
+    "style": 18044495564274496306,
+    "layout": 2143609015488326115,
+    "transform": 461246548230407830,
+    "difficulty": 5552068006457846840
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278353_table_000027.png",
+  "metadata_path": "metadata\\v2_217278353_table_000027.json",
+  "content_fingerprint": "5ac285b0bfba1026185ab3f47715b9c44237b13fb5299c5c508ab365067da838",
+  "image_sha256": "f590d6f5a04e637f1f3eaf0e90142f2a9a33e9d7b4d56d0a5a5b77039ad2104a"
+}

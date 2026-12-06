@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_548101_line_000033",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "History",
+    "English",
+    "Geography",
+    "Physics",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      65,
+      80,
+      55,
+      65,
+      80,
+      55
+    ],
+    "Class B": [
+      80,
+      75,
+      50,
+      80,
+      75,
+      50
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      65,
+      80,
+      55,
+      65,
+      80,
+      55
+    ],
+    "Class B": [
+      80,
+      75,
+      50,
+      80,
+      75,
+      50
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      65,
+      80,
+      55,
+      65,
+      80,
+      55
+    ],
+    "Class B": [
+      80,
+      75,
+      50,
+      80,
+      75,
+      50
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11280658278986923511,
+    "data": 7816860634812798211,
+    "style": 4997761577212197020,
+    "layout": 14567214533927566416,
+    "transform": 15942181071677792966,
+    "difficulty": 5362611878118635146
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_548101_line_000033.png",
+  "metadata_path": "metadata\\v2_548101_line_000033.json",
+  "content_fingerprint": "1407b080c06b190d2831c450b7a719b156cbdbbdd06713809df3bde24fee8e53",
+  "image_sha256": "b71bcaed33fbad4713f254e5ac0324c757eafbc4f6b7875da6f35b03b8e8927d"
+}

@@ -1,0 +1,121 @@
+{
+  "sample_id": "bar_000023",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Glass",
+    "Metal",
+    "Plastic",
+    "Cardboard",
+    "Batteries"
+  ],
+  "series": {
+    "Site A": [
+      297.8,
+      122.3,
+      148.1,
+      31.1,
+      96.3,
+      237.3
+    ],
+    "Site B": [
+      171.3,
+      80.2,
+      197.1,
+      49.3,
+      173.1,
+      151.6
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      297.8,
+      122.3,
+      148.1,
+      31.1,
+      96.3,
+      237.3
+    ],
+    "Site B": [
+      171.3,
+      80.2,
+      197.1,
+      49.3,
+      173.1,
+      151.6
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      297.8,
+      122.3,
+      148.1,
+      31.1,
+      96.3,
+      237.3
+    ],
+    "Site B": [
+      171.3,
+      80.2,
+      197.1,
+      49.3,
+      173.1,
+      151.6
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 18,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5988797125574146,
+    "line_width": 2.2953838153538255,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 17889782426194067241,
+    "data": 4830820923650946639,
+    "style": 16801708148775266592,
+    "layout": 14124837353398193133,
+    "transform": 16396476853231039874,
+    "difficulty": 14289847818712181368
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "kg",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000023.png",
+  "metadata_path": "metadata\\bar_000023.json",
+  "content_fingerprint": "884a5a70c15dfc333e18e6de70ef270991b064c1c5b03f2b93b5e87938d79885",
+  "image_sha256": "3db5cb207fca5160ac7ef59562494d759abf2afeb24a8207519ced729696b0ec"
+}

@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_613031_table_000005",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Tue",
+    "Wed",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      865,
+      5460,
+      5735,
+      7025,
+      1520
+    ],
+    "Catalog": [
+      2505,
+      540,
+      4245,
+      3340,
+      1015
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      865,
+      5460,
+      5735,
+      7025,
+      1520
+    ],
+    "Catalog": [
+      2505,
+      540,
+      4245,
+      3340,
+      1015
+    ]
+  },
+  "display_values": {
+    "Home": [
+      865,
+      5460,
+      5735,
+      7025,
+      1520
+    ],
+    "Catalog": [
+      2505,
+      540,
+      4245,
+      3340,
+      1015
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13883192469702813196,
+    "data": 18325337189868470771,
+    "style": 3172614805193841592,
+    "layout": 12191465446122455185,
+    "transform": 11717131005580536331,
+    "difficulty": 15256188570155880654
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000005.png",
+  "metadata_path": "metadata\\v2_613031_table_000005.json",
+  "content_fingerprint": "eaa2ac1ea61e677323ade8d96b31dde55e52899e614a1c0b48cd9b1984d816be",
+  "image_sha256": "12efea66be20e03fa65552c836ec35ad2b7b0cd8eb82579d3518d34fff310d38"
+}

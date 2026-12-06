@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_613031_pie_000150",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Plastic",
+    "Cardboard",
+    "Textiles",
+    "Electronics",
+    "Batteries"
+  ],
+  "series": {
+    "Site A": [
+      75,
+      155,
+      245,
+      250,
+      130,
+      170
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      75,
+      155,
+      245,
+      250,
+      130,
+      170
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      75,
+      155,
+      245,
+      250,
+      130,
+      170
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 61,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 9572310839882729783,
+    "data": 8843871813090410574,
+    "style": 15017565620728233845,
+    "layout": 11836827666349175885,
+    "transform": 3298893221053605041,
+    "difficulty": 14669271336561765116
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    7.0,
+    15.0,
+    24.0,
+    24.0,
+    13.0,
+    17.0
+  ],
+  "image_path": "images\\v2_613031_pie_000150.png",
+  "metadata_path": "metadata\\v2_613031_pie_000150.json",
+  "content_fingerprint": "c78d572f09151458d661dbd4ede72ed126060850c806de22e2750f6ddc3b354e",
+  "image_sha256": "cff45fef148f54aba6d887f4dd4d9344400a99c68742205d10a87a9d97b48d59"
+}

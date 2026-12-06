@@ -1,0 +1,68 @@
+.......................F...................                              [100%]
+=================================== FAILURES ===================================
+_________________ test_score[0.1-decimal-0-extra23-incorrect] __________________
+
+raw = '0.1', kind = 'decimal', answer = 0
+extra = {'numerical_tolerance': '.5', 'tolerance_policy': 'relative'}
+status = 'incorrect'
+
+    @pytest.mark.parametrize("raw,kind,answer,extra,status",[
+        ("The answer is **125**.","integer",125,{},"correct"),
+        ("125 units","integer",125,{"answer_unit":"units"},"correct"),
+        ("-$1,250.50","decimal","-1250.50",{"answer_unit":"USD"},"correct"),
+        ("1.25e-3","decimal",".00125",{},"correct"),
+        ("1000 g","decimal",1,{"answer_unit":"kg"},"correct"),
+        ("1000 USD","integer",1,{"answer_unit":"USD thousands"},"correct"),
+        ("€125","integer",125,{"answer_unit":"USD"},"incorrect"),
+        ("12.5 percent","decimal","12.5",{"answer_unit":"%"},"correct"),
+        ("12.5 pp","decimal","12.5",{"answer_unit":"%"},"incorrect"),
+        ("12.5 percentage points","decimal","12.5",{"answer_unit":"percentage points"},"correct"),
+        ("0.125","decimal","12.5",{"answer_unit":"%"},"incorrect"),
+        ("1/8","decimal",".125",{},"correct"),
+        ("6:4","ratio","1.5",{},"correct"),
+        ("6:4","ratio","3:2",{},"correct"),
+        ("1.25 mWh","decimal","1.25",{"answer_unit":"MWh"},"incorrect"),
+        ("3:2","ratio","1.5",{"ratio_format":"simplified_ratio"},"correct"),
+        ("6:4","ratio","1.5",{"ratio_format":"simplified_ratio"},"incorrect"),
+        ("3:2","decimal","1.50",{"rounding_precision":2,"answer_unit":"ratio"},"incorrect"),
+        ("1.239","decimal","1.24",{"rounding_precision":2},"incorrect"),
+        ("1.2","decimal","1.20",{"rounding_precision":2},"correct"),
+        ("1.00000000000000001","decimal","1",{},"incorrect"),
+        ("3.51","decimal","3.5",{"numerical_tolerance":".01"},"correct"),
+        ("-101","decimal",-100,{"numerical_tolerance":".01","tolerance_policy":"relative"},"correct"),
+        ("0.1","decimal",0,{"numerical_tolerance":".5","tolerance_policy":"relative"},"incorrect"),
+        ("  ‘JANUARY.’ ","categorical","January",{},"correct"),
+        ("Jan","categorical","January",{"answer_aliases":["Jan"]},"correct"),
+        ("Jan","categorical","January",{},"incorrect"),
+        ("Yes.","boolean",True,{},"correct"),
+        ("No","boolean",True,{},"incorrect"),
+        ("YES and NO","boolean",True,{},"ambiguous"),
+        ("(B)","multiple_choice","West",{"choices":["East","West"]},"correct"),
+        ("west","multiple_choice","B",{"choices":["East","West"]},"correct"),
+        ("D","multiple_choice","West",{"choices":["East","West"]},"unparseable"),
+        ("Jan → Feb","sequence",["Jan","Feb"],{},"correct"),
+        ('["Feb","Jan"]',"sequence",["Jan","Feb"],{},"incorrect"),
+        ("Maybe 123 or 124","integer",123,{},"ambiguous"),
+        ("123 + 1 = 124. Final answer: 124.","integer",124,{},"correct"),
+        ("Answer: 1. Answer: 2.","integer",1,{},"ambiguous"),
+        ("1/0","decimal",0,{},"unparseable"),
+        ("1e999999","decimal",1,{},"unparseable"),
+        ("I cannot determine this.","integer",3,{},"refusal"),
+        ("  ","integer",3,{},"empty"),
+        ("many","integer",3,{},"unparseable"),
+    ])
+    def test_score(raw,kind,answer,extra,status):
+        result=score(dict(answer=answer,answer_type=kind,**extra),raw)
+>       assert result["status"]==status and result["correct"]==(status=="correct")
+E       AssertionError: assert ('correct' == 'incorrect'
+E         
+E         - incorrect
+E         ? --
+E         + correct)
+
+tests/test_evaluation.py:63: AssertionError
+----------------- generated xml file: <temporary workspace>/M04.xml -----------------
+=========================== short test summary info ============================
+FAILED tests/test_evaluation.py::test_score[0.1-decimal-0-extra23-incorrect]
+1 failed, 42 passed in 0.28s
+

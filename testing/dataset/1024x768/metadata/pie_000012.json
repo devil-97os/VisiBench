@@ -1,0 +1,103 @@
+{
+  "sample_id": "pie_000012",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Keyboards",
+    "Mice",
+    "Headsets",
+    "Webcams",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      451,
+      707,
+      529,
+      930,
+      250,
+      195,
+      378
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      451,
+      707,
+      529,
+      930,
+      250,
+      195,
+      378
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      451,
+      707,
+      529,
+      930,
+      250,
+      195,
+      378
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 15,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6671549047179047,
+    "line_width": 2.3511038931658654,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0,
+    "start_angle": 295,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 10755912368433569857,
+    "data": 8744960894732947303,
+    "style": 14947888909939161024,
+    "layout": 9942236375413805072,
+    "transform": 13516944212924701218,
+    "difficulty": 16722601441292895749
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000012.png",
+  "metadata_path": "metadata\\pie_000012.json",
+  "content_fingerprint": "dee05af0785528f4d57269c0d58a2e7ec05d45897022e7207da262df8aab7427",
+  "image_sha256": "414348cb6dcacc93d1858c936da1ea21cdde8d3d91a608e97acdfb53d26faf1f"
+}

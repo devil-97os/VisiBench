@@ -1,0 +1,15 @@
+{
+  "factory": "Verified · 4 images · 8/8 verified questions",
+  "export": [
+    200,
+    259996
+  ],
+  "live": "SmolVLM Base\nIncorrect · 9.55 s\n\n120.\n\nPrediction details",
+  "empty": "ORKSPACE\n\nOverview\nDataset Factory\nAI Playground\nExperiments\nCapability Analysis\nVisiBench Adapt\n\nSYSTEM\n\nSettings\n\nOpen-source project\n\nInnodata AI Hackathon\n\nCollapse sidebar\nWorkspace\nExperiments\nDiagnostic workspace\n\nVISIBENCH / WORKSPACE\n\nExperiments\n\nInspect benchmark runs, predictions and verified answers.\n\nAll responses\nIncorrect only\nCorrect only\nFilters\n\n0 of 100 tasks · Live data\n\nNo tasks match these filters.\n\nVisiBench · Visual Task Factory\nGenerate. Evaluate. Diagnose. Improve.\nBar",
+  "mobile": {
+    "width": 393,
+    "heading": "Overview",
+    "scrollWidth": 393
+  },
+  "disconnect": "VisiBench\nVISUAL INTELLIGENCE LAB\n\nWORKSPACE\n\nOverview\nDataset Factory\nAI Playground\nExperiments\nCapability Analysis\nVisiBench Adapt\n\nSYSTEM\n\nSettings\n\nOpen-source project\n\nInnodata AI Hackathon\n\nWorkspace\nOverview\nDiagnostic workspace\n\nVISIBENCH / WORKSPACE\n\nOverview\n\nInspect recorded visual reasoning evaluations across AI models.\n\nShowing last saved data\nLast updated: 7:21:21 pm\nDiscovered images\n\n211\n\nImage files in dataset storage\n\nVerified questions\n\n500\n\nDiagnostic development dataset\n\nDiagnostic predictions\n\n457\n\nOf 500 planned\n\nModel configurations\n\n5\n\n4 completed benchmarks\n\nBenchmark progress\n\nPrimary diagnostic evaluation\n\n91.4%\n457 predictions recorded\n500 planned\nModel performance\n\nAccuracy on each model's completed predictions\n\nGemini 3.5 Flash Lite\n\nGoogle\n\n67.0%\n\n67/100 correct\n\n100/100 evaluated\nComplete\n\nGroq Qwen 27B\n\nGroq\n\n59.6%\n\n34/57 correct\n\n57/100 evaluated\nPartial\n\nQwen3-VL 4B\n\nOllama\n\n57.0%\n\n57/100 correct\n\n100/100 evaluated\nComplete\n\nSmolVLM Base\n\nPyTorch\n\n31"
+}

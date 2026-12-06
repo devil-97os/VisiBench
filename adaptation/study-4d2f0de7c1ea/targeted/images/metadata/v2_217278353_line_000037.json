@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_217278353_line_000037",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "Central",
+    "Harbor",
+    "Uptown"
+  ],
+  "series": {
+    "Online": [
+      90,
+      85,
+      65,
+      60
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      90,
+      85,
+      65,
+      60
+    ]
+  },
+  "display_values": {
+    "Online": [
+      90,
+      85,
+      65,
+      60
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 17712921926344561067,
+    "data": 14302069490385767307,
+    "style": 2985596537298233662,
+    "layout": 10519080700363679678,
+    "transform": 1804330942555601303,
+    "difficulty": 4173386760755187986
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278353_line_000037.png",
+  "metadata_path": "metadata\\v2_217278353_line_000037.json",
+  "content_fingerprint": "685851b703661d1b85659207c6f52fabadcafa3c828e07bc33c3302de4404527",
+  "image_sha256": "c31c3467f7e13a7806efa1c61e2dca8ad496de5c417cc2aa7c2bdb856d20f510"
+}

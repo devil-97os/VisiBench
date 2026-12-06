@@ -1,0 +1,19 @@
+{
+  "source": "d3c0b5a67b3a107936d1d9a828c2abe6",
+  "task": {
+    "has_question_image": true,
+    "sample_id": "interactive_v2_812042_table_000001_q01",
+    "image_id": "v2_812042_table_000001",
+    "visual_type": "table",
+    "question": "Compare the series at Thu. Which one is largest?",
+    "display_answer": "Catalog",
+    "answer_unit": null,
+    "question_difficulty": "easy",
+    "question_category": "comparison",
+    "template_id": "series_high_v2",
+    "image_sha256": "499307843ca49966dec2151ea1dd934d282e4397194bb71940fa9e3558bcddb9",
+    "semantic_domain": "Website analytics",
+    "raw_hash": "499307843ca49966dec2151ea1dd934d282e4397194bb71940fa9e3558bcddb9",
+    "question_hash": "e0a7a8b83387c8dfa60190023beca30b4965a48fa84fef1b9b8859ce2f3db7b2"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_217278453_bar_000003",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "Art",
+    "Chemistry",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      50,
+      55,
+      85,
+      80,
+      35
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      50,
+      55,
+      85,
+      80,
+      35
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      50,
+      55,
+      85,
+      80,
+      35
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5393782443228788498,
+    "data": 5461008207605538083,
+    "style": 3647013810811064362,
+    "layout": 15009570474660125509,
+    "transform": 14629424584457443270,
+    "difficulty": 14568317635149203581
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "points",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278453_bar_000003.png",
+  "metadata_path": "metadata\\v2_217278453_bar_000003.json",
+  "content_fingerprint": "51104da1c8e8a65e397c57e6a76c4bb9a491741a9130213fc737a2663e8e7deb",
+  "image_sha256": "1041f0c9775dd35c8c9a6db69a4076f42dc0bda432daaf780af53b1895c96daf"
+}

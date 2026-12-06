@@ -1,0 +1,10 @@
+decoding image batch 2/2, n_tokens_batch = 512
+image decoded (batch 2/2) in 140 ms
+decoding image batch 1/2, n_tokens_batch = 512
+image decoded (batch 1/2) in 46 ms
+decoding image batch 2/2, n_tokens_batch = 512
+image decoded (batch 2/2) in 135 ms
+decoding image batch 1/2, n_tokens_batch = 512
+image decoded (batch 1/2) in 43 ms
+decoding image batch 2/2, n_tokens_batch = 512
+image decoded (batch 2/2) in 138 ms

@@ -1,0 +1,103 @@
+{
+  "sample_id": "pie_000022",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      5,
+      75,
+      40,
+      59,
+      6,
+      56,
+      70
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      5,
+      75,
+      40,
+      59,
+      6,
+      56,
+      70
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      5,
+      75,
+      40,
+      59,
+      6,
+      56,
+      70
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7180814399605471,
+    "line_width": 2.416355475761754,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "start_angle": 115,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 3590632710938775564,
+    "data": 16816209270877224208,
+    "style": 7049565588427024963,
+    "layout": 12248170027853067984,
+    "transform": 8824116251364081344,
+    "difficulty": 1473596488083198394
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000022.png",
+  "metadata_path": "metadata\\pie_000022.json",
+  "content_fingerprint": "3504636d18422278a1d9f0f49a1b85a0ac9b8f793a51b397881e38c908d45999",
+  "image_sha256": "91764d555f48857c8e0a8a68e8752f58fc4432388306ea8cc68662c26966b855"
+}

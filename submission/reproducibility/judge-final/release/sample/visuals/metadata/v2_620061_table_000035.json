@@ -1,0 +1,92 @@
+{
+  "sample_id": "v2_620061_table_000035",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Headsets",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      320,
+      915,
+      80,
+      510
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      320,
+      915,
+      80,
+      510
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      320,
+      915,
+      80,
+      510
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 13,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif",
+    "presentation_revision": "submission-1"
+  },
+  "seeds": {
+    "domain": 1284670487552976041,
+    "data": 11378736742771017100,
+    "style": 9250898355021938038,
+    "layout": 14581896909430599299,
+    "transform": 17933673485599889366,
+    "difficulty": 8540679328228058401
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_620061_table_000035.png",
+  "metadata_path": "metadata/v2_620061_table_000035.json",
+  "content_fingerprint": "62c92ef9e828d4b005fc5967debf9349a90c320f12220e1c318ef8dd0e5ccfeb",
+  "image_sha256": "72b25bdf69cba53807279c2c2f1e7c731c39e5ef7bd07556857bfc577c887c46"
+}

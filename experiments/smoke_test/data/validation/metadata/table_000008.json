@@ -1,0 +1,89 @@
+{
+  "sample_id": "table_000008",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Metal",
+    "Plastic",
+    "Batteries"
+  ],
+  "series": {
+    "Site A": [
+      207.2,
+      224.3,
+      140.6,
+      288.6
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      207.2,
+      224.3,
+      140.6,
+      288.6
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      207.2,
+      224.3,
+      140.6,
+      288.6
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 14,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5132371553357343,
+    "line_width": 2.4011103257862088,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 2696762017653835474,
+    "data": 579349245135551205,
+    "style": 15500744867275905794,
+    "layout": 2648546843978492228,
+    "transform": 17255917179855349930,
+    "difficulty": 9001642619567426328
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000008.png",
+  "metadata_path": "metadata\\table_000008.json",
+  "content_fingerprint": "1a37e6e267b1a917099648993a75a72c7fe64f579a8023018f5667732bd74762",
+  "image_sha256": "ad98ddf846cd97650e9406c0c816cc9b8fb339fa2a64a69f102a1ba8fdafe55f"
+}

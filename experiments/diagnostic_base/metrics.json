@@ -1,0 +1,24 @@
+{
+  "count": 100,
+  "correct": 31,
+  "incorrect": 65,
+  "invalid": 4,
+  "failed_inference": 0,
+  "statuses": {
+    "ambiguous": 1,
+    "correct": 31,
+    "incorrect": 65,
+    "unparseable": 3
+  },
+  "overall_accuracy": 0.31,
+  "parsed_accuracy": 0.3229166666666667,
+  "validity_rate": 0.96,
+  "failure_rate": 0.0,
+  "invalid_response_rate": 0.04,
+  "latency_count": 100,
+  "latency_mean": 0.598360307001276,
+  "latency_median": 0.4503944499883801,
+  "latency_p95": 0.6250712999608368,
+  "inference_seconds": 59.836030700127594,
+  "low_support": false
+}

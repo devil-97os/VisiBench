@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_613031_bar_000148",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line C",
+    "Line D",
+    "Line F",
+    "Line G"
+  ],
+  "series": {
+    "Shift 1": [
+      835,
+      445,
+      970,
+      740
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      835,
+      445,
+      970,
+      740
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      835,
+      445,
+      970,
+      740
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 6484083099956443823,
+    "data": 10326273214385189381,
+    "style": 12056051926159654741,
+    "layout": 5275760820074808457,
+    "transform": 15356432969260668285,
+    "difficulty": 13646953526156562525
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "items"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000148.png",
+  "metadata_path": "metadata\\v2_613031_bar_000148.json",
+  "content_fingerprint": "78740ba93f9c440e8f7014c2b394d02867932032f203475e82b58fa20a5edc29",
+  "image_sha256": "144ddcfe552ca69c67d68f2ca2f1e6e83ac1496e9d91787567c449918ab283c8"
+}

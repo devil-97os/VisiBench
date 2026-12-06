@@ -1,0 +1,93 @@
+{
+  "sample_id": "bar_000007",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "South",
+    "East",
+    "Airport",
+    "Market",
+    "Uptown"
+  ],
+  "series": {
+    "Online": [
+      118.2,
+      238.9,
+      105.0,
+      23.3,
+      47.4
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      118.2,
+      238.9,
+      105.0,
+      23.3,
+      47.4
+    ]
+  },
+  "display_values": {
+    "Online": [
+      118.2,
+      238.9,
+      105.0,
+      23.3,
+      47.4
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 15,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6699507772881201,
+    "line_width": 2.0348769996057965,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 3461183017673025670,
+    "data": 16335745384602779113,
+    "style": 15755280691848179847,
+    "layout": 4607133415400255255,
+    "transform": 15940669324887069617,
+    "difficulty": 6928045369869524579
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000007.png",
+  "metadata_path": "metadata\\bar_000007.json",
+  "content_fingerprint": "1104a7d31658171506133592edee8c67cf6c273d5b91f4affa487787853f211d",
+  "image_sha256": "9032f1c4facf46eb6caa7b55ba06de2302ffe2ebbbe5ada1a70950b81c7d4a6e"
+}

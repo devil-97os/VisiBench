@@ -1,0 +1,24 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "license": "Apache-2.0",
+  "architecture": "Idefics3ForConditionalGeneration",
+  "language_model": "Llama; 32 layers, hidden width 960, 15 query heads, 5 KV heads",
+  "vision": {
+    "layers": 12,
+    "width": 768,
+    "heads": 12,
+    "patch": 16,
+    "tile": 512
+  },
+  "context_tokens": 8192,
+  "visual_tokens_per_tile": 64,
+  "native_resize_long_edge": 2048,
+  "experiment_resize_long_edge": 768,
+  "image_splitting": true,
+  "checkpoint_source": "https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct/tree/753c1752602b5e739af7a7fa6947a635051897a3",
+  "sha256": "d05b567eeaf534e83d375551f068ed57b5f52d37c657197f644af5ef9db091a2",
+  "checkpoint_bytes": 1015025832,
+  "checkpoint_tensor_count": 489,
+  "matching_projection_weights": 64
+}

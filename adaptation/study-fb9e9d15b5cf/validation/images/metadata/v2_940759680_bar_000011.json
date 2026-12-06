@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_940759680_bar_000011",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 6",
+    "Week 7",
+    "Week 8",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Web": [
+      630,
+      240,
+      315,
+      220,
+      175,
+      280,
+      585,
+      525
+    ],
+    "Mobile": [
+      140,
+      585,
+      205,
+      95,
+      580,
+      550,
+      80,
+      585
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      630,
+      240,
+      315,
+      220,
+      175,
+      280,
+      585,
+      525
+    ],
+    "Mobile": [
+      140,
+      585,
+      205,
+      95,
+      580,
+      550,
+      80,
+      585
+    ]
+  },
+  "display_values": {
+    "Web": [
+      630,
+      240,
+      315,
+      220,
+      175,
+      280,
+      585,
+      525
+    ],
+    "Mobile": [
+      140,
+      585,
+      205,
+      95,
+      580,
+      550,
+      80,
+      585
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10140197311194690735,
+    "data": 7515180895689587635,
+    "style": 6333265633653934174,
+    "layout": 11370755860041690143,
+    "transform": 4529844873042501563,
+    "difficulty": 9117451547825472129
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "orders"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759680_bar_000011.png",
+  "metadata_path": "metadata\\v2_940759680_bar_000011.json",
+  "content_fingerprint": "5f7b0e2d3a4b2e3736ca3973179f313e1d6f0c7cdcb219fd39cf2feb93cafb87",
+  "image_sha256": "dc5c1598a6bdaa9056275deb271e8e00cbb5a7bf739c34277ebd060b42229afa"
+}

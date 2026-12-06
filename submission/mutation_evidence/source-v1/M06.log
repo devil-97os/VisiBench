@@ -1,0 +1,23 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+____________________ test_valid_and_scheduled_denominators ____________________
+
+    def test_valid_and_scheduled_denominators():
+        statuses=["correct","incorrect","empty","ambiguous","refusal","timeout","inference_failure"]
+        rows=[dict(status=s,latency_seconds=i+1,visual_type="bar",visual_subtype="grouped",
+                   visual_complexity="easy",semantic_domain="Sales",template_id="fixture",
+                   question_category="comparison",question_difficulty="easy") for i,s in enumerate(statuses)]
+        g=summarize(rows)
+        assert (g["count"],g["invalid"],g["failed_inference"])==(7,3,2)
+>       assert (g["overall_accuracy"],g["parsed_accuracy"],g["validity_rate"])==(1/7,1/2,2/7)
+E       assert (0.5, 0.5, 0.2857142857142857) == (0.1428571428...7142857142857)
+E         
+E         At index 0 diff: 0.5 != 0.14285714285714285
+E         Use -v to get more diff
+
+tests\test_evaluation.py:74: AssertionError
+-- generated xml file: <temporary workspace>\M06.xml --
+=========================== short test summary info ===========================
+FAILED tests/test_evaluation.py::test_valid_and_scheduled_denominators - asse...
+1 failed in 0.30s
+

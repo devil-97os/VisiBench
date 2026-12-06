@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_217278253_bar_000017",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Lakeside",
+    "Parkside",
+    "Oakridge",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      3475,
+      1370,
+      1660,
+      3750,
+      2375,
+      2735
+    ],
+    "Children": [
+      3240,
+      1415,
+      2140,
+      2545,
+      2345,
+      810
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3475,
+      1370,
+      1660,
+      3750,
+      2375,
+      2735
+    ],
+    "Children": [
+      3240,
+      1415,
+      2140,
+      2545,
+      2345,
+      810
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3475,
+      1370,
+      1660,
+      3750,
+      2375,
+      2735
+    ],
+    "Children": [
+      3240,
+      1415,
+      2140,
+      2545,
+      2345,
+      810
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3837073502043952444,
+    "data": 12806092368425862576,
+    "style": 3038939789472641564,
+    "layout": 9994329037809887801,
+    "transform": 15335952812601026980,
+    "difficulty": 7490084905394684229
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_bar_000017.png",
+  "metadata_path": "metadata\\v2_217278253_bar_000017.json",
+  "content_fingerprint": "3dce3500e9fe17ee07b68ffc724eb81a3313333f13a02bca89700e07c188d83a",
+  "image_sha256": "a6967cf6ab221a564e2b7047f5e301ec3c31bdfaac5fc2768ddf43011922a7cf"
+}

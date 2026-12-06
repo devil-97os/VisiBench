@@ -1,0 +1,63 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.02kB 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 448B 0.0s done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 4.65MB 0.1s done
+#4 DONE 0.1s
+
+#5 [ 1/11] FROM docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
+#5 resolve docker.io/library/python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3 0.1s done
+#5 DONE 0.1s
+
+#6 [ 4/11] RUN pip install --no-cache-dir --only-binary=:all: -r requirements-core.lock && useradd -m -u 10001 judge && mkdir /app/output && chown judge:judge /app/output
+#6 CACHED
+
+#7 [ 2/11] WORKDIR /app
+#7 CACHED
+
+#8 [ 3/11] COPY requirements-core.lock .
+#8 CACHED
+
+#9 [ 5/11] RUN pip install --no-cache-dir pytest==8.4.2 iniconfig==2.3.1 pluggy==1.7.0 Pygments==2.21.0
+#9 CACHED
+
+#10 [ 6/11] COPY tests tests
+#10 DONE 0.3s
+
+#11 [ 7/11] COPY visibench visibench
+#11 DONE 0.2s
+
+#12 [ 8/11] COPY submission_tools/mutations.py submission_tools/replay.py submission_tools/recorded_checksums.json submission_tools/
+#12 DONE 0.1s
+
+#13 [ 9/11] COPY dataset_factory dataset_factory
+#13 DONE 0.0s
+
+#14 [10/11] COPY submission_tools/demo.py submission_tools/demo.py
+#14 DONE 0.1s
+
+#15 [11/11] COPY submission/model_evaluation submission/model_evaluation
+#15 DONE 0.1s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 0.4s done
+#16 exporting manifest sha256:e6487c0aaf3f90568e6da7e0c17c4884cd9b6a4c79c87cb5ae9febd59cf738df 0.0s done
+#16 exporting config sha256:fd204f00366d60be7b4a0f960017145d2bcd6766b0b3ba48e63fcab1eca36382 0.0s done
+#16 exporting attestation manifest sha256:4bb4da29c25dcd0bc0615dc51cddbd06525990a45187a230c796269d715c8265 0.0s done
+#16 exporting manifest list sha256:83d571174a44ca7a9e7df5325d0cff7aac3e548dfa698d83b5007ae00ceafa55 0.0s done
+#16 naming to docker.io/library/visibench:judge
+#16 naming to docker.io/library/visibench:judge done
+#16 unpacking to docker.io/library/visibench:judge
+#16 unpacking to docker.io/library/visibench:judge 0.2s done
+#16 DONE 0.8s

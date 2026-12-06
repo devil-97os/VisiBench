@@ -1,0 +1,30 @@
+[
+  {
+    "tag": "visibench:judge",
+    "layers": 14,
+    "files": 10279,
+    "configured_key_values_checked": 2,
+    "findings": []
+  },
+  {
+    "tag": "ai-api",
+    "layers": 19,
+    "files": 11284,
+    "configured_key_values_checked": 2,
+    "findings": []
+  },
+  {
+    "tag": "ai-web",
+    "layers": 11,
+    "files": 1024,
+    "configured_key_values_checked": 2,
+    "findings": []
+  },
+  {
+    "tag": "visibench:cpu",
+    "layers": 17,
+    "files": 35253,
+    "configured_key_values_checked": 2,
+    "findings": []
+  }
+]

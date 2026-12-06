@@ -1,0 +1,107 @@
+{
+  "sample_id": "bar_000001",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "History",
+    "Art",
+    "Chemistry",
+    "Biology"
+  ],
+  "series": {
+    "Class A": [
+      67,
+      43,
+      39,
+      49
+    ],
+    "Class B": [
+      76.8,
+      51.5,
+      37.2,
+      92.1
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      67,
+      43,
+      39,
+      49
+    ],
+    "Class B": [
+      76.8,
+      51.5,
+      37.2,
+      92.1
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      67,
+      43,
+      39,
+      49
+    ],
+    "Class B": [
+      76.8,
+      51.5,
+      37.2,
+      92.1
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.709413969945213,
+    "line_width": 2.416973854405005,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 7496610162355581979,
+    "data": 15349129986012777211,
+    "style": 14943925578374792388,
+    "layout": 3800424546906598275,
+    "transform": 14322177863382424871,
+    "difficulty": 8859462361053229505
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "points",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000001.png",
+  "metadata_path": "metadata\\bar_000001.json",
+  "content_fingerprint": "2c27efdd7f863521bec18622326d759cb73004e68c56a633dcf307e06522442c",
+  "image_sha256": "e1ad9fd9b519357d455981fb2e4703127a9fef6bbb3305b331d57c4487fdd3f9"
+}

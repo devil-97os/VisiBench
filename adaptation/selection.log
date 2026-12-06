@@ -1,0 +1,20 @@
+step 1 loss 1.157623966340907
+F:\AI\.venv-ml\Lib\site-packages\peft\utils\save_and_load.py:295: UserWarning: Could not find a config file in HuggingFaceTB/SmolVLM-500M-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+step 1 loss 1.157623966340907
+F:\AI\.venv-ml\Lib\site-packages\peft\utils\save_and_load.py:295: UserWarning: Could not find a config file in HuggingFaceTB/SmolVLM-500M-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+step 1 loss 1.157623966340907
+step 2 loss 1.9561629565432668
+step 3 loss 4.19020089507103
+step 4 loss 2.5929152816534042
+step 5 loss 2.1340347677469254
+F:\AI\.venv-ml\Lib\site-packages\peft\utils\save_and_load.py:295: UserWarning: Could not find a config file in HuggingFaceTB/SmolVLM-500M-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+step 1 loss 1.2686346714908723
+step 2 loss 2.2204449623823166
+step 3 loss 1.3861436545848846
+step 4 loss 3.6782166659832
+step 5 loss 3.7517935037612915
+F:\AI\.venv-ml\Lib\site-packages\peft\utils\save_and_load.py:295: UserWarning: Could not find a config file in HuggingFaceTB/SmolVLM-500M-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(

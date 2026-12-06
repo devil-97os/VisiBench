@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_547901_table_000001",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "May",
+    "Jul",
+    "Oct",
+    "Dec"
+  ],
+  "series": {
+    "Platform": [
+      315,
+      225,
+      41,
+      135,
+      165,
+      120,
+      60
+    ],
+    "Devices": [
+      330,
+      120,
+      75,
+      100,
+      375,
+      380,
+      50
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      315,
+      225,
+      41,
+      135,
+      165,
+      120,
+      60
+    ],
+    "Devices": [
+      330,
+      120,
+      75,
+      100,
+      375,
+      380,
+      50
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      315,
+      225,
+      41,
+      135,
+      165,
+      120,
+      60
+    ],
+    "Devices": [
+      330,
+      120,
+      75,
+      100,
+      375,
+      380,
+      50
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14806711332250627044,
+    "data": 13823516334451262010,
+    "style": 13354838455376735888,
+    "layout": 10421644503313047067,
+    "transform": 16143984238188974884,
+    "difficulty": 14370816010143534142
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547901_table_000001.png",
+  "metadata_path": "metadata\\v2_547901_table_000001.json",
+  "content_fingerprint": "d47eb95be237c2c5156742923f40a30e2c314da66f7ba88552a6b59341b7af52",
+  "image_sha256": "0c59255d340b62c759a71ff0371af9bac840332a925f71ebac9b3ea4cf5da395"
+}

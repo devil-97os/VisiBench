@@ -1,0 +1,128 @@
+{
+  "sample_id": "line_000011",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 8",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Web": [
+      370,
+      524,
+      284,
+      217,
+      485,
+      445,
+      168
+    ],
+    "Mobile": [
+      464,
+      475,
+      191,
+      302,
+      567,
+      349,
+      204
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      370,
+      524,
+      284,
+      217,
+      485,
+      445,
+      168
+    ],
+    "Mobile": [
+      464,
+      475,
+      191,
+      302,
+      567,
+      349,
+      204
+    ]
+  },
+  "display_values": {
+    "Web": [
+      370,
+      524,
+      284,
+      217,
+      485,
+      445,
+      168
+    ],
+    "Mobile": [
+      464,
+      475,
+      191,
+      302,
+      567,
+      349,
+      204
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 17,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5374436994730735,
+    "line_width": 2.6122664705091294,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 17831603547856116321,
+    "data": 13541114695771566819,
+    "style": 11786382300823589751,
+    "layout": 11024691157558221682,
+    "transform": 18061491154676259064,
+    "difficulty": 10994719654831270111
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "orders"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000011.png",
+  "metadata_path": "metadata\\line_000011.json",
+  "content_fingerprint": "320c8087698bafe654914526b1e29ede42bbb904fe8dc138600908fdac73422f",
+  "image_sha256": "35ac41cc8c72a9786ef1570050b5df8ea5de9317fafb347b42c7819ccb41a551"
+}

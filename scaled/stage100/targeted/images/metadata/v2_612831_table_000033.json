@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_612831_table_000033",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 3",
+    "Week 4",
+    "Week 6",
+    "Week 7",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Web": [
+      105,
+      225,
+      165,
+      465,
+      115,
+      660
+    ],
+    "Mobile": [
+      515,
+      200,
+      245,
+      260,
+      335,
+      60
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      105,
+      225,
+      165,
+      465,
+      115,
+      660
+    ],
+    "Mobile": [
+      515,
+      200,
+      245,
+      260,
+      335,
+      60
+    ]
+  },
+  "display_values": {
+    "Web": [
+      105,
+      225,
+      165,
+      465,
+      115,
+      660
+    ],
+    "Mobile": [
+      515,
+      200,
+      245,
+      260,
+      335,
+      60
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8138017135743724296,
+    "data": 5809005537770632787,
+    "style": 3927477646542810051,
+    "layout": 18119388945805491332,
+    "transform": 3214787685293492393,
+    "difficulty": 14355862880048527321
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_table_000033.png",
+  "metadata_path": "metadata\\v2_612831_table_000033.json",
+  "content_fingerprint": "15729ef98bffa3d60c8c8a7833e8405ece8a2652b23d570e86671f94764373fc",
+  "image_sha256": "5ac3f7714df14e124adc4f63a7aaefc2ef3d425ba5b279f6079aef217bcf8ce9"
+}

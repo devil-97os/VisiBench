@@ -1,0 +1,93 @@
+{
+  "sample_id": "table_000029",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Brookfield",
+    "Oakridge",
+    "West End",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      2445,
+      3645,
+      3268,
+      3995,
+      3403
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      2445,
+      3645,
+      3268,
+      3995,
+      3403
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      2445,
+      3645,
+      3268,
+      3995,
+      3403
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 14,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6078483920298599,
+    "line_width": 2.204213694919999,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 14686661601649195899,
+    "data": 15474130025273565250,
+    "style": 1341629311239586180,
+    "layout": 2786177250198943293,
+    "transform": 16210053916423830027,
+    "difficulty": 4404388693616368002
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000029.png",
+  "metadata_path": "metadata\\table_000029.json",
+  "content_fingerprint": "7bf2a16ccbeaef5d5794b505438a8152cffcc2caec50732e9a5f3e8557116171",
+  "image_sha256": "0ad8372007e786219ad599af1e0466493b309054034a0808159a56448b13f9d7"
+}

@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_613031_pie_000111",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Rice",
+    "Oats",
+    "Millet",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      150,
+      75,
+      50,
+      75,
+      140
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      150,
+      75,
+      50,
+      75,
+      140
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      150,
+      75,
+      50,
+      75,
+      140
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 153,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15661539966730633687,
+    "data": 4282185871931539650,
+    "style": 7194569460409970832,
+    "layout": 17731160460262586320,
+    "transform": 9720941666651888617,
+    "difficulty": 7381533896101564186
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    31.0,
+    15.0,
+    10.0,
+    15.0,
+    29.0
+  ],
+  "image_path": "images\\v2_613031_pie_000111.png",
+  "metadata_path": "metadata\\v2_613031_pie_000111.json",
+  "content_fingerprint": "92af686fa4926dc1d55d419f4696d73746d6bccc348fda79bb32794768e01474",
+  "image_sha256": "be6211c5627831159d87b6fecec82470a64a7c8d8f3e4de5c31287af2ef2ccd6"
+}

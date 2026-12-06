@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_617675929_line_000019",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "History",
+    "English",
+    "Art",
+    "Geography",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      70,
+      85,
+      70,
+      49,
+      65,
+      85,
+      70,
+      48
+    ],
+    "Class B": [
+      80,
+      80,
+      55,
+      55,
+      75,
+      80,
+      55,
+      55
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      70,
+      85,
+      70,
+      49,
+      65,
+      85,
+      70,
+      48
+    ],
+    "Class B": [
+      80,
+      80,
+      55,
+      55,
+      75,
+      80,
+      55,
+      55
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      70,
+      85,
+      70,
+      49,
+      65,
+      85,
+      70,
+      48
+    ],
+    "Class B": [
+      80,
+      80,
+      55,
+      55,
+      75,
+      80,
+      55,
+      55
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 16647171649300249841,
+    "data": 7157382269631165879,
+    "style": 16325190270456493955,
+    "layout": 13289066349897898930,
+    "transform": 14463041342777454350,
+    "difficulty": 6770871223622577559
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_line_000019.png",
+  "metadata_path": "metadata/v2_617675929_line_000019.json",
+  "content_fingerprint": "babf01a8e72a0c73be417b9fd7ebb8288073f54d54539d4f2e3c412b013959bb",
+  "image_sha256": "4b6c579372aebc30e316bcf593d2f1c70ac6f44b79031690c280ced0bd836358"
+}

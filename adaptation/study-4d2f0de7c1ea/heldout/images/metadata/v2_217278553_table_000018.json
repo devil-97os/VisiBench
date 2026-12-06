@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_217278553_table_000018",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Feb",
+    "Mar",
+    "Jun",
+    "Jul",
+    "Oct",
+    "Dec"
+  ],
+  "series": {
+    "Payroll": [
+      340,
+      155,
+      245,
+      290,
+      360,
+      345
+    ],
+    "Operations": [
+      215,
+      330,
+      155,
+      240,
+      350,
+      80
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      340,
+      155,
+      245,
+      290,
+      360,
+      345
+    ],
+    "Operations": [
+      215,
+      330,
+      155,
+      240,
+      350,
+      80
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      340,
+      155,
+      245,
+      290,
+      360,
+      345
+    ],
+    "Operations": [
+      215,
+      330,
+      155,
+      240,
+      350,
+      80
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 18015199419815984855,
+    "data": 4663863728019651177,
+    "style": 11676683841816587204,
+    "layout": 8824637064976411885,
+    "transform": 13406931602632066453,
+    "difficulty": 12274737897906038334
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278553_table_000018.png",
+  "metadata_path": "metadata\\v2_217278553_table_000018.json",
+  "content_fingerprint": "020c19a0f16bc193db04b4c03743ffd3eec684bfd4c1ee5ccdcbd0e166c2901a",
+  "image_sha256": "d3946ae22e636fc6dc788b84ee2e0f61e22d9981c70b87772669c994734b8779"
+}

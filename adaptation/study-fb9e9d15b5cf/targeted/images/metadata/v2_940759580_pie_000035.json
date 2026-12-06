@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_940759580_pie_000035",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6",
+    "Week 8",
+    "Week 10"
+  ],
+  "series": {
+    "Web": [
+      525,
+      80,
+      185,
+      470,
+      125,
+      210,
+      310
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      525,
+      80,
+      185,
+      470,
+      125,
+      210,
+      310
+    ]
+  },
+  "display_values": {
+    "Web": [
+      525,
+      80,
+      185,
+      470,
+      125,
+      210,
+      310
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 175,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8156708058642861680,
+    "data": 4230755408645088356,
+    "style": 7272512316324583974,
+    "layout": 8853666124828188520,
+    "transform": 17584842073614910498,
+    "difficulty": 14335959740676726640
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    28.0,
+    4.0,
+    10.0,
+    25.0,
+    7.0,
+    11.0,
+    16.0
+  ],
+  "image_path": "images\\v2_940759580_pie_000035.png",
+  "metadata_path": "metadata\\v2_940759580_pie_000035.json",
+  "content_fingerprint": "bd5bd17e8571753be7a11bb52e8ff865a997677c96b46080cb5be1ca81faab2a",
+  "image_sha256": "ec39eb2930fe6455e97c7f2678fcbae58b4a46edc26bf6d3eea332f18654f7f4"
+}

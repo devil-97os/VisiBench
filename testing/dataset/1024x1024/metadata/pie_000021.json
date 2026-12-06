@@ -1,0 +1,111 @@
+{
+  "sample_id": "pie_000021",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Feb",
+    "Apr",
+    "Jun",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Platform": [
+      327,
+      56,
+      96,
+      110,
+      170,
+      64,
+      175
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      327,
+      56,
+      96,
+      110,
+      170,
+      64,
+      175
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      327,
+      56,
+      96,
+      110,
+      170,
+      64,
+      175
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7622036889621235,
+    "line_width": 2.659735025667767,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 20,
+    "start_angle": 265,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 16676278928586834793,
+    "data": 16917747294014896822,
+    "style": 2670351312935280310,
+    "layout": 8631245296205906042,
+    "transform": 4826788829686328395,
+    "difficulty": 18253993532032684524
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    33.0,
+    6.0,
+    10.0,
+    11.0,
+    17.0,
+    6.0,
+    18.0
+  ],
+  "image_path": "images\\pie_000021.png",
+  "metadata_path": "metadata\\pie_000021.json",
+  "content_fingerprint": "aee4a5aaed37f2ecdacbe5fa0a32214edec184688b156a1121b5831357d188d6",
+  "image_sha256": "5c15448804aa4c0462a639b2327d3be552608a49a260f29017402b32fcf319a9"
+}

@@ -1,0 +1,96 @@
+{
+  "sample_id": "pie_000030",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Apr",
+    "Jul",
+    "Aug",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      285.4,
+      317.5,
+      247.9,
+      214.8
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      285.4,
+      317.5,
+      247.9,
+      214.8
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      285.4,
+      317.5,
+      247.9,
+      214.8
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7256854597256436,
+    "line_width": 2.6249054992717014,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 171,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 15713588359374930060,
+    "data": 15713598952509273564,
+    "style": 16470675264605742246,
+    "layout": 16363585976095919883,
+    "transform": 6875510999581152525,
+    "difficulty": 5550827345705499965
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    27.0,
+    30.0,
+    23.0,
+    20.0
+  ],
+  "image_path": "images\\pie_000030.png",
+  "metadata_path": "metadata\\pie_000030.json",
+  "content_fingerprint": "dc87192d45b22ba7b2b54078a1a29a790914224c01e669e334aeeb7012a8d43e",
+  "image_sha256": "ef8940b7e85b2be32d01eec66d62d791022c09e305059eba309ba0ee05614e64"
+}

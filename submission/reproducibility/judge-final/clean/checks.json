@@ -1,0 +1,138 @@
+[
+  {
+    "name": "build",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 1.0865062000011676,
+    "stdout": "",
+    "stderr": "im-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3 0.1s done\n#5 DONE 0.1s\n\n#6 [ 3/11] COPY requirements-core.lock .\n#6 CACHED\n\n#7 [ 5/11] RUN pip install --no-cache-dir pytest==8.4.2 iniconfig==2.3.1 pluggy==1.7.0 Pygments==2.21.0\n#7 CACHED\n\n#8 [ 6/11] COPY tests tests\n#8 CACHED\n\n#9 [ 7/11] COPY visibench visibench\n#9 CACHED\n\n#10 [ 2/11] WORKDIR /app\n#10 CACHED\n\n#11 [ 4/11] RUN pip install --no-cache-dir --only-binary=:all: -r requirements-core.lock && useradd -m -u 10001 judge && mkdir /app/output && chown judge:judge /app/output\n#11 CACHED\n\n#12 [ 8/11] COPY submission_tools/mutations.py submission_tools/mutations.py\n#12 CACHED\n\n#13 [ 9/11] COPY dataset_factory dataset_factory\n#13 CACHED\n\n#14 [10/11] COPY submission_tools/demo.py submission_tools/demo.py\n#14 CACHED\n\n#15 [11/11] COPY submission/model_evaluation submission/model_evaluation\n#15 CACHED\n\n#16 exporting to image\n#16 exporting layers done\n#16 exporting manifest sha256:85114dc3a4cd407757ce449929ff94151a913c982303a60e8ecd4741f9e47b62 done\n#16 exporting config sha256:656f0570bdfb1a18f359eb9a3fcad5779d7ba4bb7e2a6536c85dc9773fd12e9a done\n#16 exporting attestation manifest sha256:3998d189d113d038ac09217dd4fcf8af1b6bcc06068d8f68b7e3ce5db73c2cf9\n#16 exporting attestation manifest sha256:3998d189d113d038ac09217dd4fcf8af1b6bcc06068d8f68b7e3ce5db73c2cf9 0.0s done\n#16 exporting manifest list sha256:aa32e1671d7f8f86e4fae5d7aea6eddd314f8fc7da3609c371b7d3a690618e43 0.0s done\n#16 naming to docker.io/library/visibench:judge done\n#16 unpacking to docker.io/library/visibench:judge done\n#16 DONE 0.2s\n"
+  },
+  {
+    "name": "image",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 0.159027599998808,
+    "stdout": "sha256:aa32e1671d7f8f86e4fae5d7aea6eddd314f8fc7da3609c371b7d3a690618e43 442819637 judge\n",
+    "stderr": ""
+  },
+  {
+    "name": "offline environment",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 0.6147240999998758,
+    "stdout": "10001\n",
+    "stderr": ""
+  },
+  {
+    "name": "health",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 1.9069231999965268,
+    "stdout": "Core imports and packaged findings OK\n",
+    "stderr": ""
+  },
+  {
+    "name": "historical findings",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 1.9665448999985529,
+    "stdout": "# Recorded model evaluation\n\nThese predictions belong to original_tasks.jsonl. Each sample joins by ID and image SHA-256. All complete models used the same 100 diagnostic questions. Groq's observed subset is shown separately.\n\n| Model | Correct / observed | Scheduled | Valid | Failures | Median latency |\n|---|---:|---:|---:|---:|---:|\n| SmolVLM base | 31/100 | 100 | 96.0% | 0 | 0.45 s |\n| SmolVLM adapted | 31/100 | 100 | 96.0% | 0 | 0.47 s |\n| Qwen local | 57/100 | 100 | 97.0% | 1 | 0.78 s |\n| Gemini | 67/100 | 100 | 79.0% | 0 | 2.07 s |\n| Groq | 34/57 | 100 | 93.0% | 0 | 0.45 s |\n\nfindings.json provides each revision, quantization where recorded, accuracy, invalidity and execution failures by group, and sample IDs for success and failure inspection. common_observed_subset.json recomputes all five models on the identical completed intersection. Latencies reflect historical runner and provider conditions.\n\nPhase 4's two independent held-out pilots returned 6/16 and 5/16 respectively for each of base, general and targeted models. Neither pilot changed a correctness decision. Phase 5's development probes are separate and its scaled-training verdict is pending.\n\n",
+    "stderr": ""
+  },
+  {
+    "name": "smoke",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 6.997151399998984,
+    "stdout": "{\"run\": \"demo-8f364c4563d9\", \"mode\": \"offline CPU generation\", \"generator_version\": \"2.0\", \"seed\": 620061, \"images\": 8, \"verified\": {\"validated\": 24, \"images\": 8}, \"visual_types\": {\"pie\": 2, \"bar\": 2, \"table\": 2, \"line\": 2}, \"question_counts\": {\"visual_subtype\": {\"inventory\": 3, \"standard\": 6, \"categorical\": 6, \"vertical\": 6, \"numerical\": 3}, \"visual_type\": {\"table\": 6, \"pie\": 6, \"line\": 6, \"bar\": 6}, \"semantic_domain\": {\"E-commerce\": 6, \"Website analytics\": 6, \"Technology\": 3, \"Education\": 3, \"Weather\": 3, \"Environmental statistics\": 3}, \"question_difficulty\": {\"medium\": 10, \"easy\": 9, \"hard\": 5}, \"question_category\": {\"ratios_percentages\": 5, \"extraction\": 3, \"multi_step\": 3, \"arithmetic\": 5, \"comparison\": 8}}, \"question_shortfall\": 0, \"generation_rejections\": 0, \"fingerprint\": \"c00dc335a148ecc998bd29996eb6fe298c491e1827449c8f32f4123a40d395af\", \"seconds_before_archive\": 5.180747614000012, \"process_peak_rss_kib\": 123068}\n",
+    "stderr": "findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.\nfindfont: Failed to find font weight semibold for DejaVu Serif, now using 700.\n"
+  },
+  {
+    "name": "repeat",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 7.525861500002065,
+    "stdout": "{\"run\": \"demo-9c190d526092\", \"mode\": \"offline CPU generation\", \"generator_version\": \"2.0\", \"seed\": 620061, \"images\": 8, \"verified\": {\"validated\": 24, \"images\": 8}, \"visual_types\": {\"pie\": 2, \"bar\": 2, \"table\": 2, \"line\": 2}, \"question_counts\": {\"question_difficulty\": {\"medium\": 10, \"easy\": 9, \"hard\": 5}, \"question_category\": {\"ratios_percentages\": 5, \"extraction\": 3, \"multi_step\": 3, \"arithmetic\": 5, \"comparison\": 8}, \"visual_subtype\": {\"inventory\": 3, \"standard\": 6, \"categorical\": 6, \"vertical\": 6, \"numerical\": 3}, \"visual_type\": {\"table\": 6, \"pie\": 6, \"line\": 6, \"bar\": 6}, \"semantic_domain\": {\"E-commerce\": 6, \"Website analytics\": 6, \"Technology\": 3, \"Education\": 3, \"Weather\": 3, \"Environmental statistics\": 3}}, \"question_shortfall\": 0, \"generation_rejections\": 0, \"fingerprint\": \"c00dc335a148ecc998bd29996eb6fe298c491e1827449c8f32f4123a40d395af\", \"seconds_before_archive\": 5.650255159000011, \"process_peak_rss_kib\": 123092}\n",
+    "stderr": "findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.\nfindfont: Failed to find font weight semibold for DejaVu Serif, now using 700.\n"
+  },
+  {
+    "name": "different",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 8.403020199999446,
+    "stdout": "{\"run\": \"demo-d302297fb772\", \"mode\": \"offline CPU generation\", \"generator_version\": \"2.0\", \"seed\": 620062, \"images\": 8, \"verified\": {\"validated\": 24, \"images\": 8}, \"visual_types\": {\"pie\": 2, \"bar\": 2, \"table\": 2, \"line\": 2}, \"question_counts\": {\"question_category\": {\"arithmetic\": 5, \"comparison\": 7, \"ratios_percentages\": 5, \"extraction\": 3, \"multi_step\": 2, \"trend\": 2}, \"visual_subtype\": {\"trend\": 3, \"numerical\": 3, \"vertical\": 3, \"standard\": 6, \"mixed\": 3, \"categorical\": 3, \"grouped\": 3}, \"semantic_domain\": {\"Business and sales\": 6, \"Technology\": 6, \"Education\": 6, \"E-commerce\": 3, \"Finance\": 3}, \"question_difficulty\": {\"medium\": 10, \"easy\": 10, \"hard\": 4}, \"visual_type\": {\"line\": 6, \"table\": 6, \"bar\": 6, \"pie\": 6}}, \"question_shortfall\": 0, \"generation_rejections\": 0, \"fingerprint\": \"7acaac941a034d6eb28a8c5f350b6dd32c8a0bbe1dbdb9d652bf5a222419c8ec\", \"seconds_before_archive\": 6.67344424800001, \"process_peak_rss_kib\": 116060}\n",
+    "stderr": "findfont: Failed to find font weight semibold for DejaVu Serif, now using 700.\nfindfont: Failed to find font weight semibold for DejaVu Sans, now using 700.\n"
+  },
+  {
+    "name": "repro",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 41.75781460000144,
+    "stdout": "{\"run\": \"demo-3127d76a8b78\", \"mode\": \"offline CPU generation\", \"generator_version\": \"2.0\", \"seed\": 620061, \"images\": 40, \"verified\": {\"validated\": 115, \"images\": 39}, \"visual_types\": {\"bar\": 10, \"table\": 10, \"pie\": 10, \"line\": 10}, \"question_counts\": {\"question_category\": {\"comparison\": 27, \"extraction\": 20, \"ratios_percentages\": 25, \"arithmetic\": 22, \"trend\": 4, \"multi_step\": 17}, \"visual_subtype\": {\"financial\": 9, \"vertical\": 12, \"standard\": 21, \"categorical\": 15, \"trend\": 6, \"numerical\": 9, \"grouped\": 9, \"inventory\": 12, \"exploded\": 9, \"seasonal\": 9, \"stacked\": 1, \"horizontal\": 3}, \"visual_type\": {\"table\": 30, \"bar\": 25, \"pie\": 30, \"line\": 30}, \"question_difficulty\": {\"medium\": 50, \"easy\": 43, \"hard\": 22}, \"semantic_domain\": {\"Product inventories\": 18, \"Education\": 9, \"Healthcare\": 15, \"Environmental statistics\": 9, \"Sports\": 3, \"Weather\": 6, \"Agriculture\": 9, \"Manufacturing\": 6, \"E-commerce\": 7, \"Technology\": 6, \"Energy consumption\": 3, \"Finance\": 3, \"Website analytics\": 12, \"Population statistics\": 3, \"Business and sales\": 6}}, \"question_shortfall\": 5, \"generation_rejections\": 1, \"fingerprint\": \"c74063594cad66085bee393e985976b3e3902acd4080a922528ee1811243f3d0\", \"seconds_before_archive\": 39.88029928500001, \"process_peak_rss_kib\": 147464}\n",
+    "stderr": "findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.\nfindfont: Failed to find font weight semibold for DejaVu Serif, now using 700.\nRejected v2_620061_pie_000031 attempt 1: clipped text\n"
+  },
+  {
+    "name": "verify exported package",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 14.016644299998006,
+    "stdout": "{\"validated\": 115, \"images\": 39}\n",
+    "stderr": "findfont: Failed to find font weight semibold for DejaVu Serif, now using 700.\nfindfont: Failed to find font weight semibold for DejaVu Sans, now using 700.\n"
+  },
+  {
+    "name": "invalid size",
+    "exit": 1,
+    "expected": 1,
+    "seconds": 2.445666899999196,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 203, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/submission_tools/demo.py\", line 123, in <module>\n    if __name__==\"__main__\":main()\n                            ~~~~^^\n  File \"/app/submission_tools/demo.py\", line 121, in main\n    result=validate(a.package) if a.action==\"validate\" else demo(a.output,a.count if a.count is not None else (8 if a.preset==\"smoke\" else 40),a.seed,a.questions_per_image,a.visual_type,a.difficulty_preset,a.generator_version)\n                                                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/submission_tools/demo.py\", line 71, in demo\n    if not 4<=count<=200:raise ValueError(\"Image count must be between 4 and 200\")\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Image count must be between 4 and 200\n"
+  },
+  {
+    "name": "open export volume",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 0.23349409999718773,
+    "stdout": "fb71b242f2d629d727efceddbfdf90382e3d901d6122fb52d42174acb2c111c0\n",
+    "stderr": ""
+  },
+  {
+    "name": "copy example",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 0.6044363000000885,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "name": "close export container",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 0.14958779999869876,
+    "stdout": "fb71b242f2d629d727efceddbfdf90382e3d901d6122fb52d42174acb2c111c0\n",
+    "stderr": ""
+  },
+  {
+    "name": "mutate disposable copy",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 0.7650046999988263,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "name": "reject corrupted answer",
+    "exit": 1,
+    "expected": 1,
+    "seconds": 2.6700377999986813,
+    "stdout": "",
+    "stderr": "findfont: Failed to find font weight semibold for DejaVu Serif, now using 700.\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 203, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/submission_tools/demo.py\", line 123, in <module>\n    if __name__==\"__main__\":main()\n                            ~~~~^^\n  File \"/app/submission_tools/demo.py\", line 121, in main\n    result=validate(a.package) if a.action==\"validate\" else demo(a.output,a.count if a.count is not None else (8 if a.preset==\"smoke\" else 40),a.seed,a.questions_per_image,a.visual_type,a.difficulty_preset,a.generator_version)\n           ~~~~~~~~^^^^^^^^^^^\n  File \"/app/submission_tools/demo.py\", line 41, in validate\n    verified=validate_questions(path/\"qa\",registry_file=registry)\n  File \"/app/dataset_factory/qa/dataset.py\", line 303, in validate_questions\n    require(json.dumps(row,sort_keys=True)==json.dumps(expected,sort_keys=True),\"question record differs from verified instance\")\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/dataset_factory/qa/visibility.py\", line 33, in require\n    raise Ineligible(reason)\ndataset_factory.qa.visibility.Ineligible: question record differs from verified instance\n"
+  },
+  {
+    "name": "release test volume",
+    "exit": 0,
+    "expected": 0,
+    "seconds": 0.11468469999817898,
+    "stdout": "visibench-test-969318462f66\n",
+    "stderr": ""
+  }
+]

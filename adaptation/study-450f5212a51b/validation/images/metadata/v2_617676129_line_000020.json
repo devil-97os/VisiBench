@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_617676129_line_000020",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "series": {
+    "Payroll": [
+      180,
+      285,
+      125,
+      205,
+      290,
+      110
+    ],
+    "Operations": [
+      255,
+      230,
+      100,
+      255,
+      235,
+      110
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      180,
+      285,
+      125,
+      205,
+      290,
+      110
+    ],
+    "Operations": [
+      255,
+      230,
+      100,
+      255,
+      235,
+      110
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      180,
+      285,
+      125,
+      205,
+      290,
+      110
+    ],
+    "Operations": [
+      255,
+      230,
+      100,
+      255,
+      235,
+      110
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5219459625021988236,
+    "data": 13033454539160902593,
+    "style": 4073685282833992695,
+    "layout": 9448983928613932829,
+    "transform": 8097562093305019098,
+    "difficulty": 7331835677178550761
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676129_line_000020.png",
+  "metadata_path": "metadata/v2_617676129_line_000020.json",
+  "content_fingerprint": "efcd1c8dcbf0c2c8d005239e701e6170039d43b9d5956cf2bde59ec31fe7d195",
+  "image_sha256": "e352f30e2c131d5dca575400b302abfa70fb80158892433a84dd63ea10ca4a58"
+}

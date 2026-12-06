@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_217278253_table_000036",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Rice",
+    "Soy",
+    "Oats",
+    "Rye",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      65,
+      115,
+      95,
+      25,
+      135,
+      55
+    ],
+    "Farm B": [
+      65,
+      160,
+      55,
+      85,
+      45,
+      8
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      65,
+      115,
+      95,
+      25,
+      135,
+      55
+    ],
+    "Farm B": [
+      65,
+      160,
+      55,
+      85,
+      45,
+      8
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      65,
+      115,
+      95,
+      25,
+      135,
+      55
+    ],
+    "Farm B": [
+      65,
+      160,
+      55,
+      85,
+      45,
+      8
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11769784368791643241,
+    "data": 9762608320339129372,
+    "style": 15991181336767720229,
+    "layout": 11458995485250575109,
+    "transform": 9514074735709958989,
+    "difficulty": 14818732066298159264
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_table_000036.png",
+  "metadata_path": "metadata\\v2_217278253_table_000036.json",
+  "content_fingerprint": "23d3a198151ad6048cce624413d98daf6377e42ec5a284dc63dd21aebaa9202e",
+  "image_sha256": "e28df056fb4e8563b7fdd0ef171ad283e0b89ff42dd9bdc0d31e3bfabe1db764"
+}

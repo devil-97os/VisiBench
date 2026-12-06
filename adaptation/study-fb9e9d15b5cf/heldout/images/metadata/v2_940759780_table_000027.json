@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_940759780_table_000027",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Rice bowl",
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Stew",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      300,
+      205,
+      295,
+      16,
+      180,
+      115,
+      145
+    ],
+    "Dinner": [
+      180,
+      33,
+      140,
+      185,
+      39,
+      115,
+      345
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      300,
+      205,
+      295,
+      16,
+      180,
+      115,
+      145
+    ],
+    "Dinner": [
+      180,
+      33,
+      140,
+      185,
+      39,
+      115,
+      345
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      300,
+      205,
+      295,
+      16,
+      180,
+      115,
+      145
+    ],
+    "Dinner": [
+      180,
+      33,
+      140,
+      185,
+      39,
+      115,
+      345
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15980566512151866884,
+    "data": 13637235860262318348,
+    "style": 7152224762007956480,
+    "layout": 13036116475176897178,
+    "transform": 7578769589104979092,
+    "difficulty": 300775072166673461
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759780_table_000027.png",
+  "metadata_path": "metadata\\v2_940759780_table_000027.json",
+  "content_fingerprint": "49e4d16716fd0579cafb80924031b98041f7d9924b46406e4f56eedaf8a5e22b",
+  "image_sha256": "f7e6a2f56d471b51ed7df83fcc47a9dd5e0ba740cf450c7184944528c01fd24f"
+}

@@ -1,0 +1,167 @@
+{
+  "sample_id": "v2_217278253_table_000001",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 5",
+    "Week 6",
+    "Week 7",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Web": [
+      610,
+      385,
+      240,
+      550,
+      135,
+      205,
+      530,
+      695
+    ],
+    "Mobile": [
+      230,
+      385,
+      250,
+      230,
+      295,
+      565,
+      430,
+      185
+    ],
+    "Marketplace": [
+      305,
+      410,
+      215,
+      560,
+      280,
+      55,
+      340,
+      105
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      610,
+      385,
+      240,
+      550,
+      135,
+      205,
+      530,
+      695
+    ],
+    "Mobile": [
+      230,
+      385,
+      250,
+      230,
+      295,
+      565,
+      430,
+      185
+    ],
+    "Marketplace": [
+      305,
+      410,
+      215,
+      560,
+      280,
+      55,
+      340,
+      105
+    ]
+  },
+  "display_values": {
+    "Web": [
+      610,
+      385,
+      240,
+      550,
+      135,
+      205,
+      530,
+      695
+    ],
+    "Mobile": [
+      230,
+      385,
+      250,
+      230,
+      295,
+      565,
+      430,
+      185
+    ],
+    "Marketplace": [
+      305,
+      410,
+      215,
+      560,
+      280,
+      55,
+      340,
+      105
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10217600978054493787,
+    "data": 3980484663360023109,
+    "style": 17388851392537408721,
+    "layout": 13267010553814476810,
+    "transform": 7742733629485639658,
+    "difficulty": 9517039392281594694
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278253_table_000001.png",
+  "metadata_path": "metadata\\v2_217278253_table_000001.json",
+  "content_fingerprint": "a025843a2342e6ab4ded392b5b76061f51412086c91cba8ff2916f9023e6cc70",
+  "image_sha256": "4318df638e01dfec4cea1df8062e9edd2471d5ba3e3f10054793e8458e51eb84"
+}

@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_547901_bar_000022",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Bus": [
+      1950,
+      1015,
+      280,
+      350,
+      1530,
+      310
+    ],
+    "Rail": [
+      980,
+      1995,
+      2280,
+      1630,
+      1240,
+      1370
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1950,
+      1015,
+      280,
+      350,
+      1530,
+      310
+    ],
+    "Rail": [
+      980,
+      1995,
+      2280,
+      1630,
+      1240,
+      1370
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1950,
+      1015,
+      280,
+      350,
+      1530,
+      310
+    ],
+    "Rail": [
+      980,
+      1995,
+      2280,
+      1630,
+      1240,
+      1370
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15760543628246143143,
+    "data": 17680153314758112053,
+    "style": 10544107771630243866,
+    "layout": 17131268437907610852,
+    "transform": 8466893747081561389,
+    "difficulty": 1926541432872115604
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "passengers"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547901_bar_000022.png",
+  "metadata_path": "metadata\\v2_547901_bar_000022.json",
+  "content_fingerprint": "39a6a6245f1e5a3f04e17993ee5102caea5655d221c10f262f7ed0a28220bd61",
+  "image_sha256": "fa0d5c28a2c0f146ff58acd2b37e88930a6757e325b20b9c9e48bbb02cf26fe5"
+}

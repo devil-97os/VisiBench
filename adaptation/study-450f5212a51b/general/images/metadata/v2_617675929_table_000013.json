@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_617675929_table_000013",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line B",
+    "Line D",
+    "Line E",
+    "Line F",
+    "Line H",
+    "Line J"
+  ],
+  "series": {
+    "Shift 1": [
+      855,
+      895,
+      115,
+      285,
+      310,
+      95
+    ],
+    "Shift 2": [
+      305,
+      315,
+      460,
+      355,
+      550,
+      340
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      855,
+      895,
+      115,
+      285,
+      310,
+      95
+    ],
+    "Shift 2": [
+      305,
+      315,
+      460,
+      355,
+      550,
+      340
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      855,
+      895,
+      115,
+      285,
+      310,
+      95
+    ],
+    "Shift 2": [
+      305,
+      315,
+      460,
+      355,
+      550,
+      340
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7400883903017559880,
+    "data": 5458951769861488937,
+    "style": 2124644152804189699,
+    "layout": 641661740293555933,
+    "transform": 9021019933385473079,
+    "difficulty": 1136009772269439593
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617675929_table_000013.png",
+  "metadata_path": "metadata/v2_617675929_table_000013.json",
+  "content_fingerprint": "45cbf665f64c59c4008f2e06b7a71a80b0bb1db73c634f7ff694e17d508d0530",
+  "image_sha256": "c49e8939b2d54312743f3bbc716840d445e19cd17f5d1d367b564c0c2c756fb3"
+}

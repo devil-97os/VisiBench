@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_613031_pie_000190",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      2230,
+      2125,
+      490,
+      1950,
+      630,
+      1555,
+      530
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      2230,
+      2125,
+      490,
+      1950,
+      630,
+      1555,
+      530
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      2230,
+      2125,
+      490,
+      1950,
+      630,
+      1555,
+      530
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 12,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13068905968903011007,
+    "data": 2579238772578216922,
+    "style": 2269895620107828678,
+    "layout": 13352546804418971004,
+    "transform": 10432602315312707899,
+    "difficulty": 14979020082236576739
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    23.0,
+    22.0,
+    5.0,
+    21.0,
+    7.0,
+    16.0,
+    6.0
+  ],
+  "image_path": "images\\v2_613031_pie_000190.png",
+  "metadata_path": "metadata\\v2_613031_pie_000190.json",
+  "content_fingerprint": "1e6e9284572239b4182f2a3130688e2e4c985e63fbf17f1787d029b43f93aa10",
+  "image_sha256": "52a7933f1897b52c22b85fe4b075932f839fe70225cdc883478b00121ba81597"
+}

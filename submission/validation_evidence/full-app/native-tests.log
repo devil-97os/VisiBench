@@ -1,0 +1,7 @@
+........................................................................ [ 46%]
+........................................................................ [ 92%]
+...........                                                              [100%]
+=========================== short test summary info ===========================
+SKIPPED [1] visibench\adapt\test_smoke.py:3: run optional ML tests with .venv-ml
+SKIPPED [1] visibench\evaluation\test_gpu.py:7: could not import 'torch': No module named 'torch'
+155 passed, 2 skipped in 64.78s (0:01:04)

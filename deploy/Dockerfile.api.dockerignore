@@ -1,0 +1,6 @@
+**
+!api/
+!api/*.py
+!deploy/
+!deploy/requirements-app.lock
+!deploy/prepare_history.py

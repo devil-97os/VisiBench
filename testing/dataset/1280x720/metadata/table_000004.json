@@ -1,0 +1,114 @@
+{
+  "sample_id": "table_000004",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "February",
+    "August",
+    "September",
+    "October",
+    "December"
+  ],
+  "series": {
+    "Building A": [
+      513.8,
+      300.1,
+      348.4,
+      275.4,
+      390.7
+    ],
+    "Building B": [
+      209.2,
+      277.3,
+      283.6,
+      263.7,
+      374.8
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      513.8,
+      300.1,
+      348.4,
+      275.4,
+      390.7
+    ],
+    "Building B": [
+      209.2,
+      277.3,
+      283.6,
+      263.7,
+      374.8
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      513.8,
+      300.1,
+      348.4,
+      275.4,
+      390.7
+    ],
+    "Building B": [
+      209.2,
+      277.3,
+      283.6,
+      263.7,
+      374.8
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5171803606334995,
+    "line_width": 1.9436418405367784,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 6787993039661982893,
+    "data": 262751606864839187,
+    "style": 15650128145799039469,
+    "layout": 14947428458452762248,
+    "transform": 6153827369485531086,
+    "difficulty": 15055423878429547608
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000004.png",
+  "metadata_path": "metadata\\table_000004.json",
+  "content_fingerprint": "6cdc44dc4c4fcfdfc6ce618b9340c847a43127d52a9c53ebe7011311c00cf50e",
+  "image_sha256": "b33786c00d4385108f3a00dd5ed7912851e00de687e4ebb90e65db44d3e4b498"
+}

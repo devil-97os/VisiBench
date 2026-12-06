@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_620061_bar_000015",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Rice",
+    "Soy",
+    "Barley",
+    "Oats",
+    "Rye",
+    "Millet",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      90,
+      55,
+      70,
+      55,
+      115,
+      18,
+      135
+    ],
+    "Farm B": [
+      150,
+      49,
+      85,
+      110,
+      145,
+      110,
+      80
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      90,
+      55,
+      70,
+      55,
+      115,
+      18,
+      135
+    ],
+    "Farm B": [
+      150,
+      49,
+      85,
+      110,
+      145,
+      110,
+      80
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      90,
+      55,
+      70,
+      55,
+      115,
+      18,
+      135
+    ],
+    "Farm B": [
+      150,
+      49,
+      85,
+      110,
+      145,
+      110,
+      80
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5259163703021518500,
+    "data": 6752410271878091541,
+    "style": 252934745669374046,
+    "layout": 15620917286707487415,
+    "transform": 14504794782696031558,
+    "difficulty": 731454485645698224
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_620061_bar_000015.png",
+  "metadata_path": "metadata/v2_620061_bar_000015.json",
+  "content_fingerprint": "08dbefb22ee47aa6cca849d48b77ff01457d73c991d3db0c4b29c5b94eebe43f",
+  "image_sha256": "0de187c44324a4e1aacfb30b521a9265c9b29d38dcb8acd7df8e9f5c63f8b7e9"
+}

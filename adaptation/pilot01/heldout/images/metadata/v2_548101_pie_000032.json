@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_548101_pie_000032",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "E-commerce",
+  "title": "Weekly Orders by Channel",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 6",
+    "Week 7",
+    "Week 10"
+  ],
+  "series": {
+    "Web": [
+      120,
+      185,
+      285,
+      615,
+      140,
+      70
+    ]
+  },
+  "units": "orders",
+  "x_label": "Category",
+  "y_label": "orders",
+  "raw_values": {
+    "Web": [
+      120,
+      185,
+      285,
+      615,
+      140,
+      70
+    ]
+  },
+  "display_values": {
+    "Web": [
+      120,
+      185,
+      285,
+      615,
+      140,
+      70
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 313,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12813535082207554344,
+    "data": 15330255313524090335,
+    "style": 14104755331392622148,
+    "layout": 9546433987517867231,
+    "transform": 4816598505110021350,
+    "difficulty": 13184739815004497885
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    8.0,
+    13.0,
+    20.0,
+    43.0,
+    10.0,
+    5.0
+  ],
+  "image_path": "images\\v2_548101_pie_000032.png",
+  "metadata_path": "metadata\\v2_548101_pie_000032.json",
+  "content_fingerprint": "01b1a573083b4531db2fa56c460ca6a46b8294e91effa6b0270f7f74ab227483",
+  "image_sha256": "b78ff79d54839a498ad4dc25367baca45765290d2219b44edefc9f9b7a37deda"
+}

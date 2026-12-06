@@ -1,0 +1,121 @@
+{
+  "sample_id": "line_000009",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Home": [
+      6467,
+      5004,
+      6696,
+      6049,
+      5612,
+      7361
+    ],
+    "Catalog": [
+      5917,
+      5441,
+      6935,
+      5111,
+      4074,
+      5248
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      6467,
+      5004,
+      6696,
+      6049,
+      5612,
+      7361
+    ],
+    "Catalog": [
+      5917,
+      5441,
+      6935,
+      5111,
+      4074,
+      5248
+    ]
+  },
+  "display_values": {
+    "Home": [
+      6467,
+      5004,
+      6696,
+      6049,
+      5612,
+      7361
+    ],
+    "Catalog": [
+      5917,
+      5441,
+      6935,
+      5111,
+      4074,
+      5248
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 17,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7574124055404878,
+    "line_width": 2.483516177489633,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 11961248246053412726,
+    "data": 6513507736036286816,
+    "style": 662158150467534214,
+    "layout": 3100691274005054447,
+    "transform": 13794615188816165708,
+    "difficulty": 1848641634631529066
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "views"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000009.png",
+  "metadata_path": "metadata\\line_000009.json",
+  "content_fingerprint": "51ca683716d9d5ca9bf8a791f20af135e590e0598cc1c4a978af639f98acb221",
+  "image_sha256": "beb58da3728ecd50893ae927d75ea1259f98057d8f402a1ca1e62d0aa0e942a8"
+}

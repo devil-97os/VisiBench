@@ -1,0 +1,103 @@
+{
+  "sample_id": "pie_000022",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "February",
+    "July",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "series": {
+    "Building A": [
+      414,
+      242,
+      424,
+      252,
+      350,
+      329,
+      295
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      414,
+      242,
+      424,
+      252,
+      350,
+      329,
+      295
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      414,
+      242,
+      424,
+      252,
+      350,
+      329,
+      295
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7688484635247824,
+    "line_width": 1.8150023753661235,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 20,
+    "start_angle": 17,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 17440096045587660074,
+    "data": 298648869867902532,
+    "style": 13666184612332476542,
+    "layout": 17552955448577023604,
+    "transform": 2928983423772379486,
+    "difficulty": 2839981804128095526
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000022.png",
+  "metadata_path": "metadata\\pie_000022.json",
+  "content_fingerprint": "7d1c54b1899a00956d15516051a0fec250c61c2068b5db72255f0ce95d6610a5",
+  "image_sha256": "fdd9d60caa810a50cdd5ce3db5ea5b017ea5cbe000f4115c143a69fd5d7486bc"
+}

@@ -1,0 +1,109 @@
+{
+  "sample_id": "v2_617676029_table_000010",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Keyboards",
+    "Mice",
+    "Webcams",
+    "Routers"
+  ],
+  "series": {
+    "Warehouse East": [
+      650,
+      22,
+      615,
+      655
+    ],
+    "Warehouse West": [
+      450,
+      70,
+      585,
+      340
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      650,
+      22,
+      615,
+      655
+    ],
+    "Warehouse West": [
+      450,
+      70,
+      585,
+      340
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      650,
+      22,
+      615,
+      655
+    ],
+    "Warehouse West": [
+      450,
+      70,
+      585,
+      340
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14587161373687000362,
+    "data": 3011244005422901329,
+    "style": 14909470086942354913,
+    "layout": 4380445373962278521,
+    "transform": 16014329604542364791,
+    "difficulty": 16622374323354706533
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676029_table_000010.png",
+  "metadata_path": "metadata/v2_617676029_table_000010.json",
+  "content_fingerprint": "23a6de377708de37682f1d7c45ebfff3c1eec29175dac7159513825d225adc80",
+  "image_sha256": "e30ba860df32be19329d2514844577b358ea8bc4155933d6ee87ae86302e5cb7"
+}

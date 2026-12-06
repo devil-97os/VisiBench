@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "source": "../train",
+  "seed": 782102,
+  "per_image": 1,
+  "chat": true,
+  "count": 32,
+  "filters": {
+    "question_category": [
+      "extraction",
+      "comparison"
+    ],
+    "question_difficulty": [
+      "easy"
+    ]
+  },
+  "targets": {}
+}

@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_613031_bar_000041",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Hillview",
+    "Parkside",
+    "Brookfield",
+    "Oakridge",
+    "West End",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      3920,
+      3190,
+      1045,
+      1650,
+      3715,
+      3720,
+      810,
+      820
+    ],
+    "Children": [
+      595,
+      1635,
+      3120,
+      1210,
+      3245,
+      3265,
+      1715,
+      3145
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3920,
+      3190,
+      1045,
+      1650,
+      3715,
+      3720,
+      810,
+      820
+    ],
+    "Children": [
+      595,
+      1635,
+      3120,
+      1210,
+      3245,
+      3265,
+      1715,
+      3145
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3920,
+      3190,
+      1045,
+      1650,
+      3715,
+      3720,
+      810,
+      820
+    ],
+    "Children": [
+      595,
+      1635,
+      3120,
+      1210,
+      3245,
+      3265,
+      1715,
+      3145
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 4422043044700618619,
+    "data": 4991303663918733175,
+    "style": 902170802518690322,
+    "layout": 18095457983012016936,
+    "transform": 8103786193940150207,
+    "difficulty": 18124975600958381075
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "people",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000041.png",
+  "metadata_path": "metadata\\v2_613031_bar_000041.json",
+  "content_fingerprint": "0d3cc29da8e4b4fbf029477c7b81a10bdf9e593f739edb3e27c27d0293e6e8db",
+  "image_sha256": "88e8db209735abbe2b2afd59243d2565ef5dc3d0c698f6c2f826bd20e726fb6d"
+}

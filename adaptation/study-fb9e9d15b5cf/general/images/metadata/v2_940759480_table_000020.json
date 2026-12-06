@@ -1,0 +1,151 @@
+{
+  "sample_id": "v2_940759480_table_000020",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Monitors",
+    "Keyboards",
+    "Mice",
+    "Headsets",
+    "Webcams",
+    "Docks",
+    "Printers",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      745,
+      520,
+      520,
+      100,
+      565,
+      935,
+      120,
+      95,
+      560,
+      400
+    ],
+    "Warehouse West": [
+      495,
+      170,
+      24,
+      295,
+      195,
+      470,
+      890,
+      200,
+      115,
+      435
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      745,
+      520,
+      520,
+      100,
+      565,
+      935,
+      120,
+      95,
+      560,
+      400
+    ],
+    "Warehouse West": [
+      495,
+      170,
+      24,
+      295,
+      195,
+      470,
+      890,
+      200,
+      115,
+      435
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      745,
+      520,
+      520,
+      100,
+      565,
+      935,
+      120,
+      95,
+      560,
+      400
+    ],
+    "Warehouse West": [
+      495,
+      170,
+      24,
+      295,
+      195,
+      470,
+      890,
+      200,
+      115,
+      435
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15655274143244130293,
+    "data": 11743060186470121547,
+    "style": 12480619941830841566,
+    "layout": 2816283347594831402,
+    "transform": 17852815358930595306,
+    "difficulty": 7708337003235310505
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759480_table_000020.png",
+  "metadata_path": "metadata\\v2_940759480_table_000020.json",
+  "content_fingerprint": "ee9b095d08cdfe63d14749f78b6b7a981d7a60757ea6a677f2ecb363f6eb961c",
+  "image_sha256": "d5579106075bb75c351cd8d446d7250a656e0e4887887681ecd5778a3925551b"
+}

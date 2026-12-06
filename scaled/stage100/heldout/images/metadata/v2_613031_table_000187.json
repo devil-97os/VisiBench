@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_613031_table_000187",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Science",
+    "English",
+    "Art",
+    "Chemistry"
+  ],
+  "series": {
+    "Class A": [
+      55,
+      44,
+      60,
+      38
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      55,
+      44,
+      60,
+      38
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      55,
+      44,
+      60,
+      38
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 722024668021673989,
+    "data": 9282712881705764791,
+    "style": 9158698657466649263,
+    "layout": 2105668776542977908,
+    "transform": 1087079184157316520,
+    "difficulty": 14359512492620604890
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000187.png",
+  "metadata_path": "metadata\\v2_613031_table_000187.json",
+  "content_fingerprint": "6e1dc9d72d01c73d38e088b20d80fabcf9b7b22990dd1a6b6a0a1a9367207879",
+  "image_sha256": "43fd23141e1a4a58bc0a71f2cf8255856fd8fb8c1b60b28f10e9a9fdb8a7de25"
+}

@@ -1,0 +1,99 @@
+{
+  "sample_id": "pie_000019",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Mar",
+    "Apr",
+    "Jun",
+    "Sep",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      124,
+      350,
+      265,
+      262,
+      224,
+      79
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      124,
+      350,
+      265,
+      262,
+      224,
+      79
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      124,
+      350,
+      265,
+      262,
+      224,
+      79
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 17,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.4896060525951424,
+    "line_width": 2.426087990857051,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "start_angle": 246,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 18087558098704796519,
+    "data": 5397843258462167569,
+    "style": 4238325979690254394,
+    "layout": 5157629984814144631,
+    "transform": 3912077394428923809,
+    "difficulty": 11538105821821830910
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000019.png",
+  "metadata_path": "metadata\\pie_000019.json",
+  "content_fingerprint": "19aaefeac7668d6736a29a56e5641a1e22b9e6fec968df7f08b6788c9ad8d033",
+  "image_sha256": "5a99d76902b2c58d3cf9cab576e52a5c4b968194ee6e69988e67f64ddcd79af6"
+}

@@ -1,0 +1,128 @@
+{
+  "sample_id": "bar_000006",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "March",
+    "May",
+    "June",
+    "August",
+    "September",
+    "November"
+  ],
+  "series": {
+    "Building A": [
+      328,
+      328,
+      370,
+      336,
+      194,
+      359,
+      275
+    ],
+    "Building B": [
+      434,
+      285,
+      395,
+      227,
+      307,
+      343,
+      208
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      328,
+      328,
+      370,
+      336,
+      194,
+      359,
+      275
+    ],
+    "Building B": [
+      434,
+      285,
+      395,
+      227,
+      307,
+      343,
+      208
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      328,
+      328,
+      370,
+      336,
+      194,
+      359,
+      275
+    ],
+    "Building B": [
+      434,
+      285,
+      395,
+      227,
+      307,
+      343,
+      208
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5895629277473664,
+    "line_width": 2.6575735942900405,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 15267578528679745044,
+    "data": 14469128310062829053,
+    "style": 8709916143024403415,
+    "layout": 16558110119716622716,
+    "transform": 5588720499450281897,
+    "difficulty": 7188165682547184727
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kWh"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000006.png",
+  "metadata_path": "metadata\\bar_000006.json",
+  "content_fingerprint": "69c1ff0f482ca0b432894c75f6f3fb92aff9bfa14f79ce517d40f2210e33ecf7",
+  "image_sha256": "3779c72a5412ea60bf64b83eb425a7d6110926c17053c5311024b811f33bbc30"
+}

@@ -1,0 +1,11 @@
+{
+  "validated": {
+    "validated": 300,
+    "images": 99
+  },
+  "image_generation_and_validation_seconds": 26.448645999999826,
+  "image_peak_working_set_bytes": 197808128,
+  "whole_pipeline_peak_bytes": 205901824,
+  "manifest_sha256": "da78bf97286cf38b9959e494c547cadf8a8e451128d7b68ed9417cfecacb7817",
+  "questions_sha256": "d36915164798488bc2c5fb39b6036f885ed51fd22206f8f9bd4ac424d76e4e1c"
+}

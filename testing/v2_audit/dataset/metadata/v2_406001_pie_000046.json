@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_406001_pie_000046",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "South",
+    "West",
+    "Airport",
+    "Harbor",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      47,
+      95,
+      14,
+      145,
+      13
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      47,
+      95,
+      14,
+      145,
+      13
+    ]
+  },
+  "display_values": {
+    "Online": [
+      47,
+      95,
+      14,
+      145,
+      13
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 100,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14371292670475319759,
+    "data": 12845870861314876779,
+    "style": 8649207798388395152,
+    "layout": 8938291448188119117,
+    "transform": 18388238488960792354,
+    "difficulty": 38181129712368070
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    15.0,
+    30.0,
+    4.0,
+    46.0,
+    4.0
+  ],
+  "image_path": "images\\v2_406001_pie_000046.png",
+  "metadata_path": "metadata\\v2_406001_pie_000046.json",
+  "content_fingerprint": "4c2961ae6cac5811b7d004d107c591935074443ec0f84483aae99dc71a609cbd",
+  "image_sha256": "28f125aaf2763f2a1348199945e5465b6edd61da5b407562a5f35bcbe9c97686"
+}

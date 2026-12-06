@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_617676029_pie_000044",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Feb",
+    "May",
+    "Jul",
+    "Sep",
+    "Nov",
+    "Dec"
+  ],
+  "series": {
+    "Platform": [
+      110,
+      280,
+      210,
+      315,
+      225,
+      340,
+      195
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      110,
+      280,
+      210,
+      315,
+      225,
+      340,
+      195
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      110,
+      280,
+      210,
+      315,
+      225,
+      340,
+      195
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 235,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 345065488565596256,
+    "data": 3964952839788971328,
+    "style": 3479465056079608471,
+    "layout": 6574563696653432306,
+    "transform": 14828114923342465623,
+    "difficulty": 5726561512017255669
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    7.0,
+    17.0,
+    13.0,
+    19.0,
+    13.0,
+    20.0,
+    12.0
+  ],
+  "image_path": "images/v2_617676029_pie_000044.png",
+  "metadata_path": "metadata/v2_617676029_pie_000044.json",
+  "content_fingerprint": "d7878c0c9ec693fd8cc91b4154e89cd1860d8ed7308e028050c54286e1c9c7d6",
+  "image_sha256": "ed8942cba7b9b826789e23cf6e85d04b219dfb3c5d6c6e211572d709efdc9d65"
+}

@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_612731_table_000078",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Riverside",
+    "Hillview"
+  ],
+  "series": {
+    "Adults": [
+      3150,
+      1375,
+      1295
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3150,
+      1375,
+      1295
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3150,
+      1375,
+      1295
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15533479682859750831,
+    "data": 11473937512996258745,
+    "style": 5429920665295202139,
+    "layout": 7848859452125329491,
+    "transform": 12364700326025763385,
+    "difficulty": 5186016785463917754
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_table_000078.png",
+  "metadata_path": "metadata\\v2_612731_table_000078.json",
+  "content_fingerprint": "50aac2d331578dd2876dec93c48fb4d1edcd4b77e9e32e605b7d44ab7805c473",
+  "image_sha256": "0a68c3412ec3237de818dcc603c78ba4fca29c291f0cda1b347eb4edd7bdec9e"
+}

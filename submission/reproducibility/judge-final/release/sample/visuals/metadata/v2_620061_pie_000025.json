@@ -1,0 +1,114 @@
+{
+  "sample_id": "v2_620061_pie_000025",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Keyboards",
+    "Mice",
+    "Webcams",
+    "Docks",
+    "Printers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      390,
+      865,
+      350,
+      160,
+      745,
+      535,
+      675
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      390,
+      865,
+      350,
+      160,
+      745,
+      535,
+      675
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      390,
+      865,
+      350,
+      160,
+      745,
+      535,
+      675
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 13,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 224,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif",
+    "presentation_revision": "submission-1"
+  },
+  "seeds": {
+    "domain": 8853649254947500915,
+    "data": 3803328141615085270,
+    "style": 2855490620621399046,
+    "layout": 7195601161343372016,
+    "transform": 8615013210872536303,
+    "difficulty": 10901889916481699867
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    10.0,
+    23.0,
+    9.0,
+    4.0,
+    20.0,
+    14.0,
+    18.0
+  ],
+  "image_path": "images/v2_620061_pie_000025.png",
+  "metadata_path": "metadata/v2_620061_pie_000025.json",
+  "content_fingerprint": "6599097f84c211f701aca145b50b6a48ca331fd6a60d9493df4bd9f7b1ed6930",
+  "image_sha256": "1edd3175e779144b6660fe0c53d83995ee67c4884635bfd1edd0d86a8b478204"
+}

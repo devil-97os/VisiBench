@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_217278353_table_000035",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Monitors",
+    "Keyboards",
+    "Headsets",
+    "Webcams",
+    "Routers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      475,
+      395,
+      355,
+      710,
+      800,
+      260,
+      835
+    ],
+    "Warehouse West": [
+      33,
+      490,
+      535,
+      400,
+      915,
+      425,
+      615
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      475,
+      395,
+      355,
+      710,
+      800,
+      260,
+      835
+    ],
+    "Warehouse West": [
+      33,
+      490,
+      535,
+      400,
+      915,
+      425,
+      615
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      475,
+      395,
+      355,
+      710,
+      800,
+      260,
+      835
+    ],
+    "Warehouse West": [
+      33,
+      490,
+      535,
+      400,
+      915,
+      425,
+      615
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3407251404189395638,
+    "data": 4329462841896416262,
+    "style": 5828658954877103869,
+    "layout": 3415578878968572822,
+    "transform": 18230838132226857254,
+    "difficulty": 351253889592728923
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278353_table_000035.png",
+  "metadata_path": "metadata\\v2_217278353_table_000035.json",
+  "content_fingerprint": "5bd4996f25b9694202ca75935fa02a949ed3da96a4b9a8ae878b2afeb66ba636",
+  "image_sha256": "18e55f48fcedfe8c0d8ae2c82631d6c26f08ae92a53a30997d20a4700ff804d1"
+}

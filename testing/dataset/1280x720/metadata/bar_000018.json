@@ -1,0 +1,121 @@
+{
+  "sample_id": "bar_000018",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line B",
+    "Line C",
+    "Line E",
+    "Line F",
+    "Line I"
+  ],
+  "series": {
+    "Shift 1": [
+      724,
+      932,
+      989,
+      905,
+      735,
+      818
+    ],
+    "Shift 2": [
+      370,
+      931,
+      334,
+      282,
+      341,
+      92
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      724,
+      932,
+      989,
+      905,
+      735,
+      818
+    ],
+    "Shift 2": [
+      370,
+      931,
+      334,
+      282,
+      341,
+      92
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      724,
+      932,
+      989,
+      905,
+      735,
+      818
+    ],
+    "Shift 2": [
+      370,
+      931,
+      334,
+      282,
+      341,
+      92
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7166834720753408,
+    "line_width": 2.57245825133052,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 14608596870528169501,
+    "data": 17566634397349087791,
+    "style": 3964004029795872838,
+    "layout": 11858932006403389950,
+    "transform": 15500953114926127671,
+    "difficulty": 14735851577547629434
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "items",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000018.png",
+  "metadata_path": "metadata\\bar_000018.json",
+  "content_fingerprint": "c2186531a7fffeb3a3bd18b7077bb9744830620746ad7b3f3eb6186cf55a3166",
+  "image_sha256": "ebf2a45d2f31d7e0aa0950deb215007c612d5097f22a8bb2fbda61c8f9ec8a7c"
+}

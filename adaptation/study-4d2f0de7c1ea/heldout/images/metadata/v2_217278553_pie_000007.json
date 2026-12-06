@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_217278553_pie_000007",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Rice",
+    "Barley",
+    "Oats",
+    "Rye",
+    "Peas",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      13,
+      60,
+      125,
+      125,
+      43,
+      135,
+      80
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      13,
+      60,
+      125,
+      125,
+      43,
+      135,
+      80
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      13,
+      60,
+      125,
+      125,
+      43,
+      135,
+      80
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 239,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14668745672105114443,
+    "data": 7757220458333806171,
+    "style": 11158816446773733937,
+    "layout": 16882717504505246592,
+    "transform": 12659074971929816162,
+    "difficulty": 9009653903195008385
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    2.0,
+    10.0,
+    22.0,
+    22.0,
+    7.0,
+    23.0,
+    14.0
+  ],
+  "image_path": "images\\v2_217278553_pie_000007.png",
+  "metadata_path": "metadata\\v2_217278553_pie_000007.json",
+  "content_fingerprint": "5d0f9a1a01ac310f9bd1aaae9978e718affb51ff28ee33651c4267dfc2b028d9",
+  "image_sha256": "7e4e1421fe0277dafbff282326e3dcf6711cc0fc32020a67e78633683ccbd67f"
+}

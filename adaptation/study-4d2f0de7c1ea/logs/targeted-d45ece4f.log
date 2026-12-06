@@ -1,0 +1,3 @@
+step 1 loss 1.2686346714908723
+F:\AI\.venv-ml\Lib\site-packages\peft\utils\save_and_load.py:295: UserWarning: Could not find a config file in HuggingFaceTB/SmolVLM-500M-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(

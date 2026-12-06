@@ -1,0 +1,13 @@
+{
+  "candidates": [
+    0.0001,
+    8e-05
+  ],
+  "seed": 731,
+  "steps_per_candidate": 1,
+  "training_arm": "general",
+  "criterion": "lowest mean validation answer-token loss; first listed breaks ties",
+  "final_steps": 5,
+  "protocol": "c7e737a2d18c47fd408bc6fabe328f7a5fe7a27c3a19f6f052afe0b67f73e9ec",
+  "validation": "8d2927eb675112c705e9cfee1ec88ac1480b401d7c74187979078444a7349aee"
+}

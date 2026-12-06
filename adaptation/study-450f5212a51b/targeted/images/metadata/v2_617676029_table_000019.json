@@ -1,0 +1,144 @@
+{
+  "sample_id": "v2_617676029_table_000019",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "February",
+    "March",
+    "May",
+    "July",
+    "August",
+    "September",
+    "October",
+    "December"
+  ],
+  "series": {
+    "Building A": [
+      185,
+      195,
+      375,
+      405,
+      255,
+      385,
+      470,
+      370,
+      315
+    ],
+    "Building B": [
+      450,
+      190,
+      505,
+      425,
+      495,
+      435,
+      510,
+      520,
+      460
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      185,
+      195,
+      375,
+      405,
+      255,
+      385,
+      470,
+      370,
+      315
+    ],
+    "Building B": [
+      450,
+      190,
+      505,
+      425,
+      495,
+      435,
+      510,
+      520,
+      460
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      185,
+      195,
+      375,
+      405,
+      255,
+      385,
+      470,
+      370,
+      315
+    ],
+    "Building B": [
+      450,
+      190,
+      505,
+      425,
+      495,
+      435,
+      510,
+      520,
+      460
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 9382846790989004712,
+    "data": 18119354354851267393,
+    "style": 13872426360123195526,
+    "layout": 8899919521217264928,
+    "transform": 260124805017059727,
+    "difficulty": 12272761431373223594
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676029_table_000019.png",
+  "metadata_path": "metadata/v2_617676029_table_000019.json",
+  "content_fingerprint": "09d3bdae51b53b0403a0ee7e3ac9fdad07e37f055d14a19ca3c7d9db51fe4f10",
+  "image_sha256": "ff9f94a3520b7208fcb5a3de2ccdf3ed6615dfd8341f6e3bc2aa7e1f9efd13a1"
+}

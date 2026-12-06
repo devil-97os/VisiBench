@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_617676029_line_000025",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line B",
+    "Line C",
+    "Line E",
+    "Line G",
+    "Line I",
+    "Line J"
+  ],
+  "series": {
+    "Shift 1": [
+      885,
+      835,
+      680,
+      725,
+      715,
+      635
+    ],
+    "Shift 2": [
+      910,
+      750,
+      795,
+      910,
+      720,
+      775
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      885,
+      835,
+      680,
+      725,
+      715,
+      635
+    ],
+    "Shift 2": [
+      910,
+      750,
+      795,
+      910,
+      720,
+      775
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      885,
+      835,
+      680,
+      725,
+      715,
+      635
+    ],
+    "Shift 2": [
+      910,
+      750,
+      795,
+      910,
+      720,
+      775
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12274823688884345927,
+    "data": 4207686730882503088,
+    "style": 5434707761309809255,
+    "layout": 10505557932393082257,
+    "transform": 14007719848522816093,
+    "difficulty": 15149291962887047198
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "items"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676029_line_000025.png",
+  "metadata_path": "metadata/v2_617676029_line_000025.json",
+  "content_fingerprint": "4ce48974e53a10b463ccd33bcca4d076e3b8a912f4f47eb0cc2d3cf388ccc4ef",
+  "image_sha256": "02aeb80920516afd0bb33c97365babec0f76c012d45e4ad31a485876b1d6c859"
+}

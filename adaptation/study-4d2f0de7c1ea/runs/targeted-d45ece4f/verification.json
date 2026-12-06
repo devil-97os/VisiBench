@@ -1,0 +1,23 @@
+{
+  "train_seconds": 6.599166400003014,
+  "validation_example_mean_loss": 2.5454389419901418,
+  "validation_losses": [
+    0.0005362337687984109,
+    0.014865460805594921,
+    0.7530688047409058,
+    1.34987211227417,
+    3.0800974369049072,
+    11.260005950927734,
+    1.1083018779754639,
+    2.7967636585235596
+  ],
+  "frozen_digest_before": "e78b6f5758a94fbb497c14dd9da56a0cde45ec24a97ffca982a6ce599654e439",
+  "frozen_digest_after": "e78b6f5758a94fbb497c14dd9da56a0cde45ec24a97ffca982a6ce599654e439",
+  "adapter_digest_before": "05f2339bb0d5494f28a9bcdc82777b1668ff6c9c602c1a0eb6b2872b9311acf7",
+  "adapter_digest_after": "2a7873a0dafe9ae36327f3faec99bc6a6f78253a564bf8cc92f4f313bae23b11",
+  "adapter_bytes": 3294888,
+  "peak_forward_allocated": 1267784704,
+  "peak_backward_allocated": 1300706304,
+  "peak_reserved": 1776287744,
+  "weights_sha256": "70a2f40b6287e969d5af7ce65c84964383dfae2973b5777d3ea59c9834c3071e"
+}

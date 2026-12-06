@@ -1,0 +1,111 @@
+{
+  "sample_id": "pie_000019",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Soup",
+    "Rice bowl",
+    "Sandwich",
+    "Tacos",
+    "Stew",
+    "Omelet"
+  ],
+  "series": {
+    "Lunch": [
+      202,
+      61,
+      296,
+      229,
+      120,
+      360,
+      63
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      202,
+      61,
+      296,
+      229,
+      120,
+      360,
+      63
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      202,
+      61,
+      296,
+      229,
+      120,
+      360,
+      63
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.4865544422528627,
+    "line_width": 2.7075936270212893,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 35,
+    "start_angle": 225,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 6565998063610547606,
+    "data": 11160617790351955424,
+    "style": 12979080425308466076,
+    "layout": 16724053462871159143,
+    "transform": 10997920880036668043,
+    "difficulty": 3828734122550745319
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    15.0,
+    5.0,
+    22.0,
+    17.0,
+    9.0,
+    27.0,
+    5.0
+  ],
+  "image_path": "images\\pie_000019.png",
+  "metadata_path": "metadata\\pie_000019.json",
+  "content_fingerprint": "3d85e82f1dcf0720d4a59f9c5a21639efb6309d283b5f3e13712fbfe3423f405",
+  "image_sha256": "c4e0a1b4564b025c4292e69e3107d89ca7f9c6824a15ffaa85400ecfa0d4c83f"
+}

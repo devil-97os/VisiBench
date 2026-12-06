@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_940759480_table_000024",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "South",
+    "East",
+    "West",
+    "Airport",
+    "Harbor",
+    "Market",
+    "Uptown"
+  ],
+  "series": {
+    "Online": [
+      205,
+      80,
+      130,
+      210,
+      215,
+      220,
+      165,
+      200
+    ],
+    "In-store": [
+      44,
+      190,
+      160,
+      100,
+      180,
+      100,
+      120,
+      195
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      205,
+      80,
+      130,
+      210,
+      215,
+      220,
+      165,
+      200
+    ],
+    "In-store": [
+      44,
+      190,
+      160,
+      100,
+      180,
+      100,
+      120,
+      195
+    ]
+  },
+  "display_values": {
+    "Online": [
+      205,
+      80,
+      130,
+      210,
+      215,
+      220,
+      165,
+      200
+    ],
+    "In-store": [
+      44,
+      190,
+      160,
+      100,
+      180,
+      100,
+      120,
+      195
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11121244858252484369,
+    "data": 9871979378331315934,
+    "style": 3316003890545346175,
+    "layout": 10275965435043688572,
+    "transform": 12905952630934621978,
+    "difficulty": 13584623662591276735
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759480_table_000024.png",
+  "metadata_path": "metadata\\v2_940759480_table_000024.json",
+  "content_fingerprint": "e425c20bf04b4f36adc267439c6badab01eec17e73d86b376503b1a59cb186db",
+  "image_sha256": "09610fe04b4e0058e6b58991a5e58660d4c94f4aff8d548a69d963ea32b90303"
+}

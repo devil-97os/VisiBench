@@ -1,0 +1,96 @@
+{
+  "sample_id": "pie_000009",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Dental",
+    "Cardiology",
+    "Nutrition",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      61,
+      119,
+      101,
+      295
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      61,
+      119,
+      101,
+      295
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      61,
+      119,
+      101,
+      295
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 17,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6452494745537742,
+    "line_width": 2.307901948877369,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 110,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 76181139251486546,
+    "data": 17416674992751184232,
+    "style": 16096547966707828255,
+    "layout": 15588042434081286544,
+    "transform": 11672310060824018770,
+    "difficulty": 723908498698185575
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    11.0,
+    21.0,
+    18.0,
+    51.0
+  ],
+  "image_path": "images\\pie_000009.png",
+  "metadata_path": "metadata\\pie_000009.json",
+  "content_fingerprint": "1eed37cb509c92336c3d72e8cee8a5da0d4abfab419d51517fbad4b4933f1eeb",
+  "image_sha256": "0bb6a1d09f4842f68c969acfe991a9f0dcf885537a473fbeeeda2515db9b285f"
+}

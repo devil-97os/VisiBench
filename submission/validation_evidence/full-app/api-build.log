@@ -1,0 +1,93 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.api
+#1 transferring dockerfile: 1.04kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/visibench:judge
+#2 DONE 0.0s
+
+#3 [1/6] FROM docker.io/library/visibench:judge@sha256:bd33818999f41d9172ee7fd7f88783a38b1ab1768e2c4929d716d0042d21c1fb
+#3 resolve docker.io/library/visibench:judge@sha256:bd33818999f41d9172ee7fd7f88783a38b1ab1768e2c4929d716d0042d21c1fb 0.0s done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 163.08kB 0.0s done
+#4 DONE 0.0s
+
+#5 [2/6] COPY deploy/requirements-app.lock /tmp/app.lock
+#5 DONE 0.0s
+
+#6 [3/6] RUN pip install --no-cache-dir -r /tmp/app.lock && mkdir -p interactive adaptation datasets /run/visibench && chown judge:judge interactive adaptation datasets /run/visibench
+#6 1.778 Collecting annotated-doc==0.0.7 (from -r /tmp/app.lock (line 1))
+#6 2.164   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#6 2.208 Collecting annotated-types==0.8.0 (from -r /tmp/app.lock (line 2))
+#6 2.219   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#6 2.267 Collecting anyio==4.16.0 (from -r /tmp/app.lock (line 3))
+#6 2.279   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#6 3.133 Collecting click==8.5.1 (from -r /tmp/app.lock (line 4))
+#6 3.151   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#6 3.974 Collecting fastapi==0.165.0 (from -r /tmp/app.lock (line 5))
+#6 3.987   Downloading fastapi-0.165.0-py3-none-any.whl.metadata (27 kB)
+#6 4.034 Collecting h11==0.16.0 (from -r /tmp/app.lock (line 6))
+#6 4.047   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#6 4.325 Collecting idna==3.20 (from -r /tmp/app.lock (line 7))
+#6 4.335   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#6 5.345 Collecting pydantic==2.14.4 (from -r /tmp/app.lock (line 8))
+#6 5.356   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#6 11.61 Collecting pydantic_core==2.50.5 (from -r /tmp/app.lock (line 9))
+#6 11.62   Downloading pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#6 11.68 Collecting starlette==1.10.0 (from -r /tmp/app.lock (line 10))
+#6 11.70   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#6 11.72 Collecting typing-inspection==0.4.5 (from -r /tmp/app.lock (line 11))
+#6 11.73   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#6 11.77 Collecting typing_extensions==4.16.0 (from -r /tmp/app.lock (line 12))
+#6 11.78   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#6 11.85 Collecting uvicorn==0.55.0 (from -r /tmp/app.lock (line 13))
+#6 11.86   Downloading uvicorn-0.55.0-py3-none-any.whl.metadata (6.8 kB)
+#6 11.94 Collecting opentelemetry-api>=1.44.0 (from fastapi==0.165.0->-r /tmp/app.lock (line 5))
+#6 11.95   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+#6 11.98 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#6 12.00 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#6 12.03 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#6 12.44 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#6 13.10 Downloading fastapi-0.165.0-py3-none-any.whl (159 kB)
+#6 13.32 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#6 13.36 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#6 13.68 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#6 15.57 Downloading pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#6 22.43    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 317.9 kB/s  0:00:06
+#6 22.44 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#6 22.91 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#6 23.02 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#6 23.20 Downloading uvicorn-0.55.0-py3-none-any.whl (87 kB)
+#6 23.39 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#6 23.73 Installing collected packages: typing_extensions, idna, h11, click, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic_core, opentelemetry-api, anyio, starlette, pydantic, fastapi
+#6 24.65 
+#6 24.66 Successfully installed annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.165.0 h11-0.16.0 idna-3.20 opentelemetry-api-1.46.1 pydantic-2.14.4 pydantic_core-2.50.5 starlette-1.10.0 typing-inspection-0.4.5 typing_extensions-4.16.0 uvicorn-0.55.0
+#6 24.66 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#6 24.66 
+#6 24.66 [notice] A new release of pip is available: 26.2.2 -> 26.3
+#6 24.66 [notice] To update, run: pip install --upgrade pip
+#6 DONE 24.9s
+
+#7 [4/6] COPY api api
+#7 DONE 0.0s
+
+#8 [5/6] COPY deploy/prepare_history.py deploy/prepare_history.py
+#8 DONE 0.0s
+
+#9 [6/6] RUN python -m deploy.prepare_history && chmod -R a+rX testing experiments
+#9 DONE 0.7s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 0.7s done
+#10 exporting manifest sha256:c4f5979e6ad2598266d33d0a2e38d338e6a8f321288626a2961b8923d879e45c 0.0s done
+#10 exporting config sha256:1653b273823812446da19da44d626ba87528cf8eabdd4069e1b51f82f59794b0 0.0s done
+#10 exporting attestation manifest sha256:28958b5b0d33c886c4c4c1e449d07b4349d125b8b10e3ec4f96a4dc5845674c2 0.0s done
+#10 exporting manifest list sha256:60e9bbeaeb2628e7c629ed676228e08121e3bc73bad0284e6f23a51354626aff 0.0s done
+#10 naming to docker.io/library/ai-api:latest done
+#10 unpacking to docker.io/library/ai-api:latest
+#10 unpacking to docker.io/library/ai-api:latest 0.4s done
+#10 DONE 1.2s

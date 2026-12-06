@@ -1,0 +1,89 @@
+{
+  "sample_id": "line_000006",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line E",
+    "Line H",
+    "Line J"
+  ],
+  "series": {
+    "Shift 1": [
+      1043,
+      952,
+      818,
+      696
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      1043,
+      952,
+      818,
+      696
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      1043,
+      952,
+      818,
+      696
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6798038753157017,
+    "line_width": 2.6655611876863405,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 15813184952048241450,
+    "data": 15897386374449636340,
+    "style": 2698172366840211979,
+    "layout": 16367643395927919208,
+    "transform": 18343837938743089047,
+    "difficulty": 3642238364897639818
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "items"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000006.png",
+  "metadata_path": "metadata\\line_000006.json",
+  "content_fingerprint": "395b6a7644c2abce7e50234cb7056e45af08dc4d04b5c1c1a991ecbbc6c78637",
+  "image_sha256": "ce305a541f86bc42b236fe218c7a323f295086c618d84184897e737851051e28"
+}

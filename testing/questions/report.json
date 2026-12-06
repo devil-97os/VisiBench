@@ -1,0 +1,83 @@
+{
+  "requested": 500,
+  "accepted": 500,
+  "source_images": 200,
+  "images_with_questions": 197,
+  "distributions": {
+    "semantic_domain": {
+      "Website analytics": 43,
+      "Healthcare": 29,
+      "Energy consumption": 35,
+      "Transportation": 28,
+      "Technology": 39,
+      "Manufacturing": 17,
+      "Food and nutrition": 35,
+      "Environmental statistics": 19,
+      "Business and sales": 30,
+      "Education": 40,
+      "Weather": 34,
+      "Agriculture": 28,
+      "E-commerce": 27,
+      "Finance": 30,
+      "Product inventories": 32,
+      "Population statistics": 20,
+      "Sports": 14
+    },
+    "visual_subtype": {
+      "numerical": 51,
+      "trend": 47,
+      "exploded": 37,
+      "horizontal": 39,
+      "financial": 33,
+      "seasonal": 52,
+      "standard": 71,
+      "grouped": 48,
+      "categorical": 35,
+      "inventory": 39,
+      "vertical": 18,
+      "mixed": 27,
+      "stacked": 3
+    },
+    "question_category": {
+      "multi_step": 74,
+      "comparison": 116,
+      "ratios_percentages": 75,
+      "arithmetic": 75,
+      "extraction": 73,
+      "trend": 87
+    },
+    "question_difficulty": {
+      "hard": 130,
+      "medium": 234,
+      "easy": 136
+    },
+    "visual_type": {
+      "table": 150,
+      "line": 134,
+      "pie": 108,
+      "bar": 108
+    }
+  },
+  "rejections": {
+    "exact values hidden": 9902,
+    "tied or visually close extrema": 109,
+    "multiple exact series required": 187,
+    "multiple series required": 223,
+    "chronological axis required": 602,
+    "no clear net increase": 18,
+    "tied or visually close pair": 74,
+    "tied or visually close series": 13,
+    "unclear threshold crossing": 74,
+    "unclear adjacent steps": 34,
+    "no clear interval in requested direction": 1
+  },
+  "rejected_candidates": 11237,
+  "target_weights": {},
+  "eligible_capacity_by_target": {},
+  "shortfall": 0,
+  "shortfall_reason": null,
+  "target_deviations": {},
+  "quota_notes": [],
+  "seconds": 40.809951900009764,
+  "questions_per_second": 12.251913484854668
+}

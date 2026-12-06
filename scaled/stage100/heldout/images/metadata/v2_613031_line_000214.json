@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_613031_line_000214",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Barley",
+    "Rye",
+    "Peas"
+  ],
+  "series": {
+    "Farm A": [
+      120,
+      105,
+      65
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      120,
+      105,
+      65
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      120,
+      105,
+      65
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 18402921113470837073,
+    "data": 10122358627962299315,
+    "style": 8430887373249287242,
+    "layout": 3469409908986369476,
+    "transform": 1513827196755674739,
+    "difficulty": 14613391149022609281
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_line_000214.png",
+  "metadata_path": "metadata\\v2_613031_line_000214.json",
+  "content_fingerprint": "fb5bc6bd92a9a4a06aa2539cca5eeca150e0d8c33957b1120fd6301b0a986f4a",
+  "image_sha256": "ce24fd4c8d9e8ebdd427ed6870e40555cbca6bb06c6da5769128c1ee1dc34921"
+}

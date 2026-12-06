@@ -1,0 +1,121 @@
+{
+  "sample_id": "bar_000009",
+  "visual_type": "bar",
+  "subtype": "stacked",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      1498,
+      1208,
+      953,
+      499,
+      719,
+      707
+    ],
+    "Rail": [
+      1894,
+      547,
+      566,
+      2242,
+      483,
+      1204
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1498,
+      1208,
+      953,
+      499,
+      719,
+      707
+    ],
+    "Rail": [
+      1894,
+      547,
+      566,
+      2242,
+      483,
+      1204
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1498,
+      1208,
+      953,
+      499,
+      719,
+      707
+    ],
+    "Rail": [
+      1894,
+      547,
+      566,
+      2242,
+      483,
+      1204
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 17,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5172524021225718,
+    "line_width": 2.572650047737044,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 11964866089193397671,
+    "data": 13526413239608410699,
+    "style": 12504540733637662714,
+    "layout": 16088727113958752834,
+    "transform": 12532986088810230046,
+    "difficulty": 6688535025096441005
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "passengers"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000009.png",
+  "metadata_path": "metadata\\bar_000009.json",
+  "content_fingerprint": "20dc45372e08308a1503e58fd6d9162292ead0feb7a7d17f241a98968629c63d",
+  "image_sha256": "4c7f46e0c8b0fe527b2e128a354139159d4d8cd60474ade3017661f2866b2044"
+}

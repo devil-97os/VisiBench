@@ -1,0 +1,142 @@
+{
+  "sample_id": "line_000004",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "History",
+    "English",
+    "Art",
+    "Geography",
+    "Physics",
+    "Chemistry",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      68,
+      84,
+      71,
+      54,
+      56,
+      78,
+      82,
+      59,
+      48
+    ],
+    "Class B": [
+      75,
+      83,
+      64,
+      51,
+      68,
+      84,
+      75,
+      53,
+      53
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      68,
+      84,
+      71,
+      54,
+      56,
+      78,
+      82,
+      59,
+      48
+    ],
+    "Class B": [
+      75,
+      83,
+      64,
+      51,
+      68,
+      84,
+      75,
+      53,
+      53
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      68,
+      84,
+      71,
+      54,
+      56,
+      78,
+      82,
+      59,
+      48
+    ],
+    "Class B": [
+      75,
+      83,
+      64,
+      51,
+      68,
+      84,
+      75,
+      53,
+      53
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5856974890945104,
+    "line_width": 2.285195771943373,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 16837026166631402973,
+    "data": 9264730862177035829,
+    "style": 9294318863841266455,
+    "layout": 3320077911836243266,
+    "transform": 13374412071519011659,
+    "difficulty": 14587804027458811184
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000004.png",
+  "metadata_path": "metadata\\line_000004.json",
+  "content_fingerprint": "fe230785567c60d73d46e7d4f67406f7291f71cf8387d66a6eae5a477e17e26c",
+  "image_sha256": "41bba89b3b7819770c13b565d1b6a2a2a9b00bb7142dc78cb1db6e60db08fa57"
+}

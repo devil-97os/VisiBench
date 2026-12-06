@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_612831_table_000032",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Soup",
+    "Sandwich",
+    "Tacos",
+    "Stew",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      46,
+      85,
+      16,
+      44,
+      195,
+      160,
+      90
+    ],
+    "Dinner": [
+      325,
+      155,
+      345,
+      160,
+      75,
+      155,
+      320
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      46,
+      85,
+      16,
+      44,
+      195,
+      160,
+      90
+    ],
+    "Dinner": [
+      325,
+      155,
+      345,
+      160,
+      75,
+      155,
+      320
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      46,
+      85,
+      16,
+      44,
+      195,
+      160,
+      90
+    ],
+    "Dinner": [
+      325,
+      155,
+      345,
+      160,
+      75,
+      155,
+      320
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 14662478318043121683,
+    "data": 4526468170205352344,
+    "style": 8854312766145545775,
+    "layout": 9346426617455933237,
+    "transform": 9817631686514925510,
+    "difficulty": 15378172171415147483
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_table_000032.png",
+  "metadata_path": "metadata\\v2_612831_table_000032.json",
+  "content_fingerprint": "87f6db8d6085660f8429e654ab7c9e23fc9f3b8b3c50dc25b27c709c8db73196",
+  "image_sha256": "13c59dc0ab419ff573d30ee83a7b8c8fff697e77c762b4e3e2fbcce5145c70b3"
+}

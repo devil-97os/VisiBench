@@ -1,0 +1,20 @@
+{
+  "protocol": "d96589b01edbc0a39eadc00c8ce0886407ce7ff078e92ab530c07d77342d502e",
+  "worked": "7a79bd3c1839c4180d708e7fda293f1f1d40e54be3f90efd5e5cde824c83adeb",
+  "arms": [
+    "general",
+    "targeted",
+    "curriculum",
+    "worked"
+  ],
+  "optimizer_seed": 731,
+  "lr": 0.0001,
+  "steps": 25,
+  "selection": "minimum mean direct-answer validation loss among updates 5, 15, 25; earlier wins ties",
+  "early_stop": "stop after two consecutive validation degradations",
+  "rank": 8,
+  "alpha": 16,
+  "accumulation": 4,
+  "evaluator": "greedy, neutral answer-only prompt, maximum 24 new tokens; scorer 1.0.2",
+  "expansion": "Defer 500-example arms unless the selected targeted checkpoint reduces validation loss by at least 10% versus base and outperforms general on validation loss."
+}

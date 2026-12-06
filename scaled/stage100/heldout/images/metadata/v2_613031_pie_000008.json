@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_613031_pie_000008",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Payroll": [
+      160,
+      140,
+      260,
+      315,
+      23,
+      150,
+      165
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      160,
+      140,
+      260,
+      315,
+      23,
+      150,
+      165
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      160,
+      140,
+      260,
+      315,
+      23,
+      150,
+      165
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 290,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 10751790355232869250,
+    "data": 17597870834448047973,
+    "style": 10038481979873004309,
+    "layout": 13687713493017127626,
+    "transform": 2219437789815855990,
+    "difficulty": 17182690348232637346
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    13.0,
+    12.0,
+    21.0,
+    26.0,
+    2.0,
+    12.0,
+    14.0
+  ],
+  "image_path": "images\\v2_613031_pie_000008.png",
+  "metadata_path": "metadata\\v2_613031_pie_000008.json",
+  "content_fingerprint": "c929211f50bd98a54ac7b066cad33ac9302e7d13dc6b10cea71bc1f73d6479e3",
+  "image_sha256": "7f20e7298e7fd44d496719d5441cc0d4c26f0e17747b0571914cb1e785ac2c75"
+}

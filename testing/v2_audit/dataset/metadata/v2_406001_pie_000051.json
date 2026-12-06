@@ -1,0 +1,93 @@
+{
+  "sample_id": "v2_406001_pie_000051",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Monitors",
+    "Docks",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      425,
+      680,
+      755
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      425,
+      680,
+      755
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      425,
+      680,
+      755
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 357,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 10434496943789949334,
+    "data": 7095310291772557827,
+    "style": 8391558640030102690,
+    "layout": 2641549962369775669,
+    "transform": 12938471945107926266,
+    "difficulty": 17506340615607866836
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    23.0,
+    37.0,
+    41.0
+  ],
+  "image_path": "images\\v2_406001_pie_000051.png",
+  "metadata_path": "metadata\\v2_406001_pie_000051.json",
+  "content_fingerprint": "cc6c599da13acd810d6f9224ee5e800aae515da96eddcc3517329a50b2d7a9b9",
+  "image_sha256": "06570e3deb48f3fc7506c25bb856c71f57f942b594c906941dd38b183b678f2b"
+}

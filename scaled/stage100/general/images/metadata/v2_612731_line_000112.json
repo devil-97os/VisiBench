@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_612731_line_000112",
+  "visual_type": "line",
+  "subtype": "categorical",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Primary care",
+    "Cardiology",
+    "Dermatology",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      235,
+      205,
+      225,
+      205
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      235,
+      205,
+      225,
+      205
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      235,
+      205,
+      225,
+      205
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 15509682542468565715,
+    "data": 4518142366731228468,
+    "style": 6891313769520949772,
+    "layout": 9299547161336089642,
+    "transform": 13859564433162911921,
+    "difficulty": 704742766664544126
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612731_line_000112.png",
+  "metadata_path": "metadata\\v2_612731_line_000112.json",
+  "content_fingerprint": "8b113801889484c2ddcefefc0ed3e11eacfa3a4c204174f2a81be94e61d9b47b",
+  "image_sha256": "66f0e16c39edbd34265e61976d4edc5cd7272f11051192ff51c808364a4772f9"
+}

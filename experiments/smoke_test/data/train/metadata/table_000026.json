@@ -1,0 +1,89 @@
+{
+  "sample_id": "table_000026",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Science",
+    "History",
+    "English",
+    "Geography"
+  ],
+  "series": {
+    "Class A": [
+      42.7,
+      75.0,
+      71.2,
+      89.9
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      42.7,
+      75.0,
+      71.2,
+      89.9
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      42.7,
+      75.0,
+      71.2,
+      89.9
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#4285f4",
+      "#34a853",
+      "#fbbc04",
+      "#ea4335"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5620199601527975,
+    "line_width": 1.6796409022320342,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 11576023843351539783,
+    "data": 12102544335634671638,
+    "style": 144169177605037353,
+    "layout": 12784578259091180853,
+    "transform": 3585823902730027681,
+    "difficulty": 9246380452950511201
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000026.png",
+  "metadata_path": "metadata\\table_000026.json",
+  "content_fingerprint": "fdfce4846699d7b177849b881dc5c0723ca50351897f672444b5cbef00a12ec7",
+  "image_sha256": "8a9c1c2df2f8f746b7f354856e388147f59efc50da490220e09faeeb6e1d5abd"
+}

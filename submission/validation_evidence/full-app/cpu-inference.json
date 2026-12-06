@@ -1,0 +1,312 @@
+{
+  "id": "b0a5dc20fa02a6120979a7bfbc59d253",
+  "status": "completed",
+  "stage": "Finished",
+  "results": [
+    {
+      "key": "smol",
+      "raw_response": " 3550.",
+      "generated_token_ids": [
+        216,
+        35,
+        37,
+        37,
+        32,
+        30,
+        49279
+      ],
+      "latency_seconds": 7.943640605999917,
+      "memory": {
+        "device": "cpu"
+      },
+      "input_stats": {
+        "original_size": [
+          1024,
+          768
+        ],
+        "pixel_shape": [
+          1,
+          5,
+          3,
+          512,
+          512
+        ],
+        "tiles": 5,
+        "visual_tokens": 320,
+        "text_and_control_tokens": 40,
+        "sequence_length": 360,
+        "splitting": true
+      },
+      "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "configuration": {
+        "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+        "processor": {
+          "_processor_class": "Idefics3Processor",
+          "image_processor_type": "Idefics3ImageProcessor",
+          "do_convert_rgb": true,
+          "do_resize": true,
+          "size": {
+            "longest_edge": 768
+          },
+          "resample": 1,
+          "do_image_splitting": true,
+          "max_image_size": {
+            "longest_edge": 512
+          },
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "do_pad": true
+        },
+        "image_seq_len": 64,
+        "max_new_tokens": 24,
+        "do_sample": false,
+        "neutral_instruction": "Give only the answer requested.",
+        "context": 8192
+      },
+      "reference_type": "independently verified",
+      "reference": "Catalog",
+      "scoring": {
+        "parsed_answer": {
+          "status": "parsed",
+          "value": "3550",
+          "unit": "",
+          "form": "",
+          "reason": ""
+        },
+        "status": "incorrect",
+        "correct": false,
+        "reason": "answer differs",
+        "applied_tolerance": null,
+        "tolerance_policy": null,
+        "rounding_precision": null
+      }
+    },
+    {
+      "key": "lora",
+      "raw_response": " 3550.",
+      "generated_token_ids": [
+        216,
+        35,
+        37,
+        37,
+        32,
+        30,
+        49279
+      ],
+      "latency_seconds": 8.045326869000064,
+      "memory": {
+        "device": "cpu"
+      },
+      "input_stats": {
+        "original_size": [
+          1024,
+          768
+        ],
+        "pixel_shape": [
+          1,
+          5,
+          3,
+          512,
+          512
+        ],
+        "tiles": 5,
+        "visual_tokens": 320,
+        "text_and_control_tokens": 40,
+        "sequence_length": 360,
+        "splitting": true
+      },
+      "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "configuration": {
+        "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+        "processor": {
+          "_processor_class": "Idefics3Processor",
+          "image_processor_type": "Idefics3ImageProcessor",
+          "do_convert_rgb": true,
+          "do_resize": true,
+          "size": {
+            "longest_edge": 768
+          },
+          "resample": 1,
+          "do_image_splitting": true,
+          "max_image_size": {
+            "longest_edge": 512
+          },
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "do_pad": true
+        },
+        "image_seq_len": 64,
+        "max_new_tokens": 24,
+        "do_sample": false,
+        "neutral_instruction": "Give only the answer requested.",
+        "context": 8192
+      },
+      "adapter_sha256": "7467c13d404dcf87c010e7e36e0a693258a9cc4f4166d9b9a33675aac5325add",
+      "reference_type": "independently verified",
+      "reference": "Catalog",
+      "scoring": {
+        "parsed_answer": {
+          "status": "parsed",
+          "value": "3550",
+          "unit": "",
+          "form": "",
+          "reason": ""
+        },
+        "status": "incorrect",
+        "correct": false,
+        "reason": "answer differs",
+        "applied_tolerance": null,
+        "tolerance_policy": null,
+        "rounding_precision": null
+      }
+    },
+    {
+      "key": "adapt:pilot01:general",
+      "raw_response": " 3550.",
+      "generated_token_ids": [
+        216,
+        35,
+        37,
+        37,
+        32,
+        30,
+        49279
+      ],
+      "latency_seconds": 8.441149877000043,
+      "memory": {
+        "device": "cpu"
+      },
+      "input_stats": {
+        "original_size": [
+          1024,
+          768
+        ],
+        "pixel_shape": [
+          1,
+          5,
+          3,
+          512,
+          512
+        ],
+        "tiles": 5,
+        "visual_tokens": 320,
+        "text_and_control_tokens": 40,
+        "sequence_length": 360,
+        "splitting": true
+      },
+      "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "configuration": {
+        "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+        "processor": {
+          "_processor_class": "Idefics3Processor",
+          "image_processor_type": "Idefics3ImageProcessor",
+          "do_convert_rgb": true,
+          "do_resize": true,
+          "size": {
+            "longest_edge": 768
+          },
+          "resample": 1,
+          "do_image_splitting": true,
+          "max_image_size": {
+            "longest_edge": 512
+          },
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "do_pad": true
+        },
+        "image_seq_len": 64,
+        "max_new_tokens": 24,
+        "do_sample": false,
+        "neutral_instruction": "Give only the answer requested.",
+        "context": 8192
+      },
+      "adapter_sha256": "8e760c8e0a00dc62624b68b2766e369f0e75c0d613db8e0ba19e3cb315386460",
+      "reference_type": "independently verified",
+      "reference": "Catalog",
+      "scoring": {
+        "parsed_answer": {
+          "status": "parsed",
+          "value": "3550",
+          "unit": "",
+          "form": "",
+          "reason": ""
+        },
+        "status": "incorrect",
+        "correct": false,
+        "reason": "answer differs",
+        "applied_tolerance": null,
+        "tolerance_policy": null,
+        "rounding_precision": null
+      }
+    },
+    {
+      "key": "ollama",
+      "raw_response": "Catalog",
+      "latency_seconds": 30.75791682099998,
+      "revision": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+      "model": "qwen3-vl:4b-instruct-q4_K_M",
+      "configuration": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 24
+      },
+      "reference_type": "independently verified",
+      "reference": "Catalog",
+      "scoring": {
+        "parsed_answer": {
+          "status": "parsed",
+          "value": "catalog",
+          "unit": "",
+          "form": "",
+          "reason": ""
+        },
+        "status": "correct",
+        "correct": true,
+        "reason": "matched under declared answer policy",
+        "applied_tolerance": null,
+        "tolerance_policy": null,
+        "rounding_precision": null
+      }
+    }
+  ]
+}

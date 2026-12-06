@@ -1,0 +1,85 @@
+{
+  "sample_id": "bar_000018",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Soup",
+    "Noodles",
+    "Stew"
+  ],
+  "series": {
+    "Lunch": [
+      77,
+      257,
+      51
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      77,
+      257,
+      51
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      77,
+      257,
+      51
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 14,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5004615965236113,
+    "line_width": 2.6101129078387144,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 13376487008894071611,
+    "data": 5714440079516789656,
+    "style": 4079254286726328919,
+    "layout": 5778257613158545518,
+    "transform": 10042600524313532537,
+    "difficulty": 13148222683815344501
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "meals",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000018.png",
+  "metadata_path": "metadata\\bar_000018.json",
+  "content_fingerprint": "61f3261f627f431018006bf658401692e27a6fa12f125fd11011ba14adc2c80d",
+  "image_sha256": "9ed35f76027397bf15919320732d307e3919b388f52f7404702be76e8828b7ab"
+}

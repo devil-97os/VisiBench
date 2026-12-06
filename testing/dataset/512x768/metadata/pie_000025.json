@@ -1,0 +1,95 @@
+{
+  "sample_id": "pie_000025",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Lakeside",
+    "Parkside",
+    "Brookfield",
+    "Oakridge",
+    "West End"
+  ],
+  "series": {
+    "Adults": [
+      1905,
+      3425,
+      1715,
+      2226,
+      639
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      1905,
+      3425,
+      1715,
+      2226,
+      639
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      1905,
+      3425,
+      1715,
+      2226,
+      639
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 17,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5487127255469212,
+    "line_width": 2.782911789879181,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": false,
+    "rotation": 0,
+    "start_angle": 96,
+    "counterclock": true
+  },
+  "seeds": {
+    "domain": 5846246989921346922,
+    "data": 10116311008742061086,
+    "style": 9521081563066723612,
+    "layout": 7981650167441162678,
+    "transform": 17913675454958029777,
+    "difficulty": 5218220744388360194
+  },
+  "resolution": [
+    512,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\pie_000025.png",
+  "metadata_path": "metadata\\pie_000025.json",
+  "content_fingerprint": "058212ec7a42912ea1470916b4e2442fdadf352038a0fa6c15e51e63def047fa",
+  "image_sha256": "b33527e5959b75847a6e7e0baaa3c09025852ed311cb11af3cdcc77ad1b0b6bb"
+}

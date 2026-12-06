@@ -1,0 +1,105 @@
+{
+  "requested": 564,
+  "accepted": 545,
+  "source_images": 141,
+  "images_with_questions": 140,
+  "distributions": {
+    "semantic_domain": {
+      "Agriculture": 36,
+      "Sports": 29,
+      "Education": 32,
+      "Product inventories": 25,
+      "Population statistics": 28,
+      "Website analytics": 28,
+      "Energy consumption": 48,
+      "Environmental statistics": 56,
+      "Healthcare": 30,
+      "Technology": 48,
+      "Business and sales": 28,
+      "Weather": 36,
+      "Manufacturing": 16,
+      "E-commerce": 32,
+      "Food and nutrition": 45,
+      "Finance": 20,
+      "Transportation": 8
+    },
+    "question_category": {
+      "ratios_percentages": 126,
+      "extraction": 93,
+      "multi_step": 65,
+      "arithmetic": 106,
+      "comparison": 129,
+      "trend": 26
+    },
+    "question_difficulty": {
+      "medium": 240,
+      "easy": 198,
+      "hard": 107
+    },
+    "visual_subtype": {
+      "standard": 92,
+      "trend": 44,
+      "grouped": 36,
+      "numerical": 32,
+      "exploded": 48,
+      "vertical": 48,
+      "categorical": 48,
+      "mixed": 44,
+      "seasonal": 48,
+      "financial": 28,
+      "inventory": 36,
+      "horizontal": 36,
+      "stacked": 5
+    },
+    "visual_type": {
+      "pie": 140,
+      "line": 140,
+      "bar": 125,
+      "table": 140
+    }
+  },
+  "rejections": {
+    "exact values hidden": 3715,
+    "tied or visually close extrema": 58,
+    "tied or visually close pair": 51,
+    "tied or visually close series": 21,
+    "too many adjacent comparisons": 838,
+    "no clear net increase": 8,
+    "multiple series required": 157,
+    "unnecessary hundredths": 1475,
+    "limit cross-series work to two series": 81,
+    "chronological axis required": 488,
+    "large arithmetic operand": 639,
+    "invalid or excessive percentage operands": 186
+  },
+  "rejected_candidates": 7717,
+  "target_weights": {
+    "question_difficulty": {
+      "easy": 35,
+      "medium": 45,
+      "hard": 20
+    }
+  },
+  "eligible_capacity_by_target": {
+    "question_difficulty": {
+      "easy": 545,
+      "medium": 445,
+      "hard": 423
+    }
+  },
+  "shortfall": 19,
+  "shortfall_reason": "bounded eligible instances exhausted",
+  "target_deviations": {
+    "question_difficulty": {
+      "easy": 0.6,
+      "medium": -13.8,
+      "hard": -5.8
+    }
+  },
+  "quota_notes": [
+    "question_difficulty=medium: competing targets, uniqueness and per-image limits",
+    "question_difficulty=hard: competing targets, uniqueness and per-image limits"
+  ],
+  "seconds": 41.12481890000345,
+  "questions_per_second": 13.252337993881216
+}

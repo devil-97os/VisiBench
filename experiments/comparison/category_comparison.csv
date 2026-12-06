@@ -1,0 +1,7 @@
+category,count,base_correct,adapted_correct,base_accuracy,adapted_accuracy,change_pp,relative_change,incorrect_to_correct,correct_to_incorrect,both_correct,both_incorrect,transitions,invalid_transitions,latency_pair_count,mean_latency_change,low_support
+arithmetic,16,0,0,0.0,0.0,0.0,,0,0,0,16,"{""incorrect -> incorrect"": 16}",{},16,0.09362398748999112,False
+comparison,20,14,14,0.7,0.7,0.0,0.0,0,0,14,6,"{""incorrect -> incorrect"": 6, ""correct -> correct"": 14}",{},20,-0.5151897799951257,False
+extraction,17,13,13,0.7647058823529411,0.7647058823529411,0.0,0.0,0,0,13,4,"{""incorrect -> incorrect"": 4, ""correct -> correct"": 13}",{},17,0.028191029409165767,False
+multi_step,16,0,0,0.0,0.0,0.0,,0,0,0,16,"{""incorrect -> incorrect"": 16}",{},16,0.07828094373689964,False
+ratios_percentages,16,0,0,0.0,0.0,0.0,,0,0,0,15,"{""incorrect -> incorrect"": 15, ""ambiguous -> ambiguous"": 1}","{""ambiguous -> ambiguous"": 1}",16,0.03409801250381861,False
+trend,15,4,4,0.26666666666666666,0.26666666666666666,0.0,0.0,0,0,4,8,"{""correct -> correct"": 4, ""incorrect -> incorrect"": 8, ""unparseable -> unparseable"": 3}","{""unparseable -> unparseable"": 3}",15,0.0067467933249038955,False

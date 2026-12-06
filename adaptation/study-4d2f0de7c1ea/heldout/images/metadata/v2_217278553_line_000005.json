@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_217278553_line_000005",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Corn",
+    "Soy",
+    "Oats",
+    "Peas",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      80,
+      130,
+      50,
+      80,
+      120,
+      44
+    ],
+    "Farm B": [
+      110,
+      100,
+      37,
+      110,
+      105,
+      38
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      80,
+      130,
+      50,
+      80,
+      120,
+      44
+    ],
+    "Farm B": [
+      110,
+      100,
+      37,
+      110,
+      105,
+      38
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      80,
+      130,
+      50,
+      80,
+      120,
+      44
+    ],
+    "Farm B": [
+      110,
+      100,
+      37,
+      110,
+      105,
+      38
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8302778931826095665,
+    "data": 8233366033765498780,
+    "style": 8235047054198200479,
+    "layout": 5804416663669606774,
+    "transform": 15440176017437497867,
+    "difficulty": 9074247386052652796
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "tonnes"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278553_line_000005.png",
+  "metadata_path": "metadata\\v2_217278553_line_000005.json",
+  "content_fingerprint": "0ee9196c4ef4b940ba21c38cfb1305546c76eba4771fc6eefd5ca2db4e6ffd5a",
+  "image_sha256": "e2a2b38025f8d929a9c6f2a5f043af96ce3b7723ab71bb1689c5a4f6097f71e2"
+}

@@ -1,0 +1,49 @@
+Base model
+Dataset study
+pilot01
+study-4d2f0de7c1ea
+Training objective
+Target observed weaknesses
+Balanced general control
+Training preset
+Controlled pilot · 5 steps
+Live demonstration · 1 step
+Optimization settings
+Start training
+
+Request accepted · progress updates automatically
+
+Frozen study · 20 general / 20 targeted / 8 validation / 16 heldout. Target focus: Arithmetic, Multi step.
+
+Training monitor
+General
+completed
+
+Step 5 / 5 · epoch 1.00 · loss 2.780 · 31.8 s
+
+8,19,200 trainable / 50,83,01,504 parameters · 1.90 GiB reserved
+
+Validation loss 4.506
+
+Targeted
+completed
+
+Step 5 / 5 · epoch 1.00 · loss 1.221 · 21.3 s
+
+8,19,200 trainable / 50,83,01,504 parameters · 1.68 GiB reserved
+
+Validation loss 4.535
+
+Held-out comparison
+Group	Correct / observed	95% Wilson interval	Median latency
+Base	6 / 16 · 38%	18%–61%	0.41 s
+General	6 / 16 · 38%	18%–61%	0.47 s
+Targeted	6 / 16 · 38%	18%–61%	0.50 s
+
+Base to general · 0.00 pp · 0 gained, 0 lost · paired p = 1.000 · relative 0.0%
+
+Base to targeted · 0.00 pp · 0 gained, 0 lost · paired p = 1.000 · relative 0.0%
+
+General to targeted · 0.00 pp · 0 gained, 0 lost · paired p = 1.000 · relative 0.0%
+
+Accuracy by capability and difficulty

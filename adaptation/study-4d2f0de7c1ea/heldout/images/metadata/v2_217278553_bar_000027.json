@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_217278553_bar_000027",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Riverside",
+    "Parkside",
+    "Brookfield",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      2455,
+      2555,
+      785,
+      2980,
+      3170
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      2455,
+      2555,
+      785,
+      2980,
+      3170
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      2455,
+      2555,
+      785,
+      2980,
+      3170
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 17040711138713452220,
+    "data": 15402767934698481391,
+    "style": 13558268004310405168,
+    "layout": 17254228044814911990,
+    "transform": 1091144843640492449,
+    "difficulty": 2212427912140044708
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "people"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278553_bar_000027.png",
+  "metadata_path": "metadata\\v2_217278553_bar_000027.json",
+  "content_fingerprint": "46831dfdd1ab803449f73e983b355f329a08be1aecd948f039bd2bc3074bcf02",
+  "image_sha256": "572c79db3702011e93fc9f821d496973a93a034cedb7afe668057bab6d2b9eb6"
+}

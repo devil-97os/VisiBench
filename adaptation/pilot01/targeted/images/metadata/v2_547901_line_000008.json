@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_547901_line_000008",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Geography",
+    "Physics",
+    "Chemistry"
+  ],
+  "series": {
+    "Class A": [
+      80,
+      75,
+      70
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      80,
+      75,
+      70
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      80,
+      75,
+      70
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 247423835727523096,
+    "data": 5476445899497129043,
+    "style": 16712833637481821723,
+    "layout": 845590092783929582,
+    "transform": 3387400625238390930,
+    "difficulty": 10161696549811774018
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "points"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547901_line_000008.png",
+  "metadata_path": "metadata\\v2_547901_line_000008.json",
+  "content_fingerprint": "30e4c293571df86fda02b48b091201afeff0eaab99c73e990c6c4e71b7431b4c",
+  "image_sha256": "0802426152341891e2038f355cfb7b557cad70b51765799b247399337f9ea8eb"
+}

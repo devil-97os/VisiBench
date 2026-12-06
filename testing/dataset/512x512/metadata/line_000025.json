@@ -1,0 +1,121 @@
+{
+  "sample_id": "line_000025",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June"
+  ],
+  "series": {
+    "Building A": [
+      346,
+      423,
+      280,
+      355,
+      439,
+      272
+    ],
+    "Building B": [
+      408,
+      398,
+      267,
+      420,
+      392,
+      259
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      346,
+      423,
+      280,
+      355,
+      439,
+      272
+    ],
+    "Building B": [
+      408,
+      398,
+      267,
+      420,
+      392,
+      259
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      346,
+      423,
+      280,
+      355,
+      439,
+      272
+    ],
+    "Building B": [
+      408,
+      398,
+      267,
+      420,
+      392,
+      259
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7622482000588554,
+    "line_width": 1.858779566550182,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 20
+  },
+  "seeds": {
+    "domain": 10296521946183654938,
+    "data": 16132776124820247448,
+    "style": 9904024676132133457,
+    "layout": 3896738843117932055,
+    "transform": 16714097699312888902,
+    "difficulty": 8122379219541438594
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kWh"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000025.png",
+  "metadata_path": "metadata\\line_000025.json",
+  "content_fingerprint": "7bcc4abf275425a9a327bab98dd400b330c46e6c6e9d21d7e937047e3a7b91bf",
+  "image_sha256": "22e7908596c3d410d6c583f02d6f4e70503db0fb7b00ada456b4f269bf9c893c"
+}

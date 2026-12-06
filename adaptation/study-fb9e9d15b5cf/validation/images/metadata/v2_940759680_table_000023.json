@@ -1,0 +1,144 @@
+{
+  "sample_id": "v2_940759680_table_000023",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "Science",
+    "History",
+    "English",
+    "Art",
+    "Geography",
+    "Physics",
+    "Chemistry",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      55,
+      95,
+      50,
+      90,
+      37,
+      95,
+      43,
+      60,
+      70
+    ],
+    "Class B": [
+      65,
+      90,
+      38,
+      50,
+      39,
+      80,
+      65,
+      100,
+      60
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      55,
+      95,
+      50,
+      90,
+      37,
+      95,
+      43,
+      60,
+      70
+    ],
+    "Class B": [
+      65,
+      90,
+      38,
+      50,
+      39,
+      80,
+      65,
+      100,
+      60
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      55,
+      95,
+      50,
+      90,
+      37,
+      95,
+      43,
+      60,
+      70
+    ],
+    "Class B": [
+      65,
+      90,
+      38,
+      50,
+      39,
+      80,
+      65,
+      100,
+      60
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "academic",
+    "background": "#ffffff",
+    "foreground": "#222222",
+    "palette": [
+      "#355c7d",
+      "#6c9a8b",
+      "#c06c84",
+      "#d9a441"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 17671035011452189117,
+    "data": 9997156686798900433,
+    "style": 13800851967928176367,
+    "layout": 15157090983264614361,
+    "transform": 13478358347445113925,
+    "difficulty": 805704034325157898
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759680_table_000023.png",
+  "metadata_path": "metadata\\v2_940759680_table_000023.json",
+  "content_fingerprint": "864666572bb4333e2fe0a516267dcf640c53cd13d24b027c89ca0cc4c9cbcdc2",
+  "image_sha256": "994ca159a26c9eaf9b5d659c7bde0a4475e7c7e891a6e0cd9dd28dca3c888e75"
+}

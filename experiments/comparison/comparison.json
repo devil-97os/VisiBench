@@ -1,0 +1,165 @@
+{
+  "base_id": "7182c1ee4fd54719a9c524f114b432ab",
+  "adapted_id": "6090bb9a970748089665d9e84b1391df",
+  "summary": {
+    "count": 100,
+    "base_correct": 31,
+    "adapted_correct": 31,
+    "base_accuracy": 0.31,
+    "adapted_accuracy": 0.31,
+    "change_pp": 0.0,
+    "relative_change": 0.0,
+    "incorrect_to_correct": 0,
+    "correct_to_incorrect": 0,
+    "both_correct": 31,
+    "both_incorrect": 65,
+    "transitions": {
+      "incorrect -> incorrect": 65,
+      "correct -> correct": 31,
+      "unparseable -> unparseable": 3,
+      "ambiguous -> ambiguous": 1
+    },
+    "invalid_transitions": {
+      "unparseable -> unparseable": 3,
+      "ambiguous -> ambiguous": 1
+    },
+    "latency_pair_count": 100,
+    "mean_latency_change": -0.06427299100381788,
+    "low_support": false
+  },
+  "same_prompt": true,
+  "same_generation": true,
+  "same_processor": true,
+  "same_seed": true,
+  "categories": {
+    "arithmetic": {
+      "count": 16,
+      "base_correct": 0,
+      "adapted_correct": 0,
+      "base_accuracy": 0.0,
+      "adapted_accuracy": 0.0,
+      "change_pp": 0.0,
+      "relative_change": null,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 0,
+      "both_correct": 0,
+      "both_incorrect": 16,
+      "transitions": {
+        "incorrect -> incorrect": 16
+      },
+      "invalid_transitions": {},
+      "latency_pair_count": 16,
+      "mean_latency_change": 0.09362398748999112,
+      "low_support": false
+    },
+    "comparison": {
+      "count": 20,
+      "base_correct": 14,
+      "adapted_correct": 14,
+      "base_accuracy": 0.7,
+      "adapted_accuracy": 0.7,
+      "change_pp": 0.0,
+      "relative_change": 0.0,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 0,
+      "both_correct": 14,
+      "both_incorrect": 6,
+      "transitions": {
+        "incorrect -> incorrect": 6,
+        "correct -> correct": 14
+      },
+      "invalid_transitions": {},
+      "latency_pair_count": 20,
+      "mean_latency_change": -0.5151897799951257,
+      "low_support": false
+    },
+    "extraction": {
+      "count": 17,
+      "base_correct": 13,
+      "adapted_correct": 13,
+      "base_accuracy": 0.7647058823529411,
+      "adapted_accuracy": 0.7647058823529411,
+      "change_pp": 0.0,
+      "relative_change": 0.0,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 0,
+      "both_correct": 13,
+      "both_incorrect": 4,
+      "transitions": {
+        "incorrect -> incorrect": 4,
+        "correct -> correct": 13
+      },
+      "invalid_transitions": {},
+      "latency_pair_count": 17,
+      "mean_latency_change": 0.028191029409165767,
+      "low_support": false
+    },
+    "multi_step": {
+      "count": 16,
+      "base_correct": 0,
+      "adapted_correct": 0,
+      "base_accuracy": 0.0,
+      "adapted_accuracy": 0.0,
+      "change_pp": 0.0,
+      "relative_change": null,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 0,
+      "both_correct": 0,
+      "both_incorrect": 16,
+      "transitions": {
+        "incorrect -> incorrect": 16
+      },
+      "invalid_transitions": {},
+      "latency_pair_count": 16,
+      "mean_latency_change": 0.07828094373689964,
+      "low_support": false
+    },
+    "ratios_percentages": {
+      "count": 16,
+      "base_correct": 0,
+      "adapted_correct": 0,
+      "base_accuracy": 0.0,
+      "adapted_accuracy": 0.0,
+      "change_pp": 0.0,
+      "relative_change": null,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 0,
+      "both_correct": 0,
+      "both_incorrect": 15,
+      "transitions": {
+        "incorrect -> incorrect": 15,
+        "ambiguous -> ambiguous": 1
+      },
+      "invalid_transitions": {
+        "ambiguous -> ambiguous": 1
+      },
+      "latency_pair_count": 16,
+      "mean_latency_change": 0.03409801250381861,
+      "low_support": false
+    },
+    "trend": {
+      "count": 15,
+      "base_correct": 4,
+      "adapted_correct": 4,
+      "base_accuracy": 0.26666666666666666,
+      "adapted_accuracy": 0.26666666666666666,
+      "change_pp": 0.0,
+      "relative_change": 0.0,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 0,
+      "both_correct": 4,
+      "both_incorrect": 8,
+      "transitions": {
+        "correct -> correct": 4,
+        "incorrect -> incorrect": 8,
+        "unparseable -> unparseable": 3
+      },
+      "invalid_transitions": {
+        "unparseable -> unparseable": 3
+      },
+      "latency_pair_count": 15,
+      "mean_latency_change": 0.0067467933249038955,
+      "low_support": false
+    }
+  }
+}

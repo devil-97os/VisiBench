@@ -1,0 +1,87 @@
+{
+  "sample_id": "v2_613031_bar_000210",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Parkside",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      3975,
+      4005,
+      1335
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3975,
+      4005,
+      1335
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3975,
+      4005,
+      1335
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8677974504287367194,
+    "data": 18170050193434055140,
+    "style": 9465451967312665849,
+    "layout": 74995553603276641,
+    "transform": 3389966998769383173,
+    "difficulty": 18408237939509229138
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "people",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_bar_000210.png",
+  "metadata_path": "metadata\\v2_613031_bar_000210.json",
+  "content_fingerprint": "24b0423666535373e3ba572c54717d692981d4419707ee131f24cae992af5167",
+  "image_sha256": "e48f14457f7b89e61b47d2ece53c34d848aa852b0b27bb19603575005f1a98ae"
+}

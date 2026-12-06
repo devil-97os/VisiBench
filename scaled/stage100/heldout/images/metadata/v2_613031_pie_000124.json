@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_613031_pie_000124",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 2",
+    "Week 4",
+    "Week 7",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Team Red": [
+      70,
+      26,
+      38,
+      25,
+      65
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      70,
+      26,
+      38,
+      25,
+      65
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      70,
+      26,
+      38,
+      25,
+      65
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 267,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 13027896997198707999,
+    "data": 2948816584613051520,
+    "style": 1207564510897199577,
+    "layout": 7394896700265040387,
+    "transform": 3883070787804891972,
+    "difficulty": 11453897079083877963
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    31.0,
+    12.0,
+    17.0,
+    11.0,
+    29.0
+  ],
+  "image_path": "images\\v2_613031_pie_000124.png",
+  "metadata_path": "metadata\\v2_613031_pie_000124.json",
+  "content_fingerprint": "81e8019b5eff56b17436f0daf8232a695b6f3375ff1e37f487ab2d660fa51422",
+  "image_sha256": "0ab5596a7bfe8584068050f905ea1ed0bf4a4ebb89724b223b21ff110add3915"
+}

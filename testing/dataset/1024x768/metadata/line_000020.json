@@ -1,0 +1,121 @@
+{
+  "sample_id": "line_000020",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Finance",
+  "title": "Monthly Operating Costs",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "series": {
+    "Payroll": [
+      273,
+      295,
+      219,
+      268,
+      259,
+      294
+    ],
+    "Operations": [
+      277.8,
+      261.5,
+      286.5,
+      275.4,
+      282.8,
+      290.3
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Payroll": [
+      273,
+      295,
+      219,
+      268,
+      259,
+      294
+    ],
+    "Operations": [
+      277.8,
+      261.5,
+      286.5,
+      275.4,
+      282.8,
+      290.3
+    ]
+  },
+  "display_values": {
+    "Payroll": [
+      273,
+      295,
+      219,
+      268,
+      259,
+      294
+    ],
+    "Operations": [
+      277.8,
+      261.5,
+      286.5,
+      275.4,
+      282.8,
+      290.3
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 18,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.5582498015538274,
+    "line_width": 1.82285298916972,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 13210415394491788433,
+    "data": 17541348541800490554,
+    "style": 9028545883164709851,
+    "layout": 4259196710845546136,
+    "transform": 9578581240001789517,
+    "difficulty": 16015630298672984744
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000020.png",
+  "metadata_path": "metadata\\line_000020.json",
+  "content_fingerprint": "07df037f7658e04a07351da3c556485096fdb73cb892a47ec9507945efeb5643",
+  "image_sha256": "78f4c5182329a8b4f84e375a294d8dc236fe8a9ff3d085f99d7c8802afc9564c"
+}

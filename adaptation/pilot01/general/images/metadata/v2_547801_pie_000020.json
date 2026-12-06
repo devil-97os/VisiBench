@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_547801_pie_000020",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "East",
+    "West",
+    "Harbor",
+    "Market",
+    "Uptown"
+  ],
+  "series": {
+    "Online": [
+      115,
+      145,
+      65,
+      21,
+      31
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      115,
+      145,
+      65,
+      21,
+      31
+    ]
+  },
+  "display_values": {
+    "Online": [
+      115,
+      145,
+      65,
+      21,
+      31
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 169,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12440204881170084165,
+    "data": 8769121466068162561,
+    "style": 9230190549572102377,
+    "layout": 14731162794666941605,
+    "transform": 11096587602665215807,
+    "difficulty": 3406747105486569310
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    31.0,
+    38.0,
+    17.0,
+    6.0,
+    8.0
+  ],
+  "image_path": "images\\v2_547801_pie_000020.png",
+  "metadata_path": "metadata\\v2_547801_pie_000020.json",
+  "content_fingerprint": "379b0c06ba7af6295511e82cd7fc2d39e8797c010c7683b8600a878eed567f5c",
+  "image_sha256": "7d61a5b8b180d8bf3100430254bfd6c30af681fc9036fab9971b92013551cebd"
+}

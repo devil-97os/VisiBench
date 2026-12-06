@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_617676029_pie_000031",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Glass",
+    "Metal",
+    "Textiles",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      50,
+      170,
+      80,
+      160
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      50,
+      170,
+      80,
+      160
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      50,
+      170,
+      80,
+      160
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 200,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5641043600493949070,
+    "data": 13412086366660028556,
+    "style": 12883789922307481018,
+    "layout": 14342715064867405276,
+    "transform": 9702135906114308847,
+    "difficulty": 6160610859201339000
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    11.0,
+    37.0,
+    17.0,
+    35.0
+  ],
+  "image_path": "images/v2_617676029_pie_000031.png",
+  "metadata_path": "metadata/v2_617676029_pie_000031.json",
+  "content_fingerprint": "5927e38a778863fce6f059ad5f8d286f8c031271a764a33fd6608ea6b444d267",
+  "image_sha256": "ab9245944e3bdd8e009af73a5a128bba3e507b5d528f81536f0f79efc002d0fc"
+}

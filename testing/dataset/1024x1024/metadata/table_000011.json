@@ -1,0 +1,114 @@
+{
+  "sample_id": "table_000011",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "Oct"
+  ],
+  "series": {
+    "Platform": [
+      361,
+      275,
+      93,
+      52,
+      370
+    ],
+    "Devices": [
+      119,
+      38,
+      243,
+      283,
+      266
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      361,
+      275,
+      93,
+      52,
+      370
+    ],
+    "Devices": [
+      119,
+      38,
+      243,
+      283,
+      266
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      361,
+      275,
+      93,
+      52,
+      370
+    ],
+    "Devices": [
+      119,
+      38,
+      243,
+      283,
+      266
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 16,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6776549960162344,
+    "line_width": 2.2543798340456966,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 17222556192827128369,
+    "data": 6260323371467959321,
+    "style": 11450136951768559754,
+    "layout": 2217147021247508595,
+    "transform": 17736000220228176292,
+    "difficulty": 18036986217120350077
+  },
+  "resolution": [
+    1024,
+    1024
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000011.png",
+  "metadata_path": "metadata\\table_000011.json",
+  "content_fingerprint": "33b4d8241ba5e24b6471f6c7040007d482310e0dcb3c2bed734b8f44fa5ec4b6",
+  "image_sha256": "12cb611bd2ea8e6e52c79ba549fcf4953775e239b4d4c5382eb35e8c365ced10"
+}

@@ -1,0 +1,121 @@
+{
+  "sample_id": "bar_000016",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 2",
+    "Week 3",
+    "Week 6",
+    "Week 7",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Team Red": [
+      34.6,
+      59.0,
+      55.8,
+      28.3,
+      40.8,
+      48.8
+    ],
+    "Team Blue": [
+      29.2,
+      52.4,
+      32.0,
+      65.6,
+      31.5,
+      14.6
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      34.6,
+      59.0,
+      55.8,
+      28.3,
+      40.8,
+      48.8
+    ],
+    "Team Blue": [
+      29.2,
+      52.4,
+      32.0,
+      65.6,
+      31.5,
+      14.6
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      34.6,
+      59.0,
+      55.8,
+      28.3,
+      40.8,
+      48.8
+    ],
+    "Team Blue": [
+      29.2,
+      52.4,
+      32.0,
+      65.6,
+      31.5,
+      14.6
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#2878b5",
+      "#45a778",
+      "#f2a541",
+      "#bd5a63"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 16,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.48425355394835495,
+    "line_width": 1.9838280151811922,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 1116304478298008580,
+    "data": 4259312816787574464,
+    "style": 7539963701819007091,
+    "layout": 3812307649189493867,
+    "transform": 2116164450410507309,
+    "difficulty": 1471919647616485959
+  },
+  "resolution": [
+    512,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "km",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000016.png",
+  "metadata_path": "metadata\\bar_000016.json",
+  "content_fingerprint": "1457507834cdac806dece70a08550c8a7b5e61d3c36e6807a0f1ccfd4555de2a",
+  "image_sha256": "f552c9b8bc7e1b153cd3e4c4967e9f1d96d30814c16c9cdfb9780c7178d898ed"
+}

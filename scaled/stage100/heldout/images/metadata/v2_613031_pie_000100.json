@@ -1,0 +1,93 @@
+{
+  "sample_id": "v2_613031_pie_000100",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "History",
+    "Geography",
+    "Physics"
+  ],
+  "series": {
+    "Class A": [
+      70,
+      60,
+      38
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      70,
+      60,
+      38
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      70,
+      60,
+      38
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 117,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 471492578572900298,
+    "data": 11265880919263930110,
+    "style": 3278833863731337208,
+    "layout": 476554840363380573,
+    "transform": 16716941557532585006,
+    "difficulty": 5432921073307750655
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    42.0,
+    36.0,
+    23.0
+  ],
+  "image_path": "images\\v2_613031_pie_000100.png",
+  "metadata_path": "metadata\\v2_613031_pie_000100.json",
+  "content_fingerprint": "784deb3240e1def601efecf5d52d1e904a76847645cbad4f150f3c1529771963",
+  "image_sha256": "ae189f937ea552a3e55f0637dade6f72022f2196a9a6db690b9798fa2f5371d0"
+}

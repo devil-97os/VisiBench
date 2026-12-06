@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_547901_pie_000018",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Dental",
+    "Pediatrics",
+    "Cardiology",
+    "Dermatology",
+    "Eye care",
+    "Orthopedics",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      290,
+      85,
+      220,
+      24,
+      250,
+      60,
+      90
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      290,
+      85,
+      220,
+      24,
+      250,
+      60,
+      90
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      290,
+      85,
+      220,
+      24,
+      250,
+      60,
+      90
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 74,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14018768535301091666,
+    "data": 10629466537040261006,
+    "style": 15628397610163118431,
+    "layout": 13414922779311850470,
+    "transform": 3883327582027470465,
+    "difficulty": 2630023504083047704
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    28.0,
+    8.0,
+    22.0,
+    2.0,
+    25.0,
+    6.0,
+    9.0
+  ],
+  "image_path": "images\\v2_547901_pie_000018.png",
+  "metadata_path": "metadata\\v2_547901_pie_000018.json",
+  "content_fingerprint": "9f0c39145de50ccfef9ed866765fab5ee1f03230a71e64ea133df39083d125a7",
+  "image_sha256": "5411285b71fdd0ed3463e7219156bfdafe2984030d89e90fc348b48a730f1a0c"
+}

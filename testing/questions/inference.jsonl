@@ -1,0 +1,500 @@
+{"image": "../dataset/1024x768/images/table_000005.png", "question": "Add Mon and Thu in Home. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/line_000025.png", "question": "For Afternoon, which category ranks last by value?"}
+{"image": "../dataset/512x512/images/pie_000027.png", "question": "What is the absolute gap in percentage points between the labels for January and June?"}
+{"image": "../dataset/1280x720/images/bar_000009.png", "question": "What is the sum of all displayed values in Rail?"}
+{"image": "../dataset/512x768/images/table_000009.png", "question": "For Devices, what is the displayed value at Aug?"}
+{"image": "../dataset/1024x1024/images/line_000028.png", "question": "Between which adjacent categories does Catalog rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/512x768/images/pie_000010.png", "question": "Which category has the lowest value in Shift 1?"}
+{"image": "../dataset/768x768/images/bar_000023.png", "question": "What percentage of the sum across Lunch is contributed by its highest category? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/table_000008.png", "question": "What is Plastic plus Electronics in Site B?"}
+{"image": "../dataset/768x512/images/bar_000002.png", "question": "What percentage of the displayed total for In-store comes from Midtown? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/line_000014.png", "question": "Identify the two ends of the largest downward step in Building B, from left to right."}
+{"image": "../dataset/512x512/images/pie_000020.png", "question": "What percentage is printed for Fri?"}
+{"image": "../dataset/768x512/images/table_000011.png", "question": "How many categories in Morning exceed Pediatrics's value?"}
+{"image": "../dataset/512x512/images/bar_000018.png", "question": "In Devices, subtract the combined value of Aug and Oct from the combined value of Apr and May."}
+{"image": "../dataset/1280x720/images/line_000005.png", "question": "For Class A, what is the displayed value at Chemistry?"}
+{"image": "../dataset/1280x720/images/pie_000021.png", "question": "Using the printed percentages, how many percentage points separate Apr and Aug?"}
+{"image": "../dataset/1024x768/images/table_000014.png", "question": "What is the arithmetic mean of the displayed values in Morning? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/line_000017.png", "question": "Moving left to right, how many adjacent steps in Dinner go down?"}
+{"image": "../dataset/1024x1024/images/bar_000012.png", "question": "In Coastal, count the categories with values greater than the one for Wed."}
+{"image": "../dataset/768x768/images/pie_000016.png", "question": "What percentage is printed for November?"}
+{"image": "../dataset/768x768/images/table_000006.png", "question": "Add Wheat and Millet in Farm A. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/line_000027.png", "question": "Across the displayed categories, what is the average value in Coastal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/bar_000013.png", "question": "For Inland, express Wed as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/line_000024.png", "question": "Count the decreases between neighboring points in Bus."}
+{"image": "../dataset/1280x720/images/pie_000025.png", "question": "Which has the greater value in Web: Week 4 or Week 7?"}
+{"image": "../dataset/512x768/images/table_000015.png", "question": "How far apart are the Building A values for June and October, in kWh?"}
+{"image": "../dataset/1024x1024/images/bar_000007.png", "question": "For Online, what percentage of the displayed total is contributed by Airport and Uptown together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/pie_000006.png", "question": "What is the absolute gap in percentage points between the labels for Nutrition and Eye care?"}
+{"image": "../dataset/768x768/images/table_000014.png", "question": "For Payroll, what is the displayed value at Feb?"}
+{"image": "../dataset/1024x1024/images/line_000017.png", "question": "How does Web behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/1280x720/images/bar_000028.png", "question": "Does Week 8 have a higher value than Week 1 in Mobile?"}
+{"image": "../dataset/768x768/images/pie_000019.png", "question": "What is the absolute gap in percentage points between the labels for Laptops and Mice?"}
+{"image": "../dataset/512x512/images/table_000026.png", "question": "For Catalog, what is the combined value of Thu and Fri?"}
+{"image": "../dataset/768x512/images/line_000003.png", "question": "For Coastal, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/bar_000015.png", "question": "What value is shown for Computing in Class A?"}
+{"image": "../dataset/512x512/images/line_000007.png", "question": "Identify the start and end labels of the largest upward step in Online, in that order."}
+{"image": "../dataset/512x768/images/pie_000025.png", "question": "Which category has the lowest value in Adults?"}
+{"image": "../dataset/1280x720/images/table_000003.png", "question": "For Devices, what is Jun's value divided by Jul's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/bar_000001.png", "question": "For Class B, what is (History + Art) minus (Chemistry + Biology)?"}
+{"image": "../dataset/1280x720/images/pie_000020.png", "question": "What percentage is printed for Noodles?"}
+{"image": "../dataset/1024x768/images/table_000009.png", "question": "In Building A, what is the absolute difference between February and April?"}
+{"image": "../dataset/1280x720/images/line_000027.png", "question": "Between which adjacent categories does Farm B rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/1024x1024/images/bar_000014.png", "question": "In Children, is Northgate greater than Fairview?"}
+{"image": "../dataset/512x512/images/pie_000031.png", "question": "What is the absolute gap in percentage points between the labels for Headsets and Speakers?"}
+{"image": "../dataset/1024x768/images/table_000011.png", "question": "For Inland, what is (Tue + Thu) minus (Fri + Sun)?"}
+{"image": "../dataset/512x768/images/line_000002.png", "question": "What value is shown for Nov in Devices?"}
+{"image": "../dataset/1024x768/images/bar_000008.png", "question": "Across the displayed categories, what is the average value in Lunch? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/line_000020.png", "question": "How does Operations behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/768x768/images/pie_000020.png", "question": "For Home, which category ranks first by value?"}
+{"image": "../dataset/768x512/images/table_000024.png", "question": "In Site A, subtract the combined value of Batteries and Organics from the combined value of Metal and Electronics."}
+{"image": "../dataset/1024x1024/images/bar_000004.png", "question": "In Farm A, what is the ratio of Wheat to Peas, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/pie_000017.png", "question": "What percentage is printed for Sandwich?"}
+{"image": "../dataset/768x768/images/table_000021.png", "question": "Add the displayed values across all categories for Web."}
+{"image": "../dataset/1024x768/images/line_000003.png", "question": "Identify the start and end labels of the largest upward step in Class A, in that order."}
+{"image": "../dataset/1024x768/images/bar_000022.png", "question": "In Dinner, count the categories with values greater than the one for Noodles."}
+{"image": "../dataset/1280x720/images/pie_000014.png", "question": "What is the absolute gap in percentage points between the labels for Pasta and Soup?"}
+{"image": "../dataset/768x512/images/table_000017.png", "question": "For Bus, what percentage of the displayed total is contributed by Thu and Sat together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/line_000001.png", "question": "What is the sum of all displayed values in Lunch?"}
+{"image": "../dataset/1280x720/images/bar_000022.png", "question": "What value is shown for Aug in Platform?"}
+{"image": "../dataset/1280x720/images/line_000026.png", "question": "How does Catalog behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/768x512/images/pie_000020.png", "question": "Which has the greater value in Building A: April or June?"}
+{"image": "../dataset/1024x1024/images/table_000015.png", "question": "What is the sum of all displayed values in Dinner?"}
+{"image": "../dataset/768x768/images/bar_000026.png", "question": "What is the signed percentage change in Coastal from Mon to Tue? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/pie_000007.png", "question": "What percentage is printed for Monitors?"}
+{"image": "../dataset/1024x768/images/table_000013.png", "question": "Add Mon and Thu in Inland. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/line_000012.png", "question": "Identify the start and end labels of the largest upward step in Building B, in that order."}
+{"image": "../dataset/768x512/images/bar_000026.png", "question": "In Warehouse West, is Speakers greater than Monitors?"}
+{"image": "../dataset/768x512/images/pie_000014.png", "question": "Using the printed percentages, how many percentage points separate Routers and Speakers?"}
+{"image": "../dataset/1280x720/images/table_000006.png", "question": "For Warehouse East, what is the displayed value at Printers?"}
+{"image": "../dataset/768x512/images/line_000006.png", "question": "Add Monitors and Keyboards in Warehouse East. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/bar_000018.png", "question": "For Mobile, what is the combined value of Week 3 and Week 8?"}
+{"image": "../dataset/1024x1024/images/line_000023.png", "question": "How does Adults behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/768x512/images/pie_000018.png", "question": "For Morning, which is larger, Dental or Rehab?"}
+{"image": "../dataset/768x768/images/table_000028.png", "question": "For Mobile, what is Week 2's value divided by Week 5's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/bar_000004.png", "question": "What is the arithmetic mean of the displayed values in Home? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/pie_000015.png", "question": "Read the displayed percentage for Wed."}
+{"image": "../dataset/1280x720/images/table_000024.png", "question": "For Farm B, what percentage of the displayed total is contributed by Soy and Peas together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/line_000011.png", "question": "Moving left to right, how many adjacent steps in Operations go down?"}
+{"image": "../dataset/1024x768/images/bar_000016.png", "question": "How many categories in Dinner exceed Rice bowl's value?"}
+{"image": "../dataset/512x512/images/pie_000017.png", "question": "What is the absolute gap in percentage points between the labels for Docks and Routers?"}
+{"image": "../dataset/768x512/images/table_000025.png", "question": "Add Apr and Jun in Devices. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/line_000004.png", "question": "How far apart are the Warehouse East values for Docks and Speakers, in units?"}
+{"image": "../dataset/512x768/images/bar_000022.png", "question": "For Class A, what is the displayed value at Science?"}
+{"image": "../dataset/1024x768/images/line_000021.png", "question": "Between which adjacent categories does Online drop the most? Give the start and end labels in order."}
+{"image": "../dataset/768x768/images/pie_000004.png", "question": "For Home, which is larger, Fri or Sun?"}
+{"image": "../dataset/1024x1024/images/table_000020.png", "question": "What percentage of the displayed total for Online comes from Harbor? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/bar_000015.png", "question": "For Online, what percentage of the displayed total is contributed by Airport and Harbor together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/pie_000003.png", "question": "What percentage is printed for Physics?"}
+{"image": "../dataset/512x768/images/table_000011.png", "question": "How far apart are the totals for Line C and Line F after adding each row's numeric cells?"}
+{"image": "../dataset/512x512/images/line_000005.png", "question": "Between which adjacent categories does Class A rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/768x512/images/bar_000022.png", "question": "In Coastal, is Sun greater than Sat?"}
+{"image": "../dataset/512x768/images/pie_000006.png", "question": "Using the printed percentages, how many percentage points separate Airport and Harbor?"}
+{"image": "../dataset/1024x1024/images/table_000027.png", "question": "For Platform, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/line_000018.png", "question": "What is the arithmetic mean of the displayed values in Shift 1? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x1024/images/pie_000021.png", "question": "What percentage is printed for Sep?"}
+{"image": "../dataset/768x768/images/line_000010.png", "question": "How does Farm B behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/512x512/images/bar_000010.png", "question": "For Team Blue, which category ranks first by value?"}
+{"image": "../dataset/512x512/images/table_000028.png", "question": "What is the sum of all displayed values in Farm A?"}
+{"image": "../dataset/512x768/images/pie_000012.png", "question": "What is the absolute gap in percentage points between the labels for Soy and Rye?"}
+{"image": "../dataset/1024x768/images/table_000004.png", "question": "What value is shown for Soy in Farm A?"}
+{"image": "../dataset/768x768/images/line_000009.png", "question": "For Home, what percentage of the displayed total is contributed by Wed and Sat together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/bar_000012.png", "question": "For Warehouse East, which is larger, Docks or Speakers?"}
+{"image": "../dataset/1024x768/images/line_000027.png", "question": "Moving left to right, how many adjacent steps in Class A go down?"}
+{"image": "../dataset/512x768/images/pie_000021.png", "question": "What percentage is printed for Paper?"}
+{"image": "../dataset/768x512/images/table_000021.png", "question": "What is the sum of all displayed values in In-store?"}
+{"image": "../dataset/1024x1024/images/pie_000001.png", "question": "Using the printed percentages, how many percentage points separate Week 8 and Week 9?"}
+{"image": "../dataset/512x512/images/bar_000023.png", "question": "For Team Red, which category ranks first by value?"}
+{"image": "../dataset/1024x1024/images/table_000011.png", "question": "In Platform, subtract the combined value of Apr and Oct from the combined value of Feb and Mar."}
+{"image": "../dataset/768x512/images/line_000004.png", "question": "Between which adjacent categories does Class A rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/512x512/images/pie_000030.png", "question": "What percentage is printed for Jul?"}
+{"image": "../dataset/768x512/images/bar_000008.png", "question": "For Inland, which category ranks last by value?"}
+{"image": "../dataset/768x768/images/line_000008.png", "question": "For Lunch, express Tacos as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/table_000032.png", "question": "In Site A, what is the absolute difference between Plastic and Cardboard?"}
+{"image": "../dataset/1024x1024/images/table_000003.png", "question": "For Warehouse West, what is (Laptops + Docks) minus (Printers + Speakers)?"}
+{"image": "../dataset/1280x720/images/line_000008.png", "question": "Classify the successive steps of Class B. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/1024x768/images/pie_000010.png", "question": "What percentage is printed for Market?"}
+{"image": "../dataset/1280x720/images/bar_000023.png", "question": "For Team Red, which is larger, Week 8 or Week 10?"}
+{"image": "../dataset/1024x1024/images/pie_000019.png", "question": "Using the printed percentages, how many percentage points separate Soup and Stew?"}
+{"image": "../dataset/768x768/images/table_000022.png", "question": "How far apart are the totals for Sat and Sun after adding each row's numeric cells?"}
+{"image": "../dataset/1024x1024/images/line_000008.png", "question": "For Bus, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/bar_000023.png", "question": "Compare the series at Plastic. Which one is largest?"}
+{"image": "../dataset/768x512/images/line_000012.png", "question": "How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/1280x720/images/pie_000016.png", "question": "Read the displayed percentage for Tue."}
+{"image": "../dataset/768x768/images/table_000013.png", "question": "What percentage of the displayed total for Shift 1 comes from Line I? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x512/images/bar_000005.png", "question": "For Class B, which is larger, Math or Geography?"}
+{"image": "../dataset/512x512/images/table_000019.png", "question": "In Platform, what is the absolute difference between Apr and Oct?"}
+{"image": "../dataset/512x768/images/line_000017.png", "question": "Identify the start and end labels of the largest upward step in Site B, in that order."}
+{"image": "../dataset/1024x1024/images/pie_000006.png", "question": "What percentage is printed for Week 3?"}
+{"image": "../dataset/1024x768/images/table_000026.png", "question": "For Payroll, what percentage of the displayed total is contributed by Jun and Jul together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x512/images/bar_000001.png", "question": "In Shift 1, is Line B greater than Line I?"}
+{"image": "../dataset/1024x1024/images/line_000010.png", "question": "Classify the successive steps of Coastal. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/512x768/images/table_000013.png", "question": "What is the sum of all displayed values in Morning?"}
+{"image": "../dataset/1024x768/images/line_000017.png", "question": "Compare each series' final value minus its initial value. Which has the greatest positive change?"}
+{"image": "../dataset/1280x720/images/table_000004.png", "question": "Relative to September, by what percentage did Building A change at October? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/bar_000005.png", "question": "How many categories in Home exceed Mon's value?"}
+{"image": "../dataset/768x768/images/line_000001.png", "question": "Moving left to right, how many adjacent steps in Inland go down?"}
+{"image": "../dataset/512x512/images/table_000029.png", "question": "Across the displayed categories, what is the average value in Adults? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x512/images/line_000010.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../dataset/512x512/images/bar_000014.png", "question": "For Platform, which is larger, Apr or Sep?"}
+{"image": "../dataset/1024x1024/images/table_000026.png", "question": "What value is shown for May in Payroll?"}
+{"image": "../dataset/1024x768/images/pie_000025.png", "question": "Which has the greater value in Home: Thu or Sat?"}
+{"image": "../dataset/512x512/images/table_000021.png", "question": "For Home, what is Sat's value divided by Tue's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/line_000013.png", "question": "Classify the successive steps of Adults. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/512x768/images/line_000024.png", "question": "Compare each series' final value minus its initial value. Which has the greatest positive change?"}
+{"image": "../dataset/512x768/images/bar_000018.png", "question": "Does Stew have a higher value than Noodles in Lunch?"}
+{"image": "../dataset/1280x720/images/table_000015.png", "question": "How far apart are the Payroll values for Jan and Mar, in USD thousands?"}
+{"image": "../dataset/512x768/images/pie_000019.png", "question": "For Morning, which category ranks first by value?"}
+{"image": "../dataset/1280x720/images/table_000019.png", "question": "What value is shown for Central in Online?"}
+{"image": "../dataset/1280x720/images/line_000007.png", "question": "How does Adults behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/512x768/images/table_000003.png", "question": "For Rail, express Fri as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/line_000007.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../dataset/512x768/images/bar_000027.png", "question": "In Afternoon, count the categories with values greater than the one for Imaging."}
+{"image": "../dataset/512x768/images/pie_000028.png", "question": "Which has the greater value in Farm A: Wheat or Canola?"}
+{"image": "../dataset/512x768/images/table_000023.png", "question": "What is Jun plus Aug in Operations?"}
+{"image": "../dataset/768x768/images/line_000011.png", "question": "Identify the two ends of the largest downward step in Web, from left to right."}
+{"image": "../dataset/512x512/images/table_000003.png", "question": "For Coastal, what is the displayed value at Mon?"}
+{"image": "../dataset/768x512/images/table_000013.png", "question": "In Home, what is the ratio of Wed to Mon, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/bar_000018.png", "question": "How many categories in Shift 1 exceed Line C's value?"}
+{"image": "../dataset/1024x768/images/pie_000019.png", "question": "For Payroll, which category ranks first by value?"}
+{"image": "../dataset/1024x1024/images/line_000018.png", "question": "Classify the successive steps of Dinner. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/1024x1024/images/table_000024.png", "question": "Sum the displayed columns in each row. What is the absolute difference between the totals for Jun and Jul?"}
+{"image": "../dataset/768x512/images/table_000019.png", "question": "In Building A, subtract the combined value of April and June from the combined value of February and March."}
+{"image": "../dataset/768x512/images/bar_000028.png", "question": "Does December have a higher value than November in Building A?"}
+{"image": "../dataset/768x512/images/line_000009.png", "question": "Between which adjacent categories does Online rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/512x512/images/table_000011.png", "question": "For Class A, what is the displayed value at Math?"}
+{"image": "../dataset/1280x720/images/pie_000001.png", "question": "For Platform, which is larger, Feb or Nov?"}
+{"image": "../dataset/1280x720/images/table_000002.png", "question": "In Afternoon, what is the ratio of Nutrition to Eye care, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x1024/images/line_000002.png", "question": "Identify the start and end labels of the largest upward step in Site A, in that order."}
+{"image": "../dataset/512x512/images/bar_000008.png", "question": "For Web, which is larger, Week 5 or Week 6?"}
+{"image": "../dataset/768x768/images/table_000012.png", "question": "Add History and Computing in Class A. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/pie_000022.png", "question": "For Building A, which is larger, July or December?"}
+{"image": "../dataset/512x512/images/line_000009.png", "question": "Classify the successive steps of Platform. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/512x768/images/bar_000016.png", "question": "In Operations, is Apr greater than Dec?"}
+{"image": "../dataset/512x768/images/line_000020.png", "question": "Count the decreases between neighboring points in Platform."}
+{"image": "../dataset/768x512/images/pie_000027.png", "question": "For Bus, which category ranks first by value?"}
+{"image": "../dataset/768x768/images/bar_000005.png", "question": "For Web, which category ranks last by value?"}
+{"image": "../dataset/512x768/images/line_000007.png", "question": "Moving left to right, how many adjacent steps in Morning go down?"}
+{"image": "../dataset/1024x768/images/pie_000028.png", "question": "For Team Red, which is larger, Week 2 or Week 4?"}
+{"image": "../dataset/768x512/images/line_000023.png", "question": "Between which adjacent categories does Class A rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/768x768/images/bar_000024.png", "question": "Does Rehab have a higher value than Primary care in Morning?"}
+{"image": "../dataset/1024x1024/images/pie_000013.png", "question": "For Home, which is larger, Tue or Wed?"}
+{"image": "../dataset/512x512/images/line_000025.png", "question": "Moving left to right, how many adjacent steps in Building A go down?"}
+{"image": "../dataset/512x512/images/bar_000016.png", "question": "Does Week 2 have a higher value than Week 7 in Team Red?"}
+{"image": "../dataset/1280x720/images/pie_000010.png", "question": "Which has the greater value in Home: Mon or Sat?"}
+{"image": "../dataset/1024x768/images/bar_000024.png", "question": "Does Oakridge have a higher value than Central in Adults?"}
+{"image": "../dataset/512x512/images/pie_000001.png", "question": "Which has the greater value in Online: North or West?"}
+{"image": "../dataset/1024x1024/images/pie_000025.png", "question": "For Warehouse East, which is larger, Headsets or Routers?"}
+{"image": "../dataset/1024x1024/images/bar_000016.png", "question": "For Shift 1, which category ranks last by value?"}
+{"image": "../dataset/1024x768/images/pie_000002.png", "question": "Which has the greater value in Building A: April or October?"}
+{"image": "../dataset/1024x1024/images/bar_000005.png", "question": "Which category has the tallest complete stack?"}
+{"image": "../dataset/768x512/images/pie_000016.png", "question": "For Building A, which is larger, May or November?"}
+{"image": "../dataset/1024x1024/images/bar_000009.png", "question": "Which category has the tallest complete stack?"}
+{"image": "../dataset/768x512/images/pie_000015.png", "question": "For Farm A, which is larger, Rye or Millet?"}
+{"image": "../dataset/512x512/images/bar_000002.png", "question": "Which category has the tallest complete stack?"}
+{"image": "../dataset/1024x768/images/pie_000012.png", "question": "For Warehouse East, which is larger, Laptops or Keyboards?"}
+{"image": "../dataset/1024x1024/images/pie_000022.png", "question": "For Coastal, which is larger, Mon or Tue?"}
+{"image": "../dataset/768x512/images/pie_000007.png", "question": "For Adults, which is larger, Riverside or Hillview?"}
+{"image": "../dataset/1024x768/images/bar_000001.png", "question": "In Class A, what is the absolute difference between Art and Biology?"}
+{"image": "../dataset/1024x1024/images/bar_000007.png", "question": "For Online, what is Market's value divided by Airport's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/bar_000009.png", "question": "For Bus, what is the displayed value at Fri?"}
+{"image": "../dataset/768x512/images/table_000011.png", "question": "What is Dermatology plus Rehab in Morning?"}
+{"image": "../dataset/512x512/images/line_000004.png", "question": "In Warehouse West, what is the ratio of Speakers to Laptops, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/bar_000022.png", "question": "For Platform, what percentage of the displayed total is contributed by Jul and Oct together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x512/images/pie_000020.png", "question": "What percentage is printed for May?"}
+{"image": "../dataset/512x768/images/table_000008.png", "question": "For Site A, express Plastic as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/line_000001.png", "question": "Add Sandwich and Noodles in Lunch. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x1024/images/bar_000004.png", "question": "What is Wheat plus Soy in Farm A?"}
+{"image": "../dataset/1024x768/images/pie_000006.png", "question": "Read the displayed percentage for Rehab."}
+{"image": "../dataset/512x768/images/table_000015.png", "question": "What is July plus October in Building A?"}
+{"image": "../dataset/1280x720/images/line_000026.png", "question": "For Catalog, what is Fri's value divided by Thu's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x512/images/bar_000002.png", "question": "What value is shown for Harbor in Online?"}
+{"image": "../dataset/1280x720/images/table_000003.png", "question": "Which category has the greatest sum across the displayed series?"}
+{"image": "../dataset/512x512/images/pie_000020.png", "question": "What is the absolute gap in percentage points between the labels for Mon and Thu?"}
+{"image": "../dataset/512x768/images/line_000002.png", "question": "In Devices, subtract the combined value of Aug and Nov from the combined value of Jun and Jul."}
+{"image": "../dataset/1024x768/images/bar_000008.png", "question": "In Lunch, what is the absolute difference between Soup and Omelet?"}
+{"image": "../dataset/1280x720/images/pie_000021.png", "question": "Read the displayed percentage for Mar."}
+{"image": "../dataset/768x768/images/table_000014.png", "question": "What is the signed percentage change in Payroll from Oct to Nov? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/line_000027.png", "question": "Add the displayed values across all categories for Coastal."}
+{"image": "../dataset/512x512/images/bar_000018.png", "question": "After adding the displayed series within each category, which category has the largest total?"}
+{"image": "../dataset/768x512/images/pie_000014.png", "question": "What percentage is printed for Keyboards?"}
+{"image": "../dataset/1024x768/images/table_000011.png", "question": "How far apart are the Inland values for Tue and Wed, in mm?"}
+{"image": "../dataset/768x768/images/bar_000023.png", "question": "What percentage of the displayed total for Dinner comes from Sandwich? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/line_000005.png", "question": "In Class A, subtract the combined value of English and Geography from the combined value of Math and History."}
+{"image": "../dataset/512x512/images/pie_000027.png", "question": "What percentage is printed for October?"}
+{"image": "../dataset/768x768/images/table_000021.png", "question": "What percentage of the displayed total for Web comes from Week 6? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/line_000008.png", "question": "In Lunch, subtract the combined value of Tacos and Flatbread from the combined value of Salad and Pasta."}
+{"image": "../dataset/512x768/images/bar_000022.png", "question": "What is the arithmetic mean of the displayed values in Class A? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/pie_000012.png", "question": "What percentage is printed for Soy?"}
+{"image": "../dataset/512x512/images/line_000024.png", "question": "Between which adjacent categories does Bus drop the most? Give the start and end labels in order."}
+{"image": "../dataset/1024x768/images/table_000014.png", "question": "In Morning, what is the absolute difference between Cardiology and Rehab?"}
+{"image": "../dataset/768x768/images/bar_000026.png", "question": "For Coastal, what is Tue's value divided by Wed's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/pie_000019.png", "question": "What percentage is printed for Laptops?"}
+{"image": "../dataset/512x512/images/table_000026.png", "question": "For Catalog, what percentage of the displayed total is contributed by Mon and Fri together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/line_000018.png", "question": "For Shift 1, express Line J as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/bar_000015.png", "question": "For Online, what is the combined value of Airport and Market?"}
+{"image": "../dataset/768x768/images/pie_000020.png", "question": "Read the displayed percentage for Tue."}
+{"image": "../dataset/768x768/images/table_000028.png", "question": "Which category has the greatest sum across the displayed series?"}
+{"image": "../dataset/512x768/images/line_000014.png", "question": "Between which adjacent categories does Building B rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/768x768/images/bar_000018.png", "question": "For Mobile, express Week 1 as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/pie_000006.png", "question": "Read the displayed percentage for Harbor."}
+{"image": "../dataset/512x768/images/table_000013.png", "question": "Across the displayed categories, what is the average value in Morning? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/line_000017.png", "question": "Classify the successive steps of Dinner. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/1280x720/images/bar_000013.png", "question": "For Inland, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/pie_000007.png", "question": "What is the absolute gap in percentage points between the labels for Webcams and Routers?"}
+{"image": "../dataset/768x512/images/table_000021.png", "question": "How far apart are the Online values for South and Central, in USD thousands?"}
+{"image": "../dataset/1280x720/images/line_000008.png", "question": "Identify the two ends of the largest downward step in Class B, from left to right."}
+{"image": "../dataset/512x768/images/bar_000004.png", "question": "What value is shown for Thu in Catalog?"}
+{"image": "../dataset/512x512/images/table_000032.png", "question": "For Site B, what is (Paper + Metal) minus (Plastic + Wood)?"}
+{"image": "../dataset/1280x720/images/pie_000020.png", "question": "What is the absolute gap in percentage points between the labels for Rice bowl and Sandwich?"}
+{"image": "../dataset/768x768/images/line_000009.png", "question": "How far apart are the Home values for Mon and Sat, in views?"}
+{"image": "../dataset/1024x768/images/bar_000015.png", "question": "Add Art and Computing in Class A. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x1024/images/pie_000001.png", "question": "Read the displayed percentage for Week 9."}
+{"image": "../dataset/1024x768/images/line_000003.png", "question": "How does Class B behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/768x512/images/table_000025.png", "question": "For Platform, what is Mar's value divided by Jun's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/pie_000014.png", "question": "Read the displayed percentage for Salad."}
+{"image": "../dataset/1024x1024/images/table_000027.png", "question": "How far apart are the totals for Feb and Jun after adding each row's numeric cells?"}
+{"image": "../dataset/1024x768/images/line_000020.png", "question": "Between which adjacent categories does Operations rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/1024x1024/images/table_000015.png", "question": "What percentage of the sum across Dinner is contributed by its highest category? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/pie_000017.png", "question": "Using the printed percentages, how many percentage points separate Rice bowl and Sandwich?"}
+{"image": "../dataset/768x512/images/line_000006.png", "question": "How far apart are the Warehouse East values for Monitors and Speakers, in units?"}
+{"image": "../dataset/1024x1024/images/pie_000019.png", "question": "Read the displayed percentage for Tacos."}
+{"image": "../dataset/768x512/images/table_000017.png", "question": "For Bus, what is (Mon + Wed) minus (Thu + Fri)?"}
+{"image": "../dataset/512x512/images/line_000007.png", "question": "How does Online behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/512x768/images/pie_000021.png", "question": "What is the absolute gap in percentage points between the labels for Plastic and Wood?"}
+{"image": "../dataset/1024x768/images/table_000013.png", "question": "What is the arithmetic mean of the displayed values in Coastal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/line_000005.png", "question": "In Class A, subtract the combined value of Physics and Biology from the combined value of Science and Geography."}
+{"image": "../dataset/512x512/images/pie_000031.png", "question": "What percentage is printed for Routers?"}
+{"image": "../dataset/768x512/images/line_000003.png", "question": "Between which adjacent categories does Coastal drop the most? Give the start and end labels in order."}
+{"image": "../dataset/768x768/images/table_000006.png", "question": "What is the arithmetic mean of the displayed values in Farm B? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x1024/images/pie_000021.png", "question": "What is the absolute gap in percentage points between the labels for Feb and Apr?"}
+{"image": "../dataset/1024x1024/images/table_000011.png", "question": "Add Feb and Mar in Devices. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/line_000027.png", "question": "Count the decreases between neighboring points in Farm A."}
+{"image": "../dataset/512x512/images/pie_000017.png", "question": "Read the displayed percentage for Laptops."}
+{"image": "../dataset/1280x720/images/table_000006.png", "question": "For Warehouse East, what is the combined value of Mice and Printers?"}
+{"image": "../dataset/1024x1024/images/line_000008.png", "question": "In Bus, what is the ratio of Tue to Wed, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/table_000004.png", "question": "For Building B, what is the displayed value at August?"}
+{"image": "../dataset/768x512/images/line_000012.png", "question": "Identify the start and end labels of the largest upward step in Class B, in that order."}
+{"image": "../dataset/768x768/images/pie_000003.png", "question": "Using the printed percentages, how many percentage points separate Science and Geography?"}
+{"image": "../dataset/512x768/images/table_000023.png", "question": "Add Jun and Sep in Payroll. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x1024/images/line_000023.png", "question": "What is Northgate plus Fairview in Adults?"}
+{"image": "../dataset/512x512/images/pie_000015.png", "question": "What is the absolute gap in percentage points between the labels for Wed and Sun?"}
+{"image": "../dataset/512x768/images/table_000003.png", "question": "For Rail, what is the displayed value at Thu?"}
+{"image": "../dataset/1024x768/images/line_000021.png", "question": "Between which adjacent categories does Online rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/512x512/images/table_000011.png", "question": "In Class B, subtract the combined value of Chemistry and Biology from the combined value of Art and Geography."}
+{"image": "../dataset/768x768/images/pie_000016.png", "question": "Using the printed percentages, how many percentage points separate February and June?"}
+{"image": "../dataset/1024x1024/images/line_000028.png", "question": "Classify the successive steps of Home. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/1024x768/images/table_000004.png", "question": "What is the arithmetic mean of the displayed values in Farm A? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/line_000027.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../dataset/1280x720/images/table_000024.png", "question": "What value is shown for Millet in Farm A?"}
+{"image": "../dataset/1024x768/images/pie_000010.png", "question": "What is the absolute gap in percentage points between the labels for South and Uptown?"}
+{"image": "../dataset/768x768/images/line_000025.png", "question": "Moving left to right, how many adjacent steps in Morning go down?"}
+{"image": "../dataset/768x512/images/table_000024.png", "question": "What is Metal plus Batteries in Site A?"}
+{"image": "../dataset/512x512/images/line_000013.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../dataset/1024x1024/images/pie_000006.png", "question": "What is the absolute gap in percentage points between the labels for Week 1 and Week 7?"}
+{"image": "../dataset/1024x768/images/bar_000022.png", "question": "In Dinner, is Noodles greater than Stew?"}
+{"image": "../dataset/1024x1024/images/table_000020.png", "question": "What value is shown for West in Online?"}
+{"image": "../dataset/512x768/images/line_000017.png", "question": "Classify the successive steps of Site A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/1024x1024/images/bar_000012.png", "question": "Does Thu have a higher value than Fri in Coastal?"}
+{"image": "../dataset/1280x720/images/pie_000016.png", "question": "Using the printed percentages, how many percentage points separate Wed and Sun?"}
+{"image": "../dataset/512x512/images/table_000021.png", "question": "What is Thu plus Sun in Catalog?"}
+{"image": "../dataset/1024x1024/images/table_000003.png", "question": "For Warehouse East, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/line_000011.png", "question": "Classify the successive steps of Mobile. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/512x512/images/table_000019.png", "question": "For Platform, what is the displayed value at Jun?"}
+{"image": "../dataset/768x512/images/bar_000022.png", "question": "Which category has the highest value in Coastal?"}
+{"image": "../dataset/512x512/images/pie_000030.png", "question": "What is the absolute gap in percentage points between the labels for Apr and Nov?"}
+{"image": "../dataset/1024x1024/images/line_000002.png", "question": "How does Site A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/512x512/images/bar_000010.png", "question": "At Week 7, which series has the highest value?"}
+{"image": "../dataset/512x512/images/table_000028.png", "question": "For Farm A, what is the combined value of Millet and Peas?"}
+{"image": "../dataset/512x768/images/table_000009.png", "question": "For Platform, what percentage of the displayed total is contributed by Mar and Oct together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/table_000026.png", "question": "What value is shown for Dec in Payroll?"}
+{"image": "../dataset/1280x720/images/bar_000023.png", "question": "At Week 6, which series has the highest value?"}
+{"image": "../dataset/768x512/images/line_000010.png", "question": "Count the decreases between neighboring points in Mobile."}
+{"image": "../dataset/1280x720/images/table_000002.png", "question": "Sum the displayed columns in each row. What is the absolute difference between the totals for Pediatrics and Orthopedics?"}
+{"image": "../dataset/768x512/images/bar_000008.png", "question": "Which has the greater value in Inland: Wed or Sun?"}
+{"image": "../dataset/512x768/images/line_000020.png", "question": "Classify the successive steps of Platform. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/512x512/images/table_000029.png", "question": "For Adults, what percentage of the displayed total is contributed by Brookfield and Fairview together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x512/images/table_000013.png", "question": "What value is shown for Tue in Home?"}
+{"image": "../dataset/1024x768/images/bar_000016.png", "question": "For Dinner, which category ranks last by value?"}
+{"image": "../dataset/1024x1024/images/line_000018.png", "question": "Between which adjacent categories does Lunch drop the most? Give the start and end labels in order."}
+{"image": "../dataset/1024x1024/images/table_000026.png", "question": "In Payroll, what is the absolute difference between Jan and Dec?"}
+{"image": "../dataset/768x512/images/bar_000001.png", "question": "For Shift 1, which category ranks last by value?"}
+{"image": "../dataset/512x768/images/table_000011.png", "question": "For Shift 2, what percentage of the displayed total is contributed by Line E and Line F together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x512/images/line_000009.png", "question": "Identify the two ends of the largest downward step in In-store, from left to right."}
+{"image": "../dataset/1280x720/images/table_000015.png", "question": "What value is shown for Mar in Payroll?"}
+{"image": "../dataset/1024x1024/images/bar_000014.png", "question": "In Adults, count the categories with values greater than the one for Brookfield."}
+{"image": "../dataset/768x768/images/line_000010.png", "question": "Identify the two ends of the largest downward step in Farm A, from left to right."}
+{"image": "../dataset/768x768/images/table_000022.png", "question": "What is the signed percentage change in Rail from Tue to Wed? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/table_000005.png", "question": "In Home, subtract the combined value of Wed and Thu from the combined value of Mon and Tue."}
+{"image": "../dataset/768x512/images/bar_000026.png", "question": "How many categories in Warehouse East exceed Webcams's value?"}
+{"image": "../dataset/768x768/images/table_000013.png", "question": "How far apart are the Shift 1 values for Line F and Line I, in items?"}
+{"image": "../dataset/512x768/images/line_000007.png", "question": "Between which adjacent categories does Morning drop the most? Give the start and end labels in order."}
+{"image": "../dataset/1024x1024/images/table_000024.png", "question": "For Payroll, what is the displayed value at Nov?"}
+{"image": "../dataset/512x768/images/bar_000027.png", "question": "Which has the greater value in Afternoon: Primary care or Dental?"}
+{"image": "../dataset/1280x720/images/line_000011.png", "question": "Between which adjacent categories does Payroll drop the most? Give the start and end labels in order."}
+{"image": "../dataset/512x512/images/table_000003.png", "question": "Add Mon and Wed in Coastal. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/table_000012.png", "question": "How far apart are the Class A values for Math and Chemistry, in points?"}
+{"image": "../dataset/1024x768/images/bar_000023.png", "question": "In Site A, count the categories with values greater than the one for Batteries."}
+{"image": "../dataset/768x512/images/table_000019.png", "question": "What value is shown for February in Building A?"}
+{"image": "../dataset/1280x720/images/line_000007.png", "question": "Count the decreases between neighboring points in Adults."}
+{"image": "../dataset/1280x720/images/table_000019.png", "question": "For Online, express West as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/bar_000012.png", "question": "In Warehouse East, is Printers greater than Speakers?"}
+{"image": "../dataset/768x768/images/line_000001.png", "question": "Between which adjacent categories does Coastal drop the most? Give the start and end labels in order."}
+{"image": "../dataset/1024x768/images/table_000009.png", "question": "For Building A, what percentage of the displayed total is contributed by April and May together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/bar_000018.png", "question": "Does Line A have a higher value than Line E in Shift 2?"}
+{"image": "../dataset/1024x768/images/line_000007.png", "question": "Between which adjacent categories does Bus drop the most? Give the start and end labels in order."}
+{"image": "../dataset/512x768/images/pie_000025.png", "question": "Which category has the highest value in Adults?"}
+{"image": "../dataset/512x768/images/bar_000005.png", "question": "In Home, is Sat greater than Thu?"}
+{"image": "../dataset/1024x1024/images/line_000010.png", "question": "Between which adjacent categories does Inland rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/512x512/images/bar_000008.png", "question": "Does Week 5 have a higher value than Week 1 in Mobile?"}
+{"image": "../dataset/512x512/images/line_000012.png", "question": "Identify the two ends of the largest downward step in Building A, from left to right."}
+{"image": "../dataset/1280x720/images/pie_000010.png", "question": "For Home, which category ranks first by value?"}
+{"image": "../dataset/768x512/images/line_000023.png", "question": "Identify the two ends of the largest downward step in Class A, from left to right."}
+{"image": "../dataset/1280x720/images/bar_000028.png", "question": "Which category has the lowest value in Web?"}
+{"image": "../dataset/1024x768/images/pie_000019.png", "question": "For Payroll, which is larger, Jan or Jun?"}
+{"image": "../dataset/512x512/images/line_000025.png", "question": "Classify the successive steps of Building A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/768x512/images/bar_000005.png", "question": "Which category has the lowest value in Class B?"}
+{"image": "../dataset/1024x1024/images/pie_000013.png", "question": "Which category has the lowest value in Home?"}
+{"image": "../dataset/512x512/images/line_000009.png", "question": "Between which adjacent categories does Platform drop the most? Give the start and end labels in order."}
+{"image": "../dataset/768x768/images/bar_000024.png", "question": "For Morning, which is larger, Nutrition or Rehab?"}
+{"image": "../dataset/1024x1024/images/line_000017.png", "question": "Identify the two ends of the largest downward step in Web, from left to right."}
+{"image": "../dataset/512x768/images/pie_000019.png", "question": "Which category has the lowest value in Morning?"}
+{"image": "../dataset/1024x768/images/line_000017.png", "question": "Identify the start and end labels of the largest upward step in Bus, in that order."}
+{"image": "../dataset/768x768/images/bar_000005.png", "question": "In Web, count the categories with values greater than the one for Week 7."}
+{"image": "../dataset/768x512/images/pie_000027.png", "question": "Which has the greater value in Bus: Tue or Sat?"}
+{"image": "../dataset/512x768/images/line_000024.png", "question": "Identify the two ends of the largest downward step in Rail, from left to right."}
+{"image": "../dataset/512x512/images/bar_000014.png", "question": "For Platform, which category ranks last by value?"}
+{"image": "../dataset/768x512/images/line_000004.png", "question": "Between which adjacent categories does Class A drop the most? Give the start and end labels in order."}
+{"image": "../dataset/1024x768/images/pie_000025.png", "question": "Which category has the highest value in Home?"}
+{"image": "../dataset/512x768/images/bar_000016.png", "question": "At Dec, which series has the highest value?"}
+{"image": "../dataset/1024x768/images/pie_000012.png", "question": "Which category has the highest value in Warehouse East?"}
+{"image": "../dataset/512x512/images/bar_000023.png", "question": "How many categories in Team Blue exceed Week 6's value?"}
+{"image": "../dataset/1024x1024/images/pie_000025.png", "question": "For Warehouse East, which category ranks last by value?"}
+{"image": "../dataset/768x512/images/bar_000028.png", "question": "How many categories in Building B exceed January's value?"}
+{"image": "../dataset/512x768/images/pie_000010.png", "question": "Which has the greater value in Shift 1: Line A or Line I?"}
+{"image": "../dataset/512x768/images/bar_000018.png", "question": "For Lunch, which category ranks first by value?"}
+{"image": "../dataset/512x768/images/pie_000028.png", "question": "Which category has the highest value in Farm A?"}
+{"image": "../dataset/1024x768/images/bar_000024.png", "question": "How many categories in Adults exceed Oakridge's value?"}
+{"image": "../dataset/512x512/images/pie_000001.png", "question": "For Online, which category ranks first by value?"}
+{"image": "../dataset/1024x1024/images/bar_000016.png", "question": "For Shift 1, which category ranks first by value?"}
+{"image": "../dataset/1024x768/images/pie_000002.png", "question": "For Building A, which category ranks last by value?"}
+{"image": "../dataset/512x512/images/bar_000016.png", "question": "How many categories in Team Blue exceed Week 3's value?"}
+{"image": "../dataset/1024x768/images/pie_000028.png", "question": "For Team Red, which category ranks first by value?"}
+{"image": "../dataset/768x512/images/pie_000018.png", "question": "Which category has the highest value in Morning?"}
+{"image": "../dataset/1280x720/images/pie_000025.png", "question": "For Web, which is larger, Week 2 or Week 10?"}
+{"image": "../dataset/768x768/images/pie_000004.png", "question": "Which has the greater value in Home: Thu or Fri?"}
+{"image": "../dataset/512x512/images/pie_000022.png", "question": "For Building A, which is larger, February or July?"}
+{"image": "../dataset/768x512/images/pie_000015.png", "question": "Which has the greater value in Farm A: Rice or Rye?"}
+{"image": "../dataset/768x512/images/pie_000016.png", "question": "Which has the greater value in Building A: May or July?"}
+{"image": "../dataset/1280x720/images/pie_000001.png", "question": "For Platform, which is larger, Feb or Mar?"}
+{"image": "../dataset/1024x1024/images/pie_000022.png", "question": "Which has the greater value in Coastal: Sat or Sun?"}
+{"image": "../dataset/768x512/images/pie_000007.png", "question": "Which has the greater value in Adults: Riverside or Fairview?"}
+{"image": "../dataset/1024x1024/images/bar_000004.png", "question": "In Farm B, what is the absolute difference between Rice and Rye?"}
+{"image": "../dataset/1280x720/images/bar_000009.png", "question": "In Bus, what is the ratio of Wed to Fri, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x1024/images/bar_000007.png", "question": "What value is shown for East in Online?"}
+{"image": "../dataset/1024x768/images/bar_000001.png", "question": "Which category has the greatest sum across the displayed series?"}
+{"image": "../dataset/768x512/images/bar_000002.png", "question": "In In-store, what is the absolute difference between East and Midtown?"}
+{"image": "../dataset/768x768/images/bar_000023.png", "question": "In Lunch, what is the ratio of Salad to Soup, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/bar_000026.png", "question": "For Coastal, what is the displayed value at Tue?"}
+{"image": "../dataset/1280x720/images/bar_000022.png", "question": "What is the arithmetic mean of the displayed values in Platform? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/bar_000018.png", "question": "For Platform, what is Aug's value divided by Mar's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/table_000021.png", "question": "What value is shown for Week 8 in Web?"}
+{"image": "../dataset/1280x720/images/line_000026.png", "question": "For Home, what is (Tue + Thu) minus (Fri + Sat)?"}
+{"image": "../dataset/512x768/images/bar_000022.png", "question": "For Class A, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/pie_000020.png", "question": "What is the absolute gap in percentage points between the labels for Fri and Sat?"}
+{"image": "../dataset/768x768/images/table_000028.png", "question": "What is the arithmetic mean of the displayed values in Mobile? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/line_000009.png", "question": "What value is shown for Wed in Catalog?"}
+{"image": "../dataset/768x768/images/bar_000018.png", "question": "After adding the displayed series within each category, which category has the largest total?"}
+{"image": "../dataset/768x512/images/pie_000020.png", "question": "What is the absolute gap in percentage points between the labels for April and July?"}
+{"image": "../dataset/512x768/images/table_000013.png", "question": "For Afternoon, what is the combined value of Imaging and Orthopedics?"}
+{"image": "../dataset/768x512/images/line_000006.png", "question": "What value is shown for Monitors in Warehouse East?"}
+{"image": "../dataset/512x768/images/bar_000004.png", "question": "In Catalog, what is the absolute difference between Thu and Fri?"}
+{"image": "../dataset/768x512/images/table_000011.png", "question": "For Morning, what is Pediatrics's value divided by Imaging's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/line_000004.png", "question": "For Warehouse East, what percentage of the displayed total is contributed by Printers and Routers together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/bar_000008.png", "question": "For Dinner, what is the displayed value at Pasta?"}
+{"image": "../dataset/1024x1024/images/table_000015.png", "question": "How far apart are the totals for Pasta and Stew after adding each row's numeric cells?"}
+{"image": "../dataset/512x768/images/line_000001.png", "question": "For Lunch, express Stew as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/bar_000015.png", "question": "For Online, what is (Central + Airport) minus (Harbor + Market)?"}
+{"image": "../dataset/1024x768/images/table_000014.png", "question": "What value is shown for Orthopedics in Afternoon?"}
+{"image": "../dataset/512x512/images/line_000005.png", "question": "What percentage of the displayed total for Class A comes from Geography? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/bar_000015.png", "question": "Add the displayed values across all categories for Class A."}
+{"image": "../dataset/512x512/images/table_000026.png", "question": "In Catalog, subtract the combined value of Thu and Fri from the combined value of Tue and Wed."}
+{"image": "../dataset/1024x1024/images/line_000023.png", "question": "For Adults, what is the displayed value at Northgate?"}
+{"image": "../dataset/1280x720/images/bar_000013.png", "question": "Relative to Fri, by what percentage did Inland change at Sat? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/table_000014.png", "question": "What is Oct plus Nov in Payroll?"}
+{"image": "../dataset/512x768/images/line_000002.png", "question": "For Platform, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/table_000011.png", "question": "For Coastal, what is the displayed value at Mon?"}
+{"image": "../dataset/768x768/images/line_000027.png", "question": "For Inland, express Tue as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/table_000011.png", "question": "Across the displayed categories, what is the average value in Class B? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/line_000018.png", "question": "Add Line E and Line J in Shift 1. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x512/images/table_000021.png", "question": "What value is shown for Market in In-store?"}
+{"image": "../dataset/1280x720/images/line_000005.png", "question": "In Class B, what is the ratio of Geography to Physics, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/table_000023.png", "question": "What is the sum of all displayed values in Operations?"}
+{"image": "../dataset/768x512/images/line_000003.png", "question": "Add Wed and Fri in Coastal. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x512/images/table_000025.png", "question": "For Platform, what is the displayed value at Apr?"}
+{"image": "../dataset/1024x1024/images/line_000008.png", "question": "What percentage of the displayed total for Bus comes from Tue? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/table_000004.png", "question": "What is the arithmetic mean of the displayed values in Building A? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/line_000008.png", "question": "For Lunch, what percentage of the displayed total is contributed by Pasta and Flatbread together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/table_000002.png", "question": "What value is shown for Eye care in Morning?"}
+{"image": "../dataset/1024x768/images/line_000020.png", "question": "Compare each series' final value minus its initial value. Which has the greatest positive change?"}
+{"image": "../dataset/512x512/images/table_000019.png", "question": "In Platform, what is the ratio of Jun to Oct, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/table_000015.png", "question": "Add the displayed values across all categories for Building A."}
+{"image": "../dataset/1024x1024/images/table_000003.png", "question": "For Warehouse West, what is the displayed value at Speakers?"}
+{"image": "../dataset/512x768/images/line_000017.png", "question": "From the leftmost to the rightmost point, which series has the largest net increase?"}
+{"image": "../dataset/1024x768/images/table_000013.png", "question": "For Inland, express Thu as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/table_000008.png", "question": "How far apart are the totals for Plastic and Electronics after adding each row's numeric cells?"}
+{"image": "../dataset/1024x1024/images/table_000011.png", "question": "For Devices, what is the displayed value at Mar?"}
+{"image": "../dataset/1280x720/images/line_000017.png", "question": "Between which adjacent categories does Dinner rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/768x768/images/table_000006.png", "question": "For Farm B, express Oats as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/table_000009.png", "question": "Sum the displayed columns in each row. What is the absolute difference between the totals for Jun and Jul?"}
+{"image": "../dataset/1280x720/images/table_000003.png", "question": "For Devices, express the largest displayed value as a percentage of the displayed total. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/line_000008.png", "question": "Between which adjacent categories does Class A rise the most? Give the two labels in left-to-right order."}
+{"image": "../dataset/768x512/images/table_000024.png", "question": "For Site A, what is the displayed value at Metal?"}
+{"image": "../dataset/512x768/images/line_000014.png", "question": "Count the decreases between neighboring points in Building A."}
+{"image": "../dataset/768x512/images/table_000017.png", "question": "For Bus, express Thu as a percentage of the sum across categories. Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x768/images/table_000004.png", "question": "For Farm A, what is (Wheat + Rice) minus (Soy + Peas)?"}
+{"image": "../dataset/512x512/images/table_000032.png", "question": "Add the displayed values across all categories for Site B."}
+{"image": "../dataset/1280x720/images/line_000027.png", "question": "How does Farm A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/1024x1024/images/table_000027.png", "question": "For Devices, what is the displayed value at Feb?"}
+{"image": "../dataset/1024x1024/images/line_000028.png", "question": "Count the decreases between neighboring points in Home."}
+{"image": "../dataset/1024x1024/images/table_000020.png", "question": "For Online, what is Harbor's value divided by Midtown's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/table_000024.png", "question": "How far apart are the Farm A values for Barley and Millet, in tonnes?"}
+{"image": "../dataset/1024x1024/images/table_000026.png", "question": "After adding the displayed series within each category, which category has the largest total?"}
+{"image": "../dataset/1024x1024/images/line_000002.png", "question": "Moving left to right, how many adjacent steps in Site A go down?"}
+{"image": "../dataset/1024x768/images/table_000005.png", "question": "For Home, what is the displayed value at Tue?"}
+{"image": "../dataset/512x512/images/line_000013.png", "question": "Between which adjacent categories does Adults drop the most? Give the start and end labels in order."}
+{"image": "../dataset/512x768/images/table_000011.png", "question": "What percentage of the displayed total for Shift 2 comes from Line F? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x768/images/table_000003.png", "question": "What is Fri plus Sat in Bus?"}
+{"image": "../dataset/768x512/images/table_000013.png", "question": "Add Tue and Thu in Home. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/line_000025.png", "question": "Between which adjacent categories does Morning drop the most? Give the start and end labels in order."}
+{"image": "../dataset/512x512/images/table_000021.png", "question": "What value is shown for Mon in Home?"}
+{"image": "../dataset/1024x768/images/line_000027.png", "question": "How does Class A behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/1280x720/images/table_000015.png", "question": "Relative to May, by what percentage did Payroll change at Jul? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/table_000003.png", "question": "For Coastal, what is the combined value of Mon and Sat?"}
+{"image": "../dataset/768x768/images/table_000012.png", "question": "For Class A, what is (Math + History) minus (English + Computing)?"}
+{"image": "../dataset/768x768/images/line_000011.png", "question": "Moving left to right, how many adjacent steps in Web go down?"}
+{"image": "../dataset/1024x768/images/table_000009.png", "question": "What value is shown for February in Building A?"}
+{"image": "../dataset/512x768/images/line_000007.png", "question": "How does Morning behave from left to right? Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}
+{"image": "../dataset/1024x1024/images/table_000024.png", "question": "For Operations, what is Nov's value divided by Jun's value? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/512x512/images/table_000029.png", "question": "How far apart are the Adults values for Central and Brookfield, in people?"}
+{"image": "../dataset/1280x720/images/table_000019.png", "question": "Add East and Central in Online. What percentage of the sum across all categories is that? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1280x720/images/line_000007.png", "question": "Identify the two ends of the largest downward step in Adults, from left to right."}
+{"image": "../dataset/512x512/images/table_000028.png", "question": "For Farm A, what is the displayed value at Rice?"}
+{"image": "../dataset/1280x720/images/line_000011.png", "question": "Identify the start and end labels of the largest upward step in Operations, in that order."}
+{"image": "../dataset/768x768/images/table_000022.png", "question": "What percentage of the displayed total for Rail comes from Sat? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x512/images/table_000019.png", "question": "Across the displayed categories, what is the average value in Building A? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/pie_000016.png", "question": "Which has the greater value in Building A: June or December?"}
+{"image": "../dataset/768x768/images/table_000013.png", "question": "For Shift 1, what percentage of the displayed total is contributed by Line F and Line I together? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/1024x1024/images/line_000018.png", "question": "Count the decreases between neighboring points in Dinner."}
+{"image": "../dataset/1024x768/images/pie_000006.png", "question": "Which has the greater value in Morning: Nutrition or Eye care?"}
+{"image": "../dataset/1024x768/images/table_000026.png", "question": "In Payroll, what is the ratio of Nov to Aug, expressed as a decimal? Round to two decimal places, with exact halves rounded away from zero."}
+{"image": "../dataset/768x768/images/line_000010.png", "question": "Count the decreases between neighboring points in Farm B."}
+{"image": "../dataset/1280x720/images/table_000006.png", "question": "How far apart are the Warehouse East values for Headsets and Printers, in units?"}
+{"image": "../dataset/512x512/images/pie_000031.png", "question": "For Warehouse East, which is larger, Routers or Speakers?"}
+{"image": "../dataset/768x512/images/line_000010.png", "question": "Identify the two ends of the largest downward step in Mobile, from left to right."}
+{"image": "../dataset/768x512/images/pie_000014.png", "question": "Which has the greater value in Warehouse East: Laptops or Speakers?"}
+{"image": "../dataset/768x512/images/line_000023.png", "question": "Count the decreases between neighboring points in Class A."}
+{"image": "../dataset/512x512/images/pie_000015.png", "question": "For Home, which category ranks last by value?"}
+{"image": "../dataset/1024x1024/images/line_000010.png", "question": "Count the decreases between neighboring points in Coastal."}
+{"image": "../dataset/512x512/images/bar_000010.png", "question": "Which category has the lowest value in Team Blue?"}
+{"image": "../dataset/512x512/images/pie_000020.png", "question": "Which category has the highest value in Home?"}

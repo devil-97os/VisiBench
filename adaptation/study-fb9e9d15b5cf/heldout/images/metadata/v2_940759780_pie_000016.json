@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_940759780_pie_000016",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "North",
+    "South",
+    "West",
+    "Harbor",
+    "Market",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      55,
+      100,
+      160,
+      190,
+      185,
+      180
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      55,
+      100,
+      160,
+      190,
+      185,
+      180
+    ]
+  },
+  "display_values": {
+    "Online": [
+      55,
+      100,
+      160,
+      190,
+      185,
+      180
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 349,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13468290554485636010,
+    "data": 1878182397701325552,
+    "style": 7748801146781006983,
+    "layout": 12037180919601176045,
+    "transform": 2079902555893953855,
+    "difficulty": 5136700397625130864
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    6.0,
+    11.0,
+    18.0,
+    22.0,
+    21.0,
+    21.0
+  ],
+  "image_path": "images\\v2_940759780_pie_000016.png",
+  "metadata_path": "metadata\\v2_940759780_pie_000016.json",
+  "content_fingerprint": "54d9363a2028bc83a077824a7d9de0ac9c5abb1e266185467d589b634c53c5d4",
+  "image_sha256": "7f677fdcdd8b51cc7086d2afae867c93b1f227c6ec3b154a5de4894daeab9ef0"
+}

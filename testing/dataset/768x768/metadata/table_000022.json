@@ -1,0 +1,121 @@
+{
+  "sample_id": "table_000022",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      1901,
+      1695,
+      2211,
+      381,
+      444,
+      1418
+    ],
+    "Rail": [
+      1434,
+      395,
+      909,
+      2537,
+      1415,
+      1610
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1901,
+      1695,
+      2211,
+      381,
+      444,
+      1418
+    ],
+    "Rail": [
+      1434,
+      395,
+      909,
+      2537,
+      1415,
+      1610
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1901,
+      1695,
+      2211,
+      381,
+      444,
+      1418
+    ],
+    "Rail": [
+      1434,
+      395,
+      909,
+      2537,
+      1415,
+      1610
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 10,
+    "title_size": 16,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7273619405117333,
+    "line_width": 2.5950425217077524,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 7363463221474478169,
+    "data": 2749680969809490968,
+    "style": 3784573986248489014,
+    "layout": 18413057965913632096,
+    "transform": 13012927759717499487,
+    "difficulty": 14988649080327218098
+  },
+  "resolution": [
+    768,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000022.png",
+  "metadata_path": "metadata\\table_000022.json",
+  "content_fingerprint": "3960fe7280bbea6b3f4ef797093cfb35e349e8df49fcadcab7bf2ff0373bf213",
+  "image_sha256": "a9775cf3b4f190d8b169e6da9232c0187d4747d797d1e89ce6f325628b8c3ad9"
+}

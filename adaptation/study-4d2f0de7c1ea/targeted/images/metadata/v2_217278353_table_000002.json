@@ -1,0 +1,116 @@
+{
+  "sample_id": "v2_217278353_table_000002",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Website analytics",
+  "title": "Daily Page Views",
+  "categories": [
+    "Tue",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Home": [
+      4540,
+      4540,
+      7070,
+      2035,
+      7015
+    ],
+    "Catalog": [
+      7050,
+      5735,
+      6165,
+      2470,
+      3210
+    ]
+  },
+  "units": "views",
+  "x_label": "Category",
+  "y_label": "views",
+  "raw_values": {
+    "Home": [
+      4540,
+      4540,
+      7070,
+      2035,
+      7015
+    ],
+    "Catalog": [
+      7050,
+      5735,
+      6165,
+      2470,
+      3210
+    ]
+  },
+  "display_values": {
+    "Home": [
+      4540,
+      4540,
+      7070,
+      2035,
+      7015
+    ],
+    "Catalog": [
+      7050,
+      5735,
+      6165,
+      2470,
+      3210
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5396377005791041970,
+    "data": 10462402674491289551,
+    "style": 17330997268619573772,
+    "layout": 12384817930488015080,
+    "transform": 15697716057543743435,
+    "difficulty": 2309017614112923948
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_217278353_table_000002.png",
+  "metadata_path": "metadata\\v2_217278353_table_000002.json",
+  "content_fingerprint": "20db4ac74d2c9978f066abe11362dfc730734f282f4612159f5117576b39debd",
+  "image_sha256": "fc6ab91a278258be5060990267fd54b4800105563088a3a521f14c8c002e2093"
+}

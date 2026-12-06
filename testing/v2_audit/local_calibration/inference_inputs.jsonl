@@ -1,0 +1,12 @@
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_bar_000065.png", "question": "In Building A, subtract the combined value of August and November from the combined value of March and April. Give your answer in kWh."}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_table_000004.png", "question": "In Inland, what is the absolute difference between Wed and Fri? Give your answer in mm."}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_line_000020.png", "question": "What value is shown for Wood in Site A? Give your answer in kg."}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_pie_000096.png", "question": "Using the printed percentages, how many percentage points separate Line E and Line J?"}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_bar_000010.png", "question": "Which has the greater value in Payroll: Apr or Sep?"}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_line_000015.png", "question": "Count the decreases between neighboring points in Warehouse East."}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_table_000080.png", "question": "In Shift 2, subtract the combined value of Line G and Line H from the combined value of Line A and Line F. Give your answer in items."}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_pie_000008.png", "question": "What percentage is printed for Line J?"}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_pie_000051.png", "question": "Use the printed percentages. Of Monitors and Docks combined in Warehouse East, what percentage comes from Docks? Give the nearest whole percent (round halves up)."}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_table_000011.png", "question": "Does Millet have a higher value than Canola in Farm B?"}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_bar_000025.png", "question": "In Coastal, what is the absolute difference between Fri and Sat? Give your answer in mm."}
+{"image": "F:\\AI\\testing\\v2_audit\\questions\\..\\dataset\\images\\v2_406001_line_000093.png", "question": "Classify the successive steps of Farm A. Choose one: strictly increasing, strictly decreasing, constant, or mixed (all other patterns)."}

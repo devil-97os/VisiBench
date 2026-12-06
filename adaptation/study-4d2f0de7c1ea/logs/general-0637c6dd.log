@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "F:\AI\visibench\adapt\pilot.py", line 136, in <module>
+    else: fit(args.root,args.action,args.output or args.root/"runs"/args.action,args.steps,lr=args.lr,seed=args.seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\AI\visibench\adapt\pilot.py", line 26, in fit
+    _optimize(root,arm,out,protocol,budget,lr,seed)
+  File "F:\AI\visibench\adapt\pilot.py", line 49, in _optimize
+    result=train(engine,output=out.resolve(),datasets=data,settings={"steps":budget,"lr":lr,"seed":seed},curriculum=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\AI\visibench\adapt\smoke_train.py", line 140, in train
+    if (output/"cancel").exists(): raise InterruptedError("Cancelled at optimizer boundary")
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+InterruptedError: Cancelled at optimizer boundary

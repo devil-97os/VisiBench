@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_940759580_pie_000018",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Jan",
+    "Mar",
+    "Sep",
+    "Nov"
+  ],
+  "series": {
+    "Platform": [
+      125,
+      360,
+      410,
+      405
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      125,
+      360,
+      410,
+      405
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      125,
+      360,
+      410,
+      405
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 216,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 16502240694510630041,
+    "data": 5544649421266923820,
+    "style": 13596455825593678766,
+    "layout": 16535564006853317410,
+    "transform": 1234565537770582053,
+    "difficulty": 1903914794654332163
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    10.0,
+    28.0,
+    32.0,
+    31.0
+  ],
+  "image_path": "images\\v2_940759580_pie_000018.png",
+  "metadata_path": "metadata\\v2_940759580_pie_000018.json",
+  "content_fingerprint": "ad50184a30afe4e0660ac7bae4d984f7b2cfbc2aa697f9a3daadfcb0226654dd",
+  "image_sha256": "b1fdff5a7b654dd526b3626ab9254e1ccbd1dfa6e65663a30cd926583b82fa37"
+}

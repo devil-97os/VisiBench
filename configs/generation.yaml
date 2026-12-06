@@ -1,0 +1,13 @@
+count: 100
+visual_type: mixed
+difficulty: medium
+seed: 42
+split: train
+domain: mixed
+output: datasets/demo
+resolution: 768x512
+image_format: png
+workers: 1
+overwrite: false
+styles: random
+max_attempts: 3

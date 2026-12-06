@@ -1,0 +1,96 @@
+{
+  "sample_id": "pie_000032",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Rice",
+    "Soy",
+    "Millet"
+  ],
+  "series": {
+    "Farm A": [
+      30,
+      138,
+      135,
+      122
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      30,
+      138,
+      135,
+      122
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      30,
+      138,
+      135,
+      122
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 15,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6681561208950101,
+    "line_width": 2.2499929480511884,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 297,
+    "counterclock": false
+  },
+  "seeds": {
+    "domain": 14703912608295972338,
+    "data": 18187159130486577933,
+    "style": 8214839100823433177,
+    "layout": 2381021844159362747,
+    "transform": 12718452480638305404,
+    "difficulty": 15557371837923761130
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "0.1.2",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    7.0,
+    32.0,
+    32.0,
+    29.0
+  ],
+  "image_path": "images\\pie_000032.png",
+  "metadata_path": "metadata\\pie_000032.json",
+  "content_fingerprint": "6cb5a2d79a9c7a9cfba9a72ca0e9c0e23308c918d3bb49a9c467ebdc04af7a46",
+  "image_sha256": "b084a5b26157fe87e8a1b86989915b6deb3664d037df2ced00a54602dddedb04"
+}

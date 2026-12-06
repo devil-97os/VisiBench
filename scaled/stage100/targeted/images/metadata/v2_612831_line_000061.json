@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_612831_line_000061",
+  "visual_type": "line",
+  "subtype": "seasonal",
+  "semantic_domain": "Environmental statistics",
+  "title": "Quarterly Recycling Totals",
+  "categories": [
+    "Paper",
+    "Plastic",
+    "Cardboard",
+    "Wood",
+    "Organics"
+  ],
+  "series": {
+    "Site A": [
+      170,
+      235,
+      95,
+      160,
+      215
+    ]
+  },
+  "units": "kg",
+  "x_label": "Category",
+  "y_label": "kg",
+  "raw_values": {
+    "Site A": [
+      170,
+      235,
+      95,
+      160,
+      215
+    ]
+  },
+  "display_values": {
+    "Site A": [
+      170,
+      235,
+      95,
+      160,
+      215
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 8201497629778759496,
+    "data": 4583480972993817865,
+    "style": 13854064241485052963,
+    "layout": 12241970784862769461,
+    "transform": 10390453748719048887,
+    "difficulty": 11054826985696870280
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "kg"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612831_line_000061.png",
+  "metadata_path": "metadata\\v2_612831_line_000061.json",
+  "content_fingerprint": "6b0f1cbab14a258a82f2098a4ea7ac438ac807366aa84cf5b95283df7b29968c",
+  "image_sha256": "ef503a9a2dc11e349277a05b1f81a6c677689caa6a3f0ced74c02e4149452c71"
+}

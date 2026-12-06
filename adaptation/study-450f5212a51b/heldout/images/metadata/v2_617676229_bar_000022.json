@@ -1,0 +1,144 @@
+{
+  "sample_id": "v2_617676229_bar_000022",
+  "visual_type": "bar",
+  "subtype": "horizontal",
+  "semantic_domain": "Sports",
+  "title": "Training Distance by Week",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 7",
+    "Week 8",
+    "Week 9",
+    "Week 10"
+  ],
+  "series": {
+    "Team Red": [
+      70,
+      38,
+      27,
+      65,
+      34,
+      55,
+      55,
+      9,
+      60
+    ],
+    "Team Blue": [
+      14,
+      43,
+      55,
+      22,
+      65,
+      19,
+      13,
+      28,
+      55
+    ]
+  },
+  "units": "km",
+  "x_label": "Category",
+  "y_label": "km",
+  "raw_values": {
+    "Team Red": [
+      70,
+      38,
+      27,
+      65,
+      34,
+      55,
+      55,
+      9,
+      60
+    ],
+    "Team Blue": [
+      14,
+      43,
+      55,
+      22,
+      65,
+      19,
+      13,
+      28,
+      55
+    ]
+  },
+  "display_values": {
+    "Team Red": [
+      70,
+      38,
+      27,
+      65,
+      34,
+      55,
+      55,
+      9,
+      60
+    ],
+    "Team Blue": [
+      14,
+      43,
+      55,
+      22,
+      65,
+      19,
+      13,
+      28,
+      55
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 5215355505701920384,
+    "data": 4867907490864057903,
+    "style": 3630674662897131595,
+    "layout": 1018806562916281871,
+    "transform": 16961695822200038664,
+    "difficulty": 12066792028620930093
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "km",
+    "y": "Category"
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676229_bar_000022.png",
+  "metadata_path": "metadata/v2_617676229_bar_000022.json",
+  "content_fingerprint": "a8eb7ec148ef048581fda5018d1b0949263964565c540cfd05958e11ee2eb4b2",
+  "image_sha256": "171507f55eba448f54b1498fafd5108c232119192abb047ddd51563fb51330cd"
+}

@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_612731_pie_000067",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Manufacturing",
+  "title": "Production Line Output",
+  "categories": [
+    "Line A",
+    "Line B",
+    "Line D",
+    "Line F"
+  ],
+  "series": {
+    "Shift 1": [
+      650,
+      1100,
+      375,
+      665
+    ]
+  },
+  "units": "items",
+  "x_label": "Category",
+  "y_label": "items",
+  "raw_values": {
+    "Shift 1": [
+      650,
+      1100,
+      375,
+      665
+    ]
+  },
+  "display_values": {
+    "Shift 1": [
+      650,
+      1100,
+      375,
+      665
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 72,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10080121467683906831,
+    "data": 8739802941916140611,
+    "style": 17843242100458729549,
+    "layout": 5970359004839101286,
+    "transform": 9018313418692169078,
+    "difficulty": 10803608153239533406
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    23.0,
+    39.0,
+    13.0,
+    24.0
+  ],
+  "image_path": "images\\v2_612731_pie_000067.png",
+  "metadata_path": "metadata\\v2_612731_pie_000067.json",
+  "content_fingerprint": "8d9d67b22308f2ef8cf6bb2309cdc399ed5b75e85c200a15c3c95366d1c25e61",
+  "image_sha256": "4a61f6780bacac29510756f988bef81df75f35ca066ab2e08d70dea0b18439e5"
+}

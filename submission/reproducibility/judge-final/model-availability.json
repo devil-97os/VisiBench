@@ -1,0 +1,56 @@
+[
+  {
+    "key": "smol",
+    "label": "SmolVLM Base",
+    "available": false,
+    "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "reason": "Local runtime or weights unavailable"
+  },
+  {
+    "key": "lora",
+    "label": "SmolVLM LoRA",
+    "available": false,
+    "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "reason": "Local runtime or weights unavailable"
+  },
+  {
+    "key": "ollama",
+    "label": "Qwen3-VL · Ollama",
+    "available": true,
+    "revision": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "model": "qwen3-vl:4b-instruct-q4_K_M",
+    "reason": "Installed locally"
+  },
+  {
+    "key": "gemini",
+    "label": "Gemini",
+    "available": false,
+    "model": null,
+    "revision": null,
+    "limits": [
+      10,
+      120000,
+      110,
+      400000
+    ],
+    "requests_24h": 0,
+    "reason": "Backend API credential unavailable"
+  },
+  {
+    "key": "groq",
+    "label": "Qwen · Groq",
+    "available": false,
+    "model": null,
+    "revision": null,
+    "limits": [
+      25,
+      8000,
+      110,
+      200000
+    ],
+    "requests_24h": 0,
+    "reason": "Backend API credential unavailable"
+  }
+]

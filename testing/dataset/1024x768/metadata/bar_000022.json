@@ -1,0 +1,107 @@
+{
+  "sample_id": "bar_000022",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Rice bowl",
+    "Noodles",
+    "Stew",
+    "Omelet"
+  ],
+  "series": {
+    "Lunch": [
+      247,
+      257,
+      235,
+      335
+    ],
+    "Dinner": [
+      46,
+      31,
+      55,
+      40
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      247,
+      257,
+      235,
+      335
+    ],
+    "Dinner": [
+      46,
+      31,
+      55,
+      40
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      247,
+      257,
+      235,
+      335
+    ],
+    "Dinner": [
+      46,
+      31,
+      55,
+      40
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 13,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.6129296247696823,
+    "line_width": 2.366020090157172,
+    "marker": "^",
+    "legend_position": "upper left",
+    "annotate": false,
+    "rotation": 0
+  },
+  "seeds": {
+    "domain": 425611839063141132,
+    "data": 9024356038414503442,
+    "style": 14190590835393789836,
+    "layout": 15895148000472211517,
+    "transform": 5819416353768991571,
+    "difficulty": 3776369273495725347
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "meals"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\bar_000022.png",
+  "metadata_path": "metadata\\bar_000022.json",
+  "content_fingerprint": "e54f5b33afb0cca8a646895730e0a4a2727f4b1bcadcdd564e26bda5a92574c2",
+  "image_sha256": "13257570743355d95f37e121cf2bc1d4aa3e217926f72c9456ecd5b13782ff7a"
+}

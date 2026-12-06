@@ -1,0 +1,196 @@
+{
+  "experiment_id": "24b0a85c015346f6865ec8f8fc5b7da1",
+  "started_at": "2026-11-30T12:16:36.068237+00:00",
+  "finished_at": "2026-11-30T12:16:38.156744+00:00",
+  "protocol": {
+    "dataset_path": "F:\\AI\\testing\\questions",
+    "dataset_manifest_sha256": "e1cffb7dd0b67afcc6f37b313f0ad24c5aab3ec7f7365a8df6fe9fb8b65e04a1",
+    "dataset_fingerprint": "82da0f47d69cf95028a126df9292da554ad5f83c078ac55e73c307c53409d4a6",
+    "panel": [
+      {
+        "sample_id": "diagnostic_bar_000138_q02",
+        "image_id": "bar_000138",
+        "image_sha256": "13257570743355d95f37e121cf2bc1d4aa3e217926f72c9456ecd5b13782ff7a",
+        "question": "In Dinner, is Noodles greater than Stew?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000016_q01",
+        "image_id": "bar_000016",
+        "image_sha256": "f552c9b8bc7e1b153cd3e4c4967e9f1d96d30814c16c9cdfb9780c7178d898ed",
+        "question": "Does Week 2 have a higher value than Week 7 in Team Red?"
+      },
+      {
+        "sample_id": "diagnostic_bar_000181_q02",
+        "image_id": "bar_000181",
+        "image_sha256": "6d3f2a5b89b5d9bb81531a75a5f77aa7b602fef9514b1500e041a0b4304ecd37",
+        "question": "For Bus, what is the displayed value at Fri?"
+      },
+      {
+        "sample_id": "diagnostic_table_000120_q01",
+        "image_id": "table_000120",
+        "image_sha256": "28bfd7ecca3388af423cc3a993d3864003e7220db3c08590c883a36e3863ca15",
+        "question": "What value is shown for Soy in Farm A?"
+      },
+      {
+        "sample_id": "diagnostic_table_000142_q02",
+        "image_id": "table_000142",
+        "image_sha256": "242f661a51b7e30a1a0d37e6cc19f4b0fb71f30f1a1ca488fe99647924bd9e2e",
+        "question": "What value is shown for Dec in Payroll?"
+      },
+      {
+        "sample_id": "diagnostic_table_000053_q03",
+        "image_id": "table_000053",
+        "image_sha256": "eb3cbdad27bf68f52e2856b45a19bd2f1c21c389fd658afb6a2a4ac7b6cd4854",
+        "question": "What value is shown for Market in In-store?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000027_q02",
+        "image_id": "pie_000027",
+        "image_sha256": "2573f1b20b1ae90bc00afedbd0e5993a1a54814e25ca4561707b17695e5bb009",
+        "question": "What percentage is printed for October?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000197_q01",
+        "image_id": "pie_000197",
+        "image_sha256": "b0513f890c634b0896788f5e93a463928d5e6a7bbe58deb0771845c41f70c39c",
+        "question": "Which has the greater value in Web: Week 4 or Week 7?"
+      },
+      {
+        "sample_id": "diagnostic_pie_000047_q01",
+        "image_id": "pie_000047",
+        "image_sha256": "f6ea2d54e570c4d4e36d1f4d6ae9a819df564b8f23991e7bca0efc261ff3a661",
+        "question": "For Farm A, which is larger, Rye or Millet?"
+      },
+      {
+        "sample_id": "diagnostic_line_000177_q01",
+        "image_id": "line_000177",
+        "image_sha256": "cbef31c9bf710cd77f1c25cd2c6804a72b161dba4d1964d92004cb60ce21cc69",
+        "question": "For Class A, what is the displayed value at Chemistry?"
+      },
+      {
+        "sample_id": "diagnostic_line_000113_q01",
+        "image_id": "line_000113",
+        "image_sha256": "d5890591d02e954e9066b5e3a35d94a7fb6a23068e70b566f33d988d62425a59",
+        "question": "For Afternoon, which category ranks last by value?"
+      },
+      {
+        "sample_id": "diagnostic_line_000024_q01",
+        "image_id": "line_000024",
+        "image_sha256": "bb574201c35196afa007a596904cef7deb8918f8e9671d3df3eec8a2d9bc18d3",
+        "question": "Count the decreases between neighboring points in Bus."
+      }
+    ],
+    "selection": {
+      "dataset": "F:\\AI\\testing\\questions",
+      "model": "ollama-qwen3-vl-4b",
+      "adapter": null,
+      "seed": 42,
+      "count": 12,
+      "max_new_tokens": 24,
+      "num_beams": 1,
+      "batch_size": 1,
+      "visual_type": null,
+      "category": null,
+      "difficulty": null,
+      "exclude_images": [
+        "1986c975b731dd48f6bd3055f15d820a16ed4347aca83e13c36f880e2975b3ff",
+        "19fa8bd63c7fdf27e2d10dfd65763d4d5787080861543e81fb1ba7614a28650c",
+        "1cdf1d2a9a5492115134ebc1f1e9a0b1de3bfffaab66d42bec0b92f6257ea929",
+        "2573f1b20b1ae90bc00afedbd0e5993a1a54814e25ca4561707b17695e5bb009",
+        "2bd74b3d5911b443b8c4c21e9efce1db802eccc349b1dcea1f981cee5a514ab8",
+        "6d3f2a5b89b5d9bb81531a75a5f77aa7b602fef9514b1500e041a0b4304ecd37",
+        "727d9920f38e5526fd09243c5afd93fb7a895160cf6b3cdf49ead60bc62672a7",
+        "787a5152cf0e9d14e202c764bd0639a94157f2835479cbeef2624d9ef733dbbf",
+        "cbef31c9bf710cd77f1c25cd2c6804a72b161dba4d1964d92004cb60ce21cc69",
+        "cbfdc2997eddeebfba004b6f3728e773f5038b27a88180ee854807b6cddcf846",
+        "cc753da93e29d486b9cea6666245d1174d5f2f32a3a79ac19f9620a120185ea1",
+        "d5890591d02e954e9066b5e3a35d94a7fb6a23068e70b566f33d988d62425a59"
+      ],
+      "selection_policy": "three per type, distinct images outside full panel; reuse pilot responses"
+    },
+    "model_id": "qwen3-vl:4b-instruct-q4_K_M",
+    "model_revision": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "adapter": null,
+    "processor": {
+      "backend": "ollama",
+      "details": {
+        "parent_model": "dhiltgen/qwen3-vl:4b-instruct-q4_K_M-llamacpp",
+        "format": "gguf",
+        "family": "qwen3vl",
+        "families": [
+          "qwen3vl",
+          "clip"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "runner": "llamacpp"
+      },
+      "projector": {
+        "clip.has_vision_encoder": true,
+        "clip.projector_type": "qwen3vl_merger",
+        "clip.use_gelu": true,
+        "clip.vision.attention.head_count": 16,
+        "clip.vision.attention.layer_norm_epsilon": 1e-06,
+        "clip.vision.block_count": 24,
+        "clip.vision.deepstack_visual_indexes": [
+          5,
+          11,
+          17
+        ],
+        "clip.vision.embedding_length": 1024,
+        "clip.vision.feed_forward_length": 4096,
+        "clip.vision.image_mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "clip.vision.image_size": 768,
+        "clip.vision.image_std": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "clip.vision.max_pixels": 16777216,
+        "clip.vision.min_pixels": 65536,
+        "clip.vision.num_channels": 3,
+        "clip.vision.patch_size": 16,
+        "clip.vision.projection_dim": 2560,
+        "clip.vision.rope.freq_base": 10000,
+        "clip.vision.spatial_merge_size": 2,
+        "clip.vision.temporal_patch_size": 2,
+        "general.architecture": "clip",
+        "general.parameter_count": 415347712
+      }
+    },
+    "image_seq_len": null,
+    "context": 4096,
+    "prompt": {
+      "instruction": "Give only the answer requested.",
+      "template": "Ollama model chat template",
+      "template_sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315"
+    },
+    "generation": {
+      "max_new_tokens": 24,
+      "num_beams": 1,
+      "do_sample": false,
+      "batch_size": 1,
+      "ollama_options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 24
+      }
+    },
+    "environment": {
+      "ollama": "0.40.19",
+      "os": "Windows-11-10.0.26200-SP0",
+      "python": "3.13.15"
+    },
+    "origin": "experimental"
+  },
+  "protocol_sha256": "290b435a8ac542baad1dd1f6c13fa624f99e48bea267dcf77e2a1689e4ec74ab",
+  "scorer_version": "1.0.2",
+  "scored_at": "2026-11-30T12:16:38.156753+00:00",
+  "raw_sha256": "476a6f9809860a4ac5e553b2c04481f1a89fe86f7f2d5588cd0cf08bcb72fc42",
+  "predictions_sha256": "f0dd4dccce887d60f07c550ed17719c6c9fb7748564bee132c4b8940a8024150"
+}

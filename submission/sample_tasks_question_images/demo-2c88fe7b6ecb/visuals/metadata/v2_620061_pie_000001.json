@@ -1,0 +1,99 @@
+{
+  "sample_id": "v2_620061_pie_000001",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Weather",
+  "title": "Weekly Rainfall Totals",
+  "categories": [
+    "Wed",
+    "Thu",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Coastal": [
+      18,
+      38,
+      14,
+      65
+    ]
+  },
+  "units": "mm",
+  "x_label": "Category",
+  "y_label": "mm",
+  "raw_values": {
+    "Coastal": [
+      18,
+      38,
+      14,
+      65
+    ]
+  },
+  "display_values": {
+    "Coastal": [
+      18,
+      38,
+      14,
+      65
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 13,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 77,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans",
+    "presentation_revision": "submission-1"
+  },
+  "seeds": {
+    "domain": 15534323108755158736,
+    "data": 13852252645720502822,
+    "style": 5261421090846835771,
+    "layout": 11275217509954758072,
+    "transform": 9036534708484086403,
+    "difficulty": 16275479152034312652
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    13.0,
+    28.0,
+    10.0,
+    48.0
+  ],
+  "image_path": "images/v2_620061_pie_000001.png",
+  "metadata_path": "metadata/v2_620061_pie_000001.json",
+  "content_fingerprint": "9fc359c34c4b4d62f93ba099356e4117525591da9548bff0f9732e52a75fb82c",
+  "image_sha256": "c3cb92107f50c3c0256cd565ec865d4d415bedad10429c05d83d5fe91787adc9"
+}

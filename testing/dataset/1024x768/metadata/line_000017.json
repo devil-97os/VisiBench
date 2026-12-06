@@ -1,0 +1,121 @@
+{
+  "sample_id": "line_000017",
+  "visual_type": "line",
+  "subtype": "trend",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "series": {
+    "Bus": [
+      921,
+      690,
+      1019,
+      1139,
+      1372,
+      1193
+    ],
+    "Rail": [
+      1952,
+      1534,
+      1694,
+      1441,
+      1437,
+      741
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      921,
+      690,
+      1019,
+      1139,
+      1372,
+      1193
+    ],
+    "Rail": [
+      1952,
+      1534,
+      1694,
+      1441,
+      1437,
+      741
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      921,
+      690,
+      1019,
+      1139,
+      1372,
+      1193
+    ],
+    "Rail": [
+      1952,
+      1534,
+      1694,
+      1441,
+      1437,
+      741
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#292929",
+      "#777777",
+      "#b0b0b0",
+      "#4f7cac"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 9,
+    "title_size": 17,
+    "grid": false,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7110860124558225,
+    "line_width": 2.1351199926789075,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": false,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 10371395926516084383,
+    "data": 13158066434110430702,
+    "style": 1610202349431056315,
+    "layout": 10404833738036044156,
+    "transform": 5721254522782861731,
+    "difficulty": 1864721846431290896
+  },
+  "resolution": [
+    1024,
+    768
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "line",
+  "axis_labels": {
+    "x": "Category",
+    "y": "passengers"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\line_000017.png",
+  "metadata_path": "metadata\\line_000017.json",
+  "content_fingerprint": "d2b35352e18767a17a1ccea466e2f554c334dc5a6fb50c3df8437f4cce756314",
+  "image_sha256": "ab7382ea1d3a10202d6c2aa7381618f00ae05e7f5c3d0a05b336c6136a1470f6"
+}

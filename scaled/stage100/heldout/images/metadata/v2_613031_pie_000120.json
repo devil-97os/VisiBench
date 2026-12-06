@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_613031_pie_000120",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Dental",
+    "Imaging",
+    "Cardiology",
+    "Nutrition",
+    "Dermatology",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      280,
+      110,
+      230,
+      300,
+      240,
+      75
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      280,
+      110,
+      230,
+      300,
+      240,
+      75
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      280,
+      110,
+      230,
+      300,
+      240,
+      75
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 71,
+    "counterclock": true,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14399293541695391088,
+    "data": 10819862989067696127,
+    "style": 7751983810789774504,
+    "layout": 15238545437549117824,
+    "transform": 3738714775530672980,
+    "difficulty": 17699524903134689024
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    23.0,
+    9.0,
+    19.0,
+    24.0,
+    19.0,
+    6.0
+  ],
+  "image_path": "images\\v2_613031_pie_000120.png",
+  "metadata_path": "metadata\\v2_613031_pie_000120.json",
+  "content_fingerprint": "3f0b4446f8c73adf50e97f23a75171bd9fef51545d937e6519431dc4fb762c6c",
+  "image_sha256": "2a2745b955a40be863d157102bdb112736729c51f6e7bc753004a31db00d03a2"
+}

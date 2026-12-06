@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_613031_table_000141",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Energy consumption",
+  "title": "Monthly Electricity Consumption",
+  "categories": [
+    "January",
+    "May",
+    "June",
+    "July",
+    "August",
+    "October"
+  ],
+  "series": {
+    "Building A": [
+      455,
+      425,
+      520,
+      450,
+      500,
+      395
+    ],
+    "Building B": [
+      310,
+      410,
+      280,
+      500,
+      255,
+      285
+    ]
+  },
+  "units": "kWh",
+  "x_label": "Category",
+  "y_label": "kWh",
+  "raw_values": {
+    "Building A": [
+      455,
+      425,
+      520,
+      450,
+      500,
+      395
+    ],
+    "Building B": [
+      310,
+      410,
+      280,
+      500,
+      255,
+      285
+    ]
+  },
+  "display_values": {
+    "Building A": [
+      455,
+      425,
+      520,
+      450,
+      500,
+      395
+    ],
+    "Building B": [
+      310,
+      410,
+      280,
+      500,
+      255,
+      285
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "presentation",
+    "background": "#fffaf3",
+    "foreground": "#302d3a",
+    "palette": [
+      "#7158e2",
+      "#17a589",
+      "#f39c12",
+      "#e74c3c"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 13713449448211686645,
+    "data": 9431137884119617494,
+    "style": 210280159764664478,
+    "layout": 8373896331325761388,
+    "transform": 1391500820948929399,
+    "difficulty": 15794308936311172009
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000141.png",
+  "metadata_path": "metadata\\v2_613031_table_000141.json",
+  "content_fingerprint": "c48f426548538418946edbc8614733652dd88a76878e515eb2586aa24ea12e2b",
+  "image_sha256": "d2e5e756571aa6ab1d8e3d04646a172b5c1622b9aa9399587cf8292a500a9fe0"
+}

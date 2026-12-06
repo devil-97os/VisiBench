@@ -1,0 +1,135 @@
+{
+  "sample_id": "table_000002",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Dental",
+    "Pediatrics",
+    "Imaging",
+    "Cardiology",
+    "Nutrition",
+    "Eye care",
+    "Orthopedics",
+    "Rehab"
+  ],
+  "series": {
+    "Morning": [
+      162,
+      194,
+      108,
+      175,
+      40,
+      109,
+      293,
+      47
+    ],
+    "Afternoon": [
+      120,
+      58,
+      150,
+      278,
+      154,
+      271,
+      271,
+      247
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      162,
+      194,
+      108,
+      175,
+      40,
+      109,
+      293,
+      47
+    ],
+    "Afternoon": [
+      120,
+      58,
+      150,
+      278,
+      154,
+      271,
+      271,
+      247
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      162,
+      194,
+      108,
+      175,
+      40,
+      109,
+      293,
+      47
+    ],
+    "Afternoon": [
+      120,
+      58,
+      150,
+      278,
+      154,
+      271,
+      271,
+      247
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#4c78a8",
+      "#f58518",
+      "#54a24b",
+      "#e45756"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 11,
+    "title_size": 17,
+    "grid": true,
+    "grid_alpha": 0.22,
+    "bar_width": 0.7352507013329537,
+    "line_width": 2.0521433365399684,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 35
+  },
+  "seeds": {
+    "domain": 6836426187585372126,
+    "data": 6452915710874069965,
+    "style": 14888826198016831579,
+    "layout": 16609946977473628560,
+    "transform": 3344501683871809282,
+    "difficulty": 5122663030124515500
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "image_format": "png",
+  "split": "diagnostic",
+  "generator_version": "0.1.2",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\table_000002.png",
+  "metadata_path": "metadata\\table_000002.json",
+  "content_fingerprint": "4a7dd4d357c6ae8fb92a427ccf9930c853a1aec34daa99e482e06e27de1792aa",
+  "image_sha256": "d63a77304bcf0a623eeac2db687251be1a2f27d452ac262f2414c5bb5330e3fa"
+}

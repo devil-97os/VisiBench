@@ -1,0 +1,151 @@
+{
+  "sample_id": "v2_617676129_table_000005",
+  "visual_type": "table",
+  "subtype": "financial",
+  "semantic_domain": "Food and nutrition",
+  "title": "Cafeteria Meal Selections",
+  "categories": [
+    "Salad",
+    "Pasta",
+    "Soup",
+    "Rice bowl",
+    "Sandwich",
+    "Noodles",
+    "Tacos",
+    "Stew",
+    "Omelet",
+    "Flatbread"
+  ],
+  "series": {
+    "Lunch": [
+      360,
+      325,
+      41,
+      315,
+      130,
+      115,
+      345,
+      305,
+      75,
+      340
+    ],
+    "Dinner": [
+      270,
+      65,
+      36,
+      15,
+      230,
+      225,
+      46,
+      225,
+      40,
+      275
+    ]
+  },
+  "units": "meals",
+  "x_label": "Category",
+  "y_label": "meals",
+  "raw_values": {
+    "Lunch": [
+      360,
+      325,
+      41,
+      315,
+      130,
+      115,
+      345,
+      305,
+      75,
+      340
+    ],
+    "Dinner": [
+      270,
+      65,
+      36,
+      15,
+      230,
+      225,
+      46,
+      225,
+      40,
+      275
+    ]
+  },
+  "display_values": {
+    "Lunch": [
+      360,
+      325,
+      41,
+      315,
+      130,
+      115,
+      345,
+      305,
+      75,
+      340
+    ],
+    "Dinner": [
+      270,
+      65,
+      36,
+      15,
+      230,
+      225,
+      46,
+      225,
+      40,
+      275
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "publication",
+    "background": "#fbfaf8",
+    "foreground": "#242424",
+    "palette": [
+      "#2f6284",
+      "#b05d40",
+      "#7e8045",
+      "#916292"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Serif"
+  },
+  "seeds": {
+    "domain": 17253139829761599892,
+    "data": 12056052238185319315,
+    "style": 10633656124181152126,
+    "layout": 6146171825106414157,
+    "transform": 9323031866062057945,
+    "difficulty": 2647429640547051028
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images/v2_617676129_table_000005.png",
+  "metadata_path": "metadata/v2_617676129_table_000005.json",
+  "content_fingerprint": "ee71d7f7d0a5eb88f6a02527f42b5e6613afabba89541eb17312eec8d474d6e9",
+  "image_sha256": "577812bec8c6affcb199598f931df443e365862a3307b09e7140d3dc28613744"
+}

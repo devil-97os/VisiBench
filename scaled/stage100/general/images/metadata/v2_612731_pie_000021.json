@@ -1,0 +1,103 @@
+{
+  "sample_id": "v2_612731_pie_000021",
+  "visual_type": "pie",
+  "subtype": "exploded",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Tue",
+    "Wed",
+    "Thu",
+    "Sat",
+    "Sun"
+  ],
+  "series": {
+    "Bus": [
+      1430,
+      2160,
+      1990,
+      2580,
+      1160
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      1430,
+      2160,
+      1990,
+      2580,
+      1160
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      1430,
+      2160,
+      1990,
+      2580,
+      1160
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 284,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 7074583294217592261,
+    "data": 7919625813948433768,
+    "style": 6925665797427172667,
+    "layout": 15163829100214333845,
+    "transform": 2847373162138128114,
+    "difficulty": 2039699425208099706
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    15.0,
+    23.0,
+    21.0,
+    28.0,
+    12.0
+  ],
+  "image_path": "images\\v2_612731_pie_000021.png",
+  "metadata_path": "metadata\\v2_612731_pie_000021.json",
+  "content_fingerprint": "2f2b45219f667badbd4b6a2f76fccdd32ead982c902808a000e6d0cca7b26eed",
+  "image_sha256": "32d29696f251aeec052cb7705c9e4c89be7671a99e3b2d804c979bee809cd21d"
+}

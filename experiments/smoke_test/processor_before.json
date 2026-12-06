@@ -1,0 +1,37 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "processor": {
+    "_processor_class": "Idefics3Processor",
+    "image_processor_type": "Idefics3ImageProcessor",
+    "do_convert_rgb": true,
+    "do_resize": true,
+    "size": {
+      "longest_edge": 768
+    },
+    "resample": 1,
+    "do_image_splitting": true,
+    "max_image_size": {
+      "longest_edge": 512
+    },
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "do_pad": true
+  },
+  "image_seq_len": 64,
+  "max_new_tokens": 24,
+  "do_sample": false,
+  "neutral_instruction": "Give only the answer requested.",
+  "context": 8192
+}

@@ -1,0 +1,130 @@
+{
+  "sample_id": "v2_613031_table_000146",
+  "visual_type": "table",
+  "subtype": "numerical",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Monitors",
+    "Keyboards",
+    "Mice",
+    "Webcams",
+    "Docks",
+    "Printers",
+    "Speakers"
+  ],
+  "series": {
+    "Warehouse East": [
+      360,
+      590,
+      145,
+      775,
+      840,
+      345,
+      710
+    ],
+    "Warehouse West": [
+      585,
+      845,
+      135,
+      14,
+      920,
+      625,
+      575
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      360,
+      590,
+      145,
+      775,
+      840,
+      345,
+      710
+    ],
+    "Warehouse West": [
+      585,
+      845,
+      135,
+      14,
+      920,
+      625,
+      575
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      360,
+      590,
+      145,
+      775,
+      840,
+      345,
+      710
+    ],
+    "Warehouse West": [
+      585,
+      845,
+      135,
+      14,
+      920,
+      625,
+      575
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "spreadsheet",
+    "background": "#ffffff",
+    "foreground": "#202124",
+    "palette": [
+      "#306b9c",
+      "#d18336",
+      "#63925c",
+      "#a15e88"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 16684744137966533176,
+    "data": 14214859591685177106,
+    "style": 9688286280877177931,
+    "layout": 16329083911991591893,
+    "transform": 10868175444455776099,
+    "difficulty": 8904395196113957000
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_613031_table_000146.png",
+  "metadata_path": "metadata\\v2_613031_table_000146.json",
+  "content_fingerprint": "9cab5e66b57496b77071c06209d5e45e63d02f30d292b545081e237d6a4fa36b",
+  "image_sha256": "1b70aaa6a1207941c0af875113bf820619c53eac4060583f7f0e3669bd21e1c5"
+}

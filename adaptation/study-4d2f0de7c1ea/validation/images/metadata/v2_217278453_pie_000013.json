@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_217278453_pie_000013",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Agriculture",
+  "title": "Seasonal Harvest Output",
+  "categories": [
+    "Wheat",
+    "Soy",
+    "Barley",
+    "Oats",
+    "Rye",
+    "Millet",
+    "Canola"
+  ],
+  "series": {
+    "Farm A": [
+      155,
+      125,
+      60,
+      115,
+      150,
+      105,
+      50
+    ]
+  },
+  "units": "tonnes",
+  "x_label": "Category",
+  "y_label": "tonnes",
+  "raw_values": {
+    "Farm A": [
+      155,
+      125,
+      60,
+      115,
+      150,
+      105,
+      50
+    ]
+  },
+  "display_values": {
+    "Farm A": [
+      155,
+      125,
+      60,
+      115,
+      150,
+      105,
+      50
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 166,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 18339824711032811606,
+    "data": 6036799161837523774,
+    "style": 10454434682682277795,
+    "layout": 3937247690174917055,
+    "transform": 12972472189380433466,
+    "difficulty": 10600628627879080087
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    20.0,
+    16.0,
+    8.0,
+    15.0,
+    20.0,
+    14.0,
+    7.0
+  ],
+  "image_path": "images\\v2_217278453_pie_000013.png",
+  "metadata_path": "metadata\\v2_217278453_pie_000013.json",
+  "content_fingerprint": "ebdbd9878a2adb1ae494f9cbb9ed2d102e0abb9e9e1e7df64b914278cec18a2e",
+  "image_sha256": "555a31feb7d13ddae75ddf1708e6426a91dccebf90ce662e29074e09c15e1bbd"
+}

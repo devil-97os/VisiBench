@@ -1,0 +1,137 @@
+{
+  "sample_id": "v2_547801_table_000028",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Education",
+  "title": "Assessment Scores by Subject",
+  "categories": [
+    "Math",
+    "History",
+    "English",
+    "Art",
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Computing"
+  ],
+  "series": {
+    "Class A": [
+      35,
+      80,
+      85,
+      85,
+      47,
+      95,
+      70,
+      85
+    ],
+    "Class B": [
+      65,
+      65,
+      42,
+      90,
+      38,
+      43,
+      55,
+      55
+    ]
+  },
+  "units": "points",
+  "x_label": "Category",
+  "y_label": "points",
+  "raw_values": {
+    "Class A": [
+      35,
+      80,
+      85,
+      85,
+      47,
+      95,
+      70,
+      85
+    ],
+    "Class B": [
+      65,
+      65,
+      42,
+      90,
+      38,
+      43,
+      55,
+      55
+    ]
+  },
+  "display_values": {
+    "Class A": [
+      35,
+      80,
+      85,
+      85,
+      47,
+      95,
+      70,
+      85
+    ],
+    "Class B": [
+      65,
+      65,
+      42,
+      90,
+      38,
+      43,
+      55,
+      55
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "s",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10268371410131185922,
+    "data": 3273913375130954301,
+    "style": 15668590481943207391,
+    "layout": 15169984449785358466,
+    "transform": 8317295682045180233,
+    "difficulty": 186757841662354716
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_table_000028.png",
+  "metadata_path": "metadata\\v2_547801_table_000028.json",
+  "content_fingerprint": "7e0f1254cf08ae9904eb534c164bf0cf3ec6af2967ec1bb77bf3f987070706b4",
+  "image_sha256": "876773019455aa1fd573243d8ed206700b4ecb99062ea27b5babe3616fca7e50"
+}

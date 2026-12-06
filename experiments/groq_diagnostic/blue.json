@@ -1,0 +1,43 @@
+{
+  "raw_response": " Blue",
+  "provider_response": {
+    "id": "chatcmpl-c36604ff-acf8-4d58-a352-dad90893e493",
+    "object": "chat.completion",
+    "created": 1796051787,
+    "model": "qwen/qwen3.8-27b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": " Blue"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.150743879,
+      "prompt_tokens": 1307,
+      "prompt_time": 0.133481632,
+      "completion_tokens": 2,
+      "completion_time": 0.024594501,
+      "total_tokens": 1309,
+      "total_time": 0.158076133
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_a4a68e17fe",
+    "x_groq": {
+      "id": "req_01m8pgeq39ew19c0byxy988enb",
+      "seed": 1084557996
+    },
+    "service_tier": "on_demand"
+  },
+  "returned_version": "qwen/qwen3.8-27b",
+  "input_tokens": 1307,
+  "output_tokens": 2,
+  "finish_reason": "stop",
+  "latency_seconds": 0.41786560000014106,
+  "cache_hit": true,
+  "cache_seconds": 0.008864299999913783
+}

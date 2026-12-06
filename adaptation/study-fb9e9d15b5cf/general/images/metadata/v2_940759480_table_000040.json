@@ -1,0 +1,109 @@
+{
+  "sample_id": "v2_940759480_table_000040",
+  "visual_type": "table",
+  "subtype": "inventory",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Lakeside",
+    "Parkside",
+    "Oakridge",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      3825,
+      3405,
+      1540,
+      3700
+    ],
+    "Children": [
+      2425,
+      3440,
+      3700,
+      1760
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      3825,
+      3405,
+      1540,
+      3700
+    ],
+    "Children": [
+      2425,
+      3440,
+      3700,
+      1760
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      3825,
+      3405,
+      1540,
+      3700
+    ],
+    "Children": [
+      2425,
+      3440,
+      3700,
+      1760
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "minimalist",
+    "background": "#ffffff",
+    "foreground": "#252525",
+    "palette": [
+      "#29445d",
+      "#8397a6",
+      "#ba743d",
+      "#596356"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 14316669950815607699,
+    "data": 10400641417269932078,
+    "style": 908133512950913013,
+    "layout": 18279203306887396170,
+    "transform": 7514639155930707783,
+    "difficulty": 16090305319406006789
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759480_table_000040.png",
+  "metadata_path": "metadata\\v2_940759480_table_000040.json",
+  "content_fingerprint": "3c9ea0268c12d0902fbdb59a5f34b86eb19842229a814e323f8ed8d5f6b7c349",
+  "image_sha256": "4b09a0d8978d4e9a47dcc2aa2be9eea08fdd2593195edfff156d1c872cb077ee"
+}

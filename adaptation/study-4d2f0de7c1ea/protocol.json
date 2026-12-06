@@ -1,0 +1,196 @@
+{
+  "seed": 217278253,
+  "model_revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "focus": [
+    "arithmetic",
+    "multi_step"
+  ],
+  "mixture": [
+    0.6,
+    0.25,
+    0.15
+  ],
+  "diagnosis": {
+    "arithmetic": {
+      "n": 16,
+      "correct": 0,
+      "accuracy": 0.0,
+      "lower": 0.0,
+      "upper": 0.19361341827271994,
+      "median_seconds": 0.49532874999567866
+    },
+    "comparison": {
+      "n": 20,
+      "correct": 14,
+      "accuracy": 0.7,
+      "lower": 0.4810232237710205,
+      "upper": 0.8545247260310062,
+      "median_seconds": 0.361395750020165
+    },
+    "extraction": {
+      "n": 17,
+      "correct": 13,
+      "accuracy": 0.7647058823529411,
+      "lower": 0.5273775411082839,
+      "upper": 0.9044511092832406,
+      "median_seconds": 0.4756907999981195
+    },
+    "multi_step": {
+      "n": 16,
+      "correct": 0,
+      "accuracy": 0.0,
+      "lower": 0.0,
+      "upper": 0.19361341827271994,
+      "median_seconds": 0.4916721499757841
+    },
+    "ratios_percentages": {
+      "n": 16,
+      "correct": 0,
+      "accuracy": 0.0,
+      "lower": 0.0,
+      "upper": 0.19361341827271994,
+      "median_seconds": 0.48870314998202957
+    },
+    "trend": {
+      "n": 15,
+      "correct": 4,
+      "accuracy": 0.26666666666666666,
+      "lower": 0.10897276103182811,
+      "upper": 0.5195088965768675,
+      "median_seconds": 0.4259446000214666
+    }
+  },
+  "diagnostic_manifest": "e1cffb7dd0b67afcc6f37b313f0ad24c5aab3ec7f7365a8df6fe9fb8b65e04a1",
+  "diagnostic_predictions": "a09ddc888a028f7b6f6508914a9399aa0fdc864c68a00e6a9ec6b801b4cfdfb4",
+  "steps": 5,
+  "accumulation": 4,
+  "optimizer_seed": 731,
+  "max_new_tokens": 24,
+  "sets": {
+    "general": {
+      "count": 20,
+      "split": "train",
+      "seed": 217278253,
+      "panel": "3e22a23b54e72de85cdccfe47f12f9e5ad73f0cd93331dfef18ec231824eb808",
+      "images": "4c313cb08ee0d3b795c7bfb22748224385768d4fe824a57047709785d20c8c2f",
+      "composition": {
+        "question_category": {
+          "extraction": 3,
+          "comparison": 4,
+          "ratios_percentages": 4,
+          "arithmetic": 4,
+          "trend": 2,
+          "multi_step": 3
+        },
+        "visual_type": {
+          "pie": 5,
+          "line": 5,
+          "bar": 5,
+          "table": 5
+        },
+        "question_difficulty": {
+          "easy": 7,
+          "medium": 7,
+          "hard": 6
+        },
+        "mixture_component": {
+          "general": 20
+        }
+      }
+    },
+    "targeted": {
+      "count": 20,
+      "split": "train",
+      "seed": 217278353,
+      "panel": "46d92b215a5c0433c2a982776566a12ec741b83e6d17fce9861232bd60e5dc6d",
+      "images": "1ba8ae9799b5484744b8805dfc6a3356f7ed43b4e68b869f498c0402feb70bfc",
+      "composition": {
+        "question_category": {
+          "extraction": 2,
+          "comparison": 3,
+          "arithmetic": 8,
+          "ratios_percentages": 1,
+          "multi_step": 6
+        },
+        "visual_type": {
+          "pie": 4,
+          "line": 5,
+          "bar": 6,
+          "table": 5
+        },
+        "question_difficulty": {
+          "easy": 5,
+          "medium": 7,
+          "hard": 8
+        },
+        "mixture_component": {
+          "general": 5,
+          "target": 12,
+          "challenge": 3
+        }
+      }
+    },
+    "validation": {
+      "count": 8,
+      "split": "validation",
+      "seed": 217278453,
+      "panel": "8d2927eb675112c705e9cfee1ec88ac1480b401d7c74187979078444a7349aee",
+      "images": "af08bee23b37450464e7038725cf962d8cedfaf6f06e5d8be01165758f67cb12",
+      "composition": {
+        "question_category": {
+          "extraction": 1,
+          "comparison": 2,
+          "ratios_percentages": 2,
+          "arithmetic": 1,
+          "trend": 1,
+          "multi_step": 1
+        },
+        "visual_type": {
+          "table": 2,
+          "bar": 2,
+          "pie": 2,
+          "line": 2
+        },
+        "question_difficulty": {
+          "easy": 3,
+          "medium": 3,
+          "hard": 2
+        },
+        "mixture_component": {
+          "general": 8
+        }
+      }
+    },
+    "heldout": {
+      "count": 16,
+      "split": "benchmark",
+      "seed": 217278553,
+      "panel": "fb432aba14e38a29cccab9d9aee1713d5d095babafcda2290b90bdfb812f1b4b",
+      "images": "695a772a072400762db38486cd82a19e8a40f9a171fadb1bbc221affbcba5196",
+      "composition": {
+        "question_category": {
+          "comparison": 3,
+          "extraction": 2,
+          "trend": 2,
+          "arithmetic": 3,
+          "ratios_percentages": 4,
+          "multi_step": 2
+        },
+        "visual_type": {
+          "pie": 4,
+          "line": 4,
+          "bar": 4,
+          "table": 4
+        },
+        "question_difficulty": {
+          "easy": 5,
+          "medium": 6,
+          "hard": 5
+        },
+        "mixture_component": {
+          "general": 16
+        }
+      }
+    }
+  }
+}

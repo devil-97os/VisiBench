@@ -1,0 +1,113 @@
+{
+  "sample_id": "v2_617676229_pie_000019",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Technology",
+  "title": "Monthly Support Tickets",
+  "categories": [
+    "Feb",
+    "Mar",
+    "Apr",
+    "Jun",
+    "Aug",
+    "Oct",
+    "Nov"
+  ],
+  "series": {
+    "Platform": [
+      135,
+      390,
+      120,
+      185,
+      100,
+      395,
+      215
+    ]
+  },
+  "units": "tickets",
+  "x_label": "Category",
+  "y_label": "tickets",
+  "raw_values": {
+    "Platform": [
+      135,
+      390,
+      120,
+      185,
+      100,
+      395,
+      215
+    ]
+  },
+  "display_values": {
+    "Platform": [
+      135,
+      390,
+      120,
+      185,
+      100,
+      395,
+      215
+    ]
+  },
+  "complexity": "hard",
+  "style": {
+    "family": "pastel",
+    "background": "#fffdfc",
+    "foreground": "#393646",
+    "palette": [
+      "#9bb8cd",
+      "#b8c0d9",
+      "#d9b8c4",
+      "#c8d5b9"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 169,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11823018873952385510,
+    "data": 16972444563602867990,
+    "style": 1260825336294488556,
+    "layout": 10234042196745661389,
+    "transform": 18173646908991767,
+    "difficulty": 11757619172829312767
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    9.0,
+    25.0,
+    8.0,
+    12.0,
+    6.0,
+    26.0,
+    14.0
+  ],
+  "image_path": "images/v2_617676229_pie_000019.png",
+  "metadata_path": "metadata/v2_617676229_pie_000019.json",
+  "content_fingerprint": "2479568b819500515eef4dcc9dc2ecc048c6f5072028d780f88d8a5558e88764",
+  "image_sha256": "d95802113e70a7c354d06535d784e6b19c920c92d68592def57954abd3f58d6e"
+}

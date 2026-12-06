@@ -1,0 +1,91 @@
+{
+  "sample_id": "v2_547801_bar_000043",
+  "visual_type": "bar",
+  "subtype": "vertical",
+  "semantic_domain": "Healthcare",
+  "title": "Clinic Visits by Department",
+  "categories": [
+    "Dental",
+    "Imaging",
+    "Cardiology",
+    "Eye care"
+  ],
+  "series": {
+    "Morning": [
+      235,
+      70,
+      22,
+      180
+    ]
+  },
+  "units": "visits",
+  "x_label": "Category",
+  "y_label": "visits",
+  "raw_values": {
+    "Morning": [
+      235,
+      70,
+      22,
+      180
+    ]
+  },
+  "display_values": {
+    "Morning": [
+      235,
+      70,
+      22,
+      180
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "^",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11944408797928552543,
+    "data": 2144071447189218734,
+    "style": 6844130181613033522,
+    "layout": 3160133526553195104,
+    "transform": 16298088161026910772,
+    "difficulty": 15206915296265575024
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "train",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "visits"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_547801_bar_000043.png",
+  "metadata_path": "metadata\\v2_547801_bar_000043.json",
+  "content_fingerprint": "84c1ac92b2116e4398206a17bba43a0bc791fc42424fa55d95356c5440c0c27f",
+  "image_sha256": "c4c3ba2da65ac54b757f3487d1256b1679dcfcdb69e1bd360b5039b872daeeb5"
+}

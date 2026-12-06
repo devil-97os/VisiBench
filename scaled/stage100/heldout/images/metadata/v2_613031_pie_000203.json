@@ -1,0 +1,98 @@
+{
+  "sample_id": "v2_613031_pie_000203",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Transportation",
+  "title": "Daily Passenger Counts",
+  "categories": [
+    "Tue",
+    "Wed",
+    "Thu",
+    "Sat"
+  ],
+  "series": {
+    "Bus": [
+      790,
+      2365,
+      2540,
+      820
+    ]
+  },
+  "units": "passengers",
+  "x_label": "Category",
+  "y_label": "passengers",
+  "raw_values": {
+    "Bus": [
+      790,
+      2365,
+      2540,
+      820
+    ]
+  },
+  "display_values": {
+    "Bus": [
+      790,
+      2365,
+      2540,
+      820
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "dark_dashboard",
+    "background": "#17202b",
+    "foreground": "#f1f4f8",
+    "palette": [
+      "#48cae4",
+      "#80ed99",
+      "#ffd166",
+      "#ff6b6b"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "o",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 15,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 11035498376229443997,
+    "data": 5317566043884417318,
+    "style": 2129389960914866700,
+    "layout": 5523120827832956171,
+    "transform": 9303209710000093892,
+    "difficulty": 18218086894289019435
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    12.0,
+    36.0,
+    39.0,
+    13.0
+  ],
+  "image_path": "images\\v2_613031_pie_000203.png",
+  "metadata_path": "metadata\\v2_613031_pie_000203.json",
+  "content_fingerprint": "51fe75c54dc306fbdfbb13bd07f3cdedd49c38da2b61f2599314306c377dc7a1",
+  "image_sha256": "8cd90d880a0f318c3801624601bfa691a133f0ddcd784855c21ea54c115cd021"
+}

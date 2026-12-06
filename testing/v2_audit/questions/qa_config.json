@@ -1,0 +1,17 @@
+{
+  "schema_version": "2.0",
+  "source": "../dataset",
+  "seed": 406002,
+  "per_image": 5,
+  "chat": false,
+  "count": 300,
+  "filters": {},
+  "targets": {
+    "question_difficulty": {
+      "easy": 35,
+      "medium": 45,
+      "hard": 20
+    }
+  },
+  "preset": "balanced"
+}

@@ -1,0 +1,95 @@
+{
+  "sample_id": "v2_612931_table_000006",
+  "visual_type": "table",
+  "subtype": "mixed",
+  "semantic_domain": "Product inventories",
+  "title": "Warehouse Stock Levels",
+  "categories": [
+    "Laptops",
+    "Keyboards",
+    "Headsets",
+    "Docks",
+    "Printers"
+  ],
+  "series": {
+    "Warehouse East": [
+      360,
+      885,
+      295,
+      565,
+      700
+    ]
+  },
+  "units": "units",
+  "x_label": "Category",
+  "y_label": "units",
+  "raw_values": {
+    "Warehouse East": [
+      360,
+      885,
+      295,
+      565,
+      700
+    ]
+  },
+  "display_values": {
+    "Warehouse East": [
+      360,
+      885,
+      295,
+      565,
+      700
+    ]
+  },
+  "complexity": "easy",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "best",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 12618698163395638810,
+    "data": 14766831293234073131,
+    "style": 17248971977700533853,
+    "layout": 1534869664399351770,
+    "transform": 5384668317544187071,
+    "difficulty": 8851801770615724334
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "validation",
+  "generator_version": "2.0",
+  "visual_domain": "table",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_612931_table_000006.png",
+  "metadata_path": "metadata\\v2_612931_table_000006.json",
+  "content_fingerprint": "58fff9bb860c1a59c30bb3675064e04c0aa1efeeb6052caec9ae2ed533501f42",
+  "image_sha256": "8ece02bd7adf2613bc90e6313c70e27bef685130972e053ed22fe0351973f619"
+}

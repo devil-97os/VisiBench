@@ -1,0 +1,16 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test_wrong_association ____________________________
+
+    def test_wrong_association():
+        row=dict(sample_id="q1",question="How many?",answer=3,image_sha256="hash",template_id="lookup",correct=True)
+>       with pytest.raises(ValueError,match="Unpaired"):paired([row],[dict(row,sample_id="q2")])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_submission.py:34: Failed
+----------------- generated xml file: <temporary workspace>/M08.xml -----------------
+=========================== short test summary info ============================
+FAILED tests/test_submission.py::test_wrong_association - Failed: DID NOT RAI...
+1 failed in 0.74s
+

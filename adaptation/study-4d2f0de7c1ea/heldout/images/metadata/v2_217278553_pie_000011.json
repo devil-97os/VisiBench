@@ -1,0 +1,108 @@
+{
+  "sample_id": "v2_217278553_pie_000011",
+  "visual_type": "pie",
+  "subtype": "standard",
+  "semantic_domain": "Population statistics",
+  "title": "Neighborhood Population Profile",
+  "categories": [
+    "Central",
+    "Riverside",
+    "Lakeside",
+    "West End",
+    "Northgate",
+    "Fairview"
+  ],
+  "series": {
+    "Adults": [
+      790,
+      1685,
+      2815,
+      2160,
+      2340,
+      1745
+    ]
+  },
+  "units": "people",
+  "x_label": "Category",
+  "y_label": "people",
+  "raw_values": {
+    "Adults": [
+      790,
+      1685,
+      2815,
+      2160,
+      2340,
+      1745
+    ]
+  },
+  "display_values": {
+    "Adults": [
+      790,
+      1685,
+      2815,
+      2160,
+      2340,
+      1745
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "corporate",
+    "background": "#f7f8fa",
+    "foreground": "#172b4d",
+    "palette": [
+      "#175b83",
+      "#c57632",
+      "#438b86",
+      "#855985"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": true,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper left",
+    "annotate": true,
+    "rotation": 0,
+    "start_angle": 25,
+    "counterclock": false,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 3701063497083363125,
+    "data": 7366459496334115386,
+    "style": 11349482947445825731,
+    "layout": 13464328463777196721,
+    "transform": 9974101513024184374,
+    "difficulty": 9091035715496435689
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "pie",
+  "axis_labels": {
+    "x": "",
+    "y": ""
+  },
+  "displayed_percentages": [
+    7.0,
+    15.0,
+    24.0,
+    19.0,
+    20.0,
+    15.0
+  ],
+  "image_path": "images\\v2_217278553_pie_000011.png",
+  "metadata_path": "metadata\\v2_217278553_pie_000011.json",
+  "content_fingerprint": "115d93406bcd74bfef7b73700a0f60295563ae9bc60eaa589b3a4ce88be7ede1",
+  "image_sha256": "51480255bf5481b3d6bb4fdba58c4b6a93e8bd79a98d01124960d4ea283d1cd9"
+}

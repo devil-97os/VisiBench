@@ -1,0 +1,25 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.api
+    volumes:
+      - socket:/run/visibench
+      - interactive:/app/interactive
+      - adaptation:/app/adaptation
+    environment:
+      VISIBENCH_OLLAMA_HOST: host.docker.internal
+    extra_hosts: ["host.docker.internal:host-gateway"]
+  web:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.web
+    ports: ["127.0.0.1:8080:8080"]
+    volumes: ["socket:/run/visibench:ro"]
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  socket:
+  interactive:
+  adaptation:

@@ -1,0 +1,123 @@
+{
+  "sample_id": "v2_940759780_bar_000011",
+  "visual_type": "bar",
+  "subtype": "grouped",
+  "semantic_domain": "Business and sales",
+  "title": "Quarterly Store Revenue",
+  "categories": [
+    "East",
+    "West",
+    "Central",
+    "Airport",
+    "Market",
+    "Midtown"
+  ],
+  "series": {
+    "Online": [
+      120,
+      60,
+      135,
+      47,
+      115,
+      40
+    ],
+    "In-store": [
+      195,
+      220,
+      16,
+      200,
+      110,
+      195
+    ]
+  },
+  "units": "USD thousands",
+  "x_label": "Category",
+  "y_label": "USD thousands",
+  "raw_values": {
+    "Online": [
+      120,
+      60,
+      135,
+      47,
+      115,
+      40
+    ],
+    "In-store": [
+      195,
+      220,
+      16,
+      200,
+      110,
+      195
+    ]
+  },
+  "display_values": {
+    "Online": [
+      120,
+      60,
+      135,
+      47,
+      115,
+      40
+    ],
+    "In-store": [
+      195,
+      220,
+      16,
+      200,
+      110,
+      195
+    ]
+  },
+  "complexity": "medium",
+  "style": {
+    "family": "infographic",
+    "background": "#f4f7fb",
+    "foreground": "#19324d",
+    "palette": [
+      "#00a6a6",
+      "#f46036",
+      "#2e86ab",
+      "#f6ae2d"
+    ],
+    "figsize": null,
+    "dpi": 100,
+    "font_size": 12,
+    "title_size": 21,
+    "grid": false,
+    "grid_alpha": 0.17,
+    "bar_width": 0.68,
+    "line_width": 2.4,
+    "marker": "D",
+    "legend_position": "upper right",
+    "annotate": true,
+    "rotation": 0,
+    "version": "2.0",
+    "font_family": "DejaVu Sans"
+  },
+  "seeds": {
+    "domain": 10586294830297185240,
+    "data": 3634459748804223255,
+    "style": 17859320854362679226,
+    "layout": 1749351917310606437,
+    "transform": 3569520650733276176,
+    "difficulty": 14269894516336341661
+  },
+  "resolution": [
+    768,
+    512
+  ],
+  "image_format": "png",
+  "split": "benchmark",
+  "generator_version": "2.0",
+  "visual_domain": "bar",
+  "axis_labels": {
+    "x": "Category",
+    "y": "USD thousands"
+  },
+  "displayed_percentages": null,
+  "image_path": "images\\v2_940759780_bar_000011.png",
+  "metadata_path": "metadata\\v2_940759780_bar_000011.json",
+  "content_fingerprint": "e940b04377434f49460971ee020786a23f379c9a809de829a97b844c963809cb",
+  "image_sha256": "fad5f7b24e171713a205ea1dd638f0b817fb1481be081871bc8e30df3de9a284"
+}
